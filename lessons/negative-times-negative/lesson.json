@@ -11,12 +11,6 @@
             "start": 0,
             "tex": "(-2)(-3)=\\,?",
             "color": "gold"
-          },
-          {
-            "kind": "numberLine",
-            "start": 0,
-            "from": 0,
-            "to": 6
           }
         ],
         "beats": [
@@ -29,9 +23,7 @@
           },
           {
             "text": "Pause and pick a direction.",
-            "actions": [
-              1
-            ],
+            "actions": [],
             "pause": 0.35
           }
         ]
@@ -76,7 +68,8 @@
           {
             "kind": "story",
             "start": 0,
-            "seconds": 4
+            "seconds": 4,
+            "reverse": true
           },
           {
             "kind": "math",

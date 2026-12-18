@@ -61,12 +61,7 @@ jobs:
           npm run render -- "$LESSON" "$FORMAT" "$QUALITY"
           for file in out/*.mp4; do
             ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json "$file"
-            if [[ "$LESSON" = smoke ]]; then
-              test "$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$file")" = 10.000000
-            else
-              test -s "${file%.mp4}.srt"
-              test "$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$file")" = aac
-            fi
+            bash scripts/verify-video.sh "$file" "$QUALITY" "$LESSON"
           done
       - uses: actions/upload-artifact@v4
         with:
