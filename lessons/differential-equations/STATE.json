@@ -1,6 +1,6 @@
 {
   "slug": "differential-equations",
-  "status": "final-rendering",
+  "status": "released",
   "provider": "Gemini TTS Charon via Actions",
   "lessonSha256": "7b97ce0deb47e23cbbc5160957013604b63f4fdd1a8f8807e683e99454a63b7d",
   "items": [
@@ -60,6 +60,11 @@
         "teaser": -18.7
       },
       "release": "lesson-differential-equations-50261008043-1"
+    },
+    {
+      "run": "50261693958",
+      "kind": "final",
+      "result": "success"
     }
   ],
   "approvals": {
@@ -83,5 +88,6 @@
       "sync": true,
       "notes": "Reviewed standalone 1080x1920 draft 50261008043 (68.2 s) across all 7 scenes: hook, separate, integrate, initial condition, slope=2y, growth application, YouTube bridge. No clipping; lower third of frame stays empty and l-n gap in ln is an engine quirk."
     }
-  }
+  },
+  "releaseTag": "lesson-differential-equations-50261693958-1"
 }

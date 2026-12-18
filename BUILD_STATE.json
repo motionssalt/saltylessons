@@ -234,5 +234,18 @@
       "negative-times-negative-final": 2.36,
       "round2_total_ci_minutes": 34.05
     }
+  },
+  "differential_equations": {
+    "status": "complete",
+    "release": "lesson-differential-equations-50261693958-1",
+    "decisions": [
+      "Source brief truncated at Module 5; taught Modules 1-5 and bridged to second order.",
+      "Built both long and standalone teaser; teaser extended to 68 s to meet 60-120 s."
+    ],
+    "known_issues": [
+      "Long is ~155 s, shorter than playbook range.",
+      "Teaser lower third empty.",
+      "Engine ln glyph gap."
+    ]
   }
 }
