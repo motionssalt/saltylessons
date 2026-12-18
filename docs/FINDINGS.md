@@ -49,3 +49,9 @@
 - **Selection:** shortest clearly long-form regular upload and cross-domain topic.
 - **Metadata observed:** title `Can Quantum Computers Break 256-Bit AES? Grover's Algorithm Explained`; displayed duration `3:01`; public view count `1800`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/0zQcqine8U4.md`.
+
+## RYmwVioCNA0 — long sample item
+
+- **Selection:** short regular visual upload.
+- **Metadata observed:** title `LorenzButterfly (3D Visualization)`; displayed duration `0:36`; public view count `1900`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/RYmwVioCNA0.md`.
