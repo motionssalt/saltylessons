@@ -330,7 +330,92 @@ function FractionBar({ s, a, w, h, t }) {
   );
 }
 
-export const GENERATORS = { chips: Chips, meter: Meter, tiles: Tiles, tree: Tree, timeline: Timeline, graph2: Graph2, shape: Shape, fractionbar: FractionBar };
+// ---------- ladder: a pattern of rows (a x b = r) that steps down or up; question rows stay "?" until filled ----------
+// props: rows [{a, b, r, q?}], op ('\u00d7'), delta ('\u22123' shown between rows), size. state: show (rows revealed), hl (row index), fill (question rows resolved), arrows 0..1
+function Ladder({ s, a, w, h, t }) {
+  const rows = a.rows ?? [], size = a.size ?? 54, op = a.op ?? '\u00d7';
+  const rh = Math.min(h / (rows.length + 0.3), size * 2.0), y0 = (h - rh * rows.length) / 2;
+  const cx = w * 0.42;
+  const neg = (r) => String(r).startsWith('-') || String(r).startsWith('\u2212');
+  const fix = (x) => String(x).replace(/^-/, '\u2212');
+  let qn = 0;
+  return (
+    <g>
+      {rows.map((r, i) => {
+        const u = popIn(clamp((s.show ?? rows.length) - i));
+        if (u <= 0.01) return null;
+        const y = y0 + rh * i + rh / 2;
+        const qi = r.q ? qn++ : -1;
+        const open = r.q && (s.fill ?? 0) <= qi;
+        const reveal = r.q ? popIn(clamp((s.fill ?? 0) - qi)) : 1;
+        const hl = Math.round(s.hl ?? -1) === i;
+        const ans = open ? '?' : fix(r.r);
+        const c = open ? theme.muted : neg(r.r) ? theme.goldText : theme.teal;
+        return (
+          <g key={i} transform={`translate(0 ${(1 - u) * 18})`} opacity={clamp(u * 1.6)}>
+            {hl && <rect x={cx - w * 0.4} y={y - rh * 0.44} width={w * 0.8} height={rh * 0.88} rx={18} fill={theme.goldFill} stroke={theme.gold} strokeWidth={SW} />}
+            <T x={cx - 150} y={y + size * 0.34} size={size} weight={600} anchor="end" font={FONTS.display}>{fix(r.a)}</T>
+            <T x={cx - 100} y={y + size * 0.34} size={size} fill={theme.muted}>{op}</T>
+            <T x={cx - 40} y={y + size * 0.34} size={size} weight={600} anchor="middle" font={FONTS.display}>{fix(r.b)}</T>
+            <T x={cx + 20} y={y + size * 0.34} size={size} fill={theme.muted}>=</T>
+            <g transform={`translate(${cx + 100} ${y + size * 0.34}) scale(${open ? 1 : 0.9 + 0.1 * reveal})`}>
+              <T x={0} y={0} size={size} weight={700} fill={c} font={FONTS.display}>{ans}</T>
+            </g>
+          </g>
+        );
+      })}
+      {a.delta && rows.slice(1).map((r, i) => {
+        const u = clamp((s.arrows ?? 0) * 1.4 - i * 0.12) * clamp((s.show ?? rows.length) - (i + 1));
+        if (u <= 0.02) return null;
+        const y1 = y0 + rh * i + rh / 2 + rh * 0.12, y2 = y0 + rh * (i + 1) + rh / 2 - rh * 0.12, x = cx + 220;
+        return (
+          <g key={`d${i}`} opacity={u}>
+            <path d={`M${x} ${y1} C ${x + 52} ${y1}, ${x + 52} ${y2}, ${x + 8} ${y2}`} fill="none" stroke={theme.gold} strokeWidth={SW + 0.5} strokeLinecap="round" />
+            <path d={`M${x + 22} ${y2 - 12} L${x + 6} ${y2} L${x + 24} ${y2 + 10}`} fill="none" stroke={theme.gold} strokeWidth={SW + 0.5} strokeLinecap="round" strokeLinejoin="round" />
+            <T x={x + 72} y={(y1 + y2) / 2 + 10} size={34} anchor="start" weight={700} fill={theme.goldText} font={FONTS.display}>{a.delta}</T>
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
+// ---------- turn: a number line with an arrow that swings through a half-turn about zero (multiplying by minus one) ----------
+// props: v (arrow length in units), min, max, label. state: angle 0..1 (0 = pointing at +v, 1 = pointing at -v), ghost 0..1 (faint copy of the start)
+function Turn({ s, a, w, h, t }) {
+  const v = a.v ?? 3, min = a.min ?? -5, max = a.max ?? 5;
+  const px = (x) => lerp(50, w - 50, (x - min) / (max - min)), y0 = h * 0.66;
+  const ang = EASE_EDITORIAL(clamp(s.angle ?? 0)) * Math.PI;
+  const L = px(v) - px(0);
+  const tipX = px(0) + L * Math.cos(ang), tipY = y0 - L * Math.sin(ang) * 0.82;
+  const val = Math.round(v * Math.cos(ang) * 10) / 10;
+  const arcN = 40, arc = [];
+  for (let i = 0; i <= arcN; i++) { const th = (ang * i) / arcN; arc.push(`${i ? 'L' : 'M'}${(px(0) + L * Math.cos(th)).toFixed(1)} ${(y0 - L * Math.sin(th) * 0.82).toFixed(1)}`); }
+  const ticks = []; for (let k = Math.ceil(min); k <= max; k++) ticks.push(k);
+  const head = Math.atan2(y0 - tipY, tipX - px(0)); // direction of the arrow in screen space
+  const hx = (d) => tipX - 26 * Math.cos(head + d), hy = (d) => tipY + 26 * Math.sin(head + d);
+  const lab = (x) => (x < 0 ? '\u2212' : '') + Math.abs(x);
+  return (
+    <g>
+      <line x1={36} y1={y0} x2={w - 36} y2={y0} stroke={theme.ink} strokeWidth={SW} strokeLinecap="round" />
+      {ticks.map((k) => (
+        <g key={k}>
+          <line x1={px(k)} y1={y0 - 12} x2={px(k)} y2={y0 + 12} stroke={k === 0 ? theme.ink : theme.muted} strokeWidth={k === 0 ? 4 : 2.5} />
+          <T x={px(k)} y={y0 + 54} size={28} weight={k === 0 ? 700 : 500} fill={k === 0 ? theme.ink : theme.muted}>{lab(k)}</T>
+        </g>
+      ))}
+      {(s.ghost ?? 0) > 0.02 && <line x1={px(0)} y1={y0} x2={px(v)} y2={y0} stroke={theme.muted} strokeWidth={SW} strokeDasharray="4 10" strokeLinecap="round" opacity={clamp(s.ghost)} />}
+      {ang > 0.02 && <path d={arc.join(' ')} fill="none" stroke={theme.gold} strokeWidth={SW} strokeDasharray="3 11" strokeLinecap="round" opacity={0.8} />}
+      <line x1={px(0)} y1={y0} x2={tipX} y2={tipY} stroke={val < -0.05 ? theme.goldText : theme.teal} strokeWidth={6} strokeLinecap="round" />
+      <path d={`M${hx(0.5)} ${hy(0.5)} L${tipX} ${tipY} L${hx(-0.5)} ${hy(-0.5)}`} fill="none" stroke={val < -0.05 ? theme.goldText : theme.teal} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx={px(0)} cy={y0} r={11} fill={theme.ink} />
+      <T x={tipX} y={Math.min(tipY, y0 - 30) - 26 + idle(t, 2, 2)} size={44} weight={700} fill={val < -0.05 ? theme.goldText : theme.teal} font={FONTS.display}>{lab(val)}</T>
+      {a.label && <T x={w / 2} y={h * 0.14} size={36} weight={700} fill={theme.muted} spacing={2}>{a.label}</T>}
+    </g>
+  );
+}
+
+export const GENERATORS = { chips: Chips, meter: Meter, tiles: Tiles, tree: Tree, timeline: Timeline, graph2: Graph2, shape: Shape, fractionbar: FractionBar, ladder: Ladder, turn: Turn };
 export const GEN_NAMES = Object.keys(GENERATORS);
 
 export function Visual({ a, s, w, h, t }) {

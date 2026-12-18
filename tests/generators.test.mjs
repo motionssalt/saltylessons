@@ -1,0 +1,34 @@
+// G6: the scene generators render to valid SVG for representative states (esbuild bundles the JSX, react-dom/server renders it).
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {build} from 'esbuild';
+import {mkdtempSync, writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join, resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+
+const dir = mkdtempSync(join(resolve('node_modules'), '.gen-'));
+const out = join(dir, 'visuals.mjs');
+await build({entryPoints: [resolve('engine/visuals.jsx')], bundle: true, format: 'esm', outfile: out, platform: 'node', jsx: 'transform', loader: {'.jsx': 'jsx'}, external: ['react', 'react-dom']});
+const {GENERATORS, GEN_NAMES} = await import(pathToFileURL(out).href);
+const React = (await import('react')).default;
+const {renderToStaticMarkup} = await import('react-dom/server');
+const draw = (gen, a, s, t = 1) => renderToStaticMarkup(React.createElement('svg', null, React.createElement(GENERATORS[gen], {a, s, w: 800, h: 600, t})));
+
+test('new generators are registered', () => { assert.ok(GEN_NAMES.includes('ladder') && GEN_NAMES.includes('turn')); });
+
+test('ladder shows rows, hides question answers until filled, draws delta arrows', () => {
+  const props = {rows: [{a: '3', b: '1', r: '3'}, {a: '3', b: '0', r: '0'}, {a: '3', b: '-1', r: '-3', q: true}], delta: '-3'};
+  const open = draw('ladder', props, {show: 3, fill: 0, arrows: 1});
+  assert.match(open, /\?/);
+  const filled = draw('ladder', props, {show: 3, fill: 1, arrows: 1});
+  assert.ok(!/>\?</.test(filled) && filled.includes('\u22123'));
+  assert.ok((open.match(/<text/g) || []).length >= 12);
+});
+
+test('turn arrow ends pointing at the negative after a half turn and never uses text below 26px', () => {
+  const start = draw('turn', {v: 3}, {angle: 0});
+  const end = draw('turn', {v: 3}, {angle: 1});
+  assert.ok(start.includes('>3<') && end.includes('\u22123'));
+  for (const m of (start + end).matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
+});

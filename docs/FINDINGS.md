@@ -262,3 +262,6 @@ Frame review of run 50290608388: scenes 2 and 3 opened on a blank canvas for ~5 
 
 ## G8 revision 3 (frame review of run 50291778870)
 Findings: gates and sync all pass (11 cue offsets inside windows, -14.2 LUFS, true peak -1.3 dBTP, 68.3 s for 164 words, ratio 0.89 of T_expected). Remaining weakness: scene 3 was a lone equation on a blank canvas (static, not engaging) and the speech pace was 157 wpm (upper end). Fix: scene 3 now carries the hill back as a small parked graph whose point slides to the peak on "top" while f'(x)=0 reveals beside it, and short breaths (0.3 s) added between beats to bring pace down. Decision: keep benchmark at 164 words (brief said ~150), because the gate's concept minimum (30 s) forced the extra gauge beat.
+
+## G9 start: two new generators (designed for the sign-rule lesson, reusable)
+`ladder` (pattern rows a x b = r with step arrows; question rows stay "?" until `fill`) and `turn` (number line with an arrow that swings a half-turn about zero, i.e. multiplying by minus one). Reason: the old remake would have had to bend the lesson to the money/gauge scenes; per G6 the visual is designed for the idea first. tests/generators.test.mjs renders generators to SVG (esbuild + react-dom/server) and checks the 26 px text floor.

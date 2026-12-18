@@ -685,7 +685,9 @@
       "timeline",
       "graph2",
       "shape",
-      "fractionbar"
+      "fractionbar",
+        "ladder",
+        "turn"
      ],
      "description": "Generator for kind=visual; props configure it, init/keys choreograph it by word"
     },
