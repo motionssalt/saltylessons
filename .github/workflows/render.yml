@@ -42,7 +42,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install forced-alignment model runtime
-        run: pip install --quiet faster-whisper==1.1.1 numpy scipy requests "av==14.4.0"
+        run: pip install --quiet faster-whisper==1.1.1 numpy scipy requests "av==14.2.0"
       - name: Cache alignment model
         uses: actions/cache@v4
         with:
