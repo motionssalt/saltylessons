@@ -13,7 +13,7 @@ const popIn = (u) => {
 const col = (name, def = theme.teal) => theme[name] ?? def;
 const idle = (t, amp = 3, spd = 1.4) => Math.sin(t * spd) * amp;
 
-const T = ({ x, y, size = FLOORS.minLabel + 3, weight = 600, fill = theme.ink, anchor = 'middle', font = FONTS.sans, italic = false, spacing = 0, role = 'label', children }) => (
+const T = ({ x, y, size = FLOORS.minLabel + 3, weight = 600, fill = theme.ink, anchor = 'middle', font = FONTS.sans, italic = false, spacing = 0, role = 'label', halo = false, children }) => (
   <text
     data-role={role}
     x={x}
@@ -25,6 +25,7 @@ const T = ({ x, y, size = FLOORS.minLabel + 3, weight = 600, fill = theme.ink, a
     fontStyle={italic ? 'italic' : 'normal'}
     letterSpacing={spacing}
     textAnchor={anchor}
+    {...(halo ? { stroke: theme.bg, strokeWidth: 10, strokeLinejoin: 'round', paintOrder: 'stroke' } : {})}
   >
     {children}
   </text>
@@ -117,7 +118,7 @@ function Meter({ s, a, w, h, t }) {
         );
       })}
       <T x={lerp(x0 + 30, x0 + bw - 30, f)} y={y0 - 26} size={44} weight={700} fill={c} font={FONTS.display}>
-        {`${Math.round(val)}${a.unit ?? ''}`}
+        {a.unit === '$' ? `$${Math.round(val)}` : `${Math.round(val)}${a.unit ?? ''}`}
       </T>
       {a.label && <T x={w / 2} y={y0 - 82} size={42} fill={theme.muted}>{a.label}</T>}
     </g>
@@ -274,7 +275,7 @@ function Graph2({ s, a, w, h, t }) {
   const xr = [cx - spanX / 2, cx + spanX / 2];
   const yr = [cy - spanY / 2, cy + spanY / 2];
 
-  const padL = 74, padR = 36, padT = 30, padB = 54;
+  const padL = 74, padR = 36, padT = 54, padB = 54;
   const px = (x) => lerp(padL, w - padR, (x - xr[0]) / (xr[1] - xr[0]));
   const py = (y) => lerp(h - padB, padT, (y - yr[0]) / (yr[1] - yr[0]));
   const c = col(a.curveColor ?? 'teal');
@@ -369,18 +370,19 @@ function Graph2({ s, a, w, h, t }) {
       ))}
 
       {zoom > 1.05 && (
-        <T x={w - padR - 14} y={padT + 42} size={42} anchor="end" weight={700} fill={theme.teal} font={FONTS.mono}>
+        <T x={w - padR - 4} y={padT - 14} size={40} anchor="end" weight={700} fill={theme.teal} font={FONTS.mono} halo>
           {`${Math.round(zoom)}x`}
         </T>
       )}
       {hasPt && tu > 0.35 && (
         <T
-          x={clamp(px(X) + 32, padL + 120, w - padR - 120)}
-          y={Math.max(padT + 44, py(Y) - 42)}
+          x={clamp(px(X) + (slope >= 0 ? 96 : 36), padL + 130, w - padR - 130)}
+          y={slope >= 0 ? Math.min(h - padB - 28, py(Y) + 58) : Math.max(padT + 44, py(Y) - 44)}
           size={42}
           weight={700}
           fill={theme.goldText}
           font={FONTS.display}
+          halo
         >
           {s.slopeLabel ?? `slope ${Math.round(slope * 10) / 10}`}
         </T>
@@ -569,16 +571,16 @@ function Balance({ s, a, w, h, t }) {
       <g transform={`translate(${cx} ${pivotY}) rotate(${tilt})`}>
         <line x1={-arm} y1={0} x2={arm} y2={0} stroke={c} strokeWidth={8} strokeLinecap="round" />
         <g transform={`translate(${-arm} 0) rotate(${-tilt})`}>
-          <line x1={0} y1={0} x2={-panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
-          <line x1={0} y1={0} x2={panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
+          <line x1={0} y1={0} x2={-panR * 0.92} y2={115} stroke={theme.ink} strokeWidth={SW} />
+          <line x1={0} y1={0} x2={panR * 0.92} y2={115} stroke={theme.ink} strokeWidth={SW} />
           <path d={`M${-panR} 115 Q0 148 ${panR} 115 Z`} fill={theme.surface} stroke={c} strokeWidth={SW} />
-          <T x={0} y={96} size={44} weight={700} font={FONTS.display} fill={theme.ink}>{s.leftLabel ?? a.leftLabel ?? '2x'}</T>
+          <T x={0} y={98} size={44} weight={700} font={FONTS.display} fill={theme.ink} halo>{s.leftLabel ?? a.leftLabel ?? '2x'}</T>
         </g>
         <g transform={`translate(${arm} 0) rotate(${-tilt})`}>
-          <line x1={0} y1={0} x2={-panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
-          <line x1={0} y1={0} x2={panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
+          <line x1={0} y1={0} x2={-panR * 0.92} y2={115} stroke={theme.ink} strokeWidth={SW} />
+          <line x1={0} y1={0} x2={panR * 0.92} y2={115} stroke={theme.ink} strokeWidth={SW} />
           <path d={`M${-panR} 115 Q0 148 ${panR} 115 Z`} fill={theme.surface} stroke={c} strokeWidth={SW} />
-          <T x={0} y={96} size={44} weight={700} font={FONTS.display} fill={theme.ink}>{s.rightLabel ?? a.rightLabel ?? '6'}</T>
+          <T x={0} y={98} size={44} weight={700} font={FONTS.display} fill={theme.ink} halo>{s.rightLabel ?? a.rightLabel ?? '6'}</T>
         </g>
       </g>
       {a.label && <T x={cx} y={h * 0.14} size={42} weight={700} fill={bal ? theme.teal : theme.muted}>{a.label}</T>}

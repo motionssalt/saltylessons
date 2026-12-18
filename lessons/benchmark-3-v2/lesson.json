@@ -23,7 +23,7 @@
     },
     "beats": [
      {
-      "text": "Look at a steep curved mountain hill in three dimensions. From far away, its ridges twist and bend sharply in every single direction.",
+      "text": "Look at a steep curved mountain hill in three full dimensions. From far away above, its smooth ridges twist and bend sharply in every single direction.",
       "delivery": "hook",
       "actions": [
        0
@@ -58,7 +58,7 @@
         },
         "dur": 3.0,
         "ease": "morph",
-        "sfx": "whoosh"
+        "sfx": "paper"
        },
        {
         "cue": {
@@ -118,12 +118,13 @@
       "init": {
        "orbitDeg": 34,
        "elevDeg": 24,
-       "camDist": 4.7
+       "camDist": 4.7,
+       "cut": 0.12
       },
       "keys": [
        {
         "cue": {
-         "word": "Slice",
+         "word": "glass",
          "rule": "noun"
         },
         "set": {
@@ -132,11 +133,11 @@
         },
         "dur": 2.0,
         "ease": "morph",
-        "sfx": "whoosh"
+        "sfx": "paper"
        }
       ],
       "cue": {
-       "word": "curved",
+       "word": "Slice",
        "rule": "noun"
       },
       "pos": {
@@ -283,7 +284,7 @@
     "focusMode": "all",
     "beats": [
      {
-      "text": "Zoom straight into that single point—ten times, forty times, eighty times closer.",
+      "text": "Zoom straight into that single point\u2014ten times, forty times, eighty times closer.",
       "delivery": "hard_step",
       "actions": [
        0
@@ -337,7 +338,7 @@
         },
         "dur": 1.4,
         "ease": "morph",
-        "sfx": "whoosh"
+        "sfx": "paper"
        },
        {
         "cue": {
@@ -404,7 +405,7 @@
     "focusMode": "all",
     "beats": [
      {
-      "text": "Zoom back out to the full mountain, and the secret is crystal clear: calculus never approximates bends by guessing—every smooth curve literally turns straight under a microscope, so one slope number captures its exact steepness.",
+      "text": "Zoom back out to the full mountain, and the secret is crystal clear: calculus never approximates bends by guessing\u2014every smooth curve literally turns straight under a microscope, so one slope number captures its exact steepness.",
       "delivery": "recap",
       "actions": [
        0,
@@ -450,7 +451,7 @@
         },
         "dur": 2.2,
         "ease": "morph",
-        "sfx": "whoosh"
+        "sfx": "paper"
        }
       ],
       "cue": {

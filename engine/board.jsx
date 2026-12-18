@@ -145,10 +145,10 @@ function Formula({ math, p, w, h, color, seed }) {
         })}
         {tipVisible && (
           <PenTip
-            x={activeGlyph.cx}
-            y={activeGlyph.cy}
+            x={activeGlyph.cx + 28}
+            y={activeGlyph.cy + 28}
             color={color}
-            r={Math.max(55, mw * 0.014)}
+            r={Math.max(40, mw * 0.011)}
           />
         )}
       </svg>
@@ -586,18 +586,6 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
                 opacity={totalOpacity}
                 transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + ent.ty + ext.ty + impact.shakeY + parkDy}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
               >
-                {/* Soft active spotlight accent bar for multi-step scenes */}
-                {isActive && scene.actions.length > 1 && scene.focusMode !== 'all' && !['underline', 'circle', 'highlight', 'arrow', 'pointer'].includes(a.kind) && (
-                  <rect
-                    x={-22}
-                    y={bounds.h * 0.18}
-                    width={5}
-                    height={bounds.h * 0.64}
-                    rx={3}
-                    fill={theme[a.color] ?? theme.teal}
-                    opacity={0.75}
-                  />
-                )}
 
                 <RenderActionContent
                   a={a}

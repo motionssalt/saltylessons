@@ -1,137 +1,255 @@
 {
- "title": "Fish Audio Voice Sample — Negative Times Negative",
+ "title": "Fish Audio 60s Voice Sample \u2014 Negative Times Negative",
  "voice": "adrian",
  "ttsModel": "s3-pro-free",
+ "syncVersion": 3,
+ "music": {
+  "enabled": true,
+  "mood": "curious"
+ },
+ "sfx": "foley",
+ "gateExempt": true,
  "formats": {
   "long": [
    {
     "heading": "Wait a second...",
-    "seconds": 7,
-    "actions": [
-     {
-      "kind": "math",
-      "start": 0,
-      "tex": "(-2)(-3) = \\,?",
-      "color": "gold",
-      "seconds": 1.1
-     },
-     {
-      "kind": "write",
-      "start": 0,
-      "text": "Why does it flip positive?",
-      "color": "teal",
-      "at": "why",
-      "seconds": 1.3
-     }
-    ],
+    "seconds": 12,
     "beats": [
      {
-      "text": "Hold on! Multiply two negative numbers together... why does the answer turn positive?",
+      "text": "Hold on! Whenever you multiply two negative numbers together... somehow the final answer flips all the way back to positive. Why on earth would two minus signs cancel out into a plus?",
       "delivery": "hook",
       "actions": [
        0,
        1
       ],
-      "pause": 0.4
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "math",
+      "tex": "(-2)(-3) = \\,?",
+      "color": "gold",
+      "cue": {
+       "word": "Multiply",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.08,
+       "y": 0.18,
+       "w": 0.84,
+       "h": 0.34
+      },
+      "enacts": "Displays mystery negative product"
+     },
+     {
+      "kind": "write",
+      "text": "Why does it flip positive?",
+      "color": "teal",
+      "cue": {
+       "word": "flips",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.56,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "enacts": "Writes central guiding question"
      }
     ]
    },
    {
     "heading": "Watch the balance trick",
-    "seconds": 12,
+    "seconds": 22,
+    "beats": [
+     {
+      "text": "Watch carefully. Start with two plus negative two, which balances out to zero.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.3
+     },
+     {
+      "text": "Multiply that whole zero sum by negative three, and the total still stays locked at zero.",
+      "delivery": "hard_step",
+      "actions": [
+       1
+      ],
+      "pause": 0.3
+     },
+     {
+      "text": "Now distribute negative three cleanly across both terms inside the brackets.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.35
+     }
+    ],
     "actions": [
      {
       "kind": "math",
-      "start": 0,
       "tex": "2 + (-2) = 0",
       "color": "ink",
-      "seconds": 1.2
+      "cue": {
+       "word": "Start",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.12,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "enacts": "Writes zero pair identity"
      },
      {
       "kind": "math",
-      "start": 0,
       "tex": "(2 + (-2))(-3) = 0",
       "color": "gold",
-      "at": "Multiply",
-      "seconds": 1.5
+      "cue": {
+       "word": "Multiply",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.38,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "enacts": "Multiplies balanced zero pair by negative three"
      },
      {
       "kind": "math",
-      "start": 0,
       "tex": "2(-3) + (-2)(-3) = 0",
       "color": "ink",
-      "seconds": 1.8
+      "cue": {
+       "word": "distribute",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.64,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "enacts": "Expands distributive terms"
      }
-    ],
+    ]
+   },
+   {
+    "heading": "Two numbers sharing a debt",
+    "seconds": 14,
     "beats": [
      {
-      "text": "Watch carefully. Start with two plus negative two, which equals zero.",
-      "delivery": "hard_step",
+      "text": "Look closely at the first term: two groups of negative three immediately give negative six.",
+      "delivery": "explain",
       "actions": [
        0
       ],
       "pause": 0.25
      },
      {
-      "text": "Multiply that whole sum by negative three, and it still equals zero.",
-      "delivery": "hard_step",
+      "text": "So our mystery product has only one job left: cancel negative six completely back to zero.",
+      "delivery": "pre_reveal",
       "actions": [
        1
       ],
-      "pause": 0.25
+      "pause": 0.35
+     }
+    ],
+    "actions": [
+     {
+      "kind": "math",
+      "tex": "-6 + (-2)(-3) = 0",
+      "color": "ink",
+      "cue": {
+       "word": "Look",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.22,
+       "w": 0.8,
+       "h": 0.28
+      },
+      "enacts": "Replaces 2(-3) with -6"
      },
      {
-      "text": "Now distribute negative three across both parts.",
-      "delivery": "explain",
-      "actions": [
-       2
-      ],
-      "pause": 0.3
+      "kind": "write",
+      "text": "Must cancel -6 back to 0",
+      "color": "gold",
+      "cue": {
+       "word": "cancel",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.54,
+       "w": 0.8,
+       "h": 0.24
+      },
+      "enacts": "Highlights cancellation constraint"
      }
     ]
    },
    {
     "heading": "The only number that fits",
-    "seconds": 9,
-    "actions": [
-     {
-      "kind": "math",
-      "start": 0,
-      "tex": "-6 + (-2)(-3) = 0",
-      "color": "ink",
-      "seconds": 1.3
-     },
-     {
-      "kind": "math",
-      "start": 0,
-      "tex": "(-2)(-3) = +6",
-      "color": "teal",
-      "pop": true,
-      "sfx": "correct",
-      "seconds": 1.1
-     }
-    ],
+    "seconds": 13,
     "beats": [
      {
-      "text": "The first term is negative six.",
-      "delivery": "pre_reveal",
-      "actions": [
-       0
-      ],
-      "pause": 0.2
-     },
-     {
-      "text": "So to cancel it back to zero, the missing product must be positive six!",
+      "text": "And there is only one number in all of arithmetic that cancels negative six cleanly back to zero. Therefore, negative two times negative three is forced to equal positive six!",
       "delivery": "reveal",
-      "prePause": 0.55,
+      "prePause": 0.45,
       "actions": [
+       0,
        1
       ],
       "pause": 0.5
      }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "(-2)(-3) = +6",
+      "color": "teal",
+      "preset": "pop",
+      "impact": "reveal",
+      "sfx": "correct",
+      "cue": {
+       "word": "positive",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.24,
+       "w": 0.76,
+       "h": 0.36
+      },
+      "enacts": "Reveals (-2)(-3) = +6 with celebratory impact"
+     },
+     {
+      "kind": "write",
+      "text": "Arithmetic forces the positive!",
+      "color": "gold",
+      "cue": {
+       "word": "six",
+       "rule": "punch",
+       "nth": 2
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.64,
+       "w": 0.76,
+       "h": 0.2
+      },
+      "enacts": "Confirms logical necessity"
+     }
     ]
    }
   ]
- },
- "gateExempt": true
+ }
 }

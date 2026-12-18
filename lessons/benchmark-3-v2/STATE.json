@@ -1,6 +1,21 @@
 {
  "slug": "benchmark-3-v2",
  "round": 3,
- "revisions": [],
+ "revisions": [
+  {
+   "rev": 1,
+   "date": "2026-12-18",
+   "runId": "50315023493",
+   "release": "lesson-benchmark-3-v2-50315023493-1",
+   "summary": "Initial Fish Audio 3D mountain slice + 80x zoom draft (79.3s, 141 words, 0 errors on automated checks). Visual inspection caught: 3D caption overlapping hill, faint 3D cut arch, axis z/y swapped, slope 0.8 touching tangent line, spotlight vertical bar beside text, music at -24.79 dB.",
+   "status": "needs_revision"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-18",
+   "summary": "Fixed Scene3D bottom caption reserve, WebGL TubeGeometry cut contour + glass frame, axis labels x/z/y, Graph2 padT=54 + clear haloed slope label, removed vertical spotlight bar, raised music bed to -19.5 dB, expanded script to 154 words, cued Scene 1 immediately on Slice.",
+   "status": "ready_for_draft"
+  }
+ ],
  "approvals": {}
 }

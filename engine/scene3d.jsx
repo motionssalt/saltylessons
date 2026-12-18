@@ -243,7 +243,7 @@ function buildThreeScene(a, s, objColor, accentColor) {
     }
   }
 
-  // Highlighted slice plane indicator & cut contour
+  // Highlighted slice plane indicator & cut contour (TubeGeometry + glass edge frame for crisp WebGL contrast)
   if (slice) {
     const planeGeom = new THREE.PlaneGeometry(3.0, 3.0);
     planeGeom.rotateX(-Math.PI / 2);
@@ -251,7 +251,7 @@ function buildThreeScene(a, s, objColor, accentColor) {
     const pMat = new THREE.MeshBasicMaterial({
       color: new THREE.Color(accentColor),
       transparent: true,
-      opacity: 0.16,
+      opacity: 0.24,
       side: THREE.DoubleSide,
       depthWrite: false,
     });
@@ -259,10 +259,25 @@ function buildThreeScene(a, s, objColor, accentColor) {
     pMesh.position.addScaledVector(slice.normal, -slice.offset);
     group.add(pMesh);
 
+    const pEdge = new THREE.LineSegments(
+      new THREE.EdgesGeometry(planeGeom),
+      new THREE.LineBasicMaterial({ color: new THREE.Color(accentColor), transparent: true, opacity: 0.72 }),
+    );
+    pEdge.position.copy(pMesh.position);
+    group.add(pEdge);
+
     if (slice.pts.length >= 3) {
-      const cGeom = new THREE.BufferGeometry().setFromPoints(slice.pts);
-      const cMat = new THREE.LineBasicMaterial({ color: new THREE.Color(accentColor) });
-      group.add(new THREE.LineLoop(cGeom, cMat));
+      const curve = new THREE.CatmullRomCurve3(slice.pts, !slice.openPath);
+      const cGeom = new THREE.TubeGeometry(curve, Math.max(48, slice.pts.length), 0.04, 8, !slice.openPath);
+      const cMat = new THREE.MeshBasicMaterial({
+        color: new THREE.Color(accentColor),
+        depthTest: false,
+        transparent: true,
+        opacity: 0.98,
+      });
+      const cMesh = new THREE.Mesh(cGeom, cMat);
+      cMesh.renderOrder = 20;
+      group.add(cMesh);
     }
   }
 
@@ -299,11 +314,18 @@ function buildThreeScene(a, s, objColor, accentColor) {
     const px = Number(s.xProbe ?? 0);
     const pz = Number(s.yProbe ?? 0);
     const py = evalSurface(a.shape ?? 'paraboloid', px, pz);
-    const dot = new THREE.Mesh(
-      new THREE.SphereGeometry(0.11, 16, 12),
-      new THREE.MeshBasicMaterial({ color: new THREE.Color(accentColor) }),
+    const halo = new THREE.Mesh(
+      new THREE.SphereGeometry(0.145, 16, 12),
+      new THREE.MeshBasicMaterial({ color: 0xfaf7f2 }),
     );
-    dot.position.set(px, py, pz);
+    halo.position.set(px, py + 0.08, pz);
+    group.add(halo);
+    const dot = new THREE.Mesh(
+      new THREE.SphereGeometry(0.105, 16, 12),
+      new THREE.MeshBasicMaterial({ color: new THREE.Color(accentColor), depthTest: false }),
+    );
+    dot.renderOrder = 22;
+    dot.position.set(px, py + 0.08, pz);
     group.add(dot);
   }
 
@@ -316,14 +338,16 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
 
   const objColor = resolveHex(a.color ?? 'teal', theme.teal);
   const accentColor = resolveHex(a.sliceColor ?? 'gold', theme.gold);
-  const cam = makeCamera(w, h, s, a);
+  const hasCaption = Boolean(s.sliceLabel ?? a.label);
+  const h3d = hasCaption ? Math.max(140, h - 76) : h;
+  const cam = makeCamera(w, h3d, s, a);
   const spinY = ((s.spinDeg ?? 0) * Math.PI) / 180;
   const reveal = Math.max(0.05, Math.min(1, s.reveal ?? 1));
 
   useIsoLayoutEffect(() => {
     const target = canvasRef.current;
     if (!target) return;
-    const gl = getSharedRenderer(w, h);
+    const gl = getSharedRenderer(w, h3d);
     if (!gl) {
       setHasWebGL(false);
       return;
@@ -347,7 +371,7 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
   const proj = (vec, rotated = true) => {
     const v = vec.clone().multiplyScalar(reveal);
     if (rotated) v.applyAxisAngle(new THREE.Vector3(0, 1, 0), spinY);
-    return projectVec(v, cam, w, h);
+    return projectVec(v, cam, w, h3d);
   };
 
   const slice = sliceContour3D(a, s);
@@ -376,10 +400,12 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
   }
 
   const axisLen = a.axisLen ?? 2.05;
+  const isSurf = ['paraboloid', 'saddle', 'hill', 'sinewave', 'plane'].includes(a.shape ?? 'cube');
+  const axLbls = a.axisLabels ?? (isSurf ? ['x', 'z', 'y'] : ['x', 'y', 'z']);
   const axes2d = a.showAxes === false ? [] : [
-    { key: 'X', p0: projectVec(new THREE.Vector3(-axisLen, 0, 0), cam, w, h), p1: projectVec(new THREE.Vector3(axisLen, 0, 0), cam, w, h) },
-    { key: 'Y', p0: projectVec(new THREE.Vector3(0, -axisLen * 0.7, 0), cam, w, h), p1: projectVec(new THREE.Vector3(0, axisLen * 0.9, 0), cam, w, h) },
-    { key: 'Z', p0: projectVec(new THREE.Vector3(0, 0, -axisLen), cam, w, h), p1: projectVec(new THREE.Vector3(0, 0, axisLen), cam, w, h) },
+    { key: axLbls[0], p0: projectVec(new THREE.Vector3(-axisLen, 0, 0), cam, w, h3d), p1: projectVec(new THREE.Vector3(axisLen, 0, 0), cam, w, h3d) },
+    { key: axLbls[1], p0: projectVec(new THREE.Vector3(0, -axisLen * 0.7, 0), cam, w, h3d), p1: projectVec(new THREE.Vector3(0, axisLen * 0.9, 0), cam, w, h3d) },
+    { key: axLbls[2], p0: projectVec(new THREE.Vector3(0, 0, -axisLen), cam, w, h3d), p1: projectVec(new THREE.Vector3(0, 0, axisLen), cam, w, h3d) },
   ];
 
   const labelFs = Math.max(FLOORS.minLabel, 44);
@@ -387,11 +413,11 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
   return (
     <g data-scene3d={a.shape ?? 'cube'}>
       {typeof document !== 'undefined' && (
-        <foreignObject x={0} y={0} width={w} height={h} style={{ pointerEvents: 'none' }}>
+        <foreignObject x={0} y={0} width={w} height={h3d} style={{ pointerEvents: 'none' }}>
           <canvas
             ref={canvasRef}
             width={Math.max(64, Math.round(w))}
-            height={Math.max(64, Math.round(h))}
+            height={Math.max(64, Math.round(h3d))}
             style={{ width: '100%', height: '100%', display: 'block' }}
           />
         </foreignObject>

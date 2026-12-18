@@ -5,7 +5,7 @@
 // Brand shell (canvas, type, tokens, chapter tag, pointers) is shared and never compared.
 import {readFileSync, existsSync} from 'node:fs';
 
-export const HERO_KINDS = new Set(['story', 'graph', 'geometry', 'numberLine', 'diagram', 'swap', 'visual']);
+export const HERO_KINDS = new Set(['story', 'graph', 'geometry', 'numberLine', 'diagram', 'swap', 'visual', 'scene3d']);
 const NOISE = new Set(['cue', 'pos', 'start', 'delay', 'seconds', 'preset', 'entrance', 'exit', 'impact', 'sfx', 'keys', 'init', 'steady',
   'keepBright', 'carryId', 'at', 'noShake', 'park', 'color', 'reverse', 'pop', 'carry', 'sourceRow']);
 export const WINDOW = 5;
