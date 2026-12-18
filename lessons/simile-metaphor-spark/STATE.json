@@ -1,9 +1,9 @@
 {
   "slug": "simile-metaphor-spark",
   "round": 5,
-  "status": "draft_ready",
+  "status": "approved",
   "voice": "sarah",
-  "purpose": "Fix Round 5 B5 Proof Lesson 2 (primary-level English, sarah) built strictly from committed Expressive Blueprint (8/8 beats built, 0 substituted).",
+  "purpose": "Fix Round 5 B5 Proof Lesson 2 (primary-level English, sarah) built strictly from committed Expressive Blueprint (8/8 beats verified, 0 substituted).",
   "docs_read": {
     "docs/START_HERE.md": {
       "sha256": "84a58c14dc8070e178d1101401434015e981ecfebdd1869467a49bd70368fe79",
@@ -34,5 +34,16 @@
       "takeaway": "Passed validate, visual-review, docs-gate, immersion-check, script-gate, and blueprint build gate locally."
     }
   },
-  "approvals": {}
+  "approvals": {
+    "long": {
+      "lessonSha256": "cfaa600120e393af645e86778052ecb7c9c7901267e5902bdff956d4dac578b7",
+      "draftRun": 50408520342,
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Cold reviewed 24 beat frames across drafts 1-4: fixed fused ComparisonBridge = overlap, B007 spotlight bar crossing METAPHOR caption, and B006 vertical clearances. 8/8 beats verified, 0 substituted, 36/36 whisper sync passed, 24/24 crisp blur frames, pure fish:s3-pro-free:sarah (-14.03 LUFS)."
+    }
+  }
 }
