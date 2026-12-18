@@ -175,7 +175,7 @@ function Diagram({ a, p, frame, fps }) {
         </g>
       );
     case 'circle':
-      return <ellipse {...v} {...reveal} cx="360" cy="110" rx="280" ry="75" />;
+      return <ellipse {...v} {...reveal} cx="360" cy="110" rx="330" ry="104" />;
     case 'underline':
       return <path {...v} strokeWidth={8} {...reveal} d="M90 155 Q360 146 630 151" />;
     case 'highlight':

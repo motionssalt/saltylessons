@@ -243,3 +243,6 @@
 
 ## Session 4 — release step silently failed (found at start)
 - Run 50284955792 (sync-test) showed success but no release existed. Cause: `gh release create out/*` cannot upload directories (new `cue-frames-*` dirs) and the retry loop ended with exit 0. Fix: zip directories, upload files only, fail the job if all retries fail. Sandbox cannot download Actions artifacts or logs (blob/pipelines hosts blocked); releases (release-assets.githubusercontent.com) are downloadable, so every CI render must produce a release.
+
+## G4 polish
+- Highlight ellipse was too small (ry 75 cut through tall fractions in frame at 12 s of sync-test, run 50286288699); enlarged to rx 330 / ry 104.
