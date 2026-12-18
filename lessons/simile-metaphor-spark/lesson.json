@@ -325,7 +325,7 @@
             "accentColor": "teal",
             "align": "center",
             "cue": { "word": "Let", "rule": "noun" },
-            "pos": { "x": 0.06, "y": 0.09, "w": 0.88, "h": 0.14 },
+            "pos": { "x": 0.06, "y": 0.08, "w": 0.88, "h": 0.14 },
             "sfx": "pencil",
             "enacts": "Presents the steady test sentence across the top with classroom and beehive highlighted."
           },
@@ -334,7 +334,7 @@
             "beatId": "B006",
             "gen": "comparisonbridge",
             "cue": { "word": "Scan", "rule": "noun" },
-            "pos": { "x": 0.10, "y": 0.33, "w": 0.80, "h": 0.39 },
+            "pos": { "x": 0.10, "y": 0.29, "w": 0.80, "h": 0.44 },
             "sfx": "wrong",
             "props": {
               "left": "CLASSROOM",
