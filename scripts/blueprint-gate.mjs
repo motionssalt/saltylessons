@@ -375,6 +375,16 @@ function firstAddTimestamp(relPath, repoRoot = '.') {
 
 export function checkBlueprintCommitOrder(slug, formats = ['long'], repoRoot = '.', baseDir = 'lessons') {
   const errors = [];
+  try {
+    const shallow = execFileSync('git', ['-C', repoRoot, 'rev-parse', '--is-shallow-repository'], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'pipe'],
+    }).trim();
+    if (shallow === 'true') {
+      errors.push('commit order: shallow git clone detected — fetch full history (fetch-depth: 0) before checking blueprint-before-lesson.json commit order');
+      return { errors, skipped: false };
+    }
+  } catch { /* ignore when not a git repo */ }
   const lessonRel = join(baseDir, slug, 'lesson.json');
   const lessonAdd = firstAddTimestamp(lessonRel, repoRoot);
   if (!lessonAdd) return { errors, skipped: true };

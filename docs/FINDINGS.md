@@ -435,3 +435,9 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
   - `visual-review.mjs` flagged 40% overlap between Scene 3's 3D stage and `"Rigid steel rails"` kinetic headline; moved 3D box to `y=0.23, h=0.56` underneath the headline.
 - **Verification:** `npm test` **90/90**, `validate.mjs` **20/20 lessons**, `visual-review.mjs` **0 errors**, `docs-gate.mjs` **7/7 docs**, `immersion-check.mjs` **0 errors**, `script-gate.mjs` **296 words / 3 concepts / 1 step / 0 errors**, `blueprint-gate.mjs --stage=build` **11/11 built, 0 substituted**.
 - Triggering CI draft render (`eigen-directions-draft-1`, `request: 47`).
+
+## 2026-12-18 — Fix Round 5: Fixed shallow-checkout bug in `render.yml` caught by Proof Lesson 1
+- **Run `50400907640` failed in 50s at `blueprint-gate (build)`:** `commit order: blueprint (BLUEPRINT.md/blueprint.json) and lesson.json were added in the SAME commit` — even though blueprint was pushed in `c075e40`/`f5032f6` before `lesson.json` in `bf465b1`!
+- **Root cause:** `actions/checkout@v4` in `.github/workflows/render.yml` defaulted to `fetch-depth: 1` (shallow clone), so `git log --diff-filter=A` only saw the single latest commit.
+- **Fix:** Added `fetch-depth: 0` to `actions/checkout@v4` in `.github/workflows/render.yml` and added an explicit shallow-clone diagnostic in `scripts/blueprint-gate.mjs` (`checkBlueprintCommitOrder`).
+- **Note:** `npm test`, `validate.mjs`, `validate_research.py`, and `test_mixer.py` all passed in CI on `bf465b1`. Re-triggering draft render as `request: 48`.
