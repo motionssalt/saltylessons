@@ -64,7 +64,7 @@ test('finalGate requires STORYBOARD.md, SHA match, and frame-review notes', asyn
   }
 });
 
-test('validateLesson rejects non-Gemini ttsModel', () => {
+test('validateLesson rejects non-approved or paid ttsModel', () => {
   assert.throws(
     () =>
       validateLesson({
@@ -74,6 +74,6 @@ test('validateLesson rejects non-Gemini ttsModel', () => {
           long: [{ heading: 'Hi', seconds: 3, beats: [{ text: 'Hello.', actions: [0] }], actions: [{ kind: 'write', text: 'Hi', start: 0 }] }],
         },
       }),
-    /Gemini TTS/
+    /Allowed TTS model/
   );
 });

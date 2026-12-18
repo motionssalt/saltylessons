@@ -8,7 +8,7 @@ import {freshnessCheck,loadPrevious} from './freshness-check.mjs';
 const schema=JSON.parse(readFileSync('lessons/lesson.schema.json','utf8'));
 const validate=new Ajv({allErrors:true,strictRequired:false}).compile(schema);
 export function validateLesson(lesson,slug){
- if(lesson.ttsModel&&!/^gemini-/.test(lesson.ttsModel))throw Error(`Gemini TTS model required, got: ${lesson.ttsModel}`);
+ if(lesson.ttsModel&&!/^(s3-pro-free|gemini-)/.test(lesson.ttsModel))throw Error(`Allowed TTS model is s3-pro-free (or legacy gemini-*), got: ${lesson.ttsModel}`);
  if(!validate(lesson))throw Error(JSON.stringify(validate.errors));
  if(slug&&!lesson.gateExempt&&lesson.syncVersion>=3){const fe=freshnessCheck({lesson,previous:loadPrevious(slug)});if(fe.length)throw Error(`Freshness gate failed:\n- ${fe.join('\n- ')}`);}
  for (const [fmt,scenes] of Object.entries(lesson.formats))for(const scene of scenes){

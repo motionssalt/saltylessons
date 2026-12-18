@@ -62,7 +62,7 @@ jobs:
           FORMAT: ${{ inputs.format }}
           QUALITY: ${{ inputs.quality }}
         run: node scripts/ci-request.mjs
-      - name: Restore Gemini TTS audio cache
+      - name: Restore TTS audio cache
         id: voicecache
         if: steps.request.outputs.lesson != 'smoke'
         uses: actions/cache/restore@v4
@@ -76,6 +76,7 @@ jobs:
           LESSON: ${{ steps.request.outputs.lesson }}
           FORMAT: ${{ steps.request.outputs.format }}
           QUALITY: ${{ steps.request.outputs.quality }}
+          FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
@@ -117,7 +118,7 @@ jobs:
         with:
           name: lesson-render
           path: out
-      - name: Save Gemini TTS audio cache (even if render failed)
+      - name: Save TTS audio cache (even if render failed)
         if: always() && steps.request.outputs.lesson != 'smoke'
         uses: actions/cache/save@v4
         with:

@@ -28,12 +28,13 @@
   "voice": {
    "type": "string",
    "minLength": 1,
-   "maxLength": 40
+   "maxLength": 64,
+   "description": "Voice alias (adrian default, sarah second option, ethan, hannah, laura, jordan, selene) or 32-hex Fish reference_id"
   },
   "ttsModel": {
    "type": "string",
-   "pattern": "^gemini-",
-   "description": "Gemini TTS model (e.g. gemini-3.8-flash-tts)"
+   "pattern": "^(s3-pro-free|gemini-.*)$",
+   "description": "Primary Fish Audio free model (s3-pro-free) or legacy Gemini TTS model (never paid s3-pro or drama-3)"
   },
   "storyboard": {
    "type": "string",
@@ -686,8 +687,8 @@
       "graph2",
       "shape",
       "fractionbar",
-        "ladder",
-        "turn"
+      "ladder",
+      "turn"
      ],
      "description": "Generator for kind=visual; props configure it, init/keys choreograph it by word"
     },

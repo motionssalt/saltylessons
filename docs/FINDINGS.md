@@ -291,3 +291,12 @@ TTS retry rounds worked (clips generated), but the sign-rule script is full of n
 
 ## G9 v2 draft failure 3 (run 50302085199): voice step timed out
 Alignment now passes; the ~45-beat lesson keeps hitting Gemini 429s across all keys and the 6-minute spawnSync timeout in render.mjs killed voice.py mid-retry. Fixes: timeout raised to 70 min (job limit 90); real API calls are paced 4 s apart; clips already generated survive in the voice cache (saved even on failure), so each re-run continues where the last stopped.
+
+## G2b: Fish Audio primary voice + audition pre-release
+- Probed `https://api.fish.audio/v1/tts` (`model: s3-pro-free`) and verified against `https://docs.fish.audio`:
+  - Max lossless WAV sample rate is `44100 Hz` (`48000` returns HTTP 400). Streaming HTTP WAV sets RIFF/data chunk size to `0xFFFFFFFF`, so `voice.parse_wav_pcm()` parses `fmt `/`data` chunks directly and converts once via `ffmpeg` (`highpass=f=80,loudnorm=I=-14:TP=-1.5:LRA=9`, `48000 Hz`, mono).
+  - Bracket tags (`[curious]`, `[calm]`, `[confident]`, `[break]`, `[long-break]`) work without being spoken aloud (`[break]` = `0.79s` gap, `[long-break]` = `1.39s` gap).
+  - Pay-as-you-go concurrency limit is 5 (`ratelimit-limit-concurrency: 5`); client limits concurrency to 2 and retries 429/5xx with exponential backoff + jitter.
+- Auditioned 7 voices (`adrian`, `sarah`, `ethan`, `hannah`, `laura`, `jordan`, `selene`) on a 20 s maths passage and published pre-release `fish-voice-audition-v1`.
+- Decision: `adrian` (`bf322df2096a46f18c579d0baa36f41d`, `speed=0.90`, ~128 WPM) is the default voice; `sarah` (`933563129e564b19a115bedd57b7406a`, `speed=0.86`, ~134 WPM) is the second option.
+- Fallback order in `scripts/voice.py`: Fish Audio (`s3-pro-free`) -> Gemini TTS (`1..6` + backup) -> fail render (never silent robotic fallback). Verified hash cache produces 0 API calls on re-run.
