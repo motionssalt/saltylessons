@@ -7,3 +7,9 @@
 - The supplied GitHub credential was used only for GitHub API/git authentication and was not written to repository files, logs, commits, or state.
 - Initial scope: study @calculusphile (`UC4ycvZtDfjoi42zpnS-FyXg`) using at least 8 long videos and 12 Shorts when publicly accessible.
 - Claims will be marked `watched`, `transcript only`, or `inferred`. Private retention claims will remain inferences.
+
+## udMAOps1s80 — long sample item
+
+- **Selection:** newest long-form regular upload.
+- **Metadata observed:** title `This "Impossible" Integral Has a Secret Symmetry`; displayed duration `6:01`; public view count `1100`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/udMAOps1s80.md`.
