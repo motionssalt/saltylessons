@@ -270,6 +270,28 @@ class GeminiTTSClient:
                 last_err = f"backup: {type(e).__name__}"
                 self.stats["errors"].append(last_err)
 
+        if last_err and "429" in last_err and model == DEFAULT_MODEL:
+            alt_model = "gemini-3.8-flash-lite-tts"
+            print(f"[voice] Cooling down 12s after 429 burst and retrying with {alt_model}", file=sys.stderr)
+            time.sleep(12.0)
+            for label, key in self.primaries:
+                try:
+                    self.stats["apiCalls"] += 1
+                    raw_bytes = self._call_once(label, key, alt_model, text, voice, style)
+                    if label not in self.stats["keysSucceeded"]:
+                        self.stats["keysSucceeded"].append(label)
+                    return self._store(raw_bytes, wav_path, meta_path, alt_model, voice, style)
+                except Exception as e:
+                    self.stats["keyRotations"] += 1
+                    last_err = f"{label}({alt_model}): {type(e).__name__}"
+            if self.backup:
+                try:
+                    self.stats["apiCalls"] += 1
+                    raw_bytes = self._call_once("backup", self.backup, alt_model, text, voice, style)
+                    return self._store(raw_bytes, wav_path, meta_path, alt_model, voice, style)
+                except Exception as e:
+                    last_err = f"backup({alt_model}): {type(e).__name__}"
+
         raise RuntimeError(
             f"Gemini TTS failed across all primary keys and backup ({last_err}). "
             "No robotic fallback allowed; holding back render."

@@ -1,382 +1,567 @@
 {
   "title": "Why does negative times negative make a positive?",
+  "voice": "Charon",
+  "ttsModel": "gemini-3.8-flash-tts",
   "formats": {
     "long": [
       {
         "heading": "Which direction?",
-        "seconds": 10,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-2)(-3)=\\,?",
-            "color": "gold"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Two negative numbers. Is the answer left of zero or right of zero?",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "Pause and pick a direction.",
-            "actions": [],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "The tempting rule",
-        "seconds": 9,
-        "actions": [
-          {
-            "kind": "write",
-            "start": 0,
-            "text": "Two minus signs do not settle it"
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-2)+(-3)=-5",
-            "color": "rose"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Two negative numbers do give a negative when we add them.",
-            "actions": [
-              1
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "Multiplication is a different operation. We need a reason, not a rhyme.",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Think in steps",
-        "seconds": 12,
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "pushIn",
+        "focusMode": "all",
         "actions": [
           {
             "kind": "story",
+            "prop": "person",
+            "reaction": "think",
+            "label": "Left or right?",
+            "preset": "pop",
             "start": 0,
-            "seconds": 4,
-            "reverse": true
+            "pos": {
+              "x": 0.02,
+              "y": 0.06,
+              "w": 0.34,
+              "h": 0.8
+            }
           },
           {
-            "kind": "math",
+            "kind": "equation",
+            "tex": "(-2)(-3) = ?",
+            "color": "gold",
+            "steady": true,
+            "carryId": "neg-q",
             "start": 0,
-            "tex": "(+2)(-3)=-6",
-            "color": "teal"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Imagine a car moving three units west each minute. Call west negative.",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "Two minutes forward: two times negative three gives negative six.",
-            "actions": [
-              1
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Back up the timeline",
-        "seconds": 11,
-        "actions": [
-          {
-            "kind": "numberLine",
-            "start": 0,
-            "from": 0,
-            "to": 6,
-            "seconds": 3
+            "at": "Negative",
+            "pos": {
+              "x": 0.4,
+              "y": 0.12,
+              "w": 0.56,
+              "h": 0.34
+            }
           },
           {
             "kind": "write",
+            "text": "Pick a side first!",
+            "color": "teal",
+            "preset": "settle",
             "start": 0,
-            "text": "Two minutes earlier: 6 units east"
+            "at": "Left",
+            "pos": {
+              "x": 0.4,
+              "y": 0.52,
+              "w": 0.56,
+              "h": 0.28
+            }
           }
         ],
         "beats": [
           {
-            "text": "Now ask where the car was two minutes earlier. To go backward in time, undo each westward move.",
+            "text": "Negative two times negative three. Left of zero, or right of zero?",
+            "delivery": "hook",
             "actions": [
-              0
+              0,
+              1,
+              2
             ],
-            "pause": 0.35
-          },
-          {
-            "text": "Two eastward moves put it six units east of the starting point.",
-            "actions": [
-              1
-            ],
-            "pause": 0.35
+            "pause": 0.2
           }
         ]
       },
       {
-        "heading": "Walk through zero",
-        "seconds": 14,
+        "heading": "The tempting addition trap",
+        "seconds": 2,
+        "transition": "slideLeft",
+        "camera": "followActive",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "math",
+            "kind": "equation",
+            "tex": "(-2) + (-3) = -5",
+            "color": "rose",
+            "steady": true,
             "start": 0,
-            "tex": "2(-3)=-6"
+            "at": "Adding",
+            "pos": {
+              "x": 0.02,
+              "y": 0.1,
+              "w": 0.58,
+              "h": 0.32
+            }
           },
           {
-            "kind": "math",
+            "kind": "write",
+            "text": "Multiply != Add",
+            "color": "gold",
+            "preset": "pop",
+            "impact": "mistake",
             "start": 0,
-            "tex": "1(-3)=-3"
+            "at": "reason",
+            "pos": {
+              "x": 0.04,
+              "y": 0.5,
+              "w": 0.54,
+              "h": 0.28
+            }
           },
           {
-            "kind": "math",
+            "kind": "story",
+            "prop": "person",
+            "reaction": "oops",
+            "label": "Different rule!",
+            "preset": "pop",
             "start": 0,
-            "tex": "0(-3)=0",
-            "color": "gold"
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-1)(-3)=3",
-            "color": "teal",
-            "pop": true
+            "at": "stays",
+            "pos": {
+              "x": 0.64,
+              "y": 0.06,
+              "w": 0.34,
+              "h": 0.8
+            }
           }
         ],
         "beats": [
           {
-            "text": "When the first factor drops from two to one, the product rises by three.",
+            "text": "Adding two negatives stays negative: minus five.",
+            "delivery": "obstacle",
+            "actions": [
+              0,
+              2
+            ],
+            "pause": 0.15
+          },
+          {
+            "text": "Multiplication is different. We need a reason, not a rhyme.",
+            "delivery": "explain",
+            "prePause": 0.12,
+            "actions": [
+              1
+            ],
+            "pause": 0.2
+          }
+        ]
+      },
+      {
+        "heading": "Drive west, forward in time",
+        "seconds": 2,
+        "transition": "wipe",
+        "camera": "pan",
+        "focusMode": "all",
+        "actions": [
+          {
+            "kind": "story",
+            "prop": "car",
+            "facing": "west",
+            "reverse": false,
+            "labels": [
+              "-6",
+              "0"
+            ],
+            "label": "West = -3 / min",
+            "preset": "slideRight",
+            "sfx": "whoosh",
+            "start": 0,
+            "seconds": 5.5,
+            "pos": {
+              "x": 0.0,
+              "y": 0.06,
+              "w": 0.64,
+              "h": 0.66
+            }
+          },
+          {
+            "kind": "story",
+            "prop": "clock",
+            "reverse": false,
+            "label": "+2 min",
+            "preset": "pop",
+            "start": 0,
+            "seconds": 2.4,
+            "at": "Two",
+            "pos": {
+              "x": 0.67,
+              "y": 0.04,
+              "w": 0.31,
+              "h": 0.42
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(+2)(-3) = -6",
+            "color": "gold",
+            "steady": true,
+            "start": 0,
+            "at": "negative six",
+            "pos": {
+              "x": 0.66,
+              "y": 0.5,
+              "w": 0.32,
+              "h": 0.26
+            }
+          }
+        ],
+        "beats": [
+          {
+            "text": "Imagine driving west three units each minute: negative three.",
+            "delivery": "story",
+            "actions": [
+              0
+            ],
+            "pause": 0.12
+          },
+          {
+            "text": "Two minutes forward puts you at negative six.",
+            "delivery": "explain",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.2
+          }
+        ]
+      },
+      {
+        "heading": "Now rewind two minutes",
+        "seconds": 2,
+        "transition": "wipe",
+        "camera": "pan",
+        "focusMode": "all",
+        "actions": [
+          {
+            "kind": "story",
+            "prop": "car",
+            "facing": "west",
+            "rewind": true,
+            "labels": [
+              "0",
+              "+6"
+            ],
+            "label": "Rewind (-2 min)",
+            "preset": "slideRight",
+            "sfx": "whoosh",
+            "start": 0,
+            "seconds": 5.5,
+            "pos": {
+              "x": 0.0,
+              "y": 0.04,
+              "w": 0.64,
+              "h": 0.6
+            }
+          },
+          {
+            "kind": "story",
+            "prop": "clock",
+            "reverse": true,
+            "label": "-2 min",
+            "preset": "pop",
+            "start": 0,
+            "seconds": 2.4,
+            "at": "rewind",
+            "pos": {
+              "x": 0.67,
+              "y": 0.02,
+              "w": 0.31,
+              "h": 0.4
+            }
+          },
+          {
+            "kind": "numberLine",
+            "jumps": [
+              {
+                "from": 0,
+                "to": 3,
+                "label": "+3"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "label": "+3"
+              }
+            ],
+            "color": "teal",
+            "preset": "stretch",
+            "start": 0,
+            "seconds": 2.6,
+            "at": "six",
+            "pos": {
+              "x": 0.04,
+              "y": 0.66,
+              "w": 0.92,
+              "h": 0.32
+            }
+          }
+        ],
+        "beats": [
+          {
+            "text": "Now rewind two minutes backward before zero.",
+            "delivery": "story",
             "actions": [
               0,
               1
             ],
-            "pause": 0.35
+            "pause": 0.14
           },
           {
-            "text": "Drop to zero and it rises by three again.",
+            "text": "Undoing two westward moves puts you six units east!",
+            "delivery": "reveal",
             "actions": [
               2
             ],
-            "pause": 0.35
-          },
-          {
-            "text": "Continue the same step below zero: negative one times negative three is positive three.",
-            "actions": [
-              3
-            ],
-            "pause": 0.35
+            "pause": 0.2
           }
         ]
       },
       {
-        "heading": "One more step",
-        "seconds": 8,
+        "heading": "Walk straight through zero",
+        "seconds": 2,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.07
+        },
+        "focusMode": "active",
         "actions": [
           {
-            "kind": "numberLine",
+            "kind": "equation",
+            "tex": "1(-3) = -3",
+            "steady": true,
+            "keepBright": true,
             "start": 0,
-            "from": 3,
-            "to": 6,
-            "color": "gold"
+            "pos": {
+              "x": 0.04,
+              "y": 0.08,
+              "w": 0.44,
+              "h": 0.34
+            }
           },
           {
-            "kind": "math",
+            "kind": "equation",
+            "tex": "0(-3) = 0",
+            "color": "gold",
+            "steady": true,
+            "keepBright": true,
             "start": 0,
-            "tex": "(-2)(-3)=6",
+            "at": "zero",
+            "pos": {
+              "x": 0.04,
+              "y": 0.5,
+              "w": 0.44,
+              "h": 0.34
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-1)(-3) = +3",
             "color": "teal",
-            "pop": true,
-            "sfx": "correct"
+            "steady": true,
+            "keepBright": true,
+            "start": 0,
+            "at": "plus three",
+            "pos": {
+              "x": 0.54,
+              "y": 0.08,
+              "w": 0.42,
+              "h": 0.34
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-2)(-3) = +6",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "carryId": "neg-ans",
+            "start": 0,
+            "at": "plus six",
+            "pos": {
+              "x": 0.54,
+              "y": 0.5,
+              "w": 0.42,
+              "h": 0.36
+            }
           }
         ],
         "beats": [
           {
-            "text": "Drop the first factor one more time. Add three to the product, and you get six.",
+            "text": "Watch the pattern: one times minus three is minus three, zero gives zero.",
+            "delivery": "hard_step",
             "actions": [
               0,
               1
             ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Why must it work?",
-        "seconds": 14,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(2+(-2))(-3)=0"
+            "pause": 0.12
           },
           {
-            "kind": "math",
-            "start": 0,
-            "tex": "2(-3)+(-2)(-3)=0"
+            "text": "Keep adding three past zero...",
+            "delivery": "pre_reveal",
+            "prePause": 0.22,
+            "actions": [],
+            "pause": 0.05
           },
           {
-            "kind": "math",
-            "start": 0,
-            "tex": "-6+(-2)(-3)=0"
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-2)(-3)=6",
-            "color": "teal"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Here is a proof. Two and negative two add to zero. Multiply the whole sum by negative three.",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "Distribute the multiplication across the sum.",
-            "actions": [
-              1
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "The first term is negative six. The missing term has to cancel it, so it is positive six.",
+            "text": "negative one makes plus three, and negative two makes plus six!",
+            "delivery": "reveal",
             "actions": [
               2,
               3
             ],
-            "pause": 0.35
+            "pause": 0.2
           }
         ]
       },
       {
-        "heading": "The general reason",
-        "seconds": 12,
+        "heading": "Why it balances to zero",
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "followActive",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "math",
+            "kind": "equation",
+            "tex": "2(-3) + (-2)(-3) = 0",
+            "steady": true,
             "start": 0,
-            "tex": "a>0,\\quad b>0"
+            "pos": {
+              "x": 0.02,
+              "y": 0.1,
+              "w": 0.52,
+              "h": 0.26
+            }
           },
           {
-            "kind": "math",
+            "kind": "story",
+            "prop": "scales",
+            "leftLabel": "-6 + 6",
+            "rightLabel": "0",
+            "tiltFrom": -15,
+            "tiltTo": 0,
+            "preset": "settle",
             "start": 0,
-            "tex": "0=(a+(-a))(-b)=-ab+(-a)(-b)"
+            "seconds": 2.6,
+            "pos": {
+              "x": 0.58,
+              "y": 0.06,
+              "w": 0.4,
+              "h": 0.74
+            }
           },
           {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-a)(-b)=ab",
-            "color": "teal"
-          }
-        ],
-        "beats": [
-          {
-            "text": "For any positive a and b, a and negative a add to zero.",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "Distribute negative b. Negative A B and the unknown product must add to zero.",
-            "actions": [
-              1
-            ],
-            "pause": 0.35
-          },
-          {
-            "text": "So the product must be positive A B.",
-            "actions": [
-              2
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Your turn",
-        "seconds": 12,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-3)(-4)=\\,?",
-            "color": "gold"
-          },
-          {
-            "kind": "countdown",
-            "start": 0,
-            "seconds": 4
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-3)(-4)=12",
+            "kind": "equation",
+            "tex": "(-2)(-3) = +6",
             "color": "teal",
-            "sfx": "correct"
+            "preset": "pop",
+            "impact": "reveal",
+            "carryId": "neg-ans",
+            "start": 0,
+            "at": "positive",
+            "pos": {
+              "x": 0.02,
+              "y": 0.48,
+              "w": 0.52,
+              "h": 0.28
+            }
           }
         ],
         "beats": [
           {
-            "text": "Your turn. What is negative three times negative four?",
+            "text": "Two and minus two cancel, so multiplying both by negative three balances at zero.",
+            "delivery": "explain",
             "actions": [
               0,
               1
             ],
-            "pause": 4.4
+            "pause": 0.14
           },
           {
-            "text": "Positive twelve. It cancels three times negative four, which is negative twelve.",
+            "text": "Since minus six needs positive six to cancel, the answer must be positive!",
+            "delivery": "reveal",
+            "prePause": 0.14,
             "actions": [
               2
             ],
-            "pause": 0.35
+            "pause": 0.2
           }
         ]
       },
       {
-        "heading": "Remember the reversal",
-        "seconds": 10,
+        "heading": "Your turn & one rule",
+        "seconds": 2,
+        "transition": "slideLeft",
+        "camera": "pullBack",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "recap",
+            "kind": "equation",
+            "tex": "(-4)(-5) = ?",
+            "color": "gold",
+            "steady": true,
             "start": 0,
-            "text": "Reverse a westward move: go east."
+            "pos": {
+              "x": 0.04,
+              "y": 0.04,
+              "w": 0.56,
+              "h": 0.28
+            }
           },
           {
-            "kind": "write",
+            "kind": "countdown",
+            "seconds": 3,
+            "color": "gold",
             "start": 0,
-            "text": "Next: divide signed numbers"
+            "pos": {
+              "x": 0.64,
+              "y": 0.02,
+              "w": 0.32,
+              "h": 0.34
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-4)(-5) = +20",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "sfx": "correct",
+            "start": 0,
+            "at": "twenty",
+            "pos": {
+              "x": 0.04,
+              "y": 0.36,
+              "w": 0.56,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "recap",
+            "text": "Undoing a negative moves right.",
+            "color": "gold",
+            "preset": "stretch",
+            "start": 0,
+            "at": "Undoing",
+            "pos": {
+              "x": 0.06,
+              "y": 0.68,
+              "w": 0.88,
+              "h": 0.28
+            }
           }
         ],
         "beats": [
           {
-            "text": "A negative multiplier reverses direction. Two negatives in this multiplication produce a positive.",
+            "text": "Quick check: negative four times negative five.",
+            "delivery": "practice",
             "actions": [
-              0
+              0,
+              1
             ],
-            "pause": 0.35
+            "pause": 3.1
           },
           {
-            "text": "Try the same inverse reasoning with division next.",
+            "text": "Positive twenty! Undoing a negative always moves right.",
+            "delivery": "recap",
             "actions": [
-              1
+              2,
+              3
             ],
             "pause": 0.35
           }
@@ -385,179 +570,350 @@
     ],
     "teaser": [
       {
-        "heading": "Will it land left or right?",
-        "seconds": 7,
+        "heading": "Why +6, NOT -6?",
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "pushIn",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "math",
+            "kind": "story",
+            "prop": "person",
+            "reaction": "oops",
+            "label": "Wait... +6?",
+            "preset": "pop",
             "start": 0,
-            "tex": "(-2)(-3)=\\,?",
-            "color": "gold"
+            "pos": {
+              "x": 0.14,
+              "y": 0.02,
+              "w": 0.72,
+              "h": 0.34
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-2)(-3) \\neq -6",
+            "color": "rose",
+            "preset": "drop",
+            "impact": "mistake",
+            "start": 0,
+            "at": "minus",
+            "pos": {
+              "x": 0.04,
+              "y": 0.4,
+              "w": 0.92,
+              "h": 0.2
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-2)(-3) = ?",
+            "color": "gold",
+            "steady": true,
+            "carryId": "t-q",
+            "start": 0,
+            "at": "rewind",
+            "pos": {
+              "x": 0.08,
+              "y": 0.66,
+              "w": 0.84,
+              "h": 0.2
+            }
           }
         ],
         "beats": [
           {
-            "text": "Negative two times negative three. If you guessed negative six, watch what happens at zero.",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Start on familiar ground",
-        "seconds": 11,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "2(-3)=-6"
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "1(-3)=-3"
-          },
-          {
-            "kind": "numberLine",
-            "start": 0,
-            "from": -6,
-            "to": -3
-          }
-        ],
-        "beats": [
-          {
-            "text": "Two groups of negative three make negative six. Remove one group, and the total moves three to the right.",
-            "actions": [
-              0,
-              1,
-              2
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Cross zero",
-        "seconds": 11,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "0(-3)=0"
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-1)(-3)=3",
-            "color": "teal"
-          },
-          {
-            "kind": "numberLine",
-            "start": 0,
-            "from": 0,
-            "to": 3
-          }
-        ],
-        "beats": [
-          {
-            "text": "Remove one more group, and the total is zero. Keep moving by the same amount: the next stop is positive three.",
-            "actions": [
-              0,
-              1,
-              2
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Now the answer",
-        "seconds": 10,
-        "actions": [
-          {
-            "kind": "numberLine",
-            "start": 0,
-            "from": 3,
-            "to": 6
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-2)(-3)=6",
-            "color": "teal",
-            "pop": true,
-            "sfx": "correct"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Repeat the move once. Three goes to six. Negative two times negative three is positive six.",
+            "text": "Why does minus two times minus three equal plus six, not minus six?",
+            "delivery": "hook",
             "actions": [
               0,
               1
             ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Why that is not a trick",
-        "seconds": 13,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "2(-3)+(-2)(-3)=0"
+            "pause": 0.12
           },
           {
-            "kind": "math",
-            "start": 0,
-            "tex": "-6+6=0",
-            "color": "teal"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Two and negative two cancel. Multiplying both by negative three still gives a total of zero. Negative six can only cancel with positive six.",
+            "text": "Watch what happens when you hit rewind.",
+            "delivery": "obstacle",
             "actions": [
-              0,
-              1
+              2
             ],
-            "pause": 0.35
+            "pause": 0.18
           }
         ]
       },
       {
-        "heading": "Try the move again",
-        "seconds": 10,
+        "heading": "Play the tape backward",
+        "seconds": 2,
+        "transition": "wipe",
+        "camera": "static",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "math",
+            "kind": "story",
+            "prop": "car",
+            "facing": "west",
+            "rewind": true,
+            "labels": [
+              "0",
+              "+6"
+            ],
+            "label": "Rewind 2 min",
+            "preset": "slideRight",
+            "sfx": "whoosh",
             "start": 0,
-            "tex": "(-1)(-4)=\\,?",
-            "color": "gold"
+            "seconds": 5.4,
+            "pos": {
+              "x": 0.0,
+              "y": 0.04,
+              "w": 1.0,
+              "h": 0.34
+            }
           },
           {
-            "kind": "math",
+            "kind": "story",
+            "prop": "clock",
+            "reverse": true,
+            "label": "-2 min",
+            "preset": "pop",
             "start": 0,
-            "tex": "4",
-            "color": "teal"
+            "seconds": 2.4,
+            "at": "Rewind",
+            "pos": {
+              "x": 0.04,
+              "y": 0.42,
+              "w": 0.44,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-2)(-3) = ?",
+            "color": "gold",
+            "steady": true,
+            "carryId": "t-q",
+            "start": 0,
+            "pos": {
+              "x": 0.5,
+              "y": 0.44,
+              "w": 0.48,
+              "h": 0.22
+            }
           },
           {
             "kind": "write",
+            "text": "Undo reverse = forward",
+            "color": "gold",
+            "preset": "settle",
             "start": 0,
-            "text": "Full lesson on YouTube"
+            "at": "forward",
+            "pos": {
+              "x": 0.06,
+              "y": 0.76,
+              "w": 0.88,
+              "h": 0.18
+            }
           }
         ],
         "beats": [
           {
-            "text": "Now try negative one times negative four. It is positive four. Find the full lesson on YouTube.",
+            "text": "A car drives west three units a minute: minus three.",
+            "delivery": "story",
             "actions": [
               0,
-              1,
               2
+            ],
+            "pause": 0.1
+          },
+          {
+            "text": "Rewind two minutes: minus two.",
+            "delivery": "explain",
+            "prePause": 0.12,
+            "actions": [
+              1
+            ],
+            "pause": 0.12
+          },
+          {
+            "text": "Before zero, it was way out forward!",
+            "delivery": "reveal",
+            "actions": [
+              3
+            ],
+            "pause": 0.18
+          }
+        ]
+      },
+      {
+        "heading": "Two steps past zero",
+        "seconds": 2,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.06
+        },
+        "focusMode": "all",
+        "actions": [
+          {
+            "kind": "numberLine",
+            "jumps": [
+              {
+                "from": 0,
+                "to": 3,
+                "label": "+3"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "label": "+3"
+              }
+            ],
+            "color": "teal",
+            "preset": "stretch",
+            "start": 0,
+            "seconds": 2.6,
+            "pos": {
+              "x": 0.0,
+              "y": 0.04,
+              "w": 1.0,
+              "h": 0.32
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "2(-3) + (-2)(-3) = 0",
+            "steady": true,
+            "start": 0,
+            "at": "zero",
+            "pos": {
+              "x": 0.04,
+              "y": 0.42,
+              "w": 0.92,
+              "h": 0.2
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-2)(-3) = +6",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "carryId": "t-ans",
+            "start": 0,
+            "at": "plus six",
+            "pos": {
+              "x": 0.06,
+              "y": 0.68,
+              "w": 0.88,
+              "h": 0.22
+            }
+          }
+        ],
+        "beats": [
+          {
+            "text": "Two reversed jumps land at six, keeping the zero balance true.",
+            "delivery": "hard_step",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.14
+          },
+          {
+            "text": "So negative two times negative three...",
+            "delivery": "pre_reveal",
+            "prePause": 0.22,
+            "actions": [],
+            "pause": 0.05
+          },
+          {
+            "text": "is plus six!",
+            "delivery": "reveal",
+            "actions": [
+              2
+            ],
+            "pause": 0.2
+          }
+        ]
+      },
+      {
+        "heading": "Your turn!",
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "pullBack",
+        "focusMode": "all",
+        "actions": [
+          {
+            "kind": "equation",
+            "tex": "(-1)(-4) = ?",
+            "color": "gold",
+            "steady": true,
+            "start": 0,
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.2
+            }
+          },
+          {
+            "kind": "countdown",
+            "seconds": 3,
+            "color": "gold",
+            "start": 0,
+            "pos": {
+              "x": 0.25,
+              "y": 0.28,
+              "w": 0.5,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "equation",
+            "tex": "(-1)(-4) = +4",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "sfx": "correct",
+            "start": 0,
+            "at": "four",
+            "pos": {
+              "x": 0.08,
+              "y": 0.6,
+              "w": 0.84,
+              "h": 0.18
+            }
+          },
+          {
+            "kind": "write",
+            "text": "Full lesson on YouTube",
+            "color": "gold",
+            "preset": "settle",
+            "start": 0,
+            "at": "YouTube",
+            "pos": {
+              "x": 0.06,
+              "y": 0.82,
+              "w": 0.88,
+              "h": 0.14
+            }
+          }
+        ],
+        "beats": [
+          {
+            "text": "Now try negative one times negative four.",
+            "delivery": "practice",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 3.1
+          },
+          {
+            "text": "Positive four! Catch the full lesson on YouTube.",
+            "delivery": "recap",
+            "actions": [
+              2,
+              3
             ],
             "pause": 0.35
           }

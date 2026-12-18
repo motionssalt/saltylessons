@@ -1,185 +1,452 @@
 {
-  "title": "Your, you’re: the mistake and the fix",
+  "title": "Your, you\u2019re: the mistake and the fix",
+  "voice": "Charon",
+  "ttsModel": "gemini-3.8-flash-tts",
   "formats": {
     "long": [
       {
-        "heading": "The message test",
-        "seconds": 8,
+        "heading": "Spot the text trap",
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "pushIn",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "write",
+            "kind": "story",
+            "prop": "person",
+            "reaction": "oops",
+            "label": "Sounds the same!",
+            "preset": "pop",
             "start": 0,
-            "text": "Your late?",
-            "color": "rose"
+            "pos": {
+              "x": 0.02,
+              "y": 0.06,
+              "w": 0.34,
+              "h": 0.8
+            }
           },
           {
             "kind": "write",
+            "text": "Your late!",
+            "color": "rose",
+            "preset": "drop",
+            "impact": "mistake",
             "start": 0,
+            "at": "late",
+            "pos": {
+              "x": 0.4,
+              "y": 0.12,
+              "w": 0.54,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "cross",
+            "color": "rose",
+            "preset": "pop",
+            "start": 0,
+            "at": "wrong",
+            "pos": {
+              "x": 0.4,
+              "y": 0.12,
+              "w": 0.54,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "write",
             "text": "You're late.",
             "color": "teal",
-            "pop": true
+            "preset": "pop",
+            "impact": "reveal",
+            "carryId": "youre-fix",
+            "start": 0,
+            "at": "test",
+            "pos": {
+              "x": 0.4,
+              "y": 0.5,
+              "w": 0.54,
+              "h": 0.32
+            }
           }
         ],
         "beats": [
           {
-            "text": "Picture this message: your late. The words sound right, but the grammar is wrong. Let us fix it in one quick test.",
+            "text": "Picture this message: your late. Out loud it sounds fine, yet the grammar is wrong.",
+            "delivery": "hook",
             "actions": [
               0,
-              1
+              1,
+              2
             ],
-            "pause": 0.35
+            "pause": 0.14
+          },
+          {
+            "text": "Let us fix it with one fast test.",
+            "delivery": "obstacle",
+            "actions": [
+              3
+            ],
+            "pause": 0.2
           }
         ]
       },
       {
         "heading": "What the apostrophe does",
-        "seconds": 10,
+        "seconds": 2,
+        "transition": "wipe",
+        "camera": "pan",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "diagram",
-            "start": 0,
+            "kind": "swap",
             "words": [
-              "YOU",
               "ARE",
+              "YOU",
               "LATE"
-            ]
+            ],
+            "color": "teal",
+            "preset": "stretch",
+            "start": 0,
+            "seconds": 1.8,
+            "pos": {
+              "x": 0.04,
+              "y": 0.08,
+              "w": 0.92,
+              "h": 0.4
+            }
           },
           {
             "kind": "write",
-            "start": 0,
             "text": "You're late.",
-            "color": "teal"
+            "color": "teal",
+            "preset": "settle",
+            "carryId": "youre-fix",
+            "start": 0,
+            "at": "apostrophe",
+            "pos": {
+              "x": 0.14,
+              "y": 0.54,
+              "w": 0.72,
+              "h": 0.3
+            }
           }
         ],
         "beats": [
           {
-            "text": "You are late is a full sentence. You are contracts to you’re. The apostrophe marks the missing A in are.",
+            "text": "You are late is a full sentence.",
+            "delivery": "explain",
             "actions": [
-              0,
+              0
+            ],
+            "pause": 0.12
+          },
+          {
+            "text": "You are shrinks to you're: the apostrophe hides the missing A.",
+            "delivery": "reveal",
+            "prePause": 0.12,
+            "actions": [
               1
             ],
-            "pause": 0.35
+            "pause": 0.2
           }
         ]
       },
       {
         "heading": "Your points to a noun",
-        "seconds": 9,
+        "seconds": 2,
+        "transition": "slideLeft",
+        "camera": "followActive",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "write",
-            "start": 0,
-            "text": "Your bus is late."
-          },
-          {
             "kind": "diagram",
-            "start": 0,
             "words": [
               "YOUR",
               "BUS",
               "IS LATE"
-            ]
+            ],
+            "color": "gold",
+            "preset": "settle",
+            "start": 0,
+            "pos": {
+              "x": 0.04,
+              "y": 0.04,
+              "w": 0.92,
+              "h": 0.36
+            }
+          },
+          {
+            "kind": "story",
+            "prop": "car",
+            "facing": "east",
+            "label": "YOUR bus",
+            "preset": "slideLeft",
+            "sfx": "whoosh",
+            "start": 0,
+            "seconds": 4.0,
+            "pos": {
+              "x": 0.02,
+              "y": 0.44,
+              "w": 0.56,
+              "h": 0.48
+            }
+          },
+          {
+            "kind": "write",
+            "text": "You are bus? No!",
+            "color": "rose",
+            "preset": "pop",
+            "impact": "mistake",
+            "start": 0,
+            "at": "not",
+            "pos": {
+              "x": 0.59,
+              "y": 0.48,
+              "w": 0.39,
+              "h": 0.36
+            }
           }
         ],
         "beats": [
           {
-            "text": "Your is possessive. In your bus is late, your tells us which bus. You are bus is late does not work.",
+            "text": "Your shows ownership: in your bus is late, your points right at that bus.",
+            "delivery": "story",
             "actions": [
               0,
               1
             ],
-            "pause": 0.35
+            "pause": 0.14
+          },
+          {
+            "text": "Saying you are bus is late does not make sense.",
+            "delivery": "obstacle",
+            "prePause": 0.1,
+            "actions": [
+              2
+            ],
+            "pause": 0.2
           }
         ]
       },
       {
         "heading": "Both in one sentence",
-        "seconds": 10,
+        "seconds": 2,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.07
+        },
+        "focusMode": "all",
         "actions": [
           {
             "kind": "write",
+            "text": "You're missing your bus.",
+            "color": "ink",
+            "preset": "settle",
             "start": 0,
-            "text": "You're waiting for your bus."
+            "pos": {
+              "x": 0.06,
+              "y": 0.08,
+              "w": 0.88,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "underline",
+            "color": "gold",
+            "preset": "stretch",
+            "sfx": "none",
+            "start": 0,
+            "at": "Expand",
+            "pos": {
+              "x": 0.18,
+              "y": 0.26,
+              "w": 0.2,
+              "h": 0.14
+            }
           },
           {
             "kind": "recap",
+            "text": "YOU ARE missing YOUR bus.",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
             "start": 0,
-            "text": "You are waiting for your bus."
+            "at": "Expand",
+            "pos": {
+              "x": 0.12,
+              "y": 0.48,
+              "w": 0.76,
+              "h": 0.4
+            }
           }
         ],
         "beats": [
           {
-            "text": "Try both together. You’re waiting for your bus. Expand the first to you are. Leave your bus alone.",
+            "text": "Try both together: You're missing your bus.",
+            "delivery": "explain",
             "actions": [
-              0,
-              1
+              0
             ],
-            "pause": 0.35
+            "pause": 0.12
+          },
+          {
+            "text": "Expand the first to you are, and leave your pointing at the bus.",
+            "delivery": "reveal",
+            "prePause": 0.12,
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.2
           }
         ]
       },
       {
-        "heading": "Your turn",
-        "seconds": 12,
+        "heading": "Your turn \u2014 beat the timer",
+        "seconds": 2,
+        "transition": "wipe",
+        "camera": "followActive",
+        "focusMode": "all",
         "actions": [
           {
-            "kind": "write",
+            "kind": "story",
+            "prop": "person",
+            "reaction": "think",
+            "label": "Say 'you are'?",
+            "preset": "pop",
             "start": 0,
+            "pos": {
+              "x": 0.02,
+              "y": 0.06,
+              "w": 0.34,
+              "h": 0.8
+            }
+          },
+          {
+            "kind": "write",
             "text": "I think ___ right.",
-            "color": "gold"
+            "color": "gold",
+            "preset": "settle",
+            "start": 0,
+            "pos": {
+              "x": 0.38,
+              "y": 0.08,
+              "w": 0.4,
+              "h": 0.32
+            }
           },
           {
             "kind": "countdown",
+            "seconds": 3,
+            "color": "gold",
             "start": 0,
-            "seconds": 4
+            "pos": {
+              "x": 0.79,
+              "y": 0.06,
+              "w": 0.2,
+              "h": 0.36
+            }
           },
           {
             "kind": "write",
-            "start": 0,
-            "text": "I think you're right.",
+            "text": "I think you're right!",
             "color": "teal",
-            "sfx": "correct"
+            "preset": "pop",
+            "impact": "reveal",
+            "sfx": "correct",
+            "start": 0,
+            "at": "right",
+            "pos": {
+              "x": 0.38,
+              "y": 0.5,
+              "w": 0.6,
+              "h": 0.34
+            }
           }
         ],
         "beats": [
           {
-            "text": "Fill the gap: I think blank right. Say it with you are.",
+            "text": "Fill the gap: I think blank right. Try you are.",
+            "delivery": "practice",
             "actions": [
               0,
-              1
-            ],
-            "pause": 4.3
-          },
-          {
-            "text": "I think you are right. So write you’re.",
-            "actions": [
+              1,
               2
             ],
-            "pause": 0.35
+            "pause": 3.1
+          },
+          {
+            "text": "I think you are right \u2014 so write you're!",
+            "delivery": "reveal",
+            "actions": [
+              3
+            ],
+            "pause": 0.2
           }
         ]
       },
       {
         "heading": "Use the swap test",
-        "seconds": 8,
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "pullBack",
+        "focusMode": "all",
         "actions": [
           {
             "kind": "recap",
+            "text": "Can I say YOU ARE here?",
+            "color": "gold",
+            "preset": "stretch",
             "start": 0,
-            "text": "Can I say YOU ARE here?"
+            "pos": {
+              "x": 0.04,
+              "y": 0.08,
+              "w": 0.58,
+              "h": 0.42
+            }
+          },
+          {
+            "kind": "story",
+            "prop": "person",
+            "reaction": "aha",
+            "label": "Solved!",
+            "preset": "pop",
+            "start": 0,
+            "at": "Yes",
+            "pos": {
+              "x": 0.66,
+              "y": 0.06,
+              "w": 0.32,
+              "h": 0.8
+            }
           },
           {
             "kind": "write",
+            "text": "Yes: you're  |  No: your",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "sfx": "correct",
             "start": 0,
-            "text": "Yes: you're. No: check for your."
+            "at": "Yes",
+            "pos": {
+              "x": 0.04,
+              "y": 0.58,
+              "w": 0.58,
+              "h": 0.28
+            }
           }
         ],
         "beats": [
           {
-            "text": "Keep one question: can I say you are here? Use you’re if yes. If not, check whether the word shows whose thing it is.",
+            "text": "Keep one question: can I say you are here? Yes means you're; otherwise check for your.",
+            "delivery": "recap",
             "actions": [
               0,
-              1
+              1,
+              2
             ],
             "pause": 0.35
           }

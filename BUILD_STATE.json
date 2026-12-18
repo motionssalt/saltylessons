@@ -193,14 +193,14 @@
       {
         "id": "F6",
         "title": "Benchmark scene",
-        "status": "in_progress",
-        "notes": "31.55s landscape negative x negative benchmark completed 3 audited visual revisions (hook dead-hold cut, car kept bright during clock rewind, vertical proof stack + pre_reveal underline without spotlight bar). Draft queued on Actions."
+        "status": "complete",
+        "notes": "31.55s landscape negative x negative benchmark (3 audited revisions, timed storyboard, Gemini TTS, layered car/clock/numberLine/person, CarryBridge) released as lesson-benchmark-50214171558-1."
       },
       {
         "id": "F7",
         "title": "Full videos",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Storyboards & new scripts authored for negative-times-negative (long + teaser) and your-youre (long); visually auditing local drafts before Actions releases."
       },
       {
         "id": "F8",
@@ -215,17 +215,19 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "Release benchmark draft->final, then storyboard and remake F7 lessons (negative-times-negative long+teaser, your-youre long).",
-    "last_updated": "2026-12-18T02:59:06Z",
+    "next_step": "Visually audit F7 drafts (your-youre long, negative-times-negative long + teaser), revise any visual issues, and release finals on Actions.",
+    "last_updated": "2026-12-18T03:08:46Z",
     "releases": {
       "voice-sample": "lesson-voice-sample-50209095464-1",
       "motion-demo": "lesson-motion-demo-50212254467-1",
-      "library-demo": "lesson-library-demo-50213237411-1"
+      "library-demo": "lesson-library-demo-50213237411-1",
+      "benchmark": "lesson-benchmark-50214171558-1"
     },
     "render_minutes": {
       "voice-sample-final": 1.1,
       "motion-demo-final": 2.0,
-      "library-demo-final": 2.0
+      "library-demo-final": 2.0,
+      "benchmark-final": 1.6
     }
   }
 }
