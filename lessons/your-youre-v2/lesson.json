@@ -1,0 +1,761 @@
+{
+  "title": "Your vs You're \u2014 The Balance Scale Test",
+  "voice": "sarah",
+  "ttsModel": "s3-pro-free",
+  "syncVersion": 3,
+  "music": {
+    "enabled": true,
+    "mood": "calm"
+  },
+  "sfx": "foley",
+  "formats": {
+    "long": [
+      {
+        "heading": "Two words squeezed into one",
+        "concept": "Contraction tiles fuse two words into one",
+        "seconds": 28,
+        "transition": "slideLeft",
+        "camera": "pushIn",
+        "focusMode": "all",
+        "metaphor": {
+          "id": "contraction-tile-magnet-snap",
+          "why_this_visual": "Separated word tiles physically slide shut until gap collapses into a contraction with an apostrophe."
+        },
+        "beats": [
+          {
+            "text": "Every time you stare at a blank screen wondering whether to write y-o-u-r or y-o-u apostrophe r-e, both words sound identical out loud, yet they play completely different jobs in a sentence.",
+            "delivery": "hook",
+            "actions": [
+              0
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Look at the two separate word tiles \"YOU\" and \"ARE\".",
+            "delivery": "explain",
+            "actions": [
+              1
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "When fast speech squeezes them together, the letter A drops out, and an apostrophe steps in as a tiny scar marking the missing letter\u2014turning \"YOU ARE\" into \"YOU'RE\".",
+            "delivery": "reveal",
+            "prePause": 0.25,
+            "actions": [
+              2
+            ],
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "math",
+            "tex": "\\text{your} \\;\\text{vs}\\; \\text{you're}",
+            "color": "ink",
+            "steady": true,
+            "cue": {
+              "word": "blank",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.04,
+              "w": 0.72,
+              "h": 0.28
+            },
+            "enacts": "Introduces the homophone pair side by side"
+          },
+          {
+            "kind": "visual",
+            "gen": "tiles",
+            "color": "teal",
+            "props": {
+              "tiles": [
+                "YOU",
+                "ARE"
+              ],
+              "label": "Two full words"
+            },
+            "init": {
+              "show": 2,
+              "gap": 76,
+              "hl": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "squeezes",
+                  "rule": "noun",
+                  "beat": 2
+                },
+                "set": {
+                  "gap": 8,
+                  "hl": 1
+                },
+                "dur": 1.1,
+                "ease": "spring",
+                "sfx": "pop"
+              }
+            ],
+            "cue": {
+              "word": "separate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.36,
+              "w": 0.84,
+              "h": 0.38
+            },
+            "enacts": "Shows separate YOU and ARE tiles sliding together cleanly when squeezed"
+          },
+          {
+            "kind": "equation",
+            "tex": "\\text{YOU} + \\text{ARE} = \\text{YOU'RE}",
+            "color": "gold",
+            "preset": "pop",
+            "impact": "reveal",
+            "cue": {
+              "word": "apostrophe",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.74,
+              "w": 0.84,
+              "h": 0.24
+            },
+            "enacts": "Reveals contracted equation YOU + ARE = YOU RE on apostrophe punchline"
+          }
+        ]
+      },
+      {
+        "heading": "The ownership pointer",
+        "concept": "Contraction tiles fuse two words into one",
+        "step": true,
+        "seconds": 22,
+        "transition": "wipe",
+        "camera": "followActive",
+        "focusMode": "all",
+        "beats": [
+          {
+            "text": "Now drop the apostrophe completely and look at \"YOUR\".",
+            "delivery": "explain",
+            "actions": [
+              0
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "There is no hidden verb hiding inside \"your\". It is a single possessive word that points straight from a person to something they belong with or own\u2014your backpack, your phone, your turn at bat.",
+            "delivery": "explain",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "write",
+            "text": "YOUR = belongs to you",
+            "color": "teal",
+            "preset": "pop",
+            "cue": {
+              "word": "YOUR",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.28
+            },
+            "enacts": "Writes ownership meaning YOUR = belongs to you"
+          },
+          {
+            "kind": "visual",
+            "gen": "person",
+            "color": "teal",
+            "props": {
+              "label": "owner"
+            },
+            "init": {
+              "x": 0.3,
+              "pose": "aha"
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "points",
+                  "rule": "noun"
+                },
+                "set": {
+                  "x": 0.42
+                },
+                "dur": 0.9,
+                "ease": "editorial"
+              }
+            ],
+            "cue": {
+              "word": "person",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.04,
+              "y": 0.38,
+              "w": 0.46,
+              "h": 0.56
+            },
+            "enacts": "Articulated figure steps forward pointing toward possessed items"
+          },
+          {
+            "kind": "visual",
+            "gen": "tiles",
+            "color": "gold",
+            "props": {
+              "tiles": [
+                "YOUR",
+                "BAG"
+              ],
+              "label": "owns item"
+            },
+            "init": {
+              "show": 2,
+              "gap": 22,
+              "hl": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "phone",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 1
+                },
+                "dur": 0.5,
+                "sfx": "pop"
+              }
+            ],
+            "cue": {
+              "word": "backpack",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.52,
+              "y": 0.42,
+              "w": 0.44,
+              "h": 0.46
+            },
+            "enacts": "Links YOUR tile directly to owned object tile"
+          }
+        ]
+      },
+      {
+        "heading": "The swap-scale test",
+        "concept": "The swap-scale test catches every mistake",
+        "seconds": 32,
+        "transition": "slideLeft",
+        "camera": "followActive",
+        "focusMode": "active",
+        "metaphor": {
+          "id": "grammar-swap-balance-scale",
+          "why_this_visual": "Balancing a sentence physically on a pivoting scale makes invalid substitutions visibly tilt and crash."
+        },
+        "beats": [
+          {
+            "text": "Here is the mechanical test that works without memorizing a single grammar chart.",
+            "delivery": "explain",
+            "actions": [
+              0
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Whenever you are unsure which spelling fits a sentence, lift out the word and try balancing \"YOU ARE\" on the scale instead.",
+            "delivery": "hard_step",
+            "actions": [
+              1
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Try the sentence \"Your umbrella is dripping.\" Swap in \"YOU ARE umbrella is dripping.\"",
+            "delivery": "obstacle",
+            "actions": [
+              2
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "The sentence crashes out of balance right away\u2014nobody talks like that\u2014so you know ownership is required, and \"YOUR\" locks the sentence back into level equilibrium.",
+            "delivery": "reveal",
+            "prePause": 0.25,
+            "actions": [
+              3
+            ],
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "write",
+            "text": "Swap test: say YOU ARE",
+            "color": "ink",
+            "steady": true,
+            "cue": {
+              "word": "mechanical",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.12,
+              "y": 0.04,
+              "w": 0.76,
+              "h": 0.2
+            },
+            "enacts": "Displays golden rule Swap test: say YOU ARE"
+          },
+          {
+            "kind": "visual",
+            "gen": "balance",
+            "color": "gold",
+            "props": {
+              "label": "Test on the scale"
+            },
+            "init": {
+              "tilt": 0,
+              "leftLabel": "___ bag",
+              "rightLabel": "YOU ARE"
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "Swap",
+                  "rule": "noun",
+                  "beat": 2
+                },
+                "set": {
+                  "tilt": -20,
+                  "leftLabel": "umbrella",
+                  "rightLabel": "YOU ARE?"
+                },
+                "dur": 0.8,
+                "ease": "spring",
+                "sfx": "wrong"
+              },
+              {
+                "cue": {
+                  "word": "YOUR",
+                  "rule": "punch",
+                  "beat": 3
+                },
+                "set": {
+                  "tilt": 0,
+                  "leftLabel": "umbrella",
+                  "rightLabel": "YOUR"
+                },
+                "dur": 0.9,
+                "ease": "spring",
+                "sfx": "correct"
+              }
+            ],
+            "cue": {
+              "word": "balancing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.06,
+              "y": 0.26,
+              "w": 0.56,
+              "h": 0.68
+            },
+            "enacts": "Tilts scale sharply -20 deg when YOU ARE fails, then levels cleanly to 0 deg with YOUR"
+          },
+          {
+            "kind": "write",
+            "text": "YOU ARE umbrella?",
+            "color": "rose",
+            "preset": "pop",
+            "impact": "mistake",
+            "cue": {
+              "word": "dripping",
+              "rule": "punch",
+              "nth": 2
+            },
+            "pos": {
+              "x": 0.64,
+              "y": 0.28,
+              "w": 0.34,
+              "h": 0.28
+            },
+            "enacts": "Marks broken substitution in rose with mistake impact"
+          },
+          {
+            "kind": "write",
+            "text": "YOUR umbrella!",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "cue": {
+              "word": "equilibrium",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.64,
+              "y": 0.6,
+              "w": 0.34,
+              "h": 0.28
+            },
+            "enacts": "Locks winning word YOUR in teal when balance restores"
+          }
+        ]
+      },
+      {
+        "heading": "Weighing an action sentence",
+        "concept": "The swap-scale test catches every mistake",
+        "step": true,
+        "seconds": 24,
+        "transition": "wipe",
+        "camera": "pushIn",
+        "focusMode": "all",
+        "beats": [
+          {
+            "text": "Now weigh a different sentence: \"You're missing the train.\"",
+            "delivery": "story",
+            "actions": [
+              0
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Drop \"YOU ARE\" onto the scale: \"You are missing the train.\"",
+            "delivery": "hard_step",
+            "actions": [
+              1
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Wait\u2014it holds completely steady and natural! Whenever \"YOU ARE\" balances cleanly, you must keep the apostrophe and write \"YOU'RE\".",
+            "delivery": "reveal",
+            "prePause": 0.3,
+            "actions": [
+              2
+            ],
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "write",
+            "text": "___ missing the train",
+            "color": "ink",
+            "steady": true,
+            "cue": {
+              "word": "missing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.12,
+              "y": 0.04,
+              "w": 0.76,
+              "h": 0.22
+            },
+            "enacts": "Presents blank action sentence on board"
+          },
+          {
+            "kind": "visual",
+            "gen": "balance",
+            "color": "teal",
+            "props": {
+              "label": "Steady match"
+            },
+            "init": {
+              "tilt": -8,
+              "leftLabel": "missing",
+              "rightLabel": "YOU ARE"
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "scale",
+                  "rule": "noun"
+                },
+                "set": {
+                  "tilt": 0
+                },
+                "dur": 0.8,
+                "ease": "spring",
+                "sfx": "correct"
+              }
+            ],
+            "cue": {
+              "word": "YOU",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.04,
+              "y": 0.3,
+              "w": 0.56,
+              "h": 0.64
+            },
+            "enacts": "Levels balance beam cleanly to 0 deg confirming YOU ARE fits"
+          },
+          {
+            "kind": "math",
+            "tex": "\\begin{gathered}\\text{YOU ARE} \\\\ \\implies \\text{YOU'RE}\\end{gathered}",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "cue": {
+              "word": "apostrophe",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.6,
+              "y": 0.34,
+              "w": 0.38,
+              "h": 0.48
+            },
+            "enacts": "Reveals YOU ARE maps directly to contraction YOU RE"
+          }
+        ]
+      },
+      {
+        "heading": "Both jobs in one breath",
+        "concept": "One sentence holding both jobs together",
+        "seconds": 24,
+        "transition": "slideLeft",
+        "camera": "pullBack",
+        "focusMode": "all",
+        "metaphor": {
+          "id": "both-jobs-clause-tree",
+          "why_this_visual": "A split sentence syntax tree separates the contraction action branch from the ownership noun branch."
+        },
+        "beats": [
+          {
+            "text": "Real messages love throwing both words into the exact same breath, which is where tired writers slip up most often.",
+            "delivery": "explain",
+            "actions": [
+              0
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Read this aloud slowly: \"You're forgetting your jacket by the door.\"",
+            "delivery": "story",
+            "actions": [
+              1
+            ],
+            "pause": 0.25
+          },
+          {
+            "text": "Map the sentence syntax tree cleanly into two halves: the action half on the left uses \"You are forgetting\", while the ownership half on the right points to \"your jacket\".",
+            "delivery": "explain",
+            "actions": [
+              2
+            ],
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "write",
+            "text": "You're forgetting your jacket",
+            "color": "ink",
+            "steady": true,
+            "cue": {
+              "word": "breath",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "enacts": "Writes mixed sentence containing both your and you re"
+          },
+          {
+            "kind": "visual",
+            "gen": "tree",
+            "color": "teal",
+            "props": {
+              "nodes": [
+                {
+                  "x": 0.5,
+                  "y": 0.18,
+                  "label": "Full sentence"
+                },
+                {
+                  "x": 0.25,
+                  "y": 0.68,
+                  "label": "You're = YOU ARE",
+                  "color": "teal"
+                },
+                {
+                  "x": 0.75,
+                  "y": 0.68,
+                  "label": "your jacket = owns",
+                  "color": "gold"
+                }
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ]
+              ]
+            },
+            "init": {
+              "draw": 0,
+              "hl": -1
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "Map",
+                  "rule": "noun",
+                  "beat": 2
+                },
+                "set": {
+                  "draw": 1,
+                  "hl": 1
+                },
+                "dur": 1.2,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "ownership",
+                  "rule": "noun",
+                  "beat": 2
+                },
+                "set": {
+                  "hl": 2
+                },
+                "dur": 0.7,
+                "sfx": "pop"
+              }
+            ],
+            "cue": {
+              "word": "forgetting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.04,
+              "y": 0.28,
+              "w": 0.92,
+              "h": 0.52
+            },
+            "enacts": "Draws two-branch tree highlighting contraction left branch and ownership right branch"
+          },
+          {
+            "kind": "underline",
+            "color": "gold",
+            "cue": {
+              "word": "jacket",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.54,
+              "y": 0.84,
+              "w": 0.36,
+              "h": 0.1
+            },
+            "enacts": "Underlines right ownership branch cleanly"
+          }
+        ]
+      },
+      {
+        "heading": "Quick check on your own",
+        "concept": "One sentence holding both jobs together",
+        "seconds": 24,
+        "transition": "zoomThrough",
+        "camera": "pullBack",
+        "mood": "resolve",
+        "focusMode": "all",
+        "beats": [
+          {
+            "text": "Take three quiet seconds right now on your own: in \"Wait until you see ___ own score\", which word fits?",
+            "delivery": "practice",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 3.2
+          },
+          {
+            "text": "\"You see you are own score\" tips the scale straight into nonsense, so \"your\" wins cleanly\u2014because only the swap test tells the truth every single time.",
+            "delivery": "recap",
+            "actions": [
+              2
+            ],
+            "pause": 0.6
+          }
+        ],
+        "actions": [
+          {
+            "kind": "write",
+            "text": "Wait until you see ___ own score",
+            "color": "ink",
+            "steady": true,
+            "cue": {
+              "word": "Wait",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.06,
+              "y": 0.06,
+              "w": 0.88,
+              "h": 0.24
+            },
+            "enacts": "Writes practice fill-in-the-blank prompt"
+          },
+          {
+            "kind": "countdown",
+            "seconds": 3,
+            "color": "gold",
+            "preset": "pop",
+            "cue": {
+              "word": "fits",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.34,
+              "w": 0.36,
+              "h": 0.54
+            },
+            "enacts": "Runs silent 3-second countdown pausing music before answer reveal"
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{your own score}",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "cue": {
+              "word": "wins",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.48,
+              "y": 0.42,
+              "w": 0.46,
+              "h": 0.4
+            },
+            "enacts": "Reveals final correct answer your own score cleanly"
+          }
+        ]
+      }
+    ]
+  }
+}

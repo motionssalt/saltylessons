@@ -47,3 +47,14 @@ class TestNumeralExpansion(unittest.TestCase):
         words = align.script_words("Minus three times minus two is plus six.")
         asr = align.expand_asr([("Minus", 0, .4), ("3", .4, .8), ("times", .8, 1.1), ("-2", 1.1, 1.8), ("is", 1.8, 2.0), ("+6.", 2.0, 2.8)])
         self.assertEqual(align.match_ratio(align.map_asr_to_script(words, asr, 3.0)), 1.0)
+
+    def test_currency_percent_hyphens(self):
+        import align
+        words = align.script_words("First slice eighty dollars right in half to forty dollars for fifty percent on subject-verb agreement at one dollar eighty.")
+        asr = align.expand_asr([
+            ("First", 0.0, 0.3), ("slice", 0.3, 0.6), ("$80", 0.6, 1.2), ("right", 1.2, 1.5),
+            ("in", 1.5, 1.6), ("half", 1.6, 1.9), ("to", 1.9, 2.0), ("$40", 2.0, 2.6),
+            ("for", 2.6, 2.8), ("50%", 2.8, 3.4), ("on", 3.4, 3.5), ("subject-verb", 3.5, 4.1),
+            ("agreement", 4.1, 4.6), ("at", 4.6, 4.7), ("$1.80.", 4.7, 5.4),
+        ])
+        self.assertEqual(align.match_ratio(align.map_asr_to_script(words, asr, 5.5)), 1.0)
