@@ -97,3 +97,9 @@
 - **Selection:** newest Short, algebra topic.
 - **Metadata observed:** title `The Eisenstein Integers`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/xIwwJnhmp0w.md`.
+
+## a_7NLkiwq5s — short sample item
+
+- **Selection:** newest Short, complex-numbers topic.
+- **Metadata observed:** title `The Number That Broke Arithmetic`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/a_7NLkiwq5s.md`.
