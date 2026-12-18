@@ -17,6 +17,10 @@ test "$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of
 log=$(ffmpeg -nostdin -hide_banner -i "$file" -af volumedetect -vn -f null - 2>&1)
 printf '%s\n' "$log" | grep -E 'mean_volume|max_volume' > "${file%.mp4}-audio.txt"
 awk '/max_volume/{max=$(NF-1);n++} /mean_volume/{mean=$(NF-1);n++} END {exit !(n==2 && max<=-0.3 && mean>=-35 && mean<=-12)}' "${file%.mp4}-audio.txt"
+# G7: independent loudness check of the muxed file (voice-led programme should sit near -14 LUFS, true peak under -1 dBTP)
+lufs_log=$(ffmpeg -nostdin -hide_banner -i "$file" -af ebur128=peak=true -vn -f null - 2>&1)
+printf '%s\n' "$lufs_log" | awk '/Integrated loudness/{f=1} f' > "${file%.mp4}-loudness.txt"
+awk '/ I:/{i=$2} /Peak:/{p=$2} END {printf "integrated %s LUFS, true peak %s dBFS\n", i, p; exit !(i>=-15.5 && i<=-12.5 && p<=-1.0)}' "${file%.mp4}-loudness.txt"
 if [[ $quality == draft ]]; then
   dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$file")
   idx=0

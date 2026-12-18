@@ -83,10 +83,22 @@ for(const format of requested.formats){
   const inputProps={lesson:ready?{title:lesson.title,theme:lesson.theme??'light',scenes:ready}:lesson,format,durationInFrames:ready?.reduce((sum,s)=>sum+Math.round(s.seconds*30),0)};
   const composition=await selectComposition({serveUrl,id:'Board',inputProps,...browser});
   const name=`${requested.slug}-${format}.mp4`;
-  await renderMedia({serveUrl,composition,codec:'h264',inputProps,...browser,outputLocation:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:Math.min(2,(await import('node:os')).availableParallelism())});
+  const silent=`out/silent-${name}`;
+  if(!process.env.SALTY_SKIP_VIDEO)await renderMedia({serveUrl,composition,codec:'h264',inputProps,...browser,outputLocation:ready?silent:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:Math.min(2,(await import('node:os')).availableParallelism())});
   outputs.push(name);
+  if(ready){ // G7: the soundtrack is built and measured outside Remotion, then muxed (the picture render carries no audio)
+    const plan={slug:requested.slug,format,fps:30,sfx:lesson.sfx??'foley',music:lesson.music??{},scenes:ready.map(({math,...r})=>r)};
+    const base=`out/${requested.slug}-${format}`;
+    await writeFile(`${base}-mix-plan.json`,JSON.stringify(plan));
+    execFileSync('python3',['scripts/mixer.py',`${base}-mix-plan.json`,`${base}-mix.wav`,`${base}-mix-report.json`],{stdio:'inherit'});
+    outputs.push(`${requested.slug}-${format}-mix-report.json`);
+    if(!process.env.SALTY_SKIP_VIDEO){
+      execFileSync('ffmpeg',['-nostdin','-v','error','-y','-i',silent,'-i',`${base}-mix.wav`,'-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',`out/${name}`]);
+      await rm(silent,{force:true});
+    }
+  }
   if(ready){const srt=`${requested.slug}-${format}.srt`;await writeFile(`out/${srt}`,captions(ready));outputs.push(srt);}
-  if(ready){const mp3=`${requested.slug}-${format}.mp3`;execFileSync("ffmpeg",["-nostdin","-v","error","-y","-i",`out/${name}`,"-vn","-c:a","libmp3lame","-b:a","160k",`out/${mp3}`]);outputs.push(mp3);}
+  if(ready&&!process.env.SALTY_SKIP_VIDEO){const mp3=`${requested.slug}-${format}.mp3`;execFileSync("ffmpeg",["-nostdin","-v","error","-y","-i",`out/${name}`,"-vn","-c:a","libmp3lame","-b:a","160k",`out/${mp3}`]);outputs.push(mp3);}
 }
 
 const metrics={...requested,outputs,providers,voiceStats,gateInfo,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
