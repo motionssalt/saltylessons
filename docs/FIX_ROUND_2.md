@@ -1,0 +1,5 @@
+# SaltyLessons fix round 2 (brief, credentials removed)
+Credentials live only in GitHub Actions secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, FREESOUND_API_KEY, NEW_SITE_PASSCODE, GEMINI_API_KEY_1..6, GEMINI_API_KEY_BACKUP. Never write values into files, logs, commits, state or client code.
+Problems: animation not expressive/rushed; voice robotic; builder chose its own passcode.
+Queue: F1 passcode; F2 diagnose (docs/QUALITY_AUDIT.md); F3 Gemini TTS voice (key rotation 1-6 then backup, hash cache, measured timings, no silent robotic fallback); F4 motion system (springs, camera, impacts, stroke writing, transitions) with demo reel; F5 story scenes (no mascot); F6 30s benchmark "negative x negative", storyboard first, 3+ revisions, release `benchmark`; F7 remake both proof lessons and teaser with storyboards; F8 schema, library, quality gate and site prompt template updated.
+Rules: one item at a time, finished and verified; push at least every 10 minutes; log in docs/FINDINGS.md; never overwrite earlier releases; low-res drafts to save Actions minutes; never stop while work remains.

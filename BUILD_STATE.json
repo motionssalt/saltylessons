@@ -42,7 +42,7 @@
       "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
       "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
       "Treat public views as a packaging signal only; do not claim private retention causes.",
-      "Use the channel page’s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
+      "Use the channel page\u2019s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
     ],
     "known_issues": [
       "YouTube transcript requests were blocked by IP restriction.",
@@ -121,7 +121,7 @@
       "eSpeak NG is the offline fallback, not a natural voice.",
       "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
       "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
-      "The slope final ran 80.53 s, over the generated brief’s 45–65 s target. The deployed template now requires measuring against the target before final."
+      "The slope final ran 80.53 s, over the generated brief\u2019s 45\u201365 s target. The deployed template now requires measuring against the target before final."
     ],
     "deployment": {
       "urls": {
@@ -156,5 +156,65 @@
     },
     "last_updated": "2026-12-18T01:41:05.472Z",
     "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
+  },
+  "fix_round_2": {
+    "status": "in_progress",
+    "queue": [
+      {
+        "id": "F1",
+        "title": "Passcode",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F2",
+        "title": "Diagnose",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F3",
+        "title": "Natural voice with Gemini TTS",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F4",
+        "title": "Motion system",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F5",
+        "title": "Story scenes",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F6",
+        "title": "Benchmark scene",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F7",
+        "title": "Full videos",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "F8",
+        "title": "Make quality repeatable",
+        "status": "pending",
+        "notes": ""
+      }
+    ],
+    "decisions": [
+      "Secrets stored as GitHub Actions secrets (CLOUDFLARE_*, FREESOUND_API_KEY, NEW_SITE_PASSCODE, GEMINI_API_KEY_1..6, GEMINI_API_KEY_BACKUP). Values never written to files."
+    ],
+    "known_issues": [
+      "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
+    ],
+    "next_step": "F1: inspect site/functions/[[path]].js and site/OPERATIONS.md, add deploy workflow that sets Cloudflare secret from NEW_SITE_PASSCODE and rotates session signing."
   }
 }

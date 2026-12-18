@@ -1,0 +1,42 @@
+name: Deploy site and set passcode
+on:
+  workflow_dispatch:
+    inputs:
+      rotate_passcode:
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      NEW_SITE_PASSCODE: ${{ secrets.NEW_SITE_PASSCODE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set passcode and fresh session secret
+        if: inputs.rotate_passcode
+        run: |
+          printf '%s' "$NEW_SITE_PASSCODE" | npx --yes wrangler@4.176.0 pages secret put SITE_PASSCODE --project-name saltylessons >/dev/null
+          openssl rand -hex 32 | tr -d '\n' | npx --yes wrangler@4.176.0 pages secret put SESSION_SECRET --project-name saltylessons >/dev/null
+          echo "secrets set"
+      - name: Build and deploy
+        working-directory: site
+        run: |
+          node build.mjs
+          npx --yes wrangler@4.176.0 pages deploy public --project-name saltylessons --branch main
+      - name: Verify live passcode
+        run: |
+          sleep 20
+          bad=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'content-type: application/json' -d '{"passcode":"definitely-wrong-passcode"}')
+          good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'content-type: application/json' -d @-)
+          echo "wrong=$bad new=$good"
+          test "$bad" = 401 && test "$good" = 200

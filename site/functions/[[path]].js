@@ -10,7 +10,7 @@ async function session(request,env){const value=request.headers.get('cookie')?.m
 export async function onRequest({request,env,next}){
  const url=new URL(request.url),p=url.pathname;
  if(!p.startsWith('/api/')){const r=await next();const headers=new Headers(r.headers);for(const [k,v] of Object.entries(common))headers.set(k,v);return new Response(r.body,{status:r.status,headers});}
- if(!env.SITE_PASSCODE||env.SITE_PASSCODE.length<16||!env.SESSION_SECRET||env.SESSION_SECRET.length<32)return json({error:'Site authentication is not configured'},503);
+ if(!env.SITE_PASSCODE||env.SITE_PASSCODE.length<12||!env.SESSION_SECRET||env.SESSION_SECRET.length<32)return json({error:'Site authentication is not configured'},503);
  if(p==='/api/session'&&request.method==='GET')return json({authenticated:await session(request,env)});
  if(request.method!=='POST')return json({error:'Method not allowed'},405);
  if(request.headers.get('Origin')!==url.origin||!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type')??''))return json({error:'Invalid origin or content type'},403);
