@@ -1,7 +1,7 @@
 {
   "slug": "benchmark",
   "status": "revision_3_created",
-  "lessonSha256": "679fa7f4c2342a00fab0bd994e06d6dc199ffa899720768d7e6104d3717dd8c4",
+  "lessonSha256": "58db1ce6b3196d2727ba285b19f0fbda3ec5332c9bf9b429e476685583d42c17",
   "revisions": [
     {
       "revision": 1,
@@ -23,6 +23,14 @@
         "Undo reverse = forward! stroke in Scene 2 could be stronger in gold contrast"
       ],
       "changesNext": "Center-stack Scene 3 equations symmetrically below numberLine with 1.07x pushIn (zero left clip), add gold underline cue during pre_reveal beat, and switch Scene 2 handwritten takeaway to high-contrast gold."
+    },
+    {
+      "revision": 3,
+      "durationSeconds": 31.55,
+      "faultsFound": [
+        "Stray vertical spotlight bar from active underline rendered across the plus sign of 2(-3)+(-2)(-3)=0 at 23s-25s"
+      ],
+      "changesNext": "Disable left spotlight bar on ornament primitives (underline/circle/highlight/arrow/pointer) in engine/board.jsx and tighten underline y=0.60 cleanly beneath (-2)(-3)."
     }
   ],
   "approvals": {}

@@ -570,7 +570,7 @@ export function LessonBoard({ scene, vertical, index, total, carryOutIds = new S
                 transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX} ${bounds.y + ent.ty + ext.ty + impact.shakeY}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
               >
                 {/* Soft active spotlight accent bar for multi-step scenes */}
-                {isActive && scene.actions.length > 1 && scene.focusMode !== 'all' && (
+                {isActive && scene.actions.length > 1 && scene.focusMode !== 'all' && !['underline', 'circle', 'highlight', 'arrow', 'pointer'].includes(a.kind) && (
                   <rect
                     x={-22}
                     y={bounds.h * 0.18}

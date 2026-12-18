@@ -199,3 +199,10 @@
   - `StoryPerson` stage lowered and `a.label` moved into a pill below the sidewalk (`y=202`) so reaction badges (`?`, `!`, `aha` sunbeams) never touch captions.
   - Camera zoom/pan pivot moved from frame center (`y=540`) to content top (`y=320`) with headings decoupled from zoom/pan and `panY` clamped to `[-0.016, +0.022]` so `pushIn` magnifies working math without pushing top rows into headings.
   - `swap` pill vertical separation increased (`lift = -44`) so swapping cards clear cleanly mid-arc.
+
+## 2026-12-18 — F6: 30s Benchmark Scene & 3 Visual Revisions
+- Authored timed storyboard (`lessons/benchmark/STORYBOARD.md`) for `"negative x negative"` (31.55s, 4 linked scenes using Gemini TTS `Charon` delivery presets, `StoryPerson` `oops`/`aha`, rewinding `StoryCar`, counter-clockwise `StoryClock`, multi-jump `StoryNumberLine`, `CarryBridge` carry-over, and pen-tip proof).
+- Completed 3 visual frame-audit revisions (`bench_rev1.jpg` -> `bench_rev2.jpg` -> `bench_rev3_polish.jpg`):
+  1. **Rev 1 -> Rev 2:** Eliminated 3s opening dead hold on small character by triggering mistake slam at `0.55s` and zooming `StoryPerson` (`viewBox="220 12 280 208"` + trimmed sidewalk); switched Scene 2 to `focusMode: "all"` and `5.6s` car travel so car stays bright during clock rewind; tightened duration `36.44s -> 31.55s`.
+  2. **Rev 2 -> Rev 3:** Fixed left-edge clipping of `2(-3)` during side-by-side `pushIn` by center-stacking Scene 3 proof vertically under the number line (`zoom: 1.07`) and adding a gold `pre_reveal` underline anticipation cue before `(-2)(-3) = +6`.
+  3. **Rev 3 polish:** Suppressed vertical spotlight bar (`|`) on ornament primitives (`underline`, `circle`, `highlight`, `arrow`, `pointer`) in `engine/board.jsx` so the pre-reveal underline never crosses `+` inside `2(-3) + (-2)(-3) = 0`.
