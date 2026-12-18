@@ -14,3 +14,7 @@
 - r2: long 155.1 s, teaser 68.2 s (in 60-120 s), loudness -18.6 LUFS, peak -4.8 dBFS. Gemini Charon all lines, no fallback.
 - Defect: write lines at the bottom ran into the progress bar. Fixed by clamping to 0.9 of frame height; geometry check for overlaps passes.
 - Known weakness: engine renders \ln with a visible gap between l and n (MathJax glyph pen reveal); not changed.
+
+## Approval (draft run 50261008043)
+- Long 155.1 s (-18.6 LUFS), teaser 68.2 s (-18.7 LUFS). Frames reviewed across all scenes; approvals recorded in STATE.json with current lesson SHA-256.
+- Honest remaining weaknesses: long lesson is ~2.6 min, shorter than the 6-9 min playbook range, because the supplied breakdown was truncated at Module 5; second-order equations are only a bridge. Teaser is top-heavy with empty lower third. Engine \ln glyph gap. Equations are moderate in size.

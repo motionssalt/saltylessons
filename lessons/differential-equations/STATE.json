@@ -1,6 +1,6 @@
 {
   "slug": "differential-equations",
-  "status": "draft-rendering-r3",
+  "status": "final-rendering",
   "provider": "Gemini TTS Charon via Actions",
   "lessonSha256": "7b97ce0deb47e23cbbc5160957013604b63f4fdd1a8f8807e683e99454a63b7d",
   "items": [
@@ -23,6 +23,10 @@
     {
       "n": 3,
       "note": "R2 frames: bottom writes collided with progress bar; order scene dimmed. Clamped all content to y+h<=0.9, reflowed order scene to focusMode all. No overlaps by geometry check."
+    },
+    {
+      "n": 4,
+      "note": "R3 approved for final; no further edits."
     }
   ],
   "blockers": [],
@@ -44,7 +48,40 @@
       "loudnessLUFS": -18.6,
       "peakDbfs": -4.8,
       "release": "lesson-differential-equations-50260075601-1"
+    },
+    {
+      "run": "50261008043",
+      "kind": "draft r3",
+      "result": "success",
+      "long_s": 155.1,
+      "teaser_s": 68.2,
+      "loudnessLUFS": {
+        "long": -18.6,
+        "teaser": -18.7
+      },
+      "release": "lesson-differential-equations-50261008043-1"
     }
   ],
-  "approvals": {}
+  "approvals": {
+    "long": {
+      "draftRun": "50261008043",
+      "lessonSha256": "7b97ce0deb47e23cbbc5160957013604b63f4fdd1a8f8807e683e99454a63b7d",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Reviewed draft 50261008043 contact sheets and full-res frames across all 11 scenes: person/car/scales stories, steady worked steps, reveal impacts, order scene now clear of progress bar, captions match audio, margins safe, no overlaps by geometry check. Equations remain modest in size."
+    },
+    "teaser": {
+      "draftRun": "50261008043",
+      "lessonSha256": "7b97ce0deb47e23cbbc5160957013604b63f4fdd1a8f8807e683e99454a63b7d",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Reviewed standalone 1080x1920 draft 50261008043 (68.2 s) across all 7 scenes: hook, separate, integrate, initial condition, slope=2y, growth application, YouTube bridge. No clipping; lower third of frame stays empty and l-n gap in ln is an engine quirk."
+    }
+  }
 }
