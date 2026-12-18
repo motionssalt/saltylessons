@@ -436,6 +436,14 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
     client = GeminiTTSClient()
 
     for i, scene in enumerate(data):
+        if scene.get("slate"):  # silent chapter card: no narration, no words, just a held beat of the canvas
+            scene.setdefault("actions", [])
+            scene["seconds"] = math.ceil(max(float(scene.get("seconds", 1.8)), 1.5) * 30.0) / 30.0
+            target = folder / f"{i}.wav"
+            command("ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", str(scene["seconds"]), str(target))
+            scene["alignment"] = {"source": "silent", "words": [], "cues": [], "unbound": []}
+            scene.update(audio=str(target.relative_to("public")), subtitles=[], providers=[])
+            continue
         beats = scene.get("beats") or [
             {"text": scene["narration"], "actions": list(range(len(scene["actions"])))}
         ]
@@ -445,6 +453,7 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
         sources = set()
         assets = []
         providers = []
+        beat_t, beat_w = {}, {}
         t = 0.18
 
         with tempfile.TemporaryDirectory() as tmp:
@@ -471,6 +480,7 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
                 else:
                     words, source = alignmod.align_beat(local_wav, text, length)
                 sources.add(source)
+                beat_t[n], beat_w[n] = t, words
                 for w in words:
                     scene_words.append({"w": w["w"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)})
                 if scene.get("beats"):
@@ -501,6 +511,27 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
                         act["start"] = round(max(0.0, t + offset + delay), 3)
 
                 t += length + float(beat.get("pause", 0.28))
+
+            # word-bound keyframes (engine/keys.mjs): resolve every key cue to an absolute scene time
+            for index, act in enumerate(scene["actions"]):
+                if not act.get("keys"):
+                    continue
+                owner = next((nb for nb, b in enumerate(beats) if index in b.get("actions", [])), None)
+                act["keyTimes"] = []
+                for ki, k in enumerate(act["keys"]):
+                    cue = k["cue"]
+                    bn = int(cue.get("beat", owner if owner is not None else 0))
+                    if bn not in beat_w:
+                        raise SystemExit(f"Key cue beat {bn} does not exist in scene {i}")
+                    wi = find_word_index(beat_w[bn], cue["word"], int(cue.get("nth", 1)))
+                    if wi < 0:
+                        raise SystemExit(f"Key cue word not found in beat {bn}: {cue['word']!r}")
+                    rule = cue.get("rule", "noun")
+                    t_word = beat_t[bn] + beat_w[bn][wi]["start"]
+                    kt = max(0.0, t_word + LEAD.get(rule, LEAD["noun"]) + float(k.get("delay", 0.0)))
+                    kt = round(round(kt * FPS) / FPS, 3)
+                    act["keyTimes"].append({"t": kt, "set": k.get("set", {}), "dur": k.get("dur"), "ease": k.get("ease"), "sfx": k.get("sfx")})
+                    cues.append({"scene": i, "action": index, "key": ki, "word": cue["word"], "rule": rule, "tWord": round(t_word, 3), "start": kt})
 
             scene["seconds"] = max(
                 scene.get("seconds", 0),

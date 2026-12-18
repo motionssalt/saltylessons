@@ -85,6 +85,11 @@
      "required": [
       "beats"
      ]
+    },
+    {
+     "required": [
+      "slate"
+     ]
     }
    ],
    "properties": {
@@ -95,7 +100,7 @@
     },
     "seconds": {
      "type": "number",
-     "minimum": 2,
+     "minimum": 1.5,
      "maximum": 180
     },
     "narration": {
@@ -105,7 +110,7 @@
     },
     "actions": {
      "type": "array",
-     "minItems": 1,
+     "minItems": 0,
      "maxItems": 10,
      "items": {
       "$ref": "#/definitions/action"
@@ -262,6 +267,52 @@
     "step": {
      "type": "boolean",
      "description": "Worked step: must get at least 10 s"
+    },
+    "slate": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "title"
+     ],
+     "properties": {
+      "title": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 40
+      },
+      "kicker": {
+       "type": "string",
+       "maxLength": 30
+      }
+     }
+    },
+    "bigHeading": {
+     "type": "boolean"
+    },
+    "metaphor": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "id",
+      "why_this_visual"
+     ],
+     "properties": {
+      "id": {
+       "type": "string",
+       "minLength": 2,
+       "maxLength": 60
+      },
+      "why_this_visual": {
+       "type": "string",
+       "minLength": 20,
+       "maxLength": 240
+      },
+      "reuse_reason": {
+       "type": "string",
+       "minLength": 20,
+       "maxLength": 240
+      }
+     }
     }
    }
   },
@@ -291,7 +342,8 @@
       "swap",
       "story",
       "countdown",
-      "recap"
+      "recap",
+      "visual"
      ]
     },
     "start": {
@@ -623,6 +675,107 @@
     },
     "noShake": {
      "type": "boolean"
+    },
+    "gen": {
+     "enum": [
+      "chips",
+      "meter",
+      "tiles",
+      "tree",
+      "timeline",
+      "graph2",
+      "shape",
+      "fractionbar"
+     ],
+     "description": "Generator for kind=visual; props configure it, init/keys choreograph it by word"
+    },
+    "props": {
+     "type": "object",
+     "description": "Generator parameters (counts, labels, nodes, curves...)"
+    },
+    "init": {
+     "type": "object",
+     "description": "Starting state for a visual or an equation reveal"
+    },
+    "keys": {
+     "type": "array",
+     "maxItems": 24,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "cue",
+       "set"
+      ],
+      "properties": {
+       "cue": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "word"
+        ],
+        "properties": {
+         "word": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+         },
+         "nth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+         },
+         "rule": {
+          "enum": [
+           "noun",
+           "count",
+           "punch"
+          ]
+         },
+         "beat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23
+         }
+        }
+       },
+       "set": {
+        "type": "object"
+       },
+       "dur": {
+        "type": "number",
+        "minimum": 0.05,
+        "maximum": 4
+       },
+       "ease": {
+        "enum": [
+         "editorial",
+         "morph",
+         "linear",
+         "spring",
+         "tactile"
+        ]
+       },
+       "delay": {
+        "type": "number",
+        "minimum": -1,
+        "maximum": 2
+       },
+       "sfx": {
+        "enum": [
+         "write",
+         "stroke",
+         "pop",
+         "whoosh",
+         "hit",
+         "correct",
+         "wrong",
+         "none"
+        ]
+       }
+      }
+     },
+     "description": "Word-bound keyframes: each key resolves to a scene time from the alignment and tweens state"
     }
    },
    "allOf": [
@@ -654,6 +807,20 @@
      "then": {
       "required": [
        "tex"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "kind": {
+        "const": "visual"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "gen"
       ]
      }
     }

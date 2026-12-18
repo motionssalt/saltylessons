@@ -10,6 +10,8 @@ export function validateLesson(lesson){
  if(lesson.ttsModel&&!/^gemini-/.test(lesson.ttsModel))throw Error(`Gemini TTS model required, got: ${lesson.ttsModel}`);
  if(!validate(lesson))throw Error(JSON.stringify(validate.errors));
  for (const [fmt,scenes] of Object.entries(lesson.formats))for(const scene of scenes){
+  if(scene.heading.length>(fmt==='teaser'?30:48))throw Error(`Heading too long for the chapter tag (${fmt==='teaser'?30:48} max): ${scene.heading}`);
+  if(scene.slate&&(scene.actions?.length||scene.beats?.length))throw Error(`Slate scenes are silent and hold no actions: ${scene.heading}`);
   const refs=scene.beats?.flatMap(b=>b.actions??[]);
   if(refs&&(refs.some(x=>x>=scene.actions.length)||new Set(refs).size!==refs.length))throw Error(`Invalid or duplicate beat/action reference: ${fmt}/${scene.heading}`);
   for(const [index,a] of scene.actions.entries()){
@@ -22,6 +24,13 @@ export function validateLesson(lesson){
     const hay=wordsOf(owner.text),needle=wordsOf(a.cue.word);let seen=0;
     for(let k=0;k+needle.length<=hay.length;k++)if(needle.every((w,j)=>hay[k+j]===w))seen++;
     if(seen<(a.cue.nth??1))throw Error(`Cue word "${a.cue.word}" (occurrence ${a.cue.nth??1}) is not in its beat text, found ${seen} (${scene.heading})`);
+    for(const [ki,k] of (a.keys??[]).entries()){
+     const bt=scene.beats[k.cue.beat??scene.beats.indexOf(owner)]?.text;
+     if(bt===undefined)throw Error(`Key ${ki} of action ${index} in "${scene.heading}" refers to a missing beat`);
+     const hk=wordsOf(bt),nk=wordsOf(k.cue.word);let sk=0;
+     for(let q=0;q+nk.length<=hk.length;q++)if(nk.every((w,j)=>hk[q+j]===w))sk++;
+     if(sk<(k.cue.nth??1))throw Error(`Key ${ki} cue "${k.cue.word}" not found in its beat (${scene.heading})`);
+    }
    } else if(a.start>=scene.seconds)throw Error(`Action starts after scene: ${scene.heading}`);
    if(a.kind==='write'){
     const {width,strokes}=glyphs(a.text);

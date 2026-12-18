@@ -6,12 +6,12 @@ export function checkSync(al, {final = false, requireBound = false} = {}) {
   const errors = [], report = [], fr = 1 / (al.fps ?? 30), tol = fr + 1e-6;
   al.scenes.forEach((sc, si) => {
     const a = sc.alignment ?? {};
-    if (final && a.source !== 'whisper') errors.push(`scene ${si}: alignment source is "${a.source}", final renders need forced alignment (whisper)`);
+    if (final && a.source !== 'whisper' && a.source !== 'silent') errors.push(`scene ${si}: alignment source is "${a.source}", final renders need forced alignment (whisper)`);
     for (const c of a.cues ?? []) {
       const [lo, hi] = WINDOWS[c.rule] ?? WINDOWS.noun;
       const off = c.start - c.tWord;
       const ok = off >= lo - tol && off <= hi + tol;
-      report.push({scene: si, action: c.action, word: c.word, rule: c.rule, offsetMs: Math.round(off * 1000), window: [lo * 1000, hi * 1000], ok});
+      report.push({scene: si, action: c.action, key: c.key, word: c.word, rule: c.rule, offsetMs: Math.round(off * 1000), window: [lo * 1000, hi * 1000], ok});
       if (!ok) errors.push(`scene ${si} action ${c.action} "${c.word}" (${c.rule}): offset ${Math.round(off * 1000)} ms outside [${lo * 1000}, ${hi * 1000}] ms`);
     }
     if (requireBound && (a.unbound ?? []).length) errors.push(`scene ${si}: actions ${a.unbound.join(',')} have no word-bound cue (hand-timed cues are not allowed)`);

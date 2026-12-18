@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from 'react';
-import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { FLOORS, FONTS, FONT_FILES, applyTheme, theme } from './theme.mjs';
 import { EASE_EDITORIAL, EASE_MORPH, ambient, entranceKindFor, park } from './presets.mjs';
 import { glyphs, strokeTipAt } from './strokes.mjs';
+import { Visual } from './visuals.jsx';
+import { stateAt } from './keys.mjs';
 import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
   clamp,
@@ -310,10 +312,10 @@ function Diagram({ a, p, frame, fps }) {
 }
 
 export function computeActionBounds(scene, a, i, width, height, vertical) {
-  const pad = vertical ? 88 : 152;
+  const pad = vertical ? 88 : 128;
   const w = width - 2 * pad;
-  const contentTop = vertical ? 360 : 280;
-  const contentH = vertical ? 1140 : 600; // keeps the bottom 18% clear
+  const contentTop = vertical ? 250 : 196;
+  const contentH = vertical ? 1290 : 690; // content ends at 886 px of 1080 (82 %): the bottom 18 % stays clear of player bars
 
   if (a.pos) {
     const px = pad + (a.pos.x ?? 0) * w;
@@ -340,10 +342,15 @@ export function computeActionBounds(scene, a, i, width, height, vertical) {
   return { x: pad, y: contentTop + i * slot, w, h: slot * 0.84, slot };
 }
 
-export function RenderActionContent({ a, p, bounds, index, i, fps, frame, scene }) {
+export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, scene }) {
   const isText = ['write', 'math', 'equation'].includes(a.kind);
   const color = theme[a.color] ?? theme.ink;
   const { w, h, slot = h / 0.84 } = bounds;
+  let p = p0;
+  const tScene = frame / fps;
+  const st = a.keyTimes || a.init ? stateAt(a.init, a.keyTimes, tScene) : null;
+  if (a.kind === 'visual') return <Visual a={a} s={st ?? {}} w={w} h={h} t={tScene} />;
+  if (st && st.reveal != null) p = clamp(st.reveal);
   const carry = a.kind === 'equation' && a.carry && p < 1;
 
   if (a.kind === 'write') {
@@ -394,8 +401,33 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
   const f = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const heading = scene.heading;
-  const pad = vertical ? 88 : 152;
+  const pad = vertical ? 88 : 128;
   const w = width - 2 * pad;
+  if (scene.slate) {
+    // Chapter slate (Appendix A 3.5): quiet 1.5-2.5 s card between concepts, canvas and dot grid stay pinned.
+    const e = EASE_EDITORIAL(f / (0.6 * fps));
+    const out = f > durationInFrames - 9 ? 1 - (f - (durationInFrames - 9)) / 9 : 1;
+    const titleSize = Math.min(vertical ? 92 : 112, (width - 2 * pad) / (Math.max(10, scene.slate.title.length) * 0.5));
+    return (
+      <AbsoluteFill style={{ background: theme.navy, fontFamily: FONTS.sans, overflow: 'hidden' }}>
+        <FontFaces />
+        <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
+          <defs>
+            <pattern id="board-grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.5" fill={theme.dot} /></pattern>
+            <radialGradient id="board-glow" cx="50%" cy="45%" r="65%"><stop offset="0%" stopColor={theme.glow} /><stop offset="100%" stopColor={theme.navyDeep} /></radialGradient>
+          </defs>
+          <rect width={width} height={height} fill={theme.navy} />
+          <rect width={width} height={height} fill="url(#board-glow)" opacity={theme.isLight ? 0.9 : 0.65} />
+          <rect width={width} height={height} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} />
+          <g opacity={clamp(out)}>
+            <text x={width / 2} y={height / 2 - titleSize * 0.9 + 14 * (1 - e)} textAnchor="middle" fill={theme.gold} fontFamily={FONTS.sans} fontWeight="600" fontSize={30} letterSpacing="8" opacity={e}>{scene.slate.kicker ?? `N\u00B0 ${String(index + 1).padStart(2, '0')}`}</text>
+            <text x={width / 2} y={height / 2 + titleSize * 0.2 + 22 * (1 - e)} textAnchor="middle" fill={theme.ink} fontFamily={FONTS.display} fontWeight="700" fontStyle="italic" fontSize={titleSize} opacity={e}>{scene.slate.title}</text>
+            <line x1={width / 2 - 90 * e} y1={height / 2 + titleSize * 0.2 + 56} x2={width / 2 + 90 * e} y2={height / 2 + titleSize * 0.2 + 56} stroke={theme.gold} strokeWidth="5" strokeLinecap="round" />
+          </g>
+        </svg>
+      </AbsoluteFill>
+    );
+  }
 
   // Purposeful directional scene entrance/exit (no bare linear fade default!)
   const transMode = scene.transition ?? 'slideLeft';
@@ -484,38 +516,17 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
         {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
         <g opacity={sceneOpacity}>
           <g transform={`translate(${width / 2 + sceneTx + camShakeX * 0.35} ${height / 2 + sceneTy + camShakeY * 0.35}) scale(${sceneScale}) translate(${-width / 2} ${-height / 2})`}>
-            {/* Heading with crisp settle entrance */}
-            <g
-              opacity={headT.opacity}
-              transform={`translate(0 ${headT.ty})`}
-            >
-              <text
-                data-fit="heading"
-                x={width / 2}
-                y={vertical ? 255 : 210}
-                textAnchor="middle"
-                fill={theme.ink}
-                fontFamily={FONTS.display}
-                fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.5))}
-                fontWeight="700"
-              >
-                {heading}
-              </text>
-              <line
-                x1={width / 2 - 64 * solveSpring(f, fps, 'stretch')}
-                y1={vertical ? 275 : 222}
-                x2={width / 2 + 64 * solveSpring(f, fps, 'stretch')}
-                y2={vertical ? 275 : 222}
-                stroke={theme.teal}
-                strokeWidth="4"
-                strokeLinecap="round"
-              />
-            </g>
+            {scene.bigHeading && (
+              <g opacity={headT.opacity} transform={`translate(0 ${headT.ty})`}>
+                <text x={width / 2} y={vertical ? 255 : 210} textAnchor="middle" fill={theme.ink} fontFamily={FONTS.display} fontWeight="700"
+                  fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.5))}>{heading}</text>
+              </g>
+            )}
           </g>
 
           {/* Camera zoom & pan stage for lesson actions */}
           <g
-            transform={`translate(${width / 2 + sceneTx + cam.panX + camShakeX} ${(vertical ? 400 : 320) + sceneTy + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 400 : 320)})`}
+            transform={`translate(${width / 2 + sceneTx + cam.panX + camShakeX} ${(vertical ? 300 : 230) + sceneTy + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 300 : 230)})`}
           >
 
           {scene.actions.map((a, i) => {
@@ -573,7 +584,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
             const pk = a.parkAt != null && f / fps >= a.parkAt ? park(f / fps - a.parkAt) : null;
             const parkU = pk ? (1 - pk.scale) / 0.72 : 0;
             const parkDx = pk ? (pad + 40 - bounds.x - cx) * parkU : 0;
-            const parkDy = pk ? ((vertical ? 372 : 292) - bounds.y - cy) * parkU : 0;
+            const parkDy = pk ? ((vertical ? 280 : 216) - bounds.y - cy) * parkU : 0;
             const totalOpacity = ent.opacity * ext.opacity * focusOpacity * (pk ? pk.opacity : 1);
             const sx = ent.scaleX * ext.scaleX * focusScale * (pk ? pk.scale : 1);
             const sy = ent.scaleY * ext.scaleY * focusScale * (pk ? pk.scale : 1);
@@ -642,58 +653,15 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
           </g>
         </g>
 
-        {/* Subtle non-intrusive edge chrome (minimal watermark + progress line) */}
-        <text
-          x={pad}
-          y={vertical ? 120 : 84}
-          fill={theme.muted}
-          fontFamily={FONTS.sans}
-          fontSize={FLOORS.minText + 2}
-          fontWeight="600"
-          letterSpacing="5"
-        >
-          {`N\u00B0 ${String(index + 1).padStart(2, '0')}  \u00B7  MOTIONSALT`}
+        {/* Persistent chrome: chapter tag (top-left) + progress rule. Heading lives here, never as a big centred title. */}
+        <text x={pad} y={vertical ? 120 : 84} fill={theme.muted} fontFamily={FONTS.sans} fontSize={FLOORS.minText + 2} fontWeight="600" letterSpacing="5">
+          {`N\u00B0 ${String(index + 1).padStart(2, '0')}  \u00B7  `}
+          <tspan fill={theme.ink}>{heading.toUpperCase()}</tspan>
         </text>
-        <line
-          x1={pad}
-          y1={(vertical ? 156 : 110)}
-          x2={width - pad}
-          y2={(vertical ? 156 : 110)}
-          stroke={theme.line}
-          strokeWidth="3"
-          strokeLinecap="round"
-        />
-        <line
-          x1={pad}
-          y1={(vertical ? 156 : 110)}
-          x2={pad + (w * (index + 1)) / total}
-          y2={(vertical ? 156 : 110)}
-          stroke={theme.teal}
-          strokeWidth="4"
-          strokeLinecap="round"
-        />
+        <line x1={pad} y1={vertical ? 156 : 110} x2={width - pad} y2={vertical ? 156 : 110} stroke={theme.line} strokeWidth="3" strokeLinecap="round" />
+        <line x1={pad} y1={vertical ? 156 : 110} x2={pad + (w * (index + 1)) / total} y2={vertical ? 156 : 110} stroke={theme.gold} strokeWidth="4" strokeLinecap="round" />
       </svg>
 
-      {scene.audio && <Audio src={staticFile(scene.audio)} />}
-      {scene.actions.map(
-        (a, i) =>
-          a.audio && (
-            <Sequence
-              key={i}
-              from={Math.round(a.start * fps)}
-              durationInFrames={Math.max(
-                1,
-                Math.round((a.seconds ?? Math.min(1.6, Math.max(0.35, scene.seconds - a.start - 0.15))) * fps)
-              )}
-            >
-              <Audio
-                loop={Boolean(a.audio && (a.audio.endsWith('write.wav') || a.audio.endsWith('stroke.wav')))}
-                volume={a.audio && (a.audio.endsWith('write.wav') || a.audio.endsWith('stroke.wav')) ? 0.08 : 0.16}
-                src={staticFile(a.audio)}
-              />
-            </Sequence>
-          )
-      )}
     </AbsoluteFill>
   );
 }
