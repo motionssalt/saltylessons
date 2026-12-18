@@ -45,6 +45,6 @@ jobs:
           bad=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"passcode":"definitely-wrong-passcode"}')
           cookie=$(mktemp)
           good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -c "$cookie" -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d @-)
-          has_storyboard=$(curl -s -b "$cookie" -X POST https://saltylessons.pages.dev/api/prompt -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"title":"Test","subject":"Maths","length":"60 s","audience":"Teens","ideas":["Show first"]}' | grep -c 'STORYBOARD.md')
+          has_storyboard=$(curl -s -b "$cookie" -X POST https://saltylessons.pages.dev/api/prompt -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"topic":"Test lesson","breakdown":"Hook, visual story, worked example, recap","audience":"Teens","format":"long","length":"60 s"}' | grep -c 'STORYBOARD.md')
           echo "::notice::wrong=$bad new=$good storyboard=$has_storyboard"
           test "$bad" = 401 && test "$good" = 200 && test "$has_storyboard" -ge 1

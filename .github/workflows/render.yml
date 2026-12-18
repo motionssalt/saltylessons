@@ -98,5 +98,9 @@ jobs:
           tag="lesson-${LESSON}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           extra=()
           if [[ "$QUALITY" == draft ]]; then extra+=(--prerelease); fi
-          gh release create "$tag" out/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$LESSON · $QUALITY" --notes-file out/render-metrics.json "${extra[@]}" --latest=false
+          for try in 1 2 3; do
+            gh release create "$tag" out/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$LESSON · $QUALITY" --notes-file out/render-metrics.json "${extra[@]}" --latest=false && break
+            echo "Retry release ($try) after sleep..." >&2
+            sleep 5
+          done
           echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
