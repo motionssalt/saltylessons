@@ -163,13 +163,13 @@
       {
         "id": "F1",
         "title": "Passcode",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "Run 50205999493: SITE_PASSCODE and fresh SESSION_SECRET set, redeployed; live check wrong=401, new=200. Old sessions invalid (cookie HMAC includes passcode and new session secret). Min length lowered 16->12."
       },
       {
         "id": "F2",
         "title": "Diagnose",
-        "status": "pending",
+        "status": "in_progress",
         "notes": ""
       },
       {
@@ -215,6 +215,6 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "F1: inspect site/functions/[[path]].js and site/OPERATIONS.md, add deploy workflow that sets Cloudflare secret from NEW_SITE_PASSCODE and rotates session signing."
+    "next_step": "F2: read engine/, scripts/voice.py, lesson JSON, list GitHub releases, download videos via Actions (release assets are private; blob host blocked from sandbox) and write docs/QUALITY_AUDIT.md"
   }
 }
