@@ -17,13 +17,10 @@ def _ffmpeg_gray_400(input_path, ts=None):
         cmd += ["-ss", f"{max(0.0, float(ts)):.3f}"]
     cmd += ["-i", str(input_path), "-frames:v", "1", "-vf", "scale=400:-2", "-f", "rawvideo", "-pix_fmt", "gray", "-"]
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout
-    probe_cmd = ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(input_path)]
-    dims = subprocess.run(probe_cmd, capture_output=True, text=True, check=True).stdout.strip().splitlines()[0]
-    src_w, src_h = map(int, dims.split("x"))
     w = 400
     h = len(raw) // w
     if w * h != len(raw) or h <= 4:
-        raise RuntimeError(f"Unexpected gray buffer length {len(raw)} for src {src_w}x{src_h}")
+        raise RuntimeError(f"Unexpected gray buffer length {len(raw)} for width {w}")
     return raw, w, h
 
 
