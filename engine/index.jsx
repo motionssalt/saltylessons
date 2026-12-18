@@ -30,19 +30,39 @@ function CarryBridge({ fromScene, toScene, fromIdx, toIdx, fromFrameOffset, vert
           const y = b1.y + (b2.y - b1.y) * u;
           const w = b1.w + (b2.w - b1.w) * u;
           const h = b1.h + (b2.h - b1.h) * u;
-          const lift = Math.sin(Math.PI * u) * -18;
+          const lift = Math.sin(Math.PI * u) * -28;
+          const travelScale = 1 + Math.sin(Math.PI * u) * 0.055;
+          const trailU = Math.max(0, u - 0.08);
+          const tx = b1.x + (b2.x - b1.x) * trailU;
+          const ty = b1.y + (b2.y - b1.y) * trailU + Math.sin(Math.PI * trailU) * -28;
           return (
-            <g key={k} transform={`translate(${x} ${y + lift})`}>
-              <RenderActionContent
-                a={u < 0.5 ? a1 : a2}
-                p={1}
-                bounds={{ ...b2, x, y, w, h }}
-                index={u < 0.5 ? fromIdx : toIdx}
-                i={u < 0.5 ? i : j}
-                fps={fps}
-                frame={fromFrameOffset + frame}
-                scene={u < 0.5 ? fromScene : toScene}
-              />
+            <g key={k}>
+              {u > 0.08 && u < 0.92 && (
+                <g opacity={0.22 * Math.sin(Math.PI * u)} transform={`translate(${tx} ${ty})`}>
+                  <RenderActionContent
+                    a={u < 0.5 ? a1 : a2}
+                    p={1}
+                    bounds={{ ...b2, x: tx, y: ty, w, h }}
+                    index={u < 0.5 ? fromIdx : toIdx}
+                    i={u < 0.5 ? i : j}
+                    fps={fps}
+                    frame={fromFrameOffset + frame}
+                    scene={u < 0.5 ? fromScene : toScene}
+                  />
+                </g>
+              )}
+              <g transform={`translate(${x + w / 2} ${y + lift + h / 2}) scale(${travelScale}) translate(${-w / 2} ${-h / 2})`}>
+                <RenderActionContent
+                  a={u < 0.5 ? a1 : a2}
+                  p={1}
+                  bounds={{ ...b2, x, y, w, h }}
+                  index={u < 0.5 ? fromIdx : toIdx}
+                  i={u < 0.5 ? i : j}
+                  fps={fps}
+                  frame={fromFrameOffset + frame}
+                  scene={u < 0.5 ? fromScene : toScene}
+                />
+              </g>
             </g>
           );
         })}

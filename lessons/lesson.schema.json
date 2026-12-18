@@ -246,7 +246,8 @@
       "slideLeft",
       "wipe",
       "zoomThrough",
-      "carry"
+      "carry",
+      "matchCut"
      ]
     },
     "focusMode": {
@@ -437,7 +438,8 @@
       "story",
       "countdown",
       "visual",
-      "scene3d"
+      "scene3d",
+      "kinetic"
      ]
     },
     "start": {
@@ -453,7 +455,7 @@
     "text": {
      "type": "string",
      "minLength": 1,
-     "maxLength": 54
+     "maxLength": 90
     },
     "tex": {
      "type": "string",
@@ -909,6 +911,42 @@
       "vectors"
      ],
      "description": "3D shape or parametric surface for kind=scene3d"
+    },
+    "kineticStyle": {
+     "enum": [
+      "beatPop",
+      "maskSlide",
+      "slam",
+      "reveal",
+      "wave"
+     ],
+     "description": "Animation style for kind=kinetic typography"
+    },
+    "emphasis": {
+     "type": "array",
+     "maxItems": 8,
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 32
+     },
+     "description": "Keywords that receive kinetic accent color, highlight sweep, and rhythmic breath"
+    },
+    "align": {
+     "enum": [
+      "left",
+      "center"
+     ],
+     "description": "Horizontal alignment for kind=kinetic"
+    },
+    "accentColor": {
+     "enum": [
+      "gold",
+      "teal",
+      "rose",
+      "ink"
+     ],
+     "description": "Accent color for emphasized words in kind=kinetic"
     }
    },
    "allOf": [
@@ -968,6 +1006,20 @@
      "then": {
       "required": [
        "shape"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "kind": {
+        "const": "kinetic"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "text"
       ]
      }
     }

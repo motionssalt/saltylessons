@@ -25,7 +25,7 @@ function actionIs3D(a) {
 }
 
 function actionHasDynamicMotion(a, scene) {
-  if (['story', 'swap', 'visual', 'scene3d', 'countdown', 'numberLine', 'graph', 'arrow', 'pointer', 'circle', 'cross', 'cancel', 'underline', 'highlight', 'diagram'].includes(a.kind)) {
+  if (['story', 'swap', 'visual', 'scene3d', 'kinetic', 'countdown', 'numberLine', 'graph', 'arrow', 'pointer', 'circle', 'cross', 'cancel', 'underline', 'highlight', 'diagram'].includes(a.kind)) {
     if (a.kind === 'visual') return (a.keys?.length ?? 0) > 0 || a.init != null;
     return true;
   }

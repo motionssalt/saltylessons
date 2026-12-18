@@ -104,9 +104,21 @@ export function cameraPush(t, zoom = 1.08, dur = DUR.camera) {
   return 1 + (zoom - 1) * EASE_MORPH(t / d);
 }
 
-// ---- ambient layer (always on): slow drift + breathing focus glow, so the screen is never frozen ----
+// ---- ambient layer (always on): smooth drift + breathing + parallax vector, so holds feel alive without jitter ----
 export function ambient(tSec, seed = 0) {
-  return {drift: 1 + 0.012 * (0.5 - 0.5 * Math.cos(tSec * 0.35 + seed)), breathe: 0.5 + 0.5 * Math.sin(tSec * 2.1 + seed), floatY: 2.5 * Math.sin(tSec * 0.9 + seed)};
+  return {
+    drift: 1 + 0.018 * (0.5 - 0.5 * Math.cos(tSec * 0.42 + seed)),
+    driftX: 5.5 * Math.sin(tSec * 0.31 + seed),
+    driftY: 3.0 * Math.cos(tSec * 0.27 + seed * 1.3),
+    breathe: 0.5 + 0.5 * Math.sin(tSec * 2.1 + seed),
+    floatY: 3.2 * Math.sin(tSec * 1.05 + seed),
+  };
+}
+
+// ---- kinetic typography presets & secondary follow-through ----
+export const KINETIC_STYLES = ['beatPop', 'maskSlide', 'slam', 'reveal', 'wave'];
+export function secondaryLag(t, delay = 0.065, dur = 0.30) {
+  return EASE_MORPH(clamp((t - delay) / dur));
 }
 
 // ---- impact shake: 4-8 px, 200-300 ms, exponential decay; max one per 20 s ----

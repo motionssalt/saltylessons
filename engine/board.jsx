@@ -5,6 +5,7 @@ import { EASE_EDITORIAL, EASE_MORPH, ambient, entranceKindFor, park } from './pr
 import { glyphs, strokeTipAt } from './strokes.mjs';
 import { Visual } from './visuals.jsx';
 import { Scene3D } from './scene3d.jsx';
+import { KineticText } from './kinetic.jsx';
 import { stateAt } from './keys.mjs';
 import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
@@ -342,6 +343,7 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
   const st = (resolvedKeys && resolvedKeys.length) || a.init ? stateAt(a.init, resolvedKeys ?? [], tScene) : null;
   if (a.kind === 'visual') return <Visual a={a} s={st ?? {}} w={w} h={h} t={tScene} />;
   if (a.kind === 'scene3d') return <Scene3D a={{ ...(a.props ?? {}), ...a }} s={st ?? {}} w={w} h={h} />;
+  if (a.kind === 'kinetic') return <KineticText a={a} w={w} h={h} tScene={tScene} startSec={a.start ?? 0} />;
   if (st && st.reveal != null) p = clamp(st.reveal);
   const carry = a.kind === 'equation' && a.carry && p < 1;
 
@@ -426,7 +428,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
     );
   }
 
-  // Purposeful directional scene entrance/exit (no bare linear fade default!)
+  // Purposeful directional scene entrance/exit with kinetic momentum
   const transMode = scene.transition ?? 'slideLeft';
   const enterS = solveSpring(f, fps, 'settle');
   const exitFrames = 9;
@@ -438,20 +440,27 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
   let sceneScale = 1;
   let sceneOpacity = 1;
   if (transMode === 'wipe') {
-    sceneTx = (1 - enterS) * 140 - exitU * 100;
-    sceneOpacity = clamp(f / 4) * (1 - exitU * 0.9);
+    sceneTx = (1 - enterS) * 210 - exitU * 140;
+    sceneOpacity = clamp(f / 4) * (1 - exitU * 0.88);
   } else if (transMode === 'zoomThrough') {
-    sceneScale = (0.92 + 0.08 * enterS) * (1 + 0.06 * exitU);
+    sceneScale = (0.86 + 0.14 * enterS) * (1 + 0.11 * exitU);
     sceneOpacity = clamp(f / 4) * (1 - exitU);
+  } else if (transMode === 'matchCut') {
+    // Minimal opacity drop so carried/matching elements feel like one continuous camera shot
+    sceneTx = (1 - enterS) * 32 - exitU * 32;
+    sceneScale = (0.985 + 0.015 * enterS) * (1 + 0.018 * exitU);
+    sceneOpacity = clamp(f / 2) * (1 - exitU * 0.35);
   } else {
-    // slideLeft / carry default
-    sceneTx = (1 - enterS) * 85 - exitU * 75;
-    sceneScale = 0.98 + 0.02 * enterS - 0.02 * exitU;
+    // slideLeft / carry default with energetic directional momentum
+    sceneTx = (1 - enterS) * 140 - exitU * 110;
+    sceneScale = 0.965 + 0.035 * enterS - 0.03 * exitU;
     sceneOpacity = clamp(f / 3) * (1 - exitU * 0.85);
   }
 
   const amb = ambient(f / fps, index * 1.7);
   sceneScale *= amb.drift;
+  const driftX = (scene.camera === 'static' ? 0 : amb.driftX);
+  const driftY = (scene.camera === 'static' ? 0 : amb.driftY);
 
   // Determine currently active action for focus & camera framing
   const startedIndices = scene.actions
@@ -492,12 +501,24 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
     }
   }
 
+  // Parallax offsets: far contour arcs (0.14x), mid dot grid (0.38x), foreground hero (1.0x)
+  const parFarX = (cam.panX + driftX + sceneTx * 0.35) * 0.14;
+  const parFarY = (cam.panY + driftY) * 0.14;
+  const parMidX = (cam.panX + driftX + sceneTx * 0.25) * 0.38;
+  const parMidY = (cam.panY + driftY) * 0.38;
+
   return (
     <AbsoluteFill style={{ background: theme.navy, color: theme.ink, fontFamily: FONTS.sans, overflow: 'hidden' }}>
       <FontFaces />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
         <defs>
-          <pattern id="board-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+          <pattern
+            id="board-grid"
+            width="26"
+            height="26"
+            patternUnits="userSpaceOnUse"
+            patternTransform={`translate(${parMidX.toFixed(1)} ${parMidY.toFixed(1)})`}
+          >
             <circle cx="13" cy="13" r="1.5" fill={theme.dot} />
           </pattern>
           <radialGradient id="board-glow" cx="50%" cy="45%" r="65%">
@@ -508,6 +529,11 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
         <rect width={width} height={height} fill={theme.navy} />
         <rect width={width} height={height} fill="url(#board-glow)" opacity={theme.isLight ? 0.9 : 0.65} />
+        {/* Far parallax editorial contour arcs (subtle spatial depth, zero clutter) */}
+        <g pointerEvents="none" transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)})`} opacity={theme.isLight ? 0.42 : 0.2}>
+          <circle cx={width * 0.88} cy={height * 0.18} r={Math.min(width, height) * 0.36} fill="none" stroke={theme.line} strokeWidth={2.5} />
+          <circle cx={width * 0.10} cy={height * 0.86} r={Math.min(width, height) * 0.30} fill="none" stroke={theme.line} strokeWidth={2.5} strokeDasharray="10 14" />
+        </g>
         <rect width={width} height={height} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} />
 
         {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
@@ -523,7 +549,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
           {/* Camera zoom & pan stage for lesson actions */}
           <g
-            transform={`translate(${width / 2 + sceneTx + cam.panX + camShakeX} ${(vertical ? 300 : 230) + sceneTy + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 300 : 230)})`}
+            transform={`translate(${width / 2 + sceneTx + driftX + cam.panX + camShakeX} ${(vertical ? 300 : 230) + sceneTy + driftY + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 300 : 230)})`}
           >
 
           {scene.actions.map((a, i) => {
@@ -585,12 +611,16 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
             const totalOpacity = ent.opacity * ext.opacity * focusOpacity * (pk ? pk.opacity : 1);
             const sx = ent.scaleX * ext.scaleX * focusScale * (pk ? pk.scale : 1);
             const sy = ent.scaleY * ext.scaleY * focusScale * (pk ? pk.scale : 1);
+            // Subtle secondary float on active non-working kinetic/story objects so settled holds still breathe
+            const secFloat = !isWorking && isActive && ['kinetic', 'story', 'swap'].includes(a.kind)
+              ? Math.sin(f / fps * 2.2 + i) * 2.6 * clamp((f - start - 10) / 15)
+              : 0;
 
             return (
               <g
                 key={i}
                 opacity={totalOpacity}
-                transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + ent.ty + ext.ty + impact.shakeY + parkDy}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
+                transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + ent.ty + ext.ty + impact.shakeY + parkDy + secFloat}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
               >
 
                 <RenderActionContent

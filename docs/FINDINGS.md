@@ -344,3 +344,21 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - Switched `lessons/voice-catalogue-test/lesson.json` from `jordan` to `sarah` so its long + teaser draft can verify the female signature voice end-to-end.
 - Fetched `iart-ai/motion-skills` into `reference/motion-skills/` for K2 and K3.
 
+## Fix Round 4 — K2: Kinetic energy & motion energy report
+
+- Removed nested `.git` from `reference/motion-skills/` and committed the reference skill pack under `motionssalt/saltylessons`.
+- Read `explainer-video`, `animation-principles`, `motion-art-direction`, `remotion-video`, `animated-infographic`, `chart-animation`, `javascript-animation`, `lower-thirds`, `easing-curves.md`, `twelve-principles.md`, `script-to-screen-workflow.md`, `craft.md`, and `motion-catalog.md`.
+- Adopted rules: directional easing (`ease-out` enter, `ease-in` exit, `easeOutBack` for kinetic emphasis), 3-layer motion stack (primary + `secondaryLag` follow-through + ambient drift/parallax), curved arcs on `CarryBridge` (`-28 px` lift, `1.055×` travel scale, echo trail), word-aligned kinetic keyword stagger (`>= 42 px` phone floor), steady working equations (`steady: true`), and contact-sheet visual review workflow.
+- Implemented `engine/kinetic.jsx` (`beatPop`, `maskSlide`, `slam`, `reveal`, `wave`), 3-layer parallax in `engine/board.jsx` (`0.14×` contour arcs, `0.38×` dot grid `patternTransform`, `1.0×` stage), `matchCut` transition, `resolveKineticWordTimes()`, and per-scene automated motion energy reporting in `scripts/motion-plan.mjs`.
+- Fixed `tests/kinetic.test.mjs` to bundle via `node_modules/.kinetic-*` temp outfile + `pathToFileURL` (matching `tests/generators.test.mjs`) with cleanup. All 78/78 tests and 18/18 lesson schema validations passed.
+
+## Fix Round 4 — K3: Skills review, mandatory docs & `docs_read` hash gate
+
+- Read LottieFiles `reference/motion-design-skill/` in full (`SKILL.md`, all 8 `director/` docs, all 4 `patterns/` docs, all `reference/` docs including `troubleshooting.md`).
+- Created/updated:
+  - `docs/START_HERE.md` — single entry point with ordered reading list and non-negotiable rules.
+  - `docs/VIDEO_CRAFT_GUIDE.md` — consolidated craft rules, exact numbers/presets, and source citations.
+  - `docs/SKILLS_DIGEST.md` — review of both `reference/motion-skills/` and `reference/motion-design-skill/`, adopted/rejected decisions, conflict resolution table, and relative links under `reference/`.
+  - `docs/LIBRARY.md` — updated with `kinetic`, `kineticStyle`, `emphasis`, `accentColor`, `matchCut`, 3-layer parallax, motion energy report, two signature voices (`adrian`/`sarah`), and `docs_read`.
+  - `docs/QUALITY_GATE.md` — every pre-render, post-TTS, final-only, and post-render automated check.
+- Added `scripts/docs-gate.mjs` (verifies `STATE.json` `docs_read` contains every doc from `START_HERE.md`, a `>= 12`-char takeaway, and the exact current SHA-256 content hash), wired into `scripts/final-gate.mjs` for non-exempt Round 4 lessons. Added `tests/docs-gate.test.mjs`. All 81/81 tests pass.

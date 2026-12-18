@@ -442,12 +442,16 @@
    {
     "id": "K2",
     "title": "Kinetic energy",
-    "status": "pending"
+    "status": "in_progress",
+    "started_at": "2026-12-18T20:40:00Z",
+    "notes": "Engine kinetic typography (5 styles), 3-layer parallax, CarryBridge echo/arc, matchCut, secondaryLag float, and per-scene motion energy report built and passing 81/81 tests. Next: CI draft+final render of kinetic-demo lesson and contact-sheet review."
    },
    {
     "id": "K3",
     "title": "Skills review and mandatory docs",
-    "status": "pending"
+    "status": "complete",
+    "completed_at": "2026-12-18T20:46:30Z",
+    "notes": "Both reference collections reviewed in full. Created/updated START_HERE.md, VIDEO_CRAFT_GUIDE.md, SKILLS_DIGEST.md, LIBRARY.md, QUALITY_GATE.md. Added scripts/docs-gate.mjs (SHA-256 hash + takeaway check) wired into final-gate.mjs with passing tests/docs-gate.test.mjs."
    },
    {
     "id": "K4",
@@ -458,8 +462,10 @@
   "decisions": [
    "Updated brief supersedes catalogue K1 with exactly two signature Fish Audio voices: adrian (male, bf322df2096a46f18c579d0baa36f41d, 130 WPM, 0.98s pause) and sarah (female, 933563129e564b19a115bedd57b7406a, 133 WPM, 0.92s pause), selected from 11 auditioned voices in fish-voice-audition-v2-50379980014.",
    "Kept voices/CATALOG.json as historical audition record only; runtime, schema, and voice gate strictly allow only adrian and sarah.",
-   "host-frontend/index.html used verbatim in the host applet per HARD RULE."
+   "host-frontend/index.html used verbatim in the host applet per HARD RULE.",
+   "Rule precedence: Appendix A wins on sync/length/readability/theme; Round 4 kinetic bounce/energy wins over Appendix A calm style; working equations stay steady.",
+   "Build a concise kinetic-demo lesson (long + teaser in sarah) to verify K1 (both formats same signature voice), K2 (kinetic typography + momentum + parallax + energy report), and K3 (docs_read gate) together without wasting Actions minutes."
   ],
-  "next_step": "K1 CI verification (long+teaser in sarah) while building K2 kinetic typography & motion energy."
+  "next_step": "K4 rebuild site form (only 4 fields) & template.md, then build and render kinetic-demo (sarah long+teaser)."
  }
 }

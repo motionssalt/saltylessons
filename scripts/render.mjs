@@ -78,7 +78,7 @@ for(const format of requested.formats){
       const mp=planMotion(tracks[format]);
       await writeFile(`out/${requested.slug}-${format}-motion-report.json`,JSON.stringify(mp.report,null,1));
       if(mp.errors.length&&!lesson.gateExempt)throw Error(`Motion plan failed for ${format}:\n- ${mp.errors.join('\n- ')}`);
-      console.log('motion plan',format,mp.report.impactsKept,'impacts,',mp.report.pulses,'pulses');
+      console.log('motion energy',format,`score=${mp.report.avgEnergyScore}/100`,`kineticWords=${mp.report.kineticWordsTotal}`,`maxStill=${mp.report.longestStillnessSec}s`,mp.report.impactsKept,'impacts,',mp.report.pulses,'pulses');
     }
     if(parsed.voiceStats)voiceStats[format]=parsed.voiceStats;
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
