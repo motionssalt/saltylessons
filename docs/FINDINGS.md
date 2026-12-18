@@ -55,3 +55,9 @@
 - **Selection:** short regular visual upload.
 - **Metadata observed:** title `LorenzButterfly (3D Visualization)`; displayed duration `0:36`; public view count `1900`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/RYmwVioCNA0.md`.
+
+## kzQDo8t98SI — long sample item
+
+- **Selection:** shortest regular visual upload.
+- **Metadata observed:** title `Morphing 3D Surfaces: Sphere, Torus, Trefoil Knot & Ripple`; displayed duration `0:34`; public view count `1700`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/kzQDo8t98SI.md`.
