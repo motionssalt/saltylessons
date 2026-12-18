@@ -1,6 +1,6 @@
 {
   "slug": "benchmark",
-  "status": "revision_3_created",
+  "status": "approved",
   "lessonSha256": "58db1ce6b3196d2727ba285b19f0fbda3ec5332c9bf9b429e476685583d42c17",
   "revisions": [
     {
@@ -33,5 +33,16 @@
       "changesNext": "Disable left spotlight bar on ornament primitives (underline/circle/highlight/arrow/pointer) in engine/board.jsx and tighten underline y=0.60 cleanly beneath (-2)(-3)."
     }
   ],
-  "approvals": {}
+  "approvals": {
+    "long": {
+      "draftRun": "50213595250",
+      "lessonSha256": "58db1ce6b3196d2727ba285b19f0fbda3ec5332c9bf9b429e476685583d42c17",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Completed 3 audited visual revisions (36.44s -> 31.55s): fixed opening hold & StoryPerson framing, kept car bright during clock rewind, stacked Scene 3 proof vertically with pre_reveal gold underline & suppressed ornament spotlight bar. CI draft 50213595250 succeeded cleanly."
+    }
+  }
 }
