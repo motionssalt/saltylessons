@@ -24,11 +24,12 @@ CACHE_DIR = Path(os.environ.get("SALTY_VOICE_CACHE", ".cache/voice"))
 
 BASE_STYLE = (
     "Warm, natural, articulate human educator teaching clearly and conversationally, "
-    "never robotic or monotone."
+    "never robotic or monotone. Speak slowly and unhurriedly, at about 120 to 130 words per minute, "
+    "with a clear short pause at every comma and a longer breath at every full stop. Never rush."
 )
 
 DELIVERY_PRESETS = {
-    "hook": "Curious, energetic opening hook with lively inflection and inviting tone.",
+    "hook": "Curious opening hook with lively inflection and inviting tone, but still calm and measured in pace.",
     "obstacle": "Knowing, conversational tone highlighting a common mistake with clear contrast.",
     "story": "Engaging, warm storyteller rhythm; clear diction and steady conversational flow.",
     "explain": "Clear, warm teaching tone with natural conversational emphasis.",
