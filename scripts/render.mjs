@@ -18,7 +18,7 @@ const browser=process.env.CHROME_BIN?{browserExecutable:process.env.CHROME_BIN,c
 const requested=inputs(...process.argv.slice(2));
 if(requested.quality==="final"&&requested.slug!=="smoke")await finalGate(requested.slug,requested.formats);
 const lesson=JSON.parse(await readFile(`lessons/${requested.slug}/lesson.json`,'utf8'));
-if(requested.slug!=="smoke")validateLesson(lesson);
+if(requested.slug!=="smoke")validateLesson(lesson,requested.slug);
 const started=Date.now();
 await mkdir('out',{recursive:true});
 const outputs=[];

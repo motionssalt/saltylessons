@@ -4,11 +4,13 @@ import {fileURLToPath} from 'node:url';
 import {glyphs} from '../engine/strokes.mjs';
 import {mathSvg} from './math.mjs';
 import {wordsOf} from './script-gate.mjs';
+import {freshnessCheck,loadPrevious} from './freshness-check.mjs';
 const schema=JSON.parse(readFileSync('lessons/lesson.schema.json','utf8'));
 const validate=new Ajv({allErrors:true,strictRequired:false}).compile(schema);
-export function validateLesson(lesson){
+export function validateLesson(lesson,slug){
  if(lesson.ttsModel&&!/^gemini-/.test(lesson.ttsModel))throw Error(`Gemini TTS model required, got: ${lesson.ttsModel}`);
  if(!validate(lesson))throw Error(JSON.stringify(validate.errors));
+ if(slug&&!lesson.gateExempt&&lesson.syncVersion>=3){const fe=freshnessCheck({lesson,previous:loadPrevious(slug)});if(fe.length)throw Error(`Freshness gate failed:\n- ${fe.join('\n- ')}`);}
  for (const [fmt,scenes] of Object.entries(lesson.formats))for(const scene of scenes){
   if(scene.heading.length>(fmt==='teaser'?30:48))throw Error(`Heading too long for the chapter tag (${fmt==='teaser'?30:48} max): ${scene.heading}`);
   if(scene.slate&&(scene.actions?.length||scene.beats?.length))throw Error(`Slate scenes are silent and hold no actions: ${scene.heading}`);
@@ -45,5 +47,5 @@ export function validateLesson(lesson){
  }
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))for(const slug of readdirSync('lessons',{withFileTypes:true}).filter(e=>e.isDirectory()&&e.name!=='smoke').map(e=>e.name)){
- validateLesson(JSON.parse(readFileSync(`lessons/${slug}/lesson.json`,'utf8')));console.log(`Validated ${slug}`);
+ validateLesson(JSON.parse(readFileSync(`lessons/${slug}/lesson.json`,'utf8')),slug);console.log(`Validated ${slug}`);
 }

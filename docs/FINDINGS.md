@@ -246,3 +246,6 @@
 
 ## G4 polish
 - Highlight ellipse was too small (ry 75 cut through tall fractions in frame at 12 s of sync-test, run 50286288699); enlarged to rx 330 / ry 104.
+
+## G6 gate
+- scripts/freshness-check.mjs + tests/freshness.test.mjs (8 tests). Hero visual = story/graph/geometry/numberLine/diagram/swap/visual actions; signature ignores cue/pos/colour/timing. Compared with the previous 5 lessons in lessons/HISTORY.json (build order); stale visual or reused metaphor id fails unless scene.metaphor.reuse_reason. Every `concept` needs scene.metaphor {id, why_this_visual}. Enforced in validate.mjs for syncVersion>=3 lessons and therefore before every render. Verbatim script check already lives in script-gate.mjs (G2).
