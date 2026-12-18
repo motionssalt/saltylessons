@@ -1,0 +1,432 @@
+{
+ "version": 1,
+ "slug": "factorization-from-scratch",
+ "format": "teaser",
+ "aspect": "1080x1920",
+ "title": "Factorization From Scratch: Multiplication Played Backwards",
+ "level": "Any level (absolute beginner)",
+ "voice": "sarah",
+ "imaginationRuleAcknowledged": true,
+ "summary": "Absolute-beginner factorization: multiplication played backwards, from factors and the bracket rule through common factors, grouping, quadratics, the AC method, special patterns, checking and exam routine.",
+ "verticalLayout": "Vertical 1080x1920: kinetic headline in the top third, hero visual centred in the middle band (y 0.28-0.72), equations beneath, bottom 18% kept clear, 88px side margins.",
+ "beats": [
+  {
+   "id": "T001",
+   "sceneHeading": "The Secret",
+   "sceneIndex": 0,
+   "concept": "backwards_trick",
+   "narration": "Here is a secret about algebra. Factorizing is just multiplication played backwards. Wrapping a gift is multiplication, and unwrapping it is factorization.",
+   "emotion": "surprising",
+   "energy": "high",
+   "signatureMoment": true,
+   "visuals": {
+    "description": "A vertical sheet: a gift box wraps itself with ribbon, then unwraps, and a kinetic banner stamps FACTORIZING = MULTIPLICATION BACKWARDS at the top third.",
+    "drawOrder": [
+     "gift box drops",
+     "ribbon wraps",
+     "ribbon unwraps",
+     "banner stamps"
+    ],
+    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+   },
+   "camera": {
+    "moves": [
+     "push"
+    ],
+    "when": "as the ribbon wraps",
+    "why": "Push toward the gift for intimacy."
+   },
+   "motion": {
+    "techniques": [
+     "kineticType",
+     "squashStretch",
+     "arcCarry",
+     "impactShake"
+    ],
+    "feel": "A gift box bouncing onto a vertical page."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "fadePaper",
+     "motivation": "Fresh vertical sheet."
+    },
+    "out": {
+     "type": "matchCut",
+     "motivation": "Brackets pick up from the ribbon."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "pop",
+      "word": "secret",
+      "moment": "box drop"
+     },
+     {
+      "cue": "hit",
+      "word": "backwards",
+      "moment": "banner"
+     }
+    ],
+    "music": "Curious bed."
+   },
+   "sync": [
+    {
+     "word": "secret",
+     "rule": "noun",
+     "visual": "box drops"
+    },
+    {
+     "word": "Wrapping",
+     "rule": "count",
+     "visual": "ribbon wraps"
+    },
+    {
+     "word": "factorization",
+     "rule": "punch",
+     "visual": "ribbon unwraps"
+    }
+   ],
+   "wowFactor": "A gift box that wraps and unwraps itself in sync with the voice.",
+   "complexity": "high",
+   "status": "planned"
+  },
+  {
+   "id": "T002",
+   "sceneHeading": "Expanding",
+   "sceneIndex": 1,
+   "concept": "backwards_trick",
+   "narration": "Multiply x plus two by x plus three, and out comes x squared plus five x plus six. Every term appears because every piece meets every other piece.",
+   "emotion": "building",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Two brackets (x + 2) and (x + 3) slide together; four arcs connect every piece to every piece; terms x^2, 3x, 2x, 6 pop and merge into x^2 + 5x + 6, stacked vertically.",
+    "drawOrder": [
+     "brackets slide in",
+     "four arcs draw",
+     "terms pop",
+     "merge into the trinomial"
+    ],
+    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+   },
+   "camera": {
+    "moves": [
+     "zoom"
+    ],
+    "when": "as the arcs connect",
+    "why": "Zoom in on the arc web."
+   },
+   "motion": {
+    "techniques": [
+     "arcCarry",
+     "stagger",
+     "snap",
+     "drawLive"
+    ],
+    "feel": "A web of threads connecting every pair."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "matchCut",
+     "motivation": "From the unwrapped ribbon."
+    },
+    "out": {
+     "type": "matchCut",
+     "motivation": "Terms carry into the reverse."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "pop",
+      "word": "Multiply",
+      "moment": "brackets land"
+     },
+     {
+      "cue": "tick",
+      "word": "meets",
+      "moment": "arc tick"
+     },
+     {
+      "cue": "chime",
+      "word": "six",
+      "moment": "result"
+     }
+    ],
+    "music": "Rising."
+   },
+   "sync": [
+    {
+     "word": "Multiply",
+     "rule": "noun",
+     "visual": "brackets land"
+    },
+    {
+     "word": "every",
+     "rule": "count",
+     "visual": "arcs"
+    },
+    {
+     "word": "six",
+     "rule": "punch",
+     "visual": "result locks"
+    }
+   ],
+   "wowFactor": "Four arcs connect every piece to every piece like a web.",
+   "complexity": "high",
+   "status": "planned"
+  },
+  {
+   "id": "T003",
+   "sceneHeading": "Run the Film in Reverse",
+   "sceneIndex": 2,
+   "concept": "backwards_trick",
+   "narration": "Now run the film in reverse. Start with x squared plus five x plus six. Which two numbers multiply to make six, and add to make five? Two and three.",
+   "emotion": "surprising",
+   "energy": "peak",
+   "signatureMoment": true,
+   "visuals": {
+    "description": "The tile heap for x^2 + 5x + 6 is scattered; a number pair 2 and 3 glows; tiles fly together into the rectangle with sides x + 2 and x + 3 in a vertical stack.",
+    "drawOrder": [
+     "tile heap",
+     "pair 2 and 3 glow",
+     "tiles fly into rectangle",
+     "side brackets draw"
+    ],
+    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+   },
+   "camera": {
+    "moves": [
+     "follow",
+     "pull"
+    ],
+    "when": "follow the tiles, pull to see the rectangle",
+    "why": "Follows flying tiles then pulls back to see the whole."
+   },
+   "motion": {
+    "techniques": [
+     "arcCarry",
+     "morph",
+     "stagger",
+     "snap"
+    ],
+    "feel": "A jigsaw finding its frame."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "matchCut",
+     "motivation": "Terms become tiles."
+    },
+    "out": {
+     "type": "matchCut",
+     "motivation": "Rectangle carries."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "tick",
+      "word": "multiply",
+      "moment": "pair tick"
+     },
+     {
+      "cue": "chime",
+      "word": "three",
+      "moment": "rectangle closes"
+     }
+    ],
+    "music": "Bloom."
+   },
+   "sync": [
+    {
+     "word": "film",
+     "rule": "noun",
+     "visual": "heap"
+    },
+    {
+     "word": "multiply",
+     "rule": "count",
+     "visual": "pair glow"
+    },
+    {
+     "word": "three",
+     "rule": "punch",
+     "visual": "rectangle closes"
+    }
+   ],
+   "wowFactor": "The scattered tiles snap together into a perfect rectangle.",
+   "complexity": "extreme",
+   "status": "planned"
+  },
+  {
+   "id": "T004",
+   "sceneHeading": "The Answer",
+   "sceneIndex": 3,
+   "concept": "backwards_trick",
+   "narration": "So x squared plus five x plus six is x plus two times x plus three. Expand it again, and you land right back where you started.",
+   "emotion": "triumphant",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "The rectangle sides label (x + 2)(x + 3); a quick expand arrow loops back to the original trinomial and a cobalt tick lands.",
+    "drawOrder": [
+     "answer writes",
+     "expand arrow loops",
+     "tick lands"
+    ],
+    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+   },
+   "camera": {
+    "moves": [
+     "pull"
+    ],
+    "when": "as the arrow loops",
+    "why": "Pull to show the loop."
+   },
+   "motion": {
+    "techniques": [
+     "morph",
+     "snap",
+     "editorial",
+     "overshoot"
+    ],
+    "feel": "A boomerang returning to the hand."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "matchCut",
+     "motivation": "From the rectangle."
+    },
+    "out": {
+     "type": "slideLeft",
+     "motivation": "To the closing line."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "correct",
+      "word": "back",
+      "moment": "tick"
+     },
+     {
+      "cue": "chime",
+      "word": "started",
+      "moment": "resolve"
+     }
+    ],
+    "music": "Resolve."
+   },
+   "sync": [
+    {
+     "word": "times",
+     "rule": "noun",
+     "visual": "answer"
+    },
+    {
+     "word": "again",
+     "rule": "count",
+     "visual": "loop"
+    },
+    {
+     "word": "started",
+     "rule": "punch",
+     "visual": "tick"
+    }
+   ],
+   "wowFactor": "The expansion loops back like a boomerang and ticks the answer.",
+   "complexity": "medium",
+   "status": "planned"
+  },
+  {
+   "id": "T005",
+   "sceneHeading": "Join the Course",
+   "sceneIndex": 4,
+   "concept": "backwards_trick",
+   "narration": "That one idea powers common factors, grouping, the A C method, and every special pattern. Learn them step by step in the full course, and never be afraid of factorizing again.",
+   "emotion": "playful",
+   "energy": "high",
+   "signatureMoment": true,
+   "visuals": {
+    "description": "Method chips (common factor, grouping, AC method, special patterns) pop onto a vertical shelf and a kinetic line NEVER BE AFRAID OF FACTORIZING slams across the paper.",
+    "drawOrder": [
+     "chips pop one by one",
+     "kinetic line slams"
+    ],
+    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+   },
+   "camera": {
+    "moves": [
+     "push"
+    ],
+    "when": "as the line slams",
+    "why": "Push for punch."
+   },
+   "motion": {
+    "techniques": [
+     "kineticType",
+     "stagger",
+     "bounce",
+     "impactShake"
+    ],
+    "feel": "Stickers slapped on a notebook cover."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "slideLeft",
+     "motivation": "Final stretch."
+    },
+    "out": {
+     "type": "fadePaper",
+     "motivation": "Fade out."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "pop",
+      "word": "common",
+      "moment": "chip pop"
+     },
+     {
+      "cue": "hit",
+      "word": "afraid",
+      "moment": "slam"
+     }
+    ],
+    "music": "Music lifts then ends."
+   },
+   "sync": [
+    {
+     "word": "common",
+     "rule": "noun",
+     "visual": "chip"
+    },
+    {
+     "word": "pattern",
+     "rule": "count",
+     "visual": "chip"
+    },
+    {
+     "word": "afraid",
+     "rule": "punch",
+     "visual": "slam"
+    }
+   ],
+   "wowFactor": "Method stickers get slapped onto the screen before the final slam.",
+   "complexity": "medium",
+   "status": "planned"
+  }
+ ]
+}

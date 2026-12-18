@@ -1,0 +1,36 @@
+{
+  "slug": "factorization-from-scratch",
+  "round": 5,
+  "status": "in_progress",
+  "voice": "sarah",
+  "docs_read": {
+    "docs/START_HERE.md": {
+      "sha256": "84a58c14dc8070e178d1101401434015e981ecfebdd1869467a49bd70368fe79",
+      "takeaway": "Blueprint is committed and pushed before lesson.json; two voices only; word-bound sync; light theme; draft then final."
+    },
+    "docs/BLUEPRINT_GUIDE.md": {
+      "sha256": "3132885fc25fd02d037b4b40d8beadabd6464b492682b78a5d5b2e5780dc5002",
+      "takeaway": "Imagination Rule blueprint first, build every beat as planned, status planned->built->verified, max 10% logged substitutions."
+    },
+    "docs/VIDEO_CRAFT_GUIDE.md": {
+      "sha256": "3cfb88a3e9b0282340692a22bbdc5091d0d7ce7bfda2dc17d77878c01800a74f",
+      "takeaway": "Length window 0.85-1.35x T_expected, cue rules noun/count/punch, steady equations, kinetic keywords, phone floors and clutter limits."
+    },
+    "docs/SKILLS_DIGEST.md": {
+      "sha256": "f09dbbd9b172495492645f34c96c6e49317849a4741efcbec165b45102ff481f",
+      "takeaway": "Directional easing, arc carry, one moving region at a time, contact-sheet review; Round 4/5 rules win on conflicts."
+    },
+    "docs/LIBRARY.md": {
+      "sha256": "de23ecc7445c1e6ff34cb151dfecc606ec1ec2d4dd01d31bed3f6494a3a8c284",
+      "takeaway": "Action kinds and generators (tiles, tree, balance, ladder, kinetic, equation) with props and keys; new helpers must be documented."
+    },
+    "docs/VOICES.md": {
+      "sha256": "74d6e6a49e8d61a9fac43c20dcd699ab859f30d33595a5367b197c59c140b61a",
+      "takeaway": "Pick adrian or sarah only; sarah suits warm intuition-first beginner maths; record voice_choice_reason; teaser shares voice."
+    },
+    "docs/QUALITY_GATE.md": {
+      "sha256": "51b9e86e29eac31e45ad409daad912fea9f18bce2584dccd16b3866dc47d4a13",
+      "takeaway": "Schema, voice, docs, freshness, immersion, legibility, script, sync, blueprint and final gates must pass before final render."
+    }
+  }
+}
