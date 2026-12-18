@@ -200,7 +200,7 @@
         "id": "F7",
         "title": "Full videos",
         "status": "in_progress",
-        "notes": "Storyboards & new scripts authored for negative-times-negative (long + teaser) and your-youre (long); visually auditing local drafts before Actions releases."
+        "notes": "your-youre long final released (lesson-your-youre-50216768549-1); negative-times-negative long+teaser visually checked locally and queued for Actions draft."
       },
       {
         "id": "F8",
@@ -216,18 +216,20 @@
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
     "next_step": "Visually audit F7 drafts (your-youre long, negative-times-negative long + teaser), revise any visual issues, and release finals on Actions.",
-    "last_updated": "2026-12-18T03:08:46Z",
+    "last_updated": "2026-12-18T03:27:14Z",
     "releases": {
       "voice-sample": "lesson-voice-sample-50209095464-1",
       "motion-demo": "lesson-motion-demo-50212254467-1",
       "library-demo": "lesson-library-demo-50213237411-1",
-      "benchmark": "lesson-benchmark-50214171558-1"
+      "benchmark": "lesson-benchmark-50214171558-1",
+      "your-youre": "lesson-your-youre-50216768549-1"
     },
     "render_minutes": {
       "voice-sample-final": 1.1,
       "motion-demo-final": 2.0,
       "library-demo-final": 2.0,
-      "benchmark-final": 1.6
+      "benchmark-final": 1.6,
+      "your-youre-final": 2.0
     }
   }
 }
