@@ -149,3 +149,4 @@
 - The private repository was reachable with scoped project authorization; the historical state is preserved under `research` and the existing validator checks that key.
 - Read the research handoff and playbook. Our lessons will show the move visually first and avoid reusing the reference creator's wording or identity.
 - Remotion's official license page confirms the free license for individuals. The first checkpoint will render a ten-second synthetic board slate through Actions; it is not a teaching or voice demo.
+- The render workflow is active but manual dispatch with the supplied token returned HTTP 404. Research CI successfully runs on pushes, so added a narrowly scoped push-triggered smoke render while retaining `workflow_dispatch` for owners and tokens with Actions write permission.
