@@ -20,7 +20,7 @@ Wait—it holds completely steady and natural! Whenever "YOU ARE" balances clean
 
 ## Concept: One sentence holding both jobs together
 Real messages love throwing both words into the exact same breath, which is where tired writers slip up most often.
-Read this aloud slowly: "You're forgetting your jacket by the door."
+Now imagine texting a friend: "You're forgetting your jacket by the door."
 Map the sentence syntax tree cleanly into two halves: the action half on the left uses "You are forgetting", while the ownership half on the right points to "your jacket".
 Take three quiet seconds right now on your own: in "Wait until you see ___ own score", which word fits?
 "You see you are own score" tips the scale straight into nonsense, so "your" wins cleanly—because only the swap test tells the truth every single time.
