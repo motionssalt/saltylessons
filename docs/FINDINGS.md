@@ -274,3 +274,6 @@ negative-times-negative-v2 authored via lessons/negative-times-negative-v2/build
 
 ## Alignment cache bug (run 50294121433)
 Final render of benchmark-3 failed: "alignment source is estimate". Root cause: scripts/align.py returned cached entries whatever their source, so an earlier "estimate" entry (whisper not available at that moment) was reused forever. Consequence: the benchmark draft sync reports (rev1-rev3) were computed on ESTIMATED word times, not real alignment; only sync-test (run 50286288699) had real whisper. Fix: cached estimates are never trusted; whisper is retried. Benchmark sync must be re-verified on the final run's report.
+
+## Root cause of "estimate" alignment (run 50296375335)
+faster-whisper 1.1.1 imports `requests`, which the current runner image no longer ships, so the import failed and align.py silently fell back to estimated word times. Fix: `requests` added to the pip install in render.yml; align.py now logs ALIGN-FALLBACK with the reason. Lesson: a silent fallback hid a broken sync system; any non-whisper source must stay visible (final renders already refuse it).
