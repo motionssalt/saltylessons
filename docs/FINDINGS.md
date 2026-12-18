@@ -383,4 +383,5 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
   2. **`scripts/legibility-check.mjs` root-cause bug:** esbuild inlined `remotion-stub.mjs` into `board.mjs`, so `__setMockRemotion()` mutated a separate module instance and `legibility-check.mjs` was always auditing frame `0`. Switched the stub to share `globalThis.__SALTY_MOCK_REMOTION__`.
   3. Widened `targetMaxChars` in `engine/kinetic.jsx` so short wide-banner headlines stay cleanly on one line.
 - Updated `docs/LIBRARY.md` `accentColor` note to document semantic tokens (`gold | teal | rose | ink`) and re-synced `docs_read` hashes in `lessons/kinetic-demo/STATE.json`. All 82/82 tests, 19/19 schema validations, `visual-review.mjs` (0 errors across 18 frames), and `docs-gate.mjs` (6/6) pass.
-- Triggered CI draft render `kinetic-demo` (`both`, request `43`).
+- Triggered CI draft render `kinetic-demo` (`both`, request `43`, run `50385817960`).
+- **K4 live deploy verified (run `50385274435`):** `wrong=401 new=200 tpl=200 start=1 docs_read=1 storyboard=1 fish=1 kinetic=1 enacts=1 metaphor=1`. Direct `curl` confirmed live `https://saltylessons.pages.dev/` serves strictly the 4 form fields and `localStorage` key `saltylessons_github_pat`.
