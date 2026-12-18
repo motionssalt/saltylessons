@@ -165,10 +165,6 @@ def extract_audio_b64(res: dict):
 class GeminiTTSClient:
     def __init__(self):
         self.primaries, self.backup = load_keys()
-        if not self.primaries and not self.backup:
-            raise RuntimeError(
-                "No Gemini API keys configured (GEMINI_API_KEY_1..6 or GEMINI_API_KEY)."
-            )
         self.cursor = 0
         self.stats = {
             "cacheHits": 0,
@@ -223,6 +219,11 @@ class GeminiTTSClient:
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             self.stats["cacheHits"] += 1
             return wav_path, float(meta["duration"]), meta.get("islands", [])
+
+        if not self.primaries and not self.backup:
+            raise RuntimeError(
+                "No Gemini API keys configured (GEMINI_API_KEY_1..6 or GEMINI_API_KEY)."
+            )
 
         last_err = None
         if self.primaries:

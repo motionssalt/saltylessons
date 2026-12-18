@@ -243,12 +243,12 @@ export function computeCamera({
   const cfg = typeof camera === 'object' && camera !== null ? camera : {};
 
   if (mode === 'pushIn') {
-    const maxZoom = cfg.zoom ?? 1.15;
+    const maxZoom = cfg.zoom ?? 1.11;
     const t = easeInOutCubic(clamp(progress / 0.72));
     const settleBack = progress > 0.88 ? easeInOutCubic((progress - 0.88) / 0.12) * 0.04 : 0;
     const zoom = 1 + (maxZoom - 1) * t - settleBack;
     const panX = clamp((width / 2 - targetX) * 0.32 * t, -width * 0.08, width * 0.08);
-    const panY = clamp((height / 2 - targetY) * 0.34 * t, -height * 0.075, height * 0.075);
+    const panY = clamp((height / 2 - targetY) * 0.16 * t, -height * 0.016, height * 0.022);
     return { zoom, panX, panY };
   }
 
@@ -277,6 +277,6 @@ export function computeCamera({
   const endPull = progress > 0.86 ? easeInOutCubic((progress - 0.86) / 0.14) : 0;
   const zoom = 1 + 0.09 * push * (1 - endPull);
   const panX = clamp((width / 2 - targetX) * 0.22 * push * (1 - endPull), -width * 0.06, width * 0.06);
-  const panY = clamp((height / 2 - targetY) * 0.26 * push * (1 - endPull), -height * 0.055, height * 0.055);
+  const panY = clamp((height / 2 - targetY) * 0.16 * push * (1 - endPull), -height * 0.016, height * 0.022);
   return { zoom, panX, panY };
 }

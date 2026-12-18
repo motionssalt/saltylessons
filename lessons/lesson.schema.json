@@ -315,7 +315,10 @@
             "car",
             "person",
             "coin",
+            "money",
             "clock",
+            "scales",
+            "numberLine",
             "box"
           ]
         },
@@ -450,6 +453,93 @@
               "type": "number",
               "minimum": 0.05,
               "maximum": 1
+            }
+          }
+        },
+        "reaction": {
+          "enum": [
+            "walk",
+            "think",
+            "aha",
+            "oops"
+          ]
+        },
+        "facing": {
+          "enum": [
+            "east",
+            "west"
+          ]
+        },
+        "rewind": {
+          "type": "boolean"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "midLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20
+        },
+        "leftLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20
+        },
+        "rightLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20
+        },
+        "labels": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16
+          }
+        },
+        "tiltFrom": {
+          "type": "number",
+          "minimum": -30,
+          "maximum": 30
+        },
+        "tiltTo": {
+          "type": "number",
+          "minimum": -30,
+          "maximum": 30
+        },
+        "jumps": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "from",
+              "to"
+            ],
+            "properties": {
+              "from": {
+                "type": "number",
+                "minimum": -6,
+                "maximum": 6
+              },
+              "to": {
+                "type": "number",
+                "minimum": -6,
+                "maximum": 6
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16
+              }
             }
           }
         }

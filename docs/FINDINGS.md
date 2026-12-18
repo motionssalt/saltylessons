@@ -191,3 +191,11 @@
 - Upgraded `engine/strokes.mjs` and `scripts/math.mjs`: natural variable-speed stroke easing + visible glowing pen tip; MathJax SVG per-glyph reveal in natural TeX reading order eliminating mid-character slicing.
 - Upgraded `engine/board.jsx` & `engine/index.jsx`: cross-scene `CarryBridge` object carry-over (`carryId`), completed-step dimming + spotlight bar, fixed `countdown` completion exit (no stuck `(0)`), fixed non-looping impact SFX.
 - Added `tests/motion.test.mjs` (11/11 tests passing) and `lessons/motion-demo/lesson.json`, verified visually via local draft frames.
+
+## 2026-12-18 — F5: Layered story scenes & frame inspection fixes
+- Implemented rich layered story modules in `engine/stories.jsx` (no mascot): `StoryCar` (parallax posts, headlight beam, rotating spoked wheels, suspension bounce/pitch, rewind mode), `StoryPerson` (editorial articulated character with walk/think/aha/oops poses and expressions), `StoryMoney` (3D-spinning coin arc into bill/coin stack), `StoryClock` (1:12 dual hands with delta sweep), `StoryScales` (pivoting crossbar + counter-rotated pans), and `StoryNumberLine` (signed arcs with tracer dot).
+- Visual frame checks caught and fixed:
+  - Compact props (`person`, `money`, `clock`, `scales`) in narrow 3-up grids now switch to `viewBox="150 0 420 220"` in `engine/board.jsx`.
+  - `StoryPerson` stage lowered and `a.label` moved into a pill below the sidewalk (`y=202`) so reaction badges (`?`, `!`, `aha` sunbeams) never touch captions.
+  - Camera zoom/pan pivot moved from frame center (`y=540`) to content top (`y=320`) with headings decoupled from zoom/pan and `panY` clamped to `[-0.016, +0.022]` so `pushIn` magnifies working math without pushing top rows into headings.
+  - `swap` pill vertical separation increased (`lift = -44`) so swapping cards clear cleanly mid-arc.

@@ -1,7 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { glyphs, strokeTipAt } from './strokes.mjs';
-import { Story, StoryProp } from './stories.jsx';
+import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
   clamp,
   computeCamera,
@@ -197,32 +197,8 @@ function Diagram({ a, p, frame, fps }) {
           }
         />
       );
-    case 'numberLine': {
-      const ticks = [-6, -4, -2, 0, 2, 4, 6];
-      const x = (n) => 360 + 48 * n;
-      const ep = easeInOutCubic(p);
-      return (
-        <g>
-          <path d="M45 133 H675 M650 114 L675 133 L650 152" {...v} />
-          {ticks.map((n) => (
-            <g key={n}>
-              <path d={`M${x(n)} 122 v22`} stroke={theme.ink} strokeWidth="2" />
-              <text x={x(n)} y="178" {...label}>
-                {n}
-              </text>
-            </g>
-          ))}
-          <path
-            d={`M${x(a.from ?? 0)} 117 Q${x(((a.from ?? 0) + (a.to ?? 4)) / 2)} 43 ${x(a.to ?? 4)} 117`}
-            {...v}
-            pathLength={1}
-            strokeDasharray="1 1"
-            strokeDashoffset={1 - ep}
-          />
-          <circle cx={x(a.to ?? 4)} cy="133" r={9 * solveSpring(Math.max(0, Math.round((p - 0.65) * 30)), fps, 'pop')} fill={c} />
-        </g>
-      );
-    }
+    case 'numberLine':
+      return <StoryNumberLine a={a} p={p} theme={theme} />;
     case 'graph': {
       const pts = a.points ?? [
         [-3, 2],
@@ -264,12 +240,12 @@ function Diagram({ a, p, frame, fps }) {
     case 'swap': {
       const words = a.words ?? ['YOU', 'ARE', 'READY'];
       const ep = easeInOutCubic(p);
-      const lift = Math.sin(Math.PI * ep) * -28;
+      const lift = Math.sin(Math.PI * ep) * -44;
       return (
         <g>
           {words.slice(0, 3).map((w, i) => {
             const tx = a.kind === 'swap' && i < 2 ? 20 + 220 * (i + (i === 0 ? ep : -ep)) : 20 + 220 * i;
-            const ty = a.kind === 'swap' && i < 2 ? 85 + (i === 0 ? lift : -lift * 0.55) : 85;
+            const ty = a.kind === 'swap' && i < 2 ? 85 + (i === 0 ? lift : -lift * 0.72) : 85;
             return (
               <g key={i} transform={`translate(${tx} ${ty})`}>
                 <rect width="175" height="61" rx="16" fill={i === 1 ? theme.line : theme.navy} stroke={c} strokeWidth="2.5" />
@@ -285,7 +261,7 @@ function Diagram({ a, p, frame, fps }) {
     }
     case 'story':
       return a.prop && a.prop !== 'car' ? (
-        <StoryProp p={a.reverse ? 1 - p : p} prop={a.prop} theme={theme} a={a} />
+        <StoryProp p={p} prop={a.prop} theme={theme} a={a} />
       ) : (
         <Story p={p} reverse={a.reverse} theme={theme} a={a} />
       );
@@ -388,8 +364,12 @@ export function RenderActionContent({ a, p, bounds, index, i, fps, frame, scene 
       </>
     );
   }
+  const isCompactProp =
+    (a.kind === 'story' && ['person', 'money', 'coin', 'clock', 'scales'].includes(a.prop)) ||
+    ['countdown', 'geometry'].includes(a.kind);
+  const vb = isCompactProp && w / Math.max(1, h) < 2.2 ? "150 0 420 220" : "0 0 720 220";
   return (
-    <svg x="0" y="0" width={w} height={h} viewBox="0 0 720 220" overflow="visible">
+    <svg x="0" y="0" width={w} height={h} viewBox={vb} overflow="visible">
       <Diagram a={a} p={p} frame={frame} fps={fps} />
     </svg>
   );
@@ -485,38 +465,42 @@ export function LessonBoard({ scene, vertical, index, total, carryOutIds = new S
         <rect width={width} height={height} fill="url(#board-glow)" />
         <rect width={width} height={height} fill="url(#board-grid)" opacity=".35" />
 
-        {/* Scene transition + camera transform group */}
-        <g
-          opacity={sceneOpacity}
-          transform={`translate(${width / 2 + sceneTx + cam.panX + camShakeX} ${height / 2 + sceneTy + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-height / 2})`}
-        >
-          {/* Heading with crisp settle entrance */}
-          <g
-            opacity={headT.opacity}
-            transform={`translate(0 ${headT.ty})`}
-          >
-            <text
-              data-fit="heading"
-              x={width / 2}
-              y={vertical ? 245 : 196}
-              textAnchor="middle"
-              fill={theme.ink}
-              fontFamily="Arial"
-              fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.53))}
-              fontWeight="700"
+        {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
+        <g opacity={sceneOpacity}>
+          <g transform={`translate(${width / 2 + sceneTx + camShakeX * 0.35} ${height / 2 + sceneTy + camShakeY * 0.35}) scale(${sceneScale}) translate(${-width / 2} ${-height / 2})`}>
+            {/* Heading with crisp settle entrance */}
+            <g
+              opacity={headT.opacity}
+              transform={`translate(0 ${headT.ty})`}
             >
-              {heading}
-            </text>
-            <line
-              x1={width / 2 - 64 * solveSpring(f, fps, 'stretch')}
-              y1={vertical ? 275 : 222}
-              x2={width / 2 + 64 * solveSpring(f, fps, 'stretch')}
-              y2={vertical ? 275 : 222}
-              stroke={theme.teal}
-              strokeWidth="4"
-              strokeLinecap="round"
-            />
+              <text
+                data-fit="heading"
+                x={width / 2}
+                y={vertical ? 255 : 210}
+                textAnchor="middle"
+                fill={theme.ink}
+                fontFamily="Arial"
+                fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.53))}
+                fontWeight="700"
+              >
+                {heading}
+              </text>
+              <line
+                x1={width / 2 - 64 * solveSpring(f, fps, 'stretch')}
+                y1={vertical ? 275 : 222}
+                x2={width / 2 + 64 * solveSpring(f, fps, 'stretch')}
+                y2={vertical ? 275 : 222}
+                stroke={theme.teal}
+                strokeWidth="4"
+                strokeLinecap="round"
+              />
+            </g>
           </g>
+
+          {/* Camera zoom & pan stage for lesson actions */}
+          <g
+            transform={`translate(${width / 2 + sceneTx + cam.panX + camShakeX} ${(vertical ? 400 : 320) + sceneTy + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 400 : 320)})`}
+          >
 
           {scene.actions.map((a, i) => {
             const isCarriedIn = Boolean(a.carryId && carryInIds.has(a.carryId));
@@ -621,6 +605,7 @@ export function LessonBoard({ scene, vertical, index, total, carryOutIds = new S
               </g>
             );
           })}
+          </g>
         </g>
 
         {/* Subtle non-intrusive edge chrome (minimal watermark + progress line) */}

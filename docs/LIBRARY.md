@@ -1,27 +1,33 @@
-# SaltyLessons motion library
+# SaltyLessons motion & story library
 
-Make one visual argument per scene. JSON is validated by `lessons/lesson.schema.json` and `node scripts/validate.mjs`. The full scene and action catalogue is represented in `lessons/library-demo/lesson.json`; `equation-demo` shows the separate layouts. A scene has `heading`, `seconds` (minimum hold), `actions`, and either `narration` or `beats`. Set `beats` to timed speech units with `text`, an optional `pause`, and the list of action indices that should begin during that audio. Where more than one action maps to a beat, the engine spaces those starts evenly; use one action per beat for precise sync. Untimed scenes use authored `start` offsets.
+Make one visual argument per scene. JSON is validated by `lessons/lesson.schema.json` and `node scripts/validate.mjs`.
+Reference reels: `lessons/motion-demo/lesson.json` (F4 motion presets/camera/impacts), `lessons/library-demo/lesson.json` (all visual & story primitives), and `lessons/equation-demo/lesson.json`.
 
-All actions accept `kind`, `start` (seconds), optional `seconds` (animation duration), `color`, `pop` and `sfx`. Teal marks a confirmed move, gold focus or a question, rose an error. Blank space is deliberate. The stock grid uses bounded slots in the two aspect ratios; a diagram occupies its own slot unless a component explicitly draws an overlay.
+## Scene & Beat Structure
+
+- **Scene fields:** `heading`, `seconds` (minimum hold; Gemini TTS extends automatically to measured audio), `actions`, `beats` (or `narration`), `transition` (`slideLeft` | `wipe` | `zoomThrough` | `carry`), `camera` (`static` | `followActive` | `pushIn` | `pan` | `pullBack`, or object `{ mode, zoom, fromZoom, fromX, toX }`), `focusMode` (`active` dims completed rows | `all` keeps all visible actions bright), `layout` (`stack` | `split`).
+- **Beat fields:** `text`, `delivery` (`hook` | `obstacle` | `story` | `explain` | `hard_step` | `pre_reveal` | `reveal` | `practice` | `recap`), optional `style`, `prePause` (measured silence before speaking—use before reveals), `pause` (after speaking), and `actions` (indices).
+- **Action motion fields:** `preset` (`pop` | `settle` | `drop` | `stretch` | `slideLeft` | `slideRight`), `entrance`, `exit` (`shrinkPop` | `slideLeft` | `dropOut` | `none`), `steady` (true keeps working math steps steady with `settle`), `impact` (`"reveal"` | `"mistake"` | `"none"` — subtle shake, flash ring, particles + matched SFX), `keepBright`, `carryId` (glides element into matching `carryId` in next scene), `at` (word/phrase anchor inside beat text aligned via speech envelope), `delay`, `pos` (`{ x, y, w, h }` normalized `0..1` inside safe area).
+
+## Action Catalogue
 
 | Kind | Parameters and use |
 | --- | --- |
-| `write` | `text`: one short line. Hershey centerline paths draw one pen stroke at a time. |
-| `math`, `equation` | `tex`: MathJax SVG; ordered reveal of typeset notation. Put each worked step in a separate action. `equation` optionally carries a highlighted term (`carry`, `sourceRow`) from an earlier row; author the target row in TeX. |
-| `cancel`, `cross` | Animate a slash or an X. Rose is useful for the mistake case. Stock paths are standalone marks, not automatic term overlays. |
-| `circle`, `underline`, `highlight` | Animated emphasis marks. The stock variants use fixed shapes and occupy their own slots. |
-| `arrow`, `pointer` | Direction and change-of-attention cues; the pointer is angled. |
-| `numberLine` | `from`, `to` from −6 to +6. Draws a jump, including reverse motion. |
-| `graph` | `points` as `[x,y]` pairs within −2.7..2.7. Draws a line through the points. Label magnitude and units separately when they matter. |
-| `geometry` | Sketches a right triangle with base and height labels. |
-| `diagram`, `swap` | `words`: two or three short labels. Bracket an English clause, or animate a swap of the first two labels. |
-| `story` | Animated two-stop scene: `prop` selects car, person, coin, clock, or box; `reverse` switches direction. Narration supplies the units. |
-| `countdown` | `seconds`: integer suggested. Match the following beat's pause to a real practice window. |
-| `recap` | `text`: one short recall cue. |
-| Scene transition | Every scene fades in over nine frames; the board/footer stay consistent. |
+| `write` | `text`: single-line Hershey strokes with variable speed & glowing pen nib. |
+| `math`, `equation` | `tex`: MathJax SVG rendered glyph-by-glyph in TeX reading order with moving pen tip (no mid-glyph clipping). Put each worked step in its own steady action (`steady: true`). `equation` supports `carry` + `sourceRow`. |
+| `cancel`, `cross` | Animated slash or X (rose for mistake cases). |
+| `circle`, `underline`, `highlight` | Animated emphasis marks. |
+| `arrow`, `pointer` | Direction & attention cues with spring/whoosh arrival. |
+| `numberLine` | `from`/`to` or multi-jump `jumps: [{ from, to, label }]` from −6 to +6, with moving tracer, origin gold marker, and signed colors. |
+| `graph` | `points` as `[x,y]` pairs within `−2.7..2.7`. |
+| `geometry` | Right triangle with base & height labels. |
+| `diagram`, `swap` | `words` (2–3 labels, auto-scaled to fit boxes); `swap` arcs the first two labels smoothly past each other. |
+| `story` | Rich layered vector scenes (`prop`: `car`, `person`, `money`/`coin`, `clock`, `scales`, `numberLine`, `box`). Car has rotating wheels, suspension bounce, headlights, parallax posts, `facing`, `rewind`, `labels`, `label`. Person has articulated stride & `reaction` (`walk`, `think`, `aha`, `oops`). Money spins coins & stacks cash. Clock sweeps hands forward/backward (`reverse`). Scales pivot with counter-rotating pans (`leftLabel`, `rightLabel`, `tiltFrom`, `tiltTo`). |
+| `countdown` | `seconds`: animated radial ring with per-second tick pop and clean exit when time ends (never freezes on `0`). |
+| `recap` | `text`: elastic stretch takeaway card (`KEEP THIS`). |
 
-CC0 effects `write`, `stroke`, `pop`, `whoosh`, `hit`, `correct`, `wrong` are stored in `public/sfx/` with a source manifest. Edge TTS generates sentence metadata; the renderer falls back to offline eSpeak NG and logs the provider. eSpeak is reliable but sounds synthetic. Drafts use half-scale; finals use the full canvas. Render with GitHub Actions or a repository-owned `.ci/render-request.json` push. Tag names include the run and attempt. Releases require sign-in because the repo is private.
+## Voice, Audio & Quality Gate
 
-For a new component, extend `engine/board.jsx`, the JSON schema and `tests/`; add a library demo scene plus a timed example, and review its portrait and landscape sizing before release. Use `node scripts/validate.mjs` for static guardrails; it does not replace draft frame review. Open `docs/ENGINE_BUILD_PROMPT.md` for the full build spec.
-
-Before final: in the lesson `STATE.json`, set `approvals.long` and/or `approvals.teaser` to an object with `draftRun`, `lessonSha256` (the `sha256sum` of the current lesson JSON), and `math`, `facts`, `visual`, `audio`, `sync` true **only after** those checks. Review the draft MP4 rather than relying solely on sampled stills. CI also checks output dimensions, expected audio track, peak/mean levels and captions. Re-review a draft if the lesson changes.
+- **Voice:** Gemini TTS (`gemini-3.8-flash-tts`, warm `Charon` voice) in `scripts/voice.py` with key rotation across `GEMINI_API_KEY_1..6` and `GEMINI_API_KEY_BACKUP` fallback only when all 6 fail. No robotic fallback: total failure aborts the render. Audio lines are cached by SHA-256 of `(model, voice, style, text)` in `.cache/voice/`.
+- **SFX:** Bundled CC0 sounds in `public/sfx/` (`write`, `stroke`, `pop`, `whoosh`, `hit`, `correct`, `wrong`). Impact actions pair automatically with `hit`/`correct`/`wrong`; pass `sfx: "none"` to silence an action.
+- **Final gate:** Before `quality=final`, record `approvals.<format>` in `lessons/<slug>/STATE.json` with `draftRun`, `lessonSha256`, and `math`, `facts`, `visual`, `audio`, `sync` set to `true` only after reviewing the draft MP4 frames and audio.
