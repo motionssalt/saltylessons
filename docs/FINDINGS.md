@@ -253,3 +253,6 @@
 ## G8 draft 1 (run 50287715470)
 - Length gate failed before video render: concept 2 got 28.8 s (<30). Gate works as designed. Added a "watch the gauge" beat (teaches the gauge-slope link) instead of padding; script now 163 words. Gemini TTS returns 429 on keys 2-4 under load; rotation continues to later keys.
 - Sandbox cannot read job logs; failures are read from check-run annotations (render.yml emits the log tail as an annotation).
+
+## G8 revision 1 (frame review of run 50288306510)
+Faults seen in the draft frames: (1) `\text{...}` letters spread apart and overlapping: ROOT CAUSE scripts/math.mjs kept each glyph's own `transform` attribute in the markup AND folded it into `matrix` (8 of 12 glyphs double-shifted); fixed + tests/math-glyphs.test.mjs. (2) pushIn clipped the graph's left axis: graphs moved right, zoom 1.04. (3) "steep = fast" stayed up while the gauge read 0: now "slope = speed". (4) underline crossed the answer: moved below. (5) content sat in the top half: graph boxes now 0.92 high.

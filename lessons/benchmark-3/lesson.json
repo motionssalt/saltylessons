@@ -9,7 +9,10 @@
     "heading": "A slope at one point",
     "seconds": 8,
     "transition": "slideLeft",
-    "camera": "pushIn",
+    "camera": {
+     "mode": "pushIn",
+     "zoom": 1.04
+    },
     "focusMode": "all",
     "beats": [
      {
@@ -58,10 +61,10 @@
        "rule": "noun"
       },
       "pos": {
-       "x": 0.05,
-       "y": 0.1,
-       "w": 0.62,
-       "h": 0.78
+       "x": 0.09,
+       "y": 0.05,
+       "w": 0.58,
+       "h": 0.92
       },
       "gen": "graph2",
       "props": {
@@ -203,10 +206,10 @@
        "rule": "punch"
       },
       "pos": {
-       "x": 0.68,
-       "y": 0.62,
-       "w": 0.3,
-       "h": 0.14
+       "x": 0.7,
+       "y": 0.58,
+       "w": 0.26,
+       "h": 0.12
       },
       "tex": "\\text{steep}\\;\\to\\;\\text{flat}\\;\\to\\;\\text{steep}",
       "color": "gold",
@@ -225,7 +228,7 @@
     "transition": "carry",
     "camera": {
      "mode": "pushIn",
-     "zoom": 1.06
+     "zoom": 1.04
     },
     "focusMode": "all",
     "beats": [
@@ -260,10 +263,10 @@
        "rule": "noun"
       },
       "pos": {
-       "x": 0.04,
-       "y": 0.1,
-       "w": 0.56,
-       "h": 0.78
+       "x": 0.08,
+       "y": 0.05,
+       "w": 0.54,
+       "h": 0.92
       },
       "gen": "graph2",
       "props": {
@@ -367,12 +370,12 @@
        "rule": "noun"
       },
       "pos": {
-       "x": 0.66,
+       "x": 0.64,
        "y": 0.84,
-       "w": 0.3,
+       "w": 0.32,
        "h": 0.1
       },
-      "text": "steep = fast",
+      "text": "slope = speed",
       "color": "gold"
      },
      {
@@ -453,9 +456,9 @@
       },
       "pos": {
        "x": 0.3,
-       "y": 0.46,
+       "y": 0.42,
        "w": 0.4,
-       "h": 0.2
+       "h": 0.22
       },
       "tex": "f'(x)=0",
       "color": "teal",
@@ -469,7 +472,7 @@
       },
       "pos": {
        "x": 0.3,
-       "y": 0.46,
+       "y": 0.55,
        "w": 0.4,
        "h": 0.2
       },

@@ -65,7 +65,8 @@ function collectGlyphs(el, mat, out) {
   const nextMat = parseTransform(adaptor.getAttribute(el, 'transform'), mat);
   if (kind === 'path' || kind === 'rect' || kind === 'line' || kind === 'polygon') {
     const [cx, cy] = leafCenter(el, nextMat);
-    const rawHtml = adaptor.outerHTML(el);
+    // the leaf's own transform is already folded into `matrix`; leaving it in the markup applied it twice (\text{...} spread apart)
+    const rawHtml = adaptor.outerHTML(el).replace(/^(<[a-z]+[^>]*?)\stransform="[^"]*"/i, '$1');
     out.push({
       cx: Math.round(cx),
       cy: Math.round(cy),
