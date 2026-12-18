@@ -1,326 +1,328 @@
 {
-  "research": {
-    "project": "saltylessons",
-    "repo": "motionssalt/saltylessons",
-    "goal": "Content and delivery study of @calculusphile",
+ "research": {
+  "project": "saltylessons",
+  "repo": "motionssalt/saltylessons",
+  "goal": "Content and delivery study of @calculusphile",
+  "status": "complete",
+  "queue": [
+   {
+    "id": "R1",
+    "title": "Collect video list and pick sample",
     "status": "complete",
-    "queue": [
-      {
-        "id": "R1",
-        "title": "Collect video list and pick sample",
-        "status": "complete",
-        "notes": "Collected 9 regular uploads and selected 12 Shorts across newest, public-view, weak-view, and topic-diverse criteria."
-      },
-      {
-        "id": "R2",
-        "title": "Analyse long videos",
-        "status": "complete",
-        "notes": "Processed all 9 regular uploads audiovisually; 7 are clearly long-form and 2 are short visual uploads."
-      },
-      {
-        "id": "R3",
-        "title": "Analyse Shorts",
-        "status": "complete",
-        "notes": "Processed 11 of 12 Shorts audiovisually; one analyzer call failed with a 403 permission error and is explicitly marked inferred."
-      },
-      {
-        "id": "R4",
-        "title": "Write REPORT.md",
-        "status": "complete",
-        "notes": "Report answers hook, structure, explanation, voice, attention, memory, packaging, performance, and weaknesses separately for regular uploads and Shorts."
-      },
-      {
-        "id": "R5",
-        "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims",
-        "status": "complete",
-        "notes": "Playbook and self-contained package written; local unit tests and GitHub Actions workflow added."
-      }
-    ],
-    "next_steps": [],
-    "decisions": [
-      "Use only public, permitted sources; label each video claim watched, transcript only, or inferred.",
-      "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
-      "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
-      "Treat public views as a packaging signal only; do not claim private retention causes.",
-      "Use the channel page\u2019s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
-    ],
-    "known_issues": [
-      "YouTube transcript requests were blocked by IP restriction.",
-      "Direct video-page navigation returned an unusual-traffic page.",
-      "The analyzer failed for Short oVKv0ggFxEc with a 403 permission error; its entry contains no content claims.",
-      "Exact words-per-minute measurements and private retention data were unavailable."
-    ],
-    "last_updated": "2026-12-18T01:55:00+01:00",
-    "last_session_note": "All research deliverables written; validation tests and GitHub Actions workflow added. Run tests, commit, push, and verify the GitHub raw link."
-  },
-  "engine_build": {
+    "notes": "Collected 9 regular uploads and selected 12 Shorts across newest, public-view, weak-view, and topic-diverse criteria."
+   },
+   {
+    "id": "R2",
+    "title": "Analyse long videos",
     "status": "complete",
-    "queue": [
-      {
-        "id": "E1",
-        "title": "Foundation",
-        "status": "complete",
-        "notes": "Verified 10-second private H.264 release."
-      },
-      {
-        "id": "E2",
-        "title": "Core board",
-        "status": "complete",
-        "notes": "Reviewed worked-equation frames in both formats, including cross-row term cue. Mid-flight layering can be improved."
-      },
-      {
-        "id": "E3",
-        "title": "Voice and sound",
-        "status": "complete",
-        "notes": "Edge TTS, eSpeak fallback, local CC0 effects, level thresholds, SRT timings and audible caption windows verified."
-      },
-      {
-        "id": "E4",
-        "title": "Library and schema",
-        "status": "complete",
-        "notes": "Schema and catalogue tested; expanded demo 50202307357 released and reviewed. Four-up diagrams use small labels."
-      },
-      {
-        "id": "E5",
-        "title": "Proof lessons",
-        "status": "complete",
-        "notes": "English and both maths finals verified and published."
-      },
-      {
-        "id": "E6",
-        "title": "Site",
-        "status": "complete",
-        "notes": "Production signed login succeeds; wrong passcode and unauthenticated prompts receive 401. Replace the temporary passcode."
-      },
-      {
-        "id": "E7",
-        "title": "End-to-end test",
-        "status": "complete",
-        "notes": "Production prompt generated and used to author slope video; final published. Duration overshot the requested range; template guidance strengthened."
-      }
-    ],
-    "completed": [
-      "E1",
-      "E2",
-      "E3",
-      "E4",
-      "E5",
-      "E6",
-      "E7"
-    ],
-    "next_steps": [
-      "Set a personal Production SITE_PASSCODE in the Cloudflare Dashboard."
-    ],
-    "decisions": [
-      "No host front-end is required here; do not modify host-frontend/.",
-      "Use pinned Remotion 4; individual creator is covered per https://www.remotion.dev/license."
-    ],
-    "known_issues": [
-      "Manual GitHub API workflow dispatch returned HTTP 404 with this credential; use .ci/render-request.json or a token with Actions write authorization.",
-      "One automated equation release returned 403 and was recovered by publishing the verified CI artifacts with the authorized repo credential.",
-      "eSpeak NG is the offline fallback, not a natural voice.",
-      "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
-      "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
-      "The slope final ran 80.53 s, over the generated brief\u2019s 45\u201365 s target. The deployed template now requires measuring against the target before final."
-    ],
-    "deployment": {
-      "urls": {
-        "site": "https://saltylessons.pages.dev"
-      },
-      "release_tags": [
-        "lesson-library-demo-50202307357-1",
-        "lesson-equation-demo-50202304777-1",
-        "lesson-slope-rate-of-change-50201979791-1",
-        "lesson-your-youre-50201869770-1",
-        "lesson-slope-rate-of-change-50201567484-1",
-        "lesson-negative-times-negative-50201565809-1",
-        "lesson-your-youre-50201286497-1",
-        "lesson-library-demo-50201262678-1",
-        "lesson-equation-demo-50200746323-1",
-        "lesson-smoke-50200530111-1",
-        "lesson-negative-times-negative-50202250092-1"
-      ],
-      "secret_names": [
-        "SITE_PASSCODE",
-        "SESSION_SECRET"
-      ],
-      "render_minutes": {
-        "smoke": 0.47,
-        "equation-demo": 0.6,
-        "library-demo": 1.29,
-        "negative-times-negative-draft": 3.25,
-        "your-youre-final": 1.91,
-        "slope-rate-of-change-final": 2.5,
-        "negative-times-negative-final": 5.47
-      }
-    },
-    "last_updated": "2026-12-18T01:41:05.472Z",
-    "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
-  },
-  "fix_round_2": {
+    "notes": "Processed all 9 regular uploads audiovisually; 7 are clearly long-form and 2 are short visual uploads."
+   },
+   {
+    "id": "R3",
+    "title": "Analyse Shorts",
     "status": "complete",
-    "queue": [
-      {
-        "id": "F1",
-        "title": "Passcode",
-        "status": "complete",
-        "notes": "Run 50205999493: SITE_PASSCODE and fresh SESSION_SECRET set, redeployed; live check wrong=401, new=200. Old sessions invalid (cookie HMAC includes passcode and new session secret). Min length lowered 16->12."
-      },
-      {
-        "id": "F2",
-        "title": "Diagnose",
-        "status": "complete",
-        "notes": "Audited released MP4s (contact sheets + 0.5s sequences) and engine/voice source; 10 root causes with exact timestamps logged in docs/QUALITY_AUDIT.md."
-      },
-      {
-        "id": "F3",
-        "title": "Natural voice with Gemini TTS",
-        "status": "complete",
-        "notes": "Gemini TTS (gemini-3.8-flash-tts, Charon) with delivery presets, key rotation 1..6 + backup, SHA-256 cache, and speech-island alignment. Released 30s sample as lesson-voice-sample-50209095464-1 (renderMinutes=1.1)."
-      },
-      {
-        "id": "F4",
-        "title": "Motion system",
-        "status": "complete",
-        "notes": "Motion system complete & verified: springs (pop/settle/drop/stretch), camera rig (pushIn/pan/pullBack/followActive), impacts, CarryBridge, pen-tip glyph reveal. Released lesson-motion-demo-50212254467-1."
-      },
-      {
-        "id": "F5",
-        "title": "Story scenes",
-        "status": "complete",
-        "notes": "Rich layered StoryCar, StoryPerson (walk/think/aha/oops), StoryMoney, StoryClock, StoryScales, and StoryNumberLine released cleanly as lesson-library-demo-50213237411-1."
-      },
-      {
-        "id": "F6",
-        "title": "Benchmark scene",
-        "status": "complete",
-        "notes": "31.55s landscape negative x negative benchmark (3 audited revisions, timed storyboard, Gemini TTS, layered car/clock/numberLine/person, CarryBridge) released as lesson-benchmark-50214171558-1."
-      },
-      {
-        "id": "F7",
-        "title": "Full videos",
-        "status": "complete",
-        "notes": "Remade and released both proof lessons with storyboards, frame checks, and Gemini TTS: your-youre (lesson-your-youre-50216768549-1) and negative-times-negative long+teaser (lesson-negative-times-negative-50217961950-1)."
-      },
-      {
-        "id": "F8",
-        "title": "Make quality repeatable",
-        "status": "complete",
-        "notes": "Updated lesson.schema.json, docs/LIBRARY.md, scripts/validate.mjs, scripts/final-gate.mjs (requires STORYBOARD.md + frame-review notes), tests/quality-gate.test.mjs (13/13 pass), site/template.md, and auto-deploy workflow (50217961961 verified live)."
-      }
-    ],
-    "decisions": [
-      "Secrets stored as GitHub Actions secrets (CLOUDFLARE_*, FREESOUND_API_KEY, NEW_SITE_PASSCODE, GEMINI_API_KEY_1..6, GEMINI_API_KEY_BACKUP). Values never written to files."
-    ],
-    "known_issues": [
-      "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
-    ],
-    "next_step": "All fix_round_2 items F1-F8 complete.",
-    "last_updated": "2026-12-18T03:36:36Z",
-    "releases": {
-      "voice-sample": "lesson-voice-sample-50209095464-1",
-      "motion-demo": "lesson-motion-demo-50212254467-1",
-      "library-demo": "lesson-library-demo-50213237411-1",
-      "benchmark": "lesson-benchmark-50214171558-1",
-      "your-youre": "lesson-your-youre-50216768549-1",
-      "negative-times-negative": "lesson-negative-times-negative-50217961950-1"
-    },
-    "render_minutes": {
-      "voice-sample-final": 1.1,
-      "motion-demo-final": 1.43,
-      "library-demo-final": 1.37,
-      "benchmark-final": 1.48,
-      "your-youre-final": 2.25,
-      "negative-times-negative-final": 2.36,
-      "round2_total_ci_minutes": 34.05
-    }
-  },
-  "differential_equations": {
+    "notes": "Processed 11 of 12 Shorts audiovisually; one analyzer call failed with a 403 permission error and is explicitly marked inferred."
+   },
+   {
+    "id": "R4",
+    "title": "Write REPORT.md",
     "status": "complete",
-    "release": "lesson-differential-equations-50261693958-1",
-    "decisions": [
-      "Source brief truncated at Module 5; taught Modules 1-5 and bridged to second order.",
-      "Built both long and standalone teaser; teaser extended to 68 s to meet 60-120 s."
-    ],
-    "known_issues": [
-      "Long is ~155 s, shorter than playbook range.",
-      "Teaser lower third empty.",
-      "Engine ln glyph gap."
-    ]
+    "notes": "Report answers hook, structure, explanation, voice, attention, memory, packaging, performance, and weaknesses separately for regular uploads and Shorts."
+   },
+   {
+    "id": "R5",
+    "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims",
+    "status": "complete",
+    "notes": "Playbook and self-contained package written; local unit tests and GitHub Actions workflow added."
+   }
+  ],
+  "next_steps": [],
+  "decisions": [
+   "Use only public, permitted sources; label each video claim watched, transcript only, or inferred.",
+   "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
+   "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
+   "Treat public views as a packaging signal only; do not claim private retention causes.",
+   "Use the channel page\u2019s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
+  ],
+  "known_issues": [
+   "YouTube transcript requests were blocked by IP restriction.",
+   "Direct video-page navigation returned an unusual-traffic page.",
+   "The analyzer failed for Short oVKv0ggFxEc with a 403 permission error; its entry contains no content claims.",
+   "Exact words-per-minute measurements and private retention data were unavailable."
+  ],
+  "last_updated": "2026-12-18T01:55:00+01:00",
+  "last_session_note": "All research deliverables written; validation tests and GitHub Actions workflow added. Run tests, commit, push, and verify the GitHub raw link."
+ },
+ "engine_build": {
+  "status": "complete",
+  "queue": [
+   {
+    "id": "E1",
+    "title": "Foundation",
+    "status": "complete",
+    "notes": "Verified 10-second private H.264 release."
+   },
+   {
+    "id": "E2",
+    "title": "Core board",
+    "status": "complete",
+    "notes": "Reviewed worked-equation frames in both formats, including cross-row term cue. Mid-flight layering can be improved."
+   },
+   {
+    "id": "E3",
+    "title": "Voice and sound",
+    "status": "complete",
+    "notes": "Edge TTS, eSpeak fallback, local CC0 effects, level thresholds, SRT timings and audible caption windows verified."
+   },
+   {
+    "id": "E4",
+    "title": "Library and schema",
+    "status": "complete",
+    "notes": "Schema and catalogue tested; expanded demo 50202307357 released and reviewed. Four-up diagrams use small labels."
+   },
+   {
+    "id": "E5",
+    "title": "Proof lessons",
+    "status": "complete",
+    "notes": "English and both maths finals verified and published."
+   },
+   {
+    "id": "E6",
+    "title": "Site",
+    "status": "complete",
+    "notes": "Production signed login succeeds; wrong passcode and unauthenticated prompts receive 401. Replace the temporary passcode."
+   },
+   {
+    "id": "E7",
+    "title": "End-to-end test",
+    "status": "complete",
+    "notes": "Production prompt generated and used to author slope video; final published. Duration overshot the requested range; template guidance strengthened."
+   }
+  ],
+  "completed": [
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E5",
+   "E6",
+   "E7"
+  ],
+  "next_steps": [
+   "Set a personal Production SITE_PASSCODE in the Cloudflare Dashboard."
+  ],
+  "decisions": [
+   "No host front-end is required here; do not modify host-frontend/.",
+   "Use pinned Remotion 4; individual creator is covered per https://www.remotion.dev/license."
+  ],
+  "known_issues": [
+   "Manual GitHub API workflow dispatch returned HTTP 404 with this credential; use .ci/render-request.json or a token with Actions write authorization.",
+   "One automated equation release returned 403 and was recovered by publishing the verified CI artifacts with the authorized repo credential.",
+   "eSpeak NG is the offline fallback, not a natural voice.",
+   "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
+   "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
+   "The slope final ran 80.53 s, over the generated brief\u2019s 45\u201365 s target. The deployed template now requires measuring against the target before final."
+  ],
+  "deployment": {
+   "urls": {
+    "site": "https://saltylessons.pages.dev"
+   },
+   "release_tags": [
+    "lesson-library-demo-50202307357-1",
+    "lesson-equation-demo-50202304777-1",
+    "lesson-slope-rate-of-change-50201979791-1",
+    "lesson-your-youre-50201869770-1",
+    "lesson-slope-rate-of-change-50201567484-1",
+    "lesson-negative-times-negative-50201565809-1",
+    "lesson-your-youre-50201286497-1",
+    "lesson-library-demo-50201262678-1",
+    "lesson-equation-demo-50200746323-1",
+    "lesson-smoke-50200530111-1",
+    "lesson-negative-times-negative-50202250092-1"
+   ],
+   "secret_names": [
+    "SITE_PASSCODE",
+    "SESSION_SECRET"
+   ],
+   "render_minutes": {
+    "smoke": 0.47,
+    "equation-demo": 0.6,
+    "library-demo": 1.29,
+    "negative-times-negative-draft": 3.25,
+    "your-youre-final": 1.91,
+    "slope-rate-of-change-final": 2.5,
+    "negative-times-negative-final": 5.47
+   }
   },
-  "fix_round_3": {
-    "status": "in_progress",
-    "started": "2026-12-18",
-    "queue": [
-      {
-        "id": "G1",
-        "title": "Diagnose against the research",
-        "status": "complete",
-        "notes": "docs/QUALITY_AUDIT_2.md; scripts/audit-video.py"
-      },
-      {
-        "id": "G2",
-        "title": "Script integrity and length gate",
-        "status": "complete",
-        "notes": "scripts/script-gate.mjs, tests/script-gate.test.mjs (7 tests incl. synthetic 1550-word lesson ~13 min; forced 2 min and 1.5x speed fail); wired into scripts/render.mjs before TTS (verbatim) and after TTS (duration/wpm/concept/step); schema caps relaxed; demo reels marked gateExempt"
-      },
-      {
-        "id": "G3",
-        "title": "Sync system (forced alignment)",
-        "status": "in_progress",
-        "notes": "Done: scripts/align.py (+tests), cue binding in voice.py (cue{word,nth,rule}), scripts/sync-check.mjs (+tests), alignment.json + sync-report.json emitted by render.mjs, validate syncVersion 3, cue-frames.sh, workflow installs faster-whisper. TODO: run on CI against a real lesson (cannot download whisper weights in sandbox), review cue frames."
-      },
-      {
-        "id": "G4",
-        "title": "Light theme default",
-        "status": "pending",
-        "notes": ""
-      },
-      {
-        "id": "G5",
-        "title": "Motion system rebuilt",
-        "status": "pending",
-        "notes": ""
-      },
-      {
-        "id": "G6",
-        "title": "Fresh visuals per lesson",
-        "status": "pending",
-        "notes": ""
-      },
-      {
-        "id": "G7",
-        "title": "Sound: voice, foley, ambient music",
-        "status": "pending",
-        "notes": ""
-      },
-      {
-        "id": "G8",
-        "title": "Benchmark scene (benchmark-3)",
-        "status": "pending",
-        "notes": ""
-      },
-      {
-        "id": "G9",
-        "title": "Remake proof lessons",
-        "status": "pending",
-        "notes": ""
-      },
-      {
-        "id": "G10",
-        "title": "Make repeatable, deploy site",
-        "status": "pending",
-        "notes": ""
-      }
-    ],
-    "decisions": [
-      "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
-      "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
-      "Credentials used only via env var + git credential helper; never written to files.",
-      "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected."
-    ],
-    "known_issues": [],
-    "next_step": "Push; run CI test render of a small synthetic lesson with syncVersion 3 to verify alignment on real Gemini audio; then G4.",
-    "last_session_note": "Brief saved to docs/FIX_ROUND_3.md, appendix to research/margin/MARGIN_RESEARCH.md."
+  "last_updated": "2026-12-18T01:41:05.472Z",
+  "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
+ },
+ "fix_round_2": {
+  "status": "complete",
+  "queue": [
+   {
+    "id": "F1",
+    "title": "Passcode",
+    "status": "complete",
+    "notes": "Run 50205999493: SITE_PASSCODE and fresh SESSION_SECRET set, redeployed; live check wrong=401, new=200. Old sessions invalid (cookie HMAC includes passcode and new session secret). Min length lowered 16->12."
+   },
+   {
+    "id": "F2",
+    "title": "Diagnose",
+    "status": "complete",
+    "notes": "Audited released MP4s (contact sheets + 0.5s sequences) and engine/voice source; 10 root causes with exact timestamps logged in docs/QUALITY_AUDIT.md."
+   },
+   {
+    "id": "F3",
+    "title": "Natural voice with Gemini TTS",
+    "status": "complete",
+    "notes": "Gemini TTS (gemini-3.8-flash-tts, Charon) with delivery presets, key rotation 1..6 + backup, SHA-256 cache, and speech-island alignment. Released 30s sample as lesson-voice-sample-50209095464-1 (renderMinutes=1.1)."
+   },
+   {
+    "id": "F4",
+    "title": "Motion system",
+    "status": "complete",
+    "notes": "Motion system complete & verified: springs (pop/settle/drop/stretch), camera rig (pushIn/pan/pullBack/followActive), impacts, CarryBridge, pen-tip glyph reveal. Released lesson-motion-demo-50212254467-1."
+   },
+   {
+    "id": "F5",
+    "title": "Story scenes",
+    "status": "complete",
+    "notes": "Rich layered StoryCar, StoryPerson (walk/think/aha/oops), StoryMoney, StoryClock, StoryScales, and StoryNumberLine released cleanly as lesson-library-demo-50213237411-1."
+   },
+   {
+    "id": "F6",
+    "title": "Benchmark scene",
+    "status": "complete",
+    "notes": "31.55s landscape negative x negative benchmark (3 audited revisions, timed storyboard, Gemini TTS, layered car/clock/numberLine/person, CarryBridge) released as lesson-benchmark-50214171558-1."
+   },
+   {
+    "id": "F7",
+    "title": "Full videos",
+    "status": "complete",
+    "notes": "Remade and released both proof lessons with storyboards, frame checks, and Gemini TTS: your-youre (lesson-your-youre-50216768549-1) and negative-times-negative long+teaser (lesson-negative-times-negative-50217961950-1)."
+   },
+   {
+    "id": "F8",
+    "title": "Make quality repeatable",
+    "status": "complete",
+    "notes": "Updated lesson.schema.json, docs/LIBRARY.md, scripts/validate.mjs, scripts/final-gate.mjs (requires STORYBOARD.md + frame-review notes), tests/quality-gate.test.mjs (13/13 pass), site/template.md, and auto-deploy workflow (50217961961 verified live)."
+   }
+  ],
+  "decisions": [
+   "Secrets stored as GitHub Actions secrets (CLOUDFLARE_*, FREESOUND_API_KEY, NEW_SITE_PASSCODE, GEMINI_API_KEY_1..6, GEMINI_API_KEY_BACKUP). Values never written to files."
+  ],
+  "known_issues": [
+   "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
+  ],
+  "next_step": "All fix_round_2 items F1-F8 complete.",
+  "last_updated": "2026-12-18T03:36:36Z",
+  "releases": {
+   "voice-sample": "lesson-voice-sample-50209095464-1",
+   "motion-demo": "lesson-motion-demo-50212254467-1",
+   "library-demo": "lesson-library-demo-50213237411-1",
+   "benchmark": "lesson-benchmark-50214171558-1",
+   "your-youre": "lesson-your-youre-50216768549-1",
+   "negative-times-negative": "lesson-negative-times-negative-50217961950-1"
+  },
+  "render_minutes": {
+   "voice-sample-final": 1.1,
+   "motion-demo-final": 1.43,
+   "library-demo-final": 1.37,
+   "benchmark-final": 1.48,
+   "your-youre-final": 2.25,
+   "negative-times-negative-final": 2.36,
+   "round2_total_ci_minutes": 34.05
   }
+ },
+ "differential_equations": {
+  "status": "complete",
+  "release": "lesson-differential-equations-50261693958-1",
+  "decisions": [
+   "Source brief truncated at Module 5; taught Modules 1-5 and bridged to second order.",
+   "Built both long and standalone teaser; teaser extended to 68 s to meet 60-120 s."
+  ],
+  "known_issues": [
+   "Long is ~155 s, shorter than playbook range.",
+   "Teaser lower third empty.",
+   "Engine ln glyph gap."
+  ]
+ },
+ "fix_round_3": {
+  "status": "in_progress",
+  "started": "2026-12-18",
+  "queue": [
+   {
+    "id": "G1",
+    "title": "Diagnose against the research",
+    "status": "complete",
+    "notes": "docs/QUALITY_AUDIT_2.md; scripts/audit-video.py"
+   },
+   {
+    "id": "G2",
+    "title": "Script integrity and length gate",
+    "status": "complete",
+    "notes": "scripts/script-gate.mjs, tests/script-gate.test.mjs (7 tests incl. synthetic 1550-word lesson ~13 min; forced 2 min and 1.5x speed fail); wired into scripts/render.mjs before TTS (verbatim) and after TTS (duration/wpm/concept/step); schema caps relaxed; demo reels marked gateExempt"
+   },
+   {
+    "id": "G3",
+    "title": "Sync system (forced alignment)",
+    "status": "complete",
+    "notes": "Verified on CI run 50286288699 (release lesson-sync-test-50286288699-1): real faster-whisper alignment, all 10 cue offsets inside windows (noun -190..-211ms, count -38..-66ms, punch +134..+158ms), cut silence 1503ms. Release step bug (dirs in gh release create) fixed."
+   },
+   {
+    "id": "G4",
+    "title": "Light theme default",
+    "status": "in_progress",
+    "notes": "Tokens/fonts/background/phone floors committed (b7fa2ab, tests/theme.test.mjs). TODO: full-size frame review on phone-sized frame, retire dark board as default check, option for dark."
+   },
+   {
+    "id": "G5",
+    "title": "Motion system rebuilt",
+    "status": "in_progress",
+    "notes": "engine/presets.mjs, motion-plan.mjs, parking, term reveal, shake limiter committed with tests. TODO: demo reel render of every preset + frame-sequence review."
+   },
+   {
+    "id": "G6",
+    "title": "Fresh visuals per lesson",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "G7",
+    "title": "Sound: voice, foley, ambient music",
+    "status": "in_progress",
+    "notes": "Mixer + code-generated foley/music + loudness verified on CI (voice -14.0 LUFS, music -24.9 dB under voice, sfx -19 dB peak, audio stream present). TODO: per-lesson track variation check, silent-effects mode, CI loudness fail gate review."
+   },
+   {
+    "id": "G8",
+    "title": "Benchmark scene (benchmark-3)",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "G9",
+    "title": "Remake proof lessons",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "G10",
+    "title": "Make repeatable, deploy site",
+    "status": "pending",
+    "notes": ""
+   }
+  ],
+  "decisions": [
+   "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
+   "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
+   "Credentials used only via env var + git credential helper; never written to files.",
+   "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected."
+  ],
+  "known_issues": [
+   "Sandbox cannot download Actions artifacts/logs; use releases for every CI render."
+  ],
+  "next_step": "G4 frame review at full size; then G5 demo reel; G6 freshness checks and generators; G8 benchmark-3; G9 remakes with full SCRIPT.md; G10 template and site deploy.",
+  "last_session_note": "Session 4: fixed release step, verified sync on CI."
+ }
 }
