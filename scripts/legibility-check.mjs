@@ -15,11 +15,10 @@ async function loadBoardComponent() {
   writeFileSync(
     stubFile,
     `
-    let _frame = 0;
-    let _cfg = { fps: 30, width: 1920, height: 1080, durationInFrames: 300 };
-    export function __setMockRemotion(frame, cfg) { _frame = frame; _cfg = cfg; }
-    export function useCurrentFrame() { return _frame; }
-    export function useVideoConfig() { return _cfg; }
+    const state = (globalThis.__SALTY_MOCK_REMOTION__ = globalThis.__SALTY_MOCK_REMOTION__ || { frame: 0, cfg: { fps: 30, width: 1920, height: 1080, durationInFrames: 300 } });
+    export function __setMockRemotion(frame, cfg) { state.frame = frame; state.cfg = cfg; }
+    export function useCurrentFrame() { return state.frame; }
+    export function useVideoConfig() { return state.cfg; }
     export function AbsoluteFill({ children }) { return children; }
     export function delayRender() { return 0; }
     export function continueRender() {}

@@ -51,7 +51,8 @@ export function KineticText({ a, w, h, tScene, startSec = 0 }) {
   const n = tokens.length;
 
   // Estimate comfortable phone-safe font size (never below 42 px at 1080p equivalent box)
-  const targetMaxChars = Math.max(10, Math.min(26, Math.ceil(Math.sqrt(rawText.length * 4.2))));
+  const wideFactor = w / Math.max(1, h) > 3.2 ? 32 : w / Math.max(1, h) > 2.2 ? 26 : 18;
+  const targetMaxChars = Math.max(12, Math.min(wideFactor, rawText.length <= 28 && w / Math.max(1, h) > 2.4 ? rawText.length : Math.ceil(Math.sqrt(rawText.length * 6.5))));
   const rawWords = tokens.map((text, idx) => ({
     text,
     idx,

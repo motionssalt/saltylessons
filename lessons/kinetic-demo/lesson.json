@@ -1,0 +1,476 @@
+{
+  "title": "Why Dividing by a Fraction Makes Things Bigger",
+  "voice": "sarah",
+  "voice_choice_reason": "Sarah's bright, curious Fish Audio delivery with crisp [curious] and [confident] shifts matches an energetic kinetic maths teaser and concept reveal.",
+  "ttsModel": "s3-pro-free",
+  "syncVersion": 3,
+  "theme": "light",
+  "music": {
+    "enabled": true,
+    "mood": "curious"
+  },
+  "sfx": "foley",
+  "formats": {
+    "long": [
+      {
+        "heading": "THE SURPRISE",
+        "concept": "division-fit",
+        "seconds": 16,
+        "transition": "zoomThrough",
+        "camera": "pushIn",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "kinetic-question-hook",
+          "why_this_visual": "Kinetic headline contrast immediately frames division as packing copies inside rather than shrinking."
+        },
+        "beats": [
+          {
+            "text": "When someone says three divided by one half, your brain expects a smaller number.",
+            "actions": [0],
+            "delivery": "hook",
+            "fishTags": ["[curious]"],
+            "prePause": 0.25,
+            "pause": 0.4
+          },
+          {
+            "text": "Wait. Stop and listen to what division actually asks. It asks one simple question: how many fit inside?",
+            "actions": [1],
+            "delivery": "explain",
+            "fishTags": ["[confident]"],
+            "prePause": 0.25,
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "3 ÷ 1/2 gets BIGGER?",
+            "kineticStyle": "beatPop",
+            "emphasis": ["BIGGER"],
+            "carryId": "div-hero",
+            "pos": { "x": 0.04, "y": 0.08, "w": 0.92, "h": 0.34 },
+            "cue": { "word": "three", "rule": "noun" },
+            "enacts": "Kinetic title pops each token onto the spoken beat with emphasis on BIGGER to set up the surprise."
+          },
+          {
+            "kind": "kinetic",
+            "text": "How many fit inside?",
+            "kineticStyle": "maskSlide",
+            "emphasis": ["fit", "inside"],
+            "accentColor": "teal",
+            "pos": { "x": 0.06, "y": 0.48, "w": 0.88, "h": 0.32 },
+            "cue": { "word": "question", "rule": "punch" },
+            "enacts": "Words slide up from a clean mask on the reveal of the core division question with cobalt underline sweep."
+          }
+        ]
+      },
+      {
+        "heading": "SLICE THE STRIPS",
+        "concept": "division-fit",
+        "seconds": 26,
+        "transition": "matchCut",
+        "camera": "followActive",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "ribbon-half-slicer",
+          "why_this_visual": "Three ribbon strips sliced into six equal halves make counting inside physical and unmistakable."
+        },
+        "beats": [
+          {
+            "text": "Suppose you have three full ribbon strips laid out in a row.",
+            "actions": [0, 1],
+            "delivery": "story",
+            "prePause": 0.2,
+            "pause": 0.35
+          },
+          {
+            "text": "Now slice every single strip into equal half-sized pieces. Count those pieces out loud with me.",
+            "actions": [],
+            "delivery": "explain",
+            "prePause": 0.2,
+            "pause": 0.35
+          },
+          {
+            "text": "One, two, three, four, five, six halves fit inside three whole strips.",
+            "actions": [],
+            "delivery": "explain",
+            "prePause": 0.2,
+            "pause": 0.35
+          },
+          {
+            "text": "That is why three divided by one half equals six.",
+            "actions": [2],
+            "delivery": "reveal",
+            "fishTags": ["[confident]"],
+            "prePause": 0.2,
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "3 full ribbon strips",
+            "kineticStyle": "reveal",
+            "emphasis": ["3", "ribbon"],
+            "carryId": "div-hero",
+            "pos": { "x": 0.06, "y": 0.02, "w": 0.88, "h": 0.22 },
+            "cue": { "word": "three", "rule": "noun" },
+            "enacts": "Carries the previous headline momentum into the slicing scene with word-synced reveal."
+          },
+          {
+            "kind": "visual",
+            "gen": "fractionbar",
+            "props": { "cuts": 6, "label": "6 halves in 3 wholes" },
+            "pos": { "x": 0.05, "y": 0.28, "w": 0.9, "h": 0.38 },
+            "cue": { "word": "ribbon", "rule": "noun" },
+            "init": { "draw": 1, "cuts": 3, "shaded": 0 },
+            "keys": [
+              { "cue": { "word": "slice", "beat": 1, "rule": "count" }, "set": { "cuts": 6 }, "dur": 0.55, "ease": "tactile", "sfx": "stroke" },
+              { "cue": { "word": "two", "beat": 2, "rule": "count" }, "set": { "shaded": 2 }, "dur": 0.35, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "four", "beat": 2, "rule": "count" }, "set": { "shaded": 4 }, "dur": 0.35, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "six", "beat": 2, "rule": "count" }, "set": { "shaded": 6 }, "dur": 0.4, "ease": "spring", "sfx": "tick" }
+            ],
+            "enacts": "Ribbon bar splits from 3 wholes into 6 equal halves and fills shaded pairs in lockstep with the spoken count."
+          },
+          {
+            "kind": "kinetic",
+            "text": "SIX halves fit inside!",
+            "kineticStyle": "slam",
+            "emphasis": ["SIX"],
+            "accentColor": "teal",
+            "impact": "reveal",
+            "pos": { "x": 0.08, "y": 0.70, "w": 0.84, "h": 0.24 },
+            "cue": { "word": "six", "rule": "punch" },
+            "enacts": "Slams SIX halves fit inside with cobalt emphasis sweep and a gentle decaying impact punch."
+          }
+        ]
+      },
+      {
+        "heading": "THE FLIP SHORTCUT",
+        "concept": "division-fit",
+        "step": true,
+        "seconds": 26,
+        "transition": "slideLeft",
+        "camera": "static",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "flip-tiles-shortcut",
+          "why_this_visual": "Tactile tiles flip the divisor fraction while keeping the formal equation completely steady underneath."
+        },
+        "beats": [
+          {
+            "text": "Here is the fast shortcut that works for every fraction.",
+            "actions": [0],
+            "delivery": "hard_step",
+            "prePause": 0.2,
+            "pause": 0.3
+          },
+          {
+            "text": "Keep the first number right where it sits. Change the divide sign into multiply.",
+            "actions": [1],
+            "delivery": "explain",
+            "prePause": 0.2,
+            "pause": 0.3
+          },
+          {
+            "text": "Flip the second fraction upside down from one over two into two over one.",
+            "actions": [],
+            "delivery": "explain",
+            "prePause": 0.2,
+            "pause": 0.3
+          },
+          {
+            "text": "Now multiply straight across: three times two equals six.",
+            "actions": [2],
+            "delivery": "reveal",
+            "fishTags": ["[confident]"],
+            "prePause": 0.2,
+            "pause": 0.55
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Keep · Change · Flip",
+            "kineticStyle": "wave",
+            "emphasis": ["Flip"],
+            "pos": { "x": 0.08, "y": 0.00, "w": 0.84, "h": 0.18 },
+            "cue": { "word": "shortcut", "rule": "noun" },
+            "enacts": "Staggers the three shortcut cues in a wave bounce to anchor the procedure memory."
+          },
+          {
+            "kind": "visual",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "3",
+                { "t": "÷", "alt": "×" },
+                { "t": "1/2", "alt": "2/1" }
+              ],
+              "label": "flip the divisor"
+            },
+            "pos": { "x": 0.08, "y": 0.20, "w": 0.84, "h": 0.49 },
+            "cue": { "word": "Keep", "rule": "noun" },
+            "init": { "show": 3, "hl": 0, "alt": 0, "mark": "" },
+            "keys": [
+              { "cue": { "word": "Change", "beat": 1, "rule": "count" }, "set": { "hl": 1, "alt": 1 }, "dur": 0.45, "ease": "spring", "sfx": "paper" },
+              { "cue": { "word": "Flip", "beat": 2, "rule": "count" }, "set": { "hl": 2, "alt": 1 }, "dur": 0.5, "ease": "spring", "sfx": "paper" }
+            ],
+            "enacts": "Algebra tiles highlight the operation and divisor in turn, morphing divide to multiply and one-half to two-over-one."
+          },
+          {
+            "kind": "equation",
+            "tex": "3 \\div \\tfrac{1}{2} = 3 \\times 2 = 6",
+            "steady": true,
+            "pos": { "x": 0.08, "y": 0.72, "w": 0.84, "h": 0.22 },
+            "cue": { "word": "multiply", "rule": "count" },
+            "enacts": "Typesets the final worked equation steadily with zero bounce so students can read and copy it effortlessly."
+          }
+        ]
+      },
+      {
+        "heading": "BIGGER ANSWER",
+        "concept": "division-fit",
+        "seconds": 14,
+        "transition": "matchCut",
+        "camera": "pullBack",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "fraction-jump-payoff",
+          "why_this_visual": "Bold kinetic summary statement paired with the steady final equation closes the lesson cleanly without a small recap card."
+        },
+        "beats": [
+          {
+            "text": "Whenever you divide by a tiny fraction, more copies fit inside, so the answer jumps higher.",
+            "actions": [0],
+            "delivery": "recap",
+            "prePause": 0.25,
+            "pause": 0.35
+          },
+          {
+            "text": "Simple, visual, and impossible to forget.",
+            "actions": [1],
+            "delivery": "reveal",
+            "fishTags": ["[confident]"],
+            "prePause": 0.2,
+            "pause": 0.7
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Tiny fraction → MORE copies",
+            "kineticStyle": "slam",
+            "emphasis": ["MORE"],
+            "pos": { "x": 0.06, "y": 0.14, "w": 0.88, "h": 0.30 },
+            "cue": { "word": "fraction", "rule": "noun" },
+            "enacts": "Lands the core takeaway boldly in kinetic type with terracotta emphasis on MORE."
+          },
+          {
+            "kind": "equation",
+            "tex": "3 \\div \\tfrac{1}{2} = 6",
+            "steady": true,
+            "sfx": "chime",
+            "pos": { "x": 0.14, "y": 0.54, "w": 0.72, "h": 0.30 },
+            "cue": { "word": "Simple", "rule": "punch" },
+            "enacts": "Settles the steady final equation beneath the takeaway with a quiet closing chime."
+          }
+        ]
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "WHY SIX?",
+        "concept": "teaser-fit",
+        "seconds": 22,
+        "transition": "zoomThrough",
+        "camera": "pushIn",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "teaser-question-slam",
+          "why_this_visual": "Vertical kinetic hook stops the scroll immediately with the counterintuitive result."
+        },
+        "beats": [
+          {
+            "text": "Stop scrolling for sixty seconds. Why does three divided by one half jump up to six instead of shrinking?",
+            "actions": [0],
+            "delivery": "hook",
+            "fishTags": ["[curious]"],
+            "prePause": 0.2,
+            "pause": 0.35
+          },
+          {
+            "text": "Because division does not always mean split smaller. Division asks one bold question: how many pieces fit inside?",
+            "actions": [1],
+            "delivery": "explain",
+            "fishTags": ["[confident]"],
+            "prePause": 0.2,
+            "pause": 0.5
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "3 ÷ 1/2 = SIX?!",
+            "kineticStyle": "beatPop",
+            "emphasis": ["SIX"],
+            "carryId": "tz-hero",
+            "pos": { "x": 0.06, "y": 0.14, "w": 0.88, "h": 0.28 },
+            "cue": { "word": "three", "rule": "noun" },
+            "enacts": "Pops the counterintuitive equation across the vertical canvas to hook the viewer immediately."
+          },
+          {
+            "kind": "kinetic",
+            "text": "How many fit inside?",
+            "kineticStyle": "maskSlide",
+            "emphasis": ["fit", "inside"],
+            "accentColor": "teal",
+            "pos": { "x": 0.06, "y": 0.50, "w": 0.88, "h": 0.26 },
+            "cue": { "word": "question", "rule": "punch" },
+            "enacts": "Slides the core definition upward from behind a clean mask with cobalt underline sweep."
+          }
+        ]
+      },
+      {
+        "heading": "COUNT HALVES",
+        "concept": "teaser-fit",
+        "seconds": 26,
+        "transition": "matchCut",
+        "camera": "followActive",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "teaser-ribbon-count",
+          "why_this_visual": "Portrait fraction bar slices in sync with fast vertical counting beats."
+        },
+        "beats": [
+          {
+            "text": "Take three full ribbon bars sitting right here on screen.",
+            "actions": [0, 1],
+            "delivery": "story",
+            "prePause": 0.2,
+            "pause": 0.3
+          },
+          {
+            "text": "Slice every single bar straight down the middle into equal halves. Watch them fill up and count fast with me.",
+            "actions": [],
+            "delivery": "explain",
+            "prePause": 0.2,
+            "pause": 0.3
+          },
+          {
+            "text": "Two halves inside bar one. Four halves after bar two. Six full halves packed inside three bars.",
+            "actions": [],
+            "delivery": "reveal",
+            "fishTags": ["[confident]"],
+            "prePause": 0.2,
+            "pause": 0.5
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Slice 3 bars in half",
+            "kineticStyle": "reveal",
+            "emphasis": ["3", "half"],
+            "carryId": "tz-hero",
+            "pos": { "x": 0.06, "y": 0.06, "w": 0.88, "h": 0.20 },
+            "cue": { "word": "three", "rule": "noun" },
+            "enacts": "Carries the vertical hook into the bar slicing beat."
+          },
+          {
+            "kind": "visual",
+            "gen": "fractionbar",
+            "props": { "cuts": 6, "label": "6 halves" },
+            "pos": { "x": 0.05, "y": 0.34, "w": 0.90, "h": 0.38 },
+            "cue": { "word": "ribbon", "rule": "noun" },
+            "init": { "draw": 1, "cuts": 3, "shaded": 0 },
+            "keys": [
+              { "cue": { "word": "Slice", "beat": 1, "rule": "count" }, "set": { "cuts": 6 }, "dur": 0.5, "ease": "tactile", "sfx": "stroke" },
+              { "cue": { "word": "Two", "beat": 2, "rule": "count" }, "set": { "shaded": 2 }, "dur": 0.3, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "Four", "beat": 2, "rule": "count" }, "set": { "shaded": 4 }, "dur": 0.3, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "Six", "beat": 2, "rule": "count" }, "set": { "shaded": 6 }, "dur": 0.35, "ease": "spring", "sfx": "correct" }
+            ],
+            "enacts": "Slices 3 ribbon bars into 6 halves and fills two halves at a time on the spoken numbers."
+          }
+        ]
+      },
+      {
+        "heading": "FLIP IT",
+        "concept": "teaser-fit",
+        "seconds": 26,
+        "transition": "slideLeft",
+        "camera": "pullBack",
+        "focusMode": "all",
+        "layout": "stack",
+        "metaphor": {
+          "id": "teaser-flip-snap",
+          "why_this_visual": "Tiles visually swap divide-by-half into times-two, closing with a steady equation and kinetic CTA."
+        },
+        "beats": [
+          {
+            "text": "Now watch the algebra snap together. Keep the three. Flip divide into multiply. Turn one half upside down into two. Three times two equals six.",
+            "actions": [0, 1],
+            "delivery": "explain",
+            "prePause": 0.2,
+            "pause": 0.35
+          },
+          {
+            "text": "Dividing by a fraction smaller than one packs more pieces in, so your answer climbs higher. Hit play on the full lesson to see every step lock in.",
+            "actions": [2],
+            "delivery": "reveal",
+            "fishTags": ["[confident]"],
+            "prePause": 0.2,
+            "pause": 0.65
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "3",
+                { "t": "÷", "alt": "×" },
+                { "t": "1/2", "alt": "2" }
+              ],
+              "label": "flip and multiply"
+            },
+            "pos": { "x": 0.06, "y": 0.08, "w": 0.88, "h": 0.28 },
+            "cue": { "word": "Keep", "rule": "noun" },
+            "init": { "show": 3, "hl": 0, "alt": 0, "mark": "" },
+            "keys": [
+              { "cue": { "word": "Flip", "beat": 0, "rule": "count" }, "set": { "hl": 1, "alt": 1 }, "dur": 0.45, "ease": "spring", "sfx": "paper" },
+              { "cue": { "word": "Turn", "beat": 0, "rule": "count" }, "set": { "hl": 2, "alt": 1 }, "dur": 0.45, "ease": "spring", "sfx": "paper" }
+            ],
+            "enacts": "Flips operation and divisor tiles in sync with the narration."
+          },
+          {
+            "kind": "equation",
+            "tex": "3 \\times 2 = 6",
+            "steady": true,
+            "pos": { "x": 0.12, "y": 0.42, "w": 0.76, "h": 0.20 },
+            "cue": { "word": "Three", "nth": 1, "rule": "count" },
+            "enacts": "Writes the steady final multiplication equation below the flipped tiles."
+          },
+          {
+            "kind": "kinetic",
+            "text": "Watch full lesson!",
+            "kineticStyle": "wave",
+            "emphasis": ["full"],
+            "accentColor": "gold",
+            "sfx": "chime",
+            "pos": { "x": 0.08, "y": 0.68, "w": 0.84, "h": 0.22 },
+            "cue": { "word": "play", "rule": "punch" },
+            "enacts": "Waves in the vertical YouTube bridge callout with terracotta emphasis."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -373,3 +373,14 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - Added authenticated `GET /api/template` in `site/functions/[[path]].js` and updated `POST /api/prompt` to accept only `{ content, level, teaser }`. Browser fetches the template and assembles the prompt locally so the GitHub token never leaves the client.
 - Rewrote `site/template.md` opening with `STEP 0: CREDENTIALS` + authorization paragraph + repo secrets note, verbatim `"Read docs/START_HERE.md and everything it lists before doing anything else."`, HARD RULE section, and all Round 4 rules (two signature voices `adrian`/`sarah`, verbatim script / `lessons/<slug>/script.md` for breakdowns, `STORYBOARD.md`, word-bound sync, fresh metaphors, light theme, music, kinetic energy, frame review, `docs_read`, quality gate).
 - Updated `tests/site.test.mjs` and `.github/workflows/deploy-site.yml` smoke checks. All 82/82 tests pass.
+
+## Fix Round 4 — `kinetic-demo` & `legibility-check.mjs` frame-mock bug fix
+
+- Built concise `lessons/kinetic-demo/` (`long` ~151 words + standalone vertical `teaser` ~137 words), both using signature voice **`sarah`** (`s3-pro-free`) with `voice_choice_reason`. Showcases all 5 `kinetic` styles (`beatPop`, `maskSlide`, `slam`, `reveal`, `wave`), `emphasis` sweeps, `carryId` + `CarryBridge`, `matchCut`, `zoomThrough`, 3-layer parallax, `fractionbar`, `tiles`, and `steady: true` equations.
+- Verified `docs-gate.mjs kinetic-demo` **fails** before `docs_read` is filled, and **passes** (6/6 SHA-256 verified) after `docs_read` is recorded in `STATE.json`.
+- Caught and fixed two real K2/engine bugs via `visual-review.mjs`:
+  1. Decorative parallax background contour circles in `engine/board.jsx` used `strokeWidth={2.5}` without `data-role="accent"`; tagged the group `data-role="accent"`.
+  2. **`scripts/legibility-check.mjs` root-cause bug:** esbuild inlined `remotion-stub.mjs` into `board.mjs`, so `__setMockRemotion()` mutated a separate module instance and `legibility-check.mjs` was always auditing frame `0`. Switched the stub to share `globalThis.__SALTY_MOCK_REMOTION__`.
+  3. Widened `targetMaxChars` in `engine/kinetic.jsx` so short wide-banner headlines stay cleanly on one line.
+- Updated `docs/LIBRARY.md` `accentColor` note to document semantic tokens (`gold | teal | rose | ink`) and re-synced `docs_read` hashes in `lessons/kinetic-demo/STATE.json`. All 82/82 tests, 19/19 schema validations, `visual-review.mjs` (0 errors across 18 frames), and `docs-gate.mjs` (6/6) pass.
+- Triggered CI draft render `kinetic-demo` (`both`, request `43`).

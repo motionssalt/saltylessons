@@ -530,7 +530,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
         <rect width={width} height={height} fill={theme.navy} />
         <rect width={width} height={height} fill="url(#board-glow)" opacity={theme.isLight ? 0.9 : 0.65} />
         {/* Far parallax editorial contour arcs (subtle spatial depth, zero clutter) */}
-        <g pointerEvents="none" transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)})`} opacity={theme.isLight ? 0.42 : 0.2}>
+        <g pointerEvents="none" data-role="accent" transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)})`} opacity={theme.isLight ? 0.42 : 0.2}>
           <circle cx={width * 0.88} cy={height * 0.18} r={Math.min(width, height) * 0.36} fill="none" stroke={theme.line} strokeWidth={2.5} />
           <circle cx={width * 0.10} cy={height * 0.86} r={Math.min(width, height) * 0.30} fill="none" stroke={theme.line} strokeWidth={2.5} strokeDasharray="10 14" />
         </g>

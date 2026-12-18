@@ -76,7 +76,7 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
   - `kineticStyle`: `beatPop` | `maskSlide` | `slam` | `reveal` | `wave`
   - `emphasis`: array of spoken keywords to highlight in terracotta / `accentColor` with animated underline sweep
   - `align`: `center` | `left` | `right`
-  - `accentColor`: optional hex color override
+  - `accentColor`: optional semantic token (`gold` | `teal` | `rose` | `ink`)
 - **Motion energy report (`scripts/motion-plan.mjs`):** Writes `out/<slug>-<format>-motion-report.json` with per-scene `energyScore` (`0–100`), `events`, `eventsPer10s`, `avgGapSec`, `minGapSec`, `maxGapSec`, `longestStillnessSec`, `kineticWords`, `emphasisWords`, `hasCarryIn`, `hasCarryOut`, `hasParallax`, `cameraMode`, and `transition`.
 - **Expressive impact shake:** `impact: "reveal" | "mistake"` (`4–8 px` / `200–300 ms`), rate-limited to **at most once per 20 s**.
 - **Other action fields:** `pos: { x, y, w, h }`, `exit` (`shrinkPop` | `slideLeft` | `dropOut` | `none`), `keepBright`, `carryId`, `noShake`, `delay`, `sfx`.

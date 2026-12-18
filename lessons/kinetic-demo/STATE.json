@@ -1,0 +1,32 @@
+{
+  "slug": "kinetic-demo",
+  "status": "draft_pending",
+  "voice": "sarah",
+  "purpose": "Verify K1 (sarah long + teaser), K2 (kinetic typography, matchCut, CarryBridge, 3-layer parallax, motion energy report), and K3 (docs_read hash gate).",
+  "docs_read": {
+    "docs/START_HERE.md": {
+      "sha256": "e5cf0ea5a94e653e1ca6ca0576ffb363180b314a90cb1ad6174d31bbc2213add",
+      "takeaway": "Followed ordered reading list, two signature voices, verbatim script, light theme, and workflow order."
+    },
+    "docs/VIDEO_CRAFT_GUIDE.md": {
+      "sha256": "9dd46ef7dfd925ff4c92f0079fd3c8a35801ec048da35fec2733dcd9e72a1a4e",
+      "takeaway": "Applied word-bound sync windows, 3-layer parallax, steady working equations, kinetic bounce, and phone floors."
+    },
+    "docs/SKILLS_DIGEST.md": {
+      "sha256": "f09dbbd9b172495492645f34c96c6e49317849a4741efcbec165b45102ff481f",
+      "takeaway": "Applied directional easing, secondary follow-through, and contact-sheet review while keeping Appendix A sync and light theme."
+    },
+    "docs/LIBRARY.md": {
+      "sha256": "3ae4eefe16a4aa0396e7700548fa673b08c9f8b7d5e176d9f4c5928c0c4df47a",
+      "takeaway": "Used kinetic styles, carryId, matchCut, semantic accentColor tokens, fractionbar, tiles, and steady equation."
+    },
+    "docs/VOICES.md": {
+      "sha256": "74d6e6a49e8d61a9fac43c20dcd699ab859f30d33595a5367b197c59c140b61a",
+      "takeaway": "Selected sarah (female signature Fish Audio voice, s3-pro-free) for both long and teaser with voice_choice_reason."
+    },
+    "docs/QUALITY_GATE.md": {
+      "sha256": "a055f7328e573cba80a92915b3ca9e056a474c36d09a5b270d14524fd6461803",
+      "takeaway": "Verified schema, voice, docs_read, freshness, immersion, legibility, and verbatim script gates before rendering."
+    }
+  }
+}
