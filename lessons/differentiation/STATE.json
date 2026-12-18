@@ -3,7 +3,24 @@
  "round": 3,
  "format": "long",
  "provider": "fish-audio s3-pro-free adrian",
- "revisions": [],
+ "revisions": [
+  {
+   "rev": 1,
+   "date": "2026-12-18",
+   "runId": "50368833372",
+   "release": "lesson-differentiation-50368833372-1",
+   "durationSec": 165.9,
+   "T_expected": 133,
+   "ratio": 1.25,
+   "wpm": 130.4,
+   "syncChecks": "44/44 ok",
+   "blur": "24/24 crisp",
+   "loudness": "-14.04 LUFS, music -23.29 dB, SFX -21.0 dBFS, TP -1.95",
+   "tts": "23 Fish calls, 0 cache hits",
+   "summary": "All automated gates passed. Frame inspection found scene 1 'speedometer' label overlapping the car-track tick '0', and scene 6 top equation small beside the others.",
+   "status": "needs_revision"
+  }
+ ],
  "blockers": [],
  "ciRuns": [],
  "decisions": [

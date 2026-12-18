@@ -96,9 +96,9 @@
       },
       "pos": {
        "x": 0.05,
-       "y": 0.02,
+       "y": 0.0,
        "w": 0.9,
-       "h": 0.36
+       "h": 0.34
       },
       "enacts": "Drives the car slowly along the road, then it surges toward the right edge as it speeds up"
      },
@@ -144,9 +144,9 @@
       },
       "pos": {
        "x": 0.05,
-       "y": 0.4,
+       "y": 0.47,
        "w": 0.9,
-       "h": 0.28
+       "h": 0.25
       },
       "enacts": "Speedometer bar fills from 20 km/h up to 60 km/h while the car accelerates"
      },
@@ -160,9 +160,9 @@
       },
       "pos": {
        "x": 0.1,
-       "y": 0.7,
+       "y": 0.73,
        "w": 0.8,
-       "h": 0.12
+       "h": 0.11
       },
       "enacts": "Writes the guiding question under the speedometer"
      },
@@ -176,9 +176,9 @@
       },
       "pos": {
        "x": 0.14,
-       "y": 0.83,
+       "y": 0.85,
        "w": 0.72,
-       "h": 0.11
+       "h": 0.09
       },
       "enacts": "Writes the answer label with a reveal impact",
       "preset": "pop",
@@ -713,9 +713,9 @@
       },
       "pos": {
        "x": 0.08,
-       "y": 0.04,
+       "y": 0.0,
        "w": 0.84,
-       "h": 0.26
+       "h": 0.32
       },
       "enacts": "Writes the rule applied with exponent two minus one",
       "preset": "settle",
@@ -731,7 +731,7 @@
       },
       "pos": {
        "x": 0.3,
-       "y": 0.36,
+       "y": 0.37,
        "w": 0.4,
        "h": 0.2
       },
@@ -749,9 +749,9 @@
       },
       "pos": {
        "x": 0.2,
-       "y": 0.62,
+       "y": 0.6,
        "w": 0.6,
-       "h": 0.3
+       "h": 0.34
       },
       "enacts": "Reveals the final derivative dy over dx equals 2x",
       "preset": "pop",
