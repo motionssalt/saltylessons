@@ -83,7 +83,13 @@ jobs:
           GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
           GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY_BACKUP }}
         run: |
-          npm run render -- "$LESSON" "$FORMAT" "$QUALITY"
+          set -o pipefail
+          mkdir -p out
+          npm run render -- "$LESSON" "$FORMAT" "$QUALITY" 2>&1 | tee render.log || {
+            msg=$(tail -c 3000 render.log | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+            echo "::error title=render failed::${msg}"
+            exit 1
+          }
           for file in out/*.mp4; do
             ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json "$file"
             bash scripts/verify-video.sh "$file" "$QUALITY" "$LESSON"
