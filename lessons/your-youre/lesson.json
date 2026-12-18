@@ -1,0 +1,190 @@
+{
+  "title": "Your, you’re: the mistake and the fix",
+  "formats": {
+    "long": [
+      {
+        "heading": "The message test",
+        "seconds": 8,
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Your late?",
+            "color": "rose"
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "You're late.",
+            "color": "teal",
+            "pop": true
+          }
+        ],
+        "beats": [
+          {
+            "text": "Picture this message: your late. The words sound right, but the grammar is wrong. Let us fix it in one quick test.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "What the apostrophe does",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "diagram",
+            "start": 0,
+            "words": [
+              "YOU",
+              "ARE",
+              "LATE"
+            ]
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "You're late.",
+            "color": "teal"
+          }
+        ],
+        "beats": [
+          {
+            "text": "You are late is a full sentence. You are contracts to you’re. The apostrophe marks the missing A in are.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Your points to a noun",
+        "seconds": 9,
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Your bus is late."
+          },
+          {
+            "kind": "diagram",
+            "start": 0,
+            "words": [
+              "YOUR",
+              "BUS",
+              "IS LATE"
+            ]
+          }
+        ],
+        "beats": [
+          {
+            "text": "Your is possessive. In your bus is late, your tells us which bus. You are bus is late does not work.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Both in one sentence",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "You're waiting for your bus."
+          },
+          {
+            "kind": "recap",
+            "start": 0,
+            "text": "You are waiting for your bus."
+          }
+        ],
+        "beats": [
+          {
+            "text": "Try both together. You’re waiting for your bus. Expand the first to you are. Leave your bus alone.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Your turn",
+        "seconds": 12,
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "I think ___ right.",
+            "color": "gold"
+          },
+          {
+            "kind": "countdown",
+            "start": 0,
+            "seconds": 4
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "I think you're right.",
+            "color": "teal",
+            "sfx": "correct"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Fill the gap: I think blank right. Say it with you are.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 4.3
+          },
+          {
+            "text": "I think you are right. So write you’re.",
+            "actions": [
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Use the swap test",
+        "seconds": 8,
+        "actions": [
+          {
+            "kind": "recap",
+            "start": 0,
+            "text": "Can I say YOU ARE here?"
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Yes: you're. No: check for your."
+          }
+        ],
+        "beats": [
+          {
+            "text": "Keep one question: can I say you are here? Use you’re if yes. If not, check whether the word shows whose thing it is.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      }
+    ]
+  }
+}

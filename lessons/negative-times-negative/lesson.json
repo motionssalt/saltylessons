@@ -1,0 +1,575 @@
+{
+  "title": "Why does negative times negative make a positive?",
+  "formats": {
+    "long": [
+      {
+        "heading": "Which direction?",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3)=\\,?",
+            "color": "gold"
+          },
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": 0,
+            "to": 6
+          }
+        ],
+        "beats": [
+          {
+            "text": "Two negative numbers. Is the answer left of zero or right of zero?",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Pause and pick a direction.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "The tempting rule",
+        "seconds": 9,
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Two minus signs do not settle it"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)+(-3)=-5",
+            "color": "rose"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Two negative numbers do give a negative when we add them.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Multiplication is a different operation. We need a reason, not a rhyme.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Think in steps",
+        "seconds": 12,
+        "actions": [
+          {
+            "kind": "story",
+            "start": 0,
+            "seconds": 4
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(+2)(-3)=-6",
+            "color": "teal"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Imagine a car moving three units west each minute. Call west negative.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Two minutes forward: two times negative three gives negative six.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Back up the timeline",
+        "seconds": 11,
+        "actions": [
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": 0,
+            "to": 6,
+            "seconds": 3
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Two minutes earlier: 6 units east"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Now ask where the car was two minutes earlier. To go backward in time, undo each westward move.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Two eastward moves put it six units east of the starting point.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Walk through zero",
+        "seconds": 14,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "2(-3)=-6"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "1(-3)=-3"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "0(-3)=0",
+            "color": "gold"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-1)(-3)=3",
+            "color": "teal",
+            "pop": true
+          }
+        ],
+        "beats": [
+          {
+            "text": "When the first factor drops from two to one, the product rises by three.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Drop to zero and it rises by three again.",
+            "actions": [
+              2
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Continue the same step below zero: negative one times negative three is positive three.",
+            "actions": [
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "One more step",
+        "seconds": 8,
+        "actions": [
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": 3,
+            "to": 6,
+            "color": "gold"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3)=6",
+            "color": "teal",
+            "pop": true,
+            "sfx": "correct"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Drop the first factor one more time. Add three to the product, and you get six.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Why must it work?",
+        "seconds": 14,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(2+(-2))(-3)=0"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "2(-3)+(-2)(-3)=0"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "-6+(-2)(-3)=0"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3)=6",
+            "color": "teal"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Here is a proof. Two and negative two add to zero. Multiply the whole sum by negative three.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Distribute the multiplication across the sum.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "The first term is negative six. The missing term has to cancel it, so it is positive six.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "The general reason",
+        "seconds": 12,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "a>0,\\quad b>0"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "0=(a+(-a))(-b)=-ab+(-a)(-b)"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-a)(-b)=ab",
+            "color": "teal"
+          }
+        ],
+        "beats": [
+          {
+            "text": "For any positive a and b, a and negative a add to zero.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Distribute negative b. Negative A B and the unknown product must add to zero.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "So the product must be positive A B.",
+            "actions": [
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Your turn",
+        "seconds": 12,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-3)(-4)=\\,?",
+            "color": "gold"
+          },
+          {
+            "kind": "countdown",
+            "start": 0,
+            "seconds": 4
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-3)(-4)=12",
+            "color": "teal",
+            "sfx": "correct"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Your turn. What is negative three times negative four?",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 4.4
+          },
+          {
+            "text": "Positive twelve. It cancels three times negative four, which is negative twelve.",
+            "actions": [
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Remember the reversal",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "recap",
+            "start": 0,
+            "text": "Reverse a westward move: go east."
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Next: divide signed numbers"
+          }
+        ],
+        "beats": [
+          {
+            "text": "A negative multiplier reverses direction. Two negatives in this multiplication produce a positive.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          },
+          {
+            "text": "Try the same inverse reasoning with division next.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "Will it land left or right?",
+        "seconds": 7,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3)=\\,?",
+            "color": "gold"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Negative two times negative three. If you guessed negative six, watch what happens at zero.",
+            "actions": [
+              0
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Start on familiar ground",
+        "seconds": 11,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "2(-3)=-6"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "1(-3)=-3"
+          },
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": -6,
+            "to": -3
+          }
+        ],
+        "beats": [
+          {
+            "text": "Two groups of negative three make negative six. Remove one group, and the total moves three to the right.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Cross zero",
+        "seconds": 11,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "0(-3)=0"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-1)(-3)=3",
+            "color": "teal"
+          },
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": 0,
+            "to": 3
+          }
+        ],
+        "beats": [
+          {
+            "text": "Remove one more group, and the total is zero. Keep moving by the same amount: the next stop is positive three.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Now the answer",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": 3,
+            "to": 6
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3)=6",
+            "color": "teal",
+            "pop": true,
+            "sfx": "correct"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Repeat the move once. Three goes to six. Negative two times negative three is positive six.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Why that is not a trick",
+        "seconds": 13,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "2(-3)+(-2)(-3)=0"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "-6+6=0",
+            "color": "teal"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Two and negative two cancel. Multiplying both by negative three still gives a total of zero. Negative six can only cancel with positive six.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Try the move again",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-1)(-4)=\\,?",
+            "color": "gold"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "4",
+            "color": "teal"
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Full lesson on YouTube"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Now try negative one times negative four. It is positive four. Find the full lesson on YouTube.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      }
+    ]
+  }
+}

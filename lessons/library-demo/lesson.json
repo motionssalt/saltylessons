@@ -1,0 +1,186 @@
+{
+  "title": "The SaltyLessons motion library",
+  "formats": {
+    "long": [
+      {
+        "heading": "Words and notation",
+        "seconds": 8,
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "Write along"
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "x+2=4"
+          },
+          {
+            "kind": "equation",
+            "start": 0,
+            "tex": "x=2"
+          },
+          {
+            "kind": "cancel",
+            "start": 0
+          }
+        ],
+        "beats": [
+          {
+            "text": "Write with a pen path, show the notation, reveal the answer, and cancel a term.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Mark the move",
+        "seconds": 9,
+        "actions": [
+          {
+            "kind": "circle",
+            "start": 0
+          },
+          {
+            "kind": "underline",
+            "start": 0
+          },
+          {
+            "kind": "highlight",
+            "start": 0
+          },
+          {
+            "kind": "cross",
+            "start": 0
+          }
+        ],
+        "beats": [
+          {
+            "text": "Circle the focus. Underline a phrase. Highlight the key area. Cross out a mistake.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Draw direction",
+        "seconds": 9,
+        "actions": [
+          {
+            "kind": "arrow",
+            "start": 0
+          },
+          {
+            "kind": "pointer",
+            "start": 0
+          },
+          {
+            "kind": "numberLine",
+            "start": 0,
+            "from": -2,
+            "to": 4
+          },
+          {
+            "kind": "graph",
+            "start": 0
+          }
+        ],
+        "beats": [
+          {
+            "text": "Use an arrow, point to a detail, move along a number line, then plot a curve.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Switch visual languages",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "geometry",
+            "start": 0
+          },
+          {
+            "kind": "diagram",
+            "start": 0
+          },
+          {
+            "kind": "swap",
+            "start": 0,
+            "words": [
+              "ARE",
+              "YOU",
+              "READY"
+            ]
+          },
+          {
+            "kind": "story",
+            "start": 0,
+            "seconds": 3
+          }
+        ],
+        "beats": [
+          {
+            "text": "Draw a triangle. Diagram a clause. Swap two words to correct the order. Move a car to tell a story.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Practice and remember",
+        "seconds": 8,
+        "actions": [
+          {
+            "kind": "countdown",
+            "start": 0,
+            "seconds": 3
+          },
+          {
+            "kind": "recap",
+            "start": 0,
+            "text": "Show the move first."
+          }
+        ],
+        "beats": [
+          {
+            "text": "Leave time for an answer.",
+            "actions": [
+              0
+            ],
+            "pause": 3.1
+          },
+          {
+            "text": "Then recap. The next panel fades up from the board.",
+            "actions": [
+              1
+            ],
+            "pause": 0.35
+          }
+        ]
+      }
+    ]
+  }
+}
