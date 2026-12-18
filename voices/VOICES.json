@@ -1,0 +1,77 @@
+{
+  "version": 2,
+  "model": "s3-pro-free",
+  "policy": "SaltyLessons uses exactly two signature Fish Audio voices — one male (adrian) and one female (sarah) — chosen as a matched pair for brand consistency. Do not add other voices or pick a random voice. Changing either signature voice requires explicit owner request.",
+  "audition_release": "fish-voice-audition-v2-50379980014",
+  "matched_pair_summary": {
+    "pace_delta_wpm": 3,
+    "pause_delta_s": 0.06,
+    "rationale": "Adrian (130 WPM, 0.98 s max pause) and Sarah (133 WPM, 0.92 s max pause) match within 3 WPM and 0.06 s breathing rhythm, share warm neutral English clarity with zero spoken tag artefacts across [calm]/[curious]/[confident], and complement each other in register (114 Hz baritone vs 196 Hz warm mezzo)."
+  },
+  "voices": [
+    {
+      "voice": "adrian",
+      "reference_id": "bf322df2096a46f18c579d0baa36f41d",
+      "gender": "male",
+      "tone": "warm, deep, steady",
+      "pace": "measured (~130 wpm)",
+      "energy": "low-medium",
+      "accent": "neutral English",
+      "best_for": "Algebra, calculus, formal proofs, physics derivations, senior secondary and college topics, serious analytical breakdowns.",
+      "best_for_subjects": "algebra, calculus, proofs, physics derivations",
+      "best_for_levels": "senior secondary, college",
+      "avoid_for": "primary-age playful hooks (prefer sarah for lighter, more animated openings)",
+      "emotion_tags": [
+        "[calm]",
+        "[confident]",
+        "[curious]",
+        "[satisfied]"
+      ],
+      "emotion_tag_notes": "Clean with zero tag artefacts. [confident] adds a slightly longer breath before the reveal/answer. Keep [calm] for hard steps and [curious] for questions.",
+      "default_speed": 0.9,
+      "measured": {
+        "wpm": 130,
+        "median_pitch_hz": 114,
+        "pitch_range_hz": [82, 206],
+        "longest_pause_s": 0.98,
+        "spoken_tag_artifacts": false
+      },
+      "selected": "2026-12-18"
+    },
+    {
+      "voice": "sarah",
+      "reference_id": "933563129e564b19a115bedd57b7406a",
+      "gender": "female",
+      "tone": "warm, engaged, sincere",
+      "pace": "moderate (~133 wpm)",
+      "energy": "medium",
+      "accent": "neutral English",
+      "best_for": "Any subject needing warmth and approachable energy: English, grammar, storytelling, intuition-first maths, worked examples, primary through college.",
+      "best_for_subjects": "English, grammar, worked examples, intuitive maths, storytelling lessons",
+      "best_for_levels": "primary, junior secondary, senior secondary, college",
+      "avoid_for": "none known",
+      "emotion_tags": [
+        "[calm]",
+        "[curious]",
+        "[confident]",
+        "[satisfied]"
+      ],
+      "emotion_tag_notes": "Clean with zero tag artefacts. [curious] and [confident] lift pitch ~15 Hz naturally and add lively teaching energy without rushing.",
+      "default_speed": 0.86,
+      "measured": {
+        "wpm": 133,
+        "median_pitch_hz": 196,
+        "pitch_range_hz": [150, 329],
+        "longest_pause_s": 0.92,
+        "spoken_tag_artifacts": false
+      },
+      "selected": "2026-12-18"
+    }
+  ],
+  "selection_rules": [
+    "Every lesson sets voice to either 'adrian' or 'sarah' and writes a concrete voice_choice_reason explaining how subject, level, and mood fit that voice.",
+    "A lesson and its vertical teaser always use the exact same voice.",
+    "Never use any other Fish Audio voice, never pass an arbitrary 32-hex reference_id, and never pick randomly.",
+    "Use fishTags sparingly on top of delivery presets ([curious] for questions, [calm] for derivations, [confident] for key reveals, [break] for pause-and-think moments)."
+  ]
+}

@@ -434,9 +434,10 @@
   "queue": [
    {
     "id": "K1",
-    "title": "Voice catalogue",
+    "title": "Two signature voices",
     "status": "in_progress",
-    "started_at": "2026-12-18T20:16:06.850683Z"
+    "started_at": "2026-12-18T20:16:06.850683Z",
+    "notes": "Updated from 11-voice catalogue to two signature voices per brief: adrian (male, 130 WPM, 0.98s pause) + sarah (female, 133 WPM, 0.92s pause). Created voices/VOICES.json, updated docs/VOICES.md, lesson.schema.json, voice-gate.mjs, voice.py, validate.mjs, tests, and voice-catalogue-test (now sarah). Next: verify long+teaser render on CI."
    },
    {
     "id": "K2",
@@ -454,7 +455,11 @@
     "status": "pending"
    }
   ],
-  "decisions": [],
-  "next_step": "K1"
+  "decisions": [
+   "Updated brief supersedes catalogue K1 with exactly two signature Fish Audio voices: adrian (male, bf322df2096a46f18c579d0baa36f41d, 130 WPM, 0.98s pause) and sarah (female, 933563129e564b19a115bedd57b7406a, 133 WPM, 0.92s pause), selected from 11 auditioned voices in fish-voice-audition-v2-50379980014.",
+   "Kept voices/CATALOG.json as historical audition record only; runtime, schema, and voice gate strictly allow only adrian and sarah.",
+   "host-frontend/index.html used verbatim in the host applet per HARD RULE."
+  ],
+  "next_step": "K1 CI verification (long+teaser in sarah) while building K2 kinetic typography & motion energy."
  }
 }

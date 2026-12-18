@@ -332,3 +332,15 @@ Alignment now passes; the ~45-beat lesson keeps hitting Gemini 429s across all k
 
 ## Differentiation final release
 Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.25), 44/44 sync ok, -14.1 LUFS, TP -1.8 dBFS, 23/23 cache hits, 7.96 render min. Remaining weakness: pacing runs long relative to script timestamps; no teaser (input format was long).
+
+## Fix Round 4 — K1: Two signature voices (`adrian` + `sarah`)
+
+- Updated brief specifies **exactly one male and one female signature voice** (superseding the earlier 11-voice catalogue commit `c2b900a`).
+- Evaluated all 11 voices already auditioned on CI in `fish-voice-audition-v2-50379980014` (`voices/CATALOG.json`):
+  - **Male signature voice: `adrian`** (`bf322df2096a46f18c579d0baa36f41d`, speed `0.90`, 130 WPM, median 114 Hz, range 82–206 Hz, longest pause 0.98 s, zero tag artefacts).
+  - **Female signature voice: `sarah`** (`933563129e564b19a115bedd57b7406a`, speed `0.86`, 133 WPM, median 196 Hz, range 150–329 Hz, longest pause 0.92 s, zero tag artefacts, `[curious]`/`[confident]` lift pitch ~15 Hz cleanly).
+  - **Matched pair:** 3 WPM apart, 0.06 s pause delta, complementary registers, both proven across Round 3 production finals. `baldi` rejected (`[calm]` number errors) and `7d8934...` rejected (`[curious]` WER 0.68).
+- Enforced strictly across `voices/VOICES.json`, `docs/VOICES.md`, `lessons/lesson.schema.json` (`enum: ["adrian", "sarah"]`), `scripts/voice-gate.mjs`, `scripts/voice.py` (no arbitrary 32-hex IDs), and `tests/voice-gate.test.mjs`. Frozen legacy `Charon` fixtures handled in `scripts/validate.mjs`.
+- Switched `lessons/voice-catalogue-test/lesson.json` from `jordan` to `sarah` so its long + teaser draft can verify the female signature voice end-to-end.
+- Fetched `iart-ai/motion-skills` into `reference/motion-skills/` for K2 and K3.
+

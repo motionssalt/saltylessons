@@ -26,16 +26,17 @@
    }
   },
   "voice": {
-   "type": "string",
-   "minLength": 1,
-   "maxLength": 64,
-   "description": "Voice name from voices/CATALOG.json (or its 32-hex reference_id)"
+   "enum": [
+    "adrian",
+    "sarah"
+   ],
+   "description": "Signature Fish Audio voice from voices/VOICES.json: 'adrian' (male) or 'sarah' (female). Same voice is used for long and teaser."
   },
   "voice_choice_reason": {
    "type": "string",
    "minLength": 20,
    "maxLength": 400,
-   "description": "Why this catalogue voice suits this lesson (subject, level, mood). Required for real lessons; see voices/CATALOG.json"
+   "description": "Why this signature voice (adrian or sarah) suits this lesson (subject, level, mood). See voices/VOICES.json"
   },
   "ttsModel": {
    "type": "string",

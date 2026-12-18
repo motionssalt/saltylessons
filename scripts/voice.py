@@ -24,13 +24,8 @@ FISH_TTS_URL = os.environ.get("FISH_AUDIO_TTS_URL", "https://api.fish.audio/v1/t
 FISH_DEFAULT_MODEL = "s3-pro-free"
 FISH_FORBIDDEN_MODELS = {"s3-pro", "drama-3"}
 FISH_VOICES = {
-    "adrian": {"id": "bf322df2096a46f18c579d0baa36f41d", "speed": 0.90, "role": "default"},
-    "sarah":  {"id": "933563129e564b19a115bedd57b7406a", "speed": 0.86, "role": "second"},
-    "ethan":  {"id": "536d3a5e000945adb7038665781a4aca", "speed": 0.86, "role": "alt"},
-    "hannah": {"id": "9a9cf47702da476aa4629e2506d4a857", "speed": 0.86, "role": "alt"},
-    "laura":  {"id": "e3cd384158934cc9a01029cd7d278634", "speed": 0.86, "role": "alt"},
-    "jordan": {"id": "79d0bd3e4e5444b18f7b6d89b5927bf1", "speed": 0.88, "role": "alt"},
-    "selene": {"id": "b347db033a6549378b48d00acb0d06cd", "speed": 0.90, "role": "alt"},
+    "adrian": {"id": "bf322df2096a46f18c579d0baa36f41d", "speed": 0.90, "role": "male"},
+    "sarah":  {"id": "933563129e564b19a115bedd57b7406a", "speed": 0.86, "role": "female"},
 }
 FISH_DEFAULT_VOICE = "adrian"
 
@@ -210,25 +205,22 @@ def trim_edges_and_normalize(raw_wav: Path, out_wav: Path):
 
 
 def resolve_fish_voice(voice: str | None) -> tuple[str, str, float]:
-    """Return (alias_or_id, reference_id, base_speed)."""
+    """Return (alias, reference_id, base_speed) strictly from voices/VOICES.json (adrian or sarah)."""
     v = (voice or "").strip()
     if not v or v.lower() == "charon":
         v = FISH_DEFAULT_VOICE
     low = v.lower()
-    try:
-        cat = json.loads((Path(__file__).resolve().parent.parent / "voices" / "CATALOG.json").read_text())
-        for c in cat["voices"]:
+    voices_path = Path(__file__).resolve().parent.parent / "voices" / "VOICES.json"
+    if voices_path.exists():
+        doc = json.loads(voices_path.read_text())
+        for c in doc.get("voices", []):
             if low == c["voice"].lower() or low == c["reference_id"].lower():
                 return c["voice"], c["reference_id"], float(c.get("default_speed", 0.88))
-    except FileNotFoundError:
-        pass
     if low in FISH_VOICES:
         cfg = FISH_VOICES[low]
         return low, cfg["id"], cfg["speed"]
-    if re.fullmatch(r"[0-9a-fA-F]{32}", v):
-        return v, v, 0.88
     raise ValueError(
-        f"Unknown Fish Audio voice {voice!r}. Use one of {sorted(FISH_VOICES)} or a 32-hex reference_id."
+        f"Voice {voice!r} is not allowed. SaltyLessons uses only the two signature voices: {sorted(FISH_VOICES)} (see voices/VOICES.json)."
     )
 
 
