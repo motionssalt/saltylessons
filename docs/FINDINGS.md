@@ -362,3 +362,14 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
   - `docs/LIBRARY.md` — updated with `kinetic`, `kineticStyle`, `emphasis`, `accentColor`, `matchCut`, 3-layer parallax, motion energy report, two signature voices (`adrian`/`sarah`), and `docs_read`.
   - `docs/QUALITY_GATE.md` — every pre-render, post-TTS, final-only, and post-render automated check.
 - Added `scripts/docs-gate.mjs` (verifies `STATE.json` `docs_read` contains every doc from `START_HERE.md`, a `>= 12`-char takeaway, and the exact current SHA-256 content hash), wired into `scripts/final-gate.mjs` for non-exempt Round 4 lessons. Added `tests/docs-gate.test.mjs`. All 81/81 tests pass.
+
+## Fix Round 4 — K4: Rebuilt 4-field site form & Round 4 prompt template
+
+- Rebuilt `site/public/index.html`, `site/public/app.js`, `site/public/style.css` (now matching light cream-paper brand theme `#FAF7F2` / `#E75E2E` / `#2E50E9`) to contain **only 4 form fields**:
+  1. GitHub token (password input with Show/Hide + Clear; saved in `localStorage` only; never sent to server; inserted client-side into `STEP 0`).
+  2. Content (single large textarea for finished script or breakdown).
+  3. Level dropdown (`Primary`, `Junior secondary`, `Senior secondary`, `College or university`, `Any level`).
+  4. Teaser toggle (off by default).
+- Added authenticated `GET /api/template` in `site/functions/[[path]].js` and updated `POST /api/prompt` to accept only `{ content, level, teaser }`. Browser fetches the template and assembles the prompt locally so the GitHub token never leaves the client.
+- Rewrote `site/template.md` opening with `STEP 0: CREDENTIALS` + authorization paragraph + repo secrets note, verbatim `"Read docs/START_HERE.md and everything it lists before doing anything else."`, HARD RULE section, and all Round 4 rules (two signature voices `adrian`/`sarah`, verbatim script / `lessons/<slug>/script.md` for breakdowns, `STORYBOARD.md`, word-bound sync, fresh metaphors, light theme, music, kinetic energy, frame review, `docs_read`, quality gate).
+- Updated `tests/site.test.mjs` and `.github/workflows/deploy-site.yml` smoke checks. All 82/82 tests pass.

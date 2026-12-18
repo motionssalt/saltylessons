@@ -456,7 +456,9 @@
    {
     "id": "K4",
     "title": "Site form and prompt template",
-    "status": "pending"
+    "status": "in_progress",
+    "started_at": "2026-12-18T20:47:00Z",
+    "notes": "Rebuilt site/ with strictly 4 fields (localStorage-only GitHub token, Content, Level dropdown, Teaser toggle off by default), client-side prompt assembly via GET /api/template, and Round 4 template.md. All 82/82 tests pass. Pushing triggers deploy-site.yml."
    }
   ],
   "decisions": [
@@ -466,6 +468,6 @@
    "Rule precedence: Appendix A wins on sync/length/readability/theme; Round 4 kinetic bounce/energy wins over Appendix A calm style; working equations stay steady.",
    "Build a concise kinetic-demo lesson (long + teaser in sarah) to verify K1 (both formats same signature voice), K2 (kinetic typography + momentum + parallax + energy report), and K3 (docs_read gate) together without wasting Actions minutes."
   ],
-  "next_step": "K4 rebuild site form (only 4 fields) & template.md, then build and render kinetic-demo (sarah long+teaser)."
+  "next_step": "Build and validate lessons/kinetic-demo (long + teaser in sarah, showcasing kinetic typography, matchCut, parallax, and docs_read), trigger CI draft renders, verify live site deploy."
  }
 }

@@ -1,1 +1,78 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SaltyLessons · Prompt Studio</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script><main><header><p class="brand">SALTYLESSONS <span> / </span> STUDIO</p><h1>Plan a lesson.</h1><p class="intro">Turn your teaching notes into a build prompt for an animated lesson.</p></header><section id="login" hidden><h2>Studio access</h2><form id="unlock"><label for="passcode">Passcode</label><input id="passcode" required type="password" maxlength="256" autocomplete="current-password"><button>Unlock studio</button></form></section><section id="studio" hidden><div class="title"><h2>Lesson brief</h2><button id="logout" type="button" class="secondary">Lock</button></div><form id="brief"><label>Topic<input name="topic" required maxlength="120" placeholder="What are you teaching?"></label><label>Teaching breakdown<textarea name="breakdown" rows="7" required maxlength="8000" placeholder="List the ideas, examples, and common mistakes to cover."></textarea></label><label>Audience level<input name="audience" required maxlength="100" placeholder="e.g. First-year college"></label><div class="row"><label>Format<select name="format"><option value="long">Long video</option><option value="teaser">Portrait teaser</option><option value="both">Both formats</option></select></label><label>Target length<input name="length" maxlength="80" placeholder="e.g. 6 min"></label></div><label>Extra notes<textarea name="notes" rows="3" maxlength="1600" placeholder="Optional"></textarea></label><button>Generate prompt</button></form><div id="result" hidden><h2>Your prompt</h2><textarea id="output" rows="14" readonly aria-label="Generated prompt"></textarea><div class="row actions"><button id="copy" type="button">Copy</button><a id="download" class="secondary">Download .md</a></div></div></section><p id="status" role="status" aria-live="polite"></p></main></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SaltyLessons · Prompt Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">SALTYLESSONS <span>/</span> STUDIO</p>
+      <h1>Plan a lesson.</h1>
+      <p class="intro">Paste your script or breakdown to build a ready-to-run Round 4 prompt right in your browser.</p>
+    </header>
+
+    <section id="login" hidden>
+      <h2>Studio access</h2>
+      <form id="unlock">
+        <label for="passcode">Passcode</label>
+        <input id="passcode" required type="password" maxlength="256" autocomplete="current-password">
+        <button>Unlock studio</button>
+      </form>
+    </section>
+
+    <section id="studio" hidden>
+      <div class="title">
+        <h2>Lesson brief</h2>
+        <button id="logout" type="button" class="secondary">Lock</button>
+      </div>
+
+      <form id="brief">
+        <div class="field">
+          <label for="github-token">GitHub token</label>
+          <div class="token-row">
+            <input id="github-token" type="password" autocomplete="off" spellcheck="false" placeholder="Saved in this browser only — never sent to server">
+            <button id="toggle-token" type="button" class="secondary small-btn" aria-label="Show or hide GitHub token">Show</button>
+            <button id="clear-token" type="button" class="secondary small-btn">Clear</button>
+          </div>
+        </div>
+
+        <label class="field" for="content">Content
+          <textarea id="content" name="content" rows="10" required maxlength="32000" placeholder="Paste a finished script (used verbatim) or a teaching breakdown."></textarea>
+        </label>
+
+        <label class="field" for="level">Level
+          <select id="level" name="level" required>
+            <option value="Primary">Primary</option>
+            <option value="Junior secondary">Junior secondary</option>
+            <option value="Senior secondary">Senior secondary</option>
+            <option value="College or university">College or university</option>
+            <option value="Any level" selected>Any level</option>
+          </select>
+        </label>
+
+        <label class="toggle-field" for="teaser">
+          <input id="teaser" name="teaser" type="checkbox">
+          <span>Also make vertical teaser (1080×1920, 60–120 s)</span>
+        </label>
+
+        <button type="submit">Generate prompt</button>
+      </form>
+
+      <div id="result" hidden>
+        <h2>Your prompt</h2>
+        <textarea id="output" rows="14" readonly aria-label="Generated prompt"></textarea>
+        <div class="row actions">
+          <button id="copy" type="button">Copy</button>
+          <a id="download" class="secondary">Download .md</a>
+        </div>
+      </div>
+    </section>
+
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
