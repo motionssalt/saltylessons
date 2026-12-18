@@ -181,20 +181,20 @@
       {
         "id": "F4",
         "title": "Motion system",
-        "status": "in_progress",
-        "notes": "Motion system built, tested (11/11), camera pivot/swap spacing fixed on frame inspection; final motion-demo render queued on Actions."
+        "status": "complete",
+        "notes": "Motion system complete & verified: springs (pop/settle/drop/stretch), camera rig (pushIn/pan/pullBack/followActive), impacts, CarryBridge, pen-tip glyph reveal. Released lesson-motion-demo-50212254467-1."
       },
       {
         "id": "F5",
         "title": "Story scenes",
         "status": "in_progress",
-        "notes": "Rich layered StoryCar, StoryPerson (walk/think/aha/oops), StoryMoney, StoryClock, StoryScales, and multi-jump StoryNumberLine implemented and visually checked (no overlap); Actions draft/final pending."
+        "notes": "StoryCar, StoryPerson, StoryMoney, StoryClock, StoryScales, StoryNumberLine complete & locally verified; queuing library-demo draft/final release on Actions."
       },
       {
         "id": "F6",
         "title": "Benchmark scene",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Storyboard written; Revision 1 rendered (36.4s) and visually audited (5 faults logged); implementing Revision 2 (tighten to ~30s, eliminate 3s dead start, keep car bright during clock rewind, widen equation separation, enlarge StoryPerson frame fill)."
       },
       {
         "id": "F7",
@@ -215,13 +215,15 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "Release motion-demo final & library-demo draft/final on Actions, then storyboard and iterate F6 30s negative x negative benchmark (min 3 revisions).",
-    "last_updated": "2026-12-18T02:48:19Z",
+    "next_step": "Release library-demo draft->final for F5, and iterate F6 benchmark Revisions 2 & 3.",
+    "last_updated": "2026-12-18T02:52:18Z",
     "releases": {
-      "voice-sample": "lesson-voice-sample-50209095464-1"
+      "voice-sample": "lesson-voice-sample-50209095464-1",
+      "motion-demo": "lesson-motion-demo-50212254467-1"
     },
     "render_minutes": {
-      "voice-sample-final": 1.1
+      "voice-sample-final": 1.1,
+      "motion-demo-final": 2.0
     }
   }
 }
