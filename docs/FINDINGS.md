@@ -85,3 +85,9 @@
 - **Selection:** newest Short, coding topic.
 - **Metadata observed:** title `Why a QR Code Survives a Hole but Not a Few Dots`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/_oUosCRXFoU.md`.
+
+## J-g3zkSxkWY — short sample item
+
+- **Selection:** newest Short, number-theory topic.
+- **Metadata observed:** title `Fermat's Last Theorem: From a Margin Note to a Machine Proof`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/J-g3zkSxkWY.md`.
