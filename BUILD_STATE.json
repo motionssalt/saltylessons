@@ -255,8 +255,8 @@
       {
         "id": "G1",
         "title": "Diagnose against the research",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "docs/QUALITY_AUDIT_2.md; scripts/audit-video.py"
       },
       {
         "id": "G2",
@@ -319,7 +319,7 @@
       "Credentials used only via env var + git credential helper; never written to files."
     ],
     "known_issues": [],
-    "next_step": "G1: download latest released videos and measure",
+    "next_step": "G2: script parser + duration gate + tests",
     "last_session_note": "Brief saved to docs/FIX_ROUND_3.md, appendix to research/margin/MARGIN_RESEARCH.md."
   }
 }

@@ -222,3 +222,6 @@
 ## 2026-12-18 — Fix round 3 started
 - Brief saved (secrets stripped) to docs/FIX_ROUND_3.md; Margin appendix to research/margin/MARGIN_RESEARCH.md; fix_round_3 queue G1..G10 added to BUILD_STATE.json.
 - Environment: sandbox can reach github.com via git+credential helper (env var). No gh CLI; use REST API with curl for releases/Actions.
+
+## G1 done
+- Root cause of 12min->2min: schema caps (4 actions/8 beats per scene), no word-count guidance in template, no length gate. Audio is not sped up. Sync uses char-ratio estimates (voice.py resolve_anchor_offset). See docs/QUALITY_AUDIT_2.md.
