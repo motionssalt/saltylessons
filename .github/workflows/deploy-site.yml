@@ -36,7 +36,7 @@ jobs:
       - name: Verify live passcode
         run: |
           sleep 20
-          bad=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'content-type: application/json' -d '{"passcode":"definitely-wrong-passcode"}')
-          good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'content-type: application/json' -d @-)
-          echo "wrong=$bad new=$good"
+          bad=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"passcode":"definitely-wrong-passcode"}')
+          good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d @-)
+          echo "::notice::wrong=$bad new=$good"
           test "$bad" = 401 && test "$good" = 200
