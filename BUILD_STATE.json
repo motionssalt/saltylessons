@@ -54,7 +54,7 @@
     "last_session_note": "All research deliverables written; validation tests and GitHub Actions workflow added. Run tests, commit, push, and verify the GitHub raw link."
   },
   "engine_build": {
-    "status": "in_progress",
+    "status": "complete",
     "queue": [
       {
         "id": "E1",
@@ -83,8 +83,8 @@
       {
         "id": "E5",
         "title": "Proof lessons",
-        "status": "in_progress",
-        "notes": "English final and both maths drafts published; maths final run 50202250092: in_progress."
+        "status": "complete",
+        "notes": "English and both maths finals verified and published."
       },
       {
         "id": "E6",
@@ -104,11 +104,11 @@
       "E2",
       "E3",
       "E4",
+      "E5",
       "E6",
       "E7"
     ],
     "next_steps": [
-      "Confirm the full-resolution multiplication release from run 50202250092; recover verified artifacts if only publishing fails.",
       "Set a personal Production SITE_PASSCODE in the Cloudflare Dashboard."
     ],
     "decisions": [
@@ -137,7 +137,8 @@
         "lesson-your-youre-50201286497-1",
         "lesson-library-demo-50201262678-1",
         "lesson-equation-demo-50200746323-1",
-        "lesson-smoke-50200530111-1"
+        "lesson-smoke-50200530111-1",
+        "lesson-negative-times-negative-50202250092-1"
       ],
       "secret_names": [
         "SITE_PASSCODE",
@@ -149,10 +150,11 @@
         "library-demo": 1.29,
         "negative-times-negative-draft": 3.25,
         "your-youre-final": 1.91,
-        "slope-rate-of-change-final": 2.5
+        "slope-rate-of-change-final": 2.5,
+        "negative-times-negative-final": 5.47
       }
     },
-    "last_updated": "2026-12-18T01:40:41.096Z",
-    "last_session_note": "English and slope finals verified and published. Both maths drafts passed; awaiting maths final run 50202250092."
+    "last_updated": "2026-12-18T01:41:05.472Z",
+    "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
   }
 }
