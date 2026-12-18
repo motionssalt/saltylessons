@@ -1,0 +1,18 @@
+{
+  "project": "saltylessons",
+  "repo": "motionssalt/saltylessons",
+  "goal": "Content and delivery study of @calculusphile",
+  "status": "in_progress",
+  "queue": [
+    {"id": "R1", "title": "Collect video list and pick sample", "status": "pending", "notes": ""},
+    {"id": "R2", "title": "Analyse long videos", "status": "pending", "notes": ""},
+    {"id": "R3", "title": "Analyse Shorts", "status": "pending", "notes": ""},
+    {"id": "R4", "title": "Write REPORT.md", "status": "pending", "notes": ""},
+    {"id": "R5", "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims", "status": "pending", "notes": ""}
+  ],
+  "next_steps": ["Collect public channel/video metadata and accessible transcripts."],
+  "decisions": ["Use only public, permitted sources; label each video claim watched, transcript only, or inferred."],
+  "known_issues": [],
+  "last_updated": "2026-12-18T01:40:00+01:00",
+  "last_session_note": "Repository initialized; beginning sample collection."
+}
