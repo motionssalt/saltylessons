@@ -73,7 +73,10 @@ def align_beat(wav: Path, text: str, duration: float):
         if match_ratio(mapped) < 0.8:
             raise RuntimeError(f"alignment matched only {match_ratio(mapped):.0%} of script words")
         res = (mapped, "whisper")
-    except ImportError:
+    except ImportError as e:
+        import sys, traceback
+        print(f"ALIGN-FALLBACK: faster-whisper unavailable ({type(e).__name__}: {e}); using estimate", file=sys.stderr)
+        traceback.print_exc()
         res = (estimate(words, duration), "estimate")
     f.write_text(json.dumps({"words": res[0], "source": res[1]}))
     return res
