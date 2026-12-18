@@ -218,3 +218,7 @@
 
 ## 2026-12-18 — Repo made public
 - Scanned full git history across all commits (`0` credential hits), then switched `motionssalt/saltylessons` visibility to `public` (`private: false`). Verified unauthenticated GitHub web (`200`) and release asset downloads (`302`), and updated `site/template.md`.
+
+## 2026-12-18 — Fix round 3 started
+- Brief saved (secrets stripped) to docs/FIX_ROUND_3.md; Margin appendix to research/margin/MARGIN_RESEARCH.md; fix_round_3 queue G1..G10 added to BUILD_STATE.json.
+- Environment: sandbox can reach github.com via git+credential helper (env var). No gh CLI; use REST API with curl for releases/Actions.

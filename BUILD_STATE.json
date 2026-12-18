@@ -247,5 +247,79 @@
       "Teaser lower third empty.",
       "Engine ln glyph gap."
     ]
+  },
+  "fix_round_3": {
+    "status": "in_progress",
+    "started": "2026-12-18",
+    "queue": [
+      {
+        "id": "G1",
+        "title": "Diagnose against the research",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G2",
+        "title": "Script integrity and length gate",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G3",
+        "title": "Sync system (forced alignment)",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G4",
+        "title": "Light theme default",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G5",
+        "title": "Motion system rebuilt",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G6",
+        "title": "Fresh visuals per lesson",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G7",
+        "title": "Sound: voice, foley, ambient music",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G8",
+        "title": "Benchmark scene (benchmark-3)",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G9",
+        "title": "Remake proof lessons",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "G10",
+        "title": "Make repeatable, deploy site",
+        "status": "pending",
+        "notes": ""
+      }
+    ],
+    "decisions": [
+      "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
+      "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
+      "Credentials used only via env var + git credential helper; never written to files."
+    ],
+    "known_issues": [],
+    "next_step": "G1: download latest released videos and measure",
+    "last_session_note": "Brief saved to docs/FIX_ROUND_3.md, appendix to research/margin/MARGIN_RESEARCH.md."
   }
 }
