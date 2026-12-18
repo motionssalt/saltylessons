@@ -20,7 +20,7 @@ export function validateLesson(lesson){
    if(a.kind==='math'||a.kind==='equation'){
     const {view:[,,w,h]}=mathSvg(a.tex);if (!(w>0&&h>0&&w/h<29))throw Error(`Split wide equation: ${a.tex}`);
    }
-   if(a.sfx&&!existsSync(`public/sfx/${a.sfx}.wav`))throw Error(`Missing SFX: ${a.sfx}`);
+   if(a.sfx&&a.sfx!=="none"&&!existsSync(`public/sfx/${a.sfx}.wav`))throw Error(`Missing SFX: ${a.sfx}`);
    if(a.kind==='recap'&&a.text?.length>42)throw Error('Recap line exceeds safe width');
   }
  }

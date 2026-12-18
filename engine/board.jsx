@@ -1,65 +1,680 @@
 import React from 'react';
-import {AbsoluteFill,Audio,Sequence,interpolate,spring,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
-import {glyphs} from './strokes.mjs';
-export const theme={navy:'#0b1120',ink:'#f7f8ff',muted:'#aab9d4',teal:'#5aecd4',gold:'#ffcf77',rose:'#ff859c',line:'#344363'};
-const clamp=x=>Math.max(0,Math.min(1,x));
-function Stroke({text,p,w,h,color}){
- const {width,strokes}=glyphs(text);const s=Math.min(w/Math.max(1,width),h/30);
- return <g transform={`translate(${(w-width*s)/2} ${(h-26*s)/2}) scale(${s})`}>
-  {strokes.map(({x,d},i)=>{const t=clamp((p*strokes.length-i));return t>0?<path key={i} d={d} transform={`translate(${x} 0)`} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1-t} stroke={color} strokeWidth={1.55} strokeLinecap="round" strokeLinejoin="round" fill="none"/>:null;})}
- </g>;
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { glyphs, strokeTipAt } from './strokes.mjs';
+import { Story, StoryProp } from './stories.jsx';
+import {
+  clamp,
+  computeCamera,
+  computeImpact,
+  easeInOutCubic,
+  easeNaturalStroke,
+  entranceTransform,
+  exitTransform,
+  solveSpring,
+} from './motion.mjs';
+
+export const theme = {
+  navy: '#0c1223',
+  navyDeep: '#080d1a',
+  ink: '#f6f8ff',
+  teal: '#54e3cb',
+  gold: '#ffd166',
+  rose: '#ff6b8b',
+  line: '#273756',
+  muted: '#8da2c9',
+};
+
+function PenTip({ x, y, color, r = 5 }) {
+  return (
+    <g pointerEvents="none">
+      <circle cx={x} cy={y} r={r * 2.8} fill={color} opacity={0.22} />
+      <circle cx={x} cy={y} r={r * 1.5} fill={color} opacity={0.48} />
+      <circle cx={x} cy={y} r={r} fill="#ffffff" stroke={color} strokeWidth={2} />
+    </g>
+  );
 }
-function Formula({math,p,w,h,color,seed}){
- const [x,y,mw,mh]=math.view,s=Math.min(w/mw,h*.8/mh),ww=mw*s,hh=mh*s;
- return <g color={color}><defs><clipPath id={seed}><rect x={(w-ww)/2} y={0} width={ww*p} height={h}/></clipPath></defs><g clipPath={`url(#${seed})`}><svg x={(w-ww)/2} y={(h-hh)/2} width={ww} height={hh} viewBox={`${x} ${y} ${mw} ${mh}`} dangerouslySetInnerHTML={{__html:math.body}}/></g></g>;
+
+function Stroke({ text, p, w, h, color }) {
+  const { width, strokes } = glyphs(text);
+  const s = Math.min(w / Math.max(1, width), h / 48);
+  const x = (w - width * s) / 2;
+  const y = h * 0.63;
+  const curvedP = easeNaturalStroke(p);
+  const tip = p > 0.01 && p < 0.99 ? strokeTipAt(strokes, curvedP) : null;
+
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {strokes.map((st, i) => {
+        const q = clamp(curvedP * strokes.length - i);
+        if (q <= 0) return null;
+        return (
+          <path
+            key={i}
+            transform={`translate(${st.x} 0)`}
+            d={st.d}
+            fill="none"
+            stroke={color}
+            strokeWidth={2.55}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            pathLength={1}
+            strokeDasharray="1 1"
+            strokeDashoffset={1 - q}
+          />
+        );
+      })}
+      {tip && <PenTip x={tip.x} y={tip.y} color={color} r={2.4 / Math.max(0.4, s)} />}
+    </g>
+  );
 }
-function Story({p,reverse}){return <g><path d="M20 160 H700" stroke={theme.muted} strokeWidth="4" strokeDasharray="16 14"/><path d="M20 175 H700" stroke={theme.line} strokeWidth="2"/>{[40,680].map((x,i)=><g key={x}><circle cx={x} cy={160} r={7} fill={theme.gold}/><text x={x} y={213} fill={theme.ink} textAnchor="middle" fontSize={28}>{i?'B':'A'}</text></g>)}<g transform={`translate(${reverse?572-530*p:42+530*p} 83)`}><path d="M4 65 V38 Q4 31 16 29 L36 5 H85 L112 30 Q125 30 128 45 V65 Z" fill={theme.teal}/><path d="M42 13 H79 L99 30 H27 Z" fill={theme.navy}/><circle cx="31" cy="66" r="11" fill={theme.ink}/><circle cx="102" cy="66" r="11" fill={theme.ink}/></g></g>;}
-function StoryProp({prop,p}){
- const x=130+460*p,c=theme.teal;
- return <g><path d="M55 178 H665" stroke={theme.line} strokeWidth="3"/><g transform={`translate(${x} 110)`}>
- {prop==='person'?<g stroke={c} fill="none" strokeWidth="6" strokeLinecap="round"><circle cy="-42" r="12"/><path d="M0 -29 V13 M-22 -9 L0 -17 L23 -2 M-21 43 L0 13 L23 43"/></g>:
- prop==='coin'?<g><circle r="46" stroke={theme.gold} strokeWidth="5" fill="none"/><text fill={theme.gold} fontSize="48" y="16" textAnchor="middle">$</text></g>:
- prop==='clock'?<g stroke={c} strokeWidth="5" fill="none" strokeLinecap="round"><circle r="48"/><path d="M0 -29 V0 L25 15" transform={`rotate(${p*180})`}/></g>:
- <g stroke={c} strokeWidth="4" fill="none"><rect x="-39" y="-39" width="78" height="78" rx="10"/><path d="M-39 -18 H39 M0 -39 V39"/></g>}
- </g></g>;
+
+function Formula({ math, p, w, h, color, seed }) {
+  const [vx, vy, mw, mh] = math.view;
+  const s = Math.min(w / mw, (h * 0.8) / mh);
+  const ww = mw * s;
+  const hh = mh * s;
+  const glyphsList = math.glyphs;
+
+  if (!glyphsList || glyphsList.length === 0) {
+    return (
+      <g color={color}>
+        <defs>
+          <clipPath id={seed}>
+            <rect x={(w - ww) / 2} y={0} width={ww * p} height={h} />
+          </clipPath>
+        </defs>
+        <g clipPath={`url(#${seed})`}>
+          <svg
+            x={(w - ww) / 2}
+            y={(h - hh) / 2}
+            width={ww}
+            height={hh}
+            viewBox={`${vx} ${vy} ${mw} ${mh}`}
+            dangerouslySetInnerHTML={{ __html: math.body }}
+          />
+        </g>
+      </g>
+    );
+  }
+
+  const n = glyphsList.length;
+  const curvedP = easeNaturalStroke(p);
+  const activeIdx = Math.min(n - 1, Math.floor(curvedP * n));
+  const activeGlyph = glyphsList[activeIdx];
+  const tipVisible = p > 0.01 && p < 0.99 && activeGlyph;
+
+  return (
+    <g color={color}>
+      <svg
+        x={(w - ww) / 2}
+        y={(h - hh) / 2}
+        width={ww}
+        height={hh}
+        viewBox={`${vx} ${vy} ${mw} ${mh}`}
+        overflow="visible"
+      >
+        {glyphsList.map((g, i) => {
+          const gp = clamp(curvedP * n - i);
+          if (gp <= 0) return null;
+          const popScale = gp < 1 ? 0.8 + 0.25 * Math.sin((gp * Math.PI) / 1.4) + 0.2 * gp : 1;
+          const [a, b, c, d, e, f] = g.matrix;
+          return (
+            <g
+              key={i}
+              opacity={clamp(gp * 1.4)}
+              transform={`translate(${g.cx} ${g.cy}) scale(${popScale}) translate(${-g.cx} ${-g.cy})`}
+            >
+              <g
+                fill="currentColor"
+                stroke="currentColor"
+                strokeWidth="0"
+                transform={`matrix(${a} ${b} ${c} ${d} ${e} ${f})`}
+                dangerouslySetInnerHTML={{ __html: g.html }}
+              />
+            </g>
+          );
+        })}
+        {tipVisible && (
+          <PenTip
+            x={activeGlyph.cx}
+            y={activeGlyph.cy}
+            color={color}
+            r={Math.max(55, mw * 0.014)}
+          />
+        )}
+      </svg>
+    </g>
+  );
 }
-function Diagram({a,p}){const c=theme[a.color]??theme.teal, v={fill:'none',stroke:c,strokeWidth:4,strokeLinecap:'round',strokeLinejoin:'round'};const reveal={pathLength:1,strokeDasharray:'1 1',strokeDashoffset:1-p};const label={fill:theme.ink,fontSize:25,textAnchor:'middle'};
- switch(a.kind){
- case 'cancel':case 'cross':return <g {...v}><path d="M90 145 L630 65" {...reveal}/>{a.kind==='cross'&&<path d="M90 65 L630 145" {...reveal}/>}</g>;
- case 'circle':return <ellipse {...v} {...reveal} cx="360" cy="110" rx="280" ry="75"/>;
- case 'underline':return <path {...v} {...reveal} d="M90 155 Q360 146 630 151"/>;
- case 'highlight':return <rect x="70" y="60" rx="18" width={580*p} height="95" fill={c} opacity=".22"/>;
- case 'arrow':case 'pointer':return <path {...v} {...reveal} d={a.kind==='pointer'?'M120 180 L520 55 M478 50 L520 55 L482 88':'M90 110 H635 M600 83 L635 110 L600 137'}/>;
- case 'numberLine':{const ticks=[-6,-4,-2,0,2,4,6],x=n=>360+48*n;return <g><path d="M45 133 H675 M650 114 L675 133 L650 152" {...v}/>{ticks.map(n=><g key={n}><path d={`M${x(n)} 122 v22`} stroke={theme.ink} strokeWidth="2"/><text x={x(n)} y="178" {...label}>{n}</text></g>)}<path d={`M${x(a.from??0)} 117 Q${x(((a.from??0)+(a.to??4))/2)} 43 ${x(a.to??4)} 117`} {...v} {...reveal}/><circle cx={x(a.to??4)} cy="133" r={7*p} fill={c}/></g>;}
- case 'graph':{const pts=a.points??[[-3,2],[-2,0],[-1,-1],[0,-1.4],[1,-1],[2,0],[3,2]];return <g>{[1,2,3,4,5,6,7].map(i=><path key={i} d={`M${120+i*60} 15 v180 M120 ${i*25} h480`} stroke={theme.line}/>)}<path d="M120 105 H610 M360 195 V12" stroke={theme.ink} strokeWidth="2"/><path d={pts.map(([x,y],i)=>`${i?'L':'M'}${360+x*32} ${105-y*32}`).join(' ')} {...v} {...reveal}/></g>;}
- case 'geometry':return <g><path d="M220 177 H500 L220 35 Z" {...v} {...reveal}/><path d="M220 150 H246 V177" stroke={theme.ink} fill="none"/><text x="360" y="211" {...label}>base</text><text x="165" y="121" {...label}>height</text></g>;
- case 'diagram':case 'swap':{const words=a.words??['YOU','ARE','READY'];return <g>{words.slice(0,3).map((w,i)=><g key={i} transform={`translate(${a.kind==='swap'&&i<2?20+220*(i+(i===0?p:-p)):20+220*i} 85)`}><rect width="175" height="61" rx="16" fill={i===1?theme.line:theme.navy} stroke={c}/><text x="87" y="39" {...label}>{w}</text></g>)}{a.kind==='diagram'&&<path d="M105 84 V42 H550 V84 M325 42 V84" {...v} {...reveal}/>}</g>;}
- case 'story':return a.prop&&a.prop!=='car'?<StoryProp p={a.reverse?1-p:p} prop={a.prop}/>:<Story p={p} reverse={a.reverse}/>;
- case 'countdown':return <g><circle cx="360" cy="110" r="76" {...v} {...reveal}/><text {...label} x="360" y="127" style={{fontSize:52}}>{Math.max(0,Math.ceil((a.seconds??4)*(1-p)))}</text></g>;
- case 'recap':return <g opacity={p}><rect x="38" y="25" width="644" height="170" rx="28" fill={theme.line} stroke={c}/><text x="360" y="87" {...label} style={{fill:c,fontWeight:700}}>KEEP THIS</text><text x="360" y="143" {...label}>{a.text??'Name the move.'}</text></g>;
- default:return null;
- }
+
+function Diagram({ a, p, frame, fps }) {
+  const c = theme[a.color] ?? theme.teal;
+  const v = {
+    fill: 'none',
+    stroke: c,
+    strokeWidth: 4,
+    strokeLinecap: 'round',
+    strokeLinejoin: 'round',
+  };
+  const reveal = { pathLength: 1, strokeDasharray: '1 1', strokeDashoffset: 1 - easeInOutCubic(p) };
+  const label = { fill: theme.ink, fontSize: 25, textAnchor: 'middle' };
+
+  switch (a.kind) {
+    case 'cancel':
+    case 'cross':
+      return (
+        <g {...v}>
+          <path d="M90 145 L630 65" {...reveal} />
+          {a.kind === 'cross' && <path d="M90 65 L630 145" {...reveal} />}
+        </g>
+      );
+    case 'circle':
+      return <ellipse {...v} {...reveal} cx="360" cy="110" rx="280" ry="75" />;
+    case 'underline':
+      return <path {...v} {...reveal} d="M90 155 Q360 146 630 151" />;
+    case 'highlight':
+      return (
+        <rect
+          x="70"
+          y="60"
+          rx="18"
+          width={580 * easeInOutCubic(p)}
+          height="95"
+          fill={c}
+          opacity=".22"
+        />
+      );
+    case 'arrow':
+    case 'pointer':
+      return (
+        <path
+          {...v}
+          {...reveal}
+          d={
+            a.kind === 'pointer'
+              ? 'M120 180 L520 55 M478 50 L520 55 L482 88'
+              : 'M90 110 H635 M600 83 L635 110 L600 137'
+          }
+        />
+      );
+    case 'numberLine': {
+      const ticks = [-6, -4, -2, 0, 2, 4, 6];
+      const x = (n) => 360 + 48 * n;
+      const ep = easeInOutCubic(p);
+      return (
+        <g>
+          <path d="M45 133 H675 M650 114 L675 133 L650 152" {...v} />
+          {ticks.map((n) => (
+            <g key={n}>
+              <path d={`M${x(n)} 122 v22`} stroke={theme.ink} strokeWidth="2" />
+              <text x={x(n)} y="178" {...label}>
+                {n}
+              </text>
+            </g>
+          ))}
+          <path
+            d={`M${x(a.from ?? 0)} 117 Q${x(((a.from ?? 0) + (a.to ?? 4)) / 2)} 43 ${x(a.to ?? 4)} 117`}
+            {...v}
+            pathLength={1}
+            strokeDasharray="1 1"
+            strokeDashoffset={1 - ep}
+          />
+          <circle cx={x(a.to ?? 4)} cy="133" r={9 * solveSpring(Math.max(0, Math.round((p - 0.65) * 30)), fps, 'pop')} fill={c} />
+        </g>
+      );
+    }
+    case 'graph': {
+      const pts = a.points ?? [
+        [-3, 2],
+        [-2, 0],
+        [-1, -1],
+        [0, -1.4],
+        [1, -1],
+        [2, 0],
+        [3, 2],
+      ];
+      return (
+        <g>
+          {[1, 2, 3, 4, 5, 6, 7].map((i) => (
+            <path key={i} d={`M${120 + i * 60} 15 v180 M120 ${i * 25} h480`} stroke={theme.line} />
+          ))}
+          <path d="M120 105 H610 M360 195 V12" stroke={theme.ink} strokeWidth="2" />
+          <path
+            d={pts.map(([x, y], i) => `${i ? 'L' : 'M'}${360 + x * 32} ${105 - y * 32}`).join(' ')}
+            {...v}
+            {...reveal}
+          />
+        </g>
+      );
+    }
+    case 'geometry':
+      return (
+        <g>
+          <path d="M220 177 H500 L220 35 Z" {...v} {...reveal} />
+          <path d="M220 150 H246 V177" stroke={theme.ink} fill="none" />
+          <text x="360" y="211" {...label}>
+            base
+          </text>
+          <text x="165" y="121" {...label}>
+            height
+          </text>
+        </g>
+      );
+    case 'diagram':
+    case 'swap': {
+      const words = a.words ?? ['YOU', 'ARE', 'READY'];
+      const ep = easeInOutCubic(p);
+      const lift = Math.sin(Math.PI * ep) * -28;
+      return (
+        <g>
+          {words.slice(0, 3).map((w, i) => {
+            const tx = a.kind === 'swap' && i < 2 ? 20 + 220 * (i + (i === 0 ? ep : -ep)) : 20 + 220 * i;
+            const ty = a.kind === 'swap' && i < 2 ? 85 + (i === 0 ? lift : -lift * 0.55) : 85;
+            return (
+              <g key={i} transform={`translate(${tx} ${ty})`}>
+                <rect width="175" height="61" rx="16" fill={i === 1 ? theme.line : theme.navy} stroke={c} strokeWidth="2.5" />
+                <text x="87" y="39" {...label} style={{ fontSize: Math.min(24, Math.round(145 / Math.max(4, w.length * 0.62))) }}>
+                  {w}
+                </text>
+              </g>
+            );
+          })}
+          {a.kind === 'diagram' && <path d="M105 84 V42 H550 V84 M325 42 V84" {...v} {...reveal} />}
+        </g>
+      );
+    }
+    case 'story':
+      return a.prop && a.prop !== 'car' ? (
+        <StoryProp p={a.reverse ? 1 - p : p} prop={a.prop} theme={theme} a={a} />
+      ) : (
+        <Story p={p} reverse={a.reverse} theme={theme} a={a} />
+      );
+    case 'countdown': {
+      const totalSecs = a.seconds ?? 4;
+      const done = p >= 1;
+      const rem = Math.max(0, Math.ceil(totalSecs * (1 - p)));
+      const secTick = (totalSecs * p) % 1;
+      const tickPop = 1 + 0.14 * Math.exp(-secTick * 8);
+      // Clean exit / completion burst instead of freezing on (0)
+      const doneFade = done ? clamp(1 - (frame - Math.round((a.start + totalSecs) * fps)) / 12) : 1;
+      if (doneFade <= 0.01) return null;
+      return (
+        <g opacity={doneFade}>
+          <circle cx="360" cy="110" r="76" stroke={theme.line} strokeWidth="6" fill="none" />
+          <circle cx="360" cy="110" r="76" {...v} strokeWidth="6" {...reveal} />
+          <g transform={`translate(360 110) scale(${done ? 1.12 : tickPop}) translate(-360 -110)`}>
+            <text {...label} x="360" y="128" style={{ fontSize: done ? 36 : 54, fontWeight: 700, fill: done ? theme.gold : theme.ink }}>
+              {done ? 'TIME' : rem}
+            </text>
+          </g>
+        </g>
+      );
+    }
+    case 'recap': {
+      const s = solveSpring(Math.round(p * 18), fps, 'stretch');
+      return (
+        <g transform={`translate(360 110) scale(${0.86 + 0.14 * s}) translate(-360 -110)`} opacity={clamp(p * 3)}>
+          <rect x="38" y="25" width="644" height="170" rx="28" fill={theme.line} stroke={c} strokeWidth="3" />
+          <text x="360" y="87" {...label} style={{ fill: c, fontWeight: 700, letterSpacing: 3 }}>
+            KEEP THIS
+          </text>
+          <text x="360" y="143" {...label} style={{ fontSize: 27 }}>
+            {a.text ?? 'Name the move.'}
+          </text>
+        </g>
+      );
+    }
+    default:
+      return null;
+  }
 }
-export function LessonBoard({scene,vertical,index,total}){
- const f=useCurrentFrame(),{fps,width,height,durationInFrames}=useVideoConfig();
- const heading=scene.heading;const pad=vertical?88:152, w=width-2*pad, contentTop=vertical?380:300,contentH=vertical?1110:610;
- const slot=contentH/scene.actions.length;
- const fade=interpolate(f,[0,Math.min(9,durationInFrames-1)],[.35,1],{extrapolateRight:'clamp'});
- return <AbsoluteFill style={{background:theme.navy,color:theme.ink,fontFamily:'Arial, sans-serif'}}>
- <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} opacity={fade}>
-  <defs><pattern id="board-grid" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill={theme.line}/></pattern></defs><rect width={width} height={height} fill="url(#board-grid)" opacity=".36"/>
-  <text x={pad} y={vertical?145:100} fill={theme.teal} fontSize={vertical?29:26} fontWeight="700" letterSpacing="6">SALTYLESSONS</text>
-  <text data-fit="heading" x={width/2} y={vertical?292:226} textAnchor="middle" fill={theme.ink} fontFamily="Arial" fontSize={Math.min(vertical?75:92,w/(Math.max(11,heading.length)*.53))} fontWeight="700">{heading}</text>
-  {scene.actions.map((a,i)=>{const start=Math.max(0,Math.round(a.start*fps));const seconds=a.seconds??Math.min(1.6,Math.max(.35,scene.seconds-a.start-.15));const p=clamp((f-start+1)/(seconds*fps));if(f<start)return null;const isText=['write','math','equation'].includes(a.kind);const color=theme[a.color]??theme.ink;const b=a.pop?spring({fps,frame:f-start,config:{damping:12,stiffness:110}}):1;const shake=a.pop?Math.sin((f-start)*2.4)*5*Math.exp(-(f-start)/4):0;const y=contentTop+i*slot; const h=slot*.83; const carry=a.kind==='equation'&&a.carry&&p<1;
-    return <g key={i} transform={`translate(${pad+shake} ${y+(1-b)*20})`}>
-      {a.kind==='write'?<Stroke text={a.text} p={p} w={w} h={Math.min(h,vertical?121:118)} color={color}/>:isText?<><Formula math={a.math} p={p} w={w} h={Math.min(h,155)} color={color} seed={`formula-${index}-${i}`}/>{carry?<text fill={theme.teal} textAnchor="middle" fontSize={Math.min(64,h*.4)} x={w*(.7-.4*p)} y={h*.48+(a.sourceRow-i)*slot*(1-p)} opacity={clamp(p*8)*clamp((1-p)*8)}>{a.carry}</text>:a.kind==='equation'&&p<1&&!a.carry&&<circle cx={w*(.3+.4*p)} cy={h*.78} r="7" fill={theme.teal}/>}</>:<svg x="0" y="0" width={w} height={h} viewBox="0 0 720 220"><Diagram a={a} p={p}/></svg>}
-    </g>;
-  })}
-  <line x1={pad} y1={height-(vertical?176:85)} x2={width-pad} y2={height-(vertical?176:85)} stroke={theme.line} strokeWidth="2"/>
-  <line x1={pad} y1={height-(vertical?176:85)} x2={pad+w*(index+1)/total} y2={height-(vertical?176:85)} stroke={theme.teal} strokeWidth="3"/>
-  <text x={pad} y={height-(vertical?117:38)} fontSize={vertical?26:21} fill={theme.muted} letterSpacing="3">{String(index+1).padStart(2,'0')} / {String(total).padStart(2,'0')}</text>
- </svg>
- {scene.audio&&<Audio src={staticFile(scene.audio)}/>}
- {scene.actions.map((a,i)=>a.audio&&<Sequence key={i} from={Math.round(a.start*fps)} durationInFrames={Math.max(1,Math.round((a.seconds??Math.min(1.6,Math.max(.35,scene.seconds-a.start-.15)))*fps))}><Audio loop={['write','math','equation'].includes(a.kind)} volume={['write','math','equation'].includes(a.kind)?.09:.14} src={staticFile(a.audio)}/></Sequence>)}
- </AbsoluteFill>;
+
+export function computeActionBounds(scene, a, i, width, height, vertical) {
+  const pad = vertical ? 88 : 152;
+  const w = width - 2 * pad;
+  const contentTop = vertical ? 360 : 280;
+  const contentH = vertical ? 1140 : 640;
+
+  if (a.pos) {
+    const px = pad + (a.pos.x ?? 0) * w;
+    const py = contentTop + (a.pos.y ?? 0) * contentH;
+    const pw = (a.pos.w ?? 1) * w;
+    const ph = (a.pos.h ?? 0.5) * contentH;
+    return { x: px, y: py, w: pw, h: ph };
+  }
+
+  if (scene.layout === 'split' && scene.actions.length >= 2) {
+    if (i === 0) {
+      return vertical
+        ? { x: pad, y: contentTop, w, h: contentH * 0.46 }
+        : { x: pad, y: contentTop + 20, w: w * 0.54, h: contentH - 40 };
+    }
+    const rightCount = scene.actions.length - 1;
+    const slotH = (vertical ? contentH * 0.50 : contentH) / rightCount;
+    return vertical
+      ? { x: pad, y: contentTop + contentH * 0.50 + (i - 1) * slotH, w, h: slotH * 0.86 }
+      : { x: pad + w * 0.58, y: contentTop + (i - 1) * slotH, w: w * 0.42, h: slotH * 0.86 };
+  }
+
+  const slot = contentH / scene.actions.length;
+  return { x: pad, y: contentTop + i * slot, w, h: slot * 0.84, slot };
+}
+
+export function RenderActionContent({ a, p, bounds, index, i, fps, frame, scene }) {
+  const isText = ['write', 'math', 'equation'].includes(a.kind);
+  const color = theme[a.color] ?? theme.ink;
+  const { w, h, slot = h / 0.84 } = bounds;
+  const carry = a.kind === 'equation' && a.carry && p < 1;
+
+  if (a.kind === 'write') {
+    return <Stroke text={a.text} p={p} w={w} h={Math.min(h, verticalHeightClamp(h, scene))} color={color} />;
+  }
+  if (isText) {
+    return (
+      <>
+        <Formula math={a.math} p={p} w={w} h={Math.min(h, 175)} color={color} seed={`formula-${index}-${i}`} />
+        {carry ? (
+          <text
+            fill={theme.teal}
+            textAnchor="middle"
+            fontSize={Math.min(64, h * 0.4)}
+            x={w * (0.7 - 0.4 * p)}
+            y={h * 0.48 + (a.sourceRow - i) * slot * (1 - p)}
+            opacity={clamp(p * 8) * clamp((1 - p) * 8)}
+          >
+            {a.carry}
+          </text>
+        ) : null}
+      </>
+    );
+  }
+  return (
+    <svg x="0" y="0" width={w} height={h} viewBox="0 0 720 220" overflow="visible">
+      <Diagram a={a} p={p} frame={frame} fps={fps} />
+    </svg>
+  );
+}
+
+function verticalHeightClamp(h) {
+  return Math.min(h, 130);
+}
+
+export function LessonBoard({ scene, vertical, index, total, carryOutIds = new Set(), carryInIds = new Set() }) {
+  const f = useCurrentFrame();
+  const { fps, width, height, durationInFrames } = useVideoConfig();
+  const heading = scene.heading;
+  const pad = vertical ? 88 : 152;
+  const w = width - 2 * pad;
+
+  // Purposeful directional scene entrance/exit (no bare linear fade default!)
+  const transMode = scene.transition ?? 'slideLeft';
+  const enterS = solveSpring(f, fps, 'settle');
+  const exitFrames = 9;
+  const exitStart = Math.max(0, durationInFrames - exitFrames);
+  const exitU = f >= exitStart ? easeInOutCubic((f - exitStart) / exitFrames) : 0;
+
+  let sceneTx = 0;
+  let sceneTy = 0;
+  let sceneScale = 1;
+  let sceneOpacity = 1;
+  if (transMode === 'wipe') {
+    sceneTx = (1 - enterS) * 140 - exitU * 100;
+    sceneOpacity = clamp(f / 4) * (1 - exitU * 0.9);
+  } else if (transMode === 'zoomThrough') {
+    sceneScale = (0.92 + 0.08 * enterS) * (1 + 0.06 * exitU);
+    sceneOpacity = clamp(f / 4) * (1 - exitU);
+  } else {
+    // slideLeft / carry default
+    sceneTx = (1 - enterS) * 85 - exitU * 75;
+    sceneScale = 0.98 + 0.02 * enterS - 0.02 * exitU;
+    sceneOpacity = clamp(f / 3) * (1 - exitU * 0.85);
+  }
+
+  // Determine currently active action for focus & camera framing
+  const startedIndices = scene.actions
+    .map((a, i) => ({ i, start: Math.max(0, Math.round(a.start * fps)) }))
+    .filter((item) => f >= item.start);
+  const activeIdx = startedIndices.length ? startedIndices[startedIndices.length - 1].i : 0;
+  const activeAction = scene.actions[activeIdx];
+  const activeBounds = activeAction
+    ? computeActionBounds(scene, activeAction, activeIdx, width, height, vertical)
+    : { x: width / 2, y: height / 2, w: 0, h: 0 };
+
+  const cam = computeCamera({
+    camera: scene.camera ?? (activeAction?.kind === 'recap' ? 'pullBack' : 'followActive'),
+    frame: f,
+    fps,
+    durationInFrames,
+    width,
+    height,
+    focusX: activeBounds.x + activeBounds.w / 2,
+    focusY: activeBounds.y + activeBounds.h / 2,
+  });
+
+  // Heading settle entrance (no slow dim fade)
+  const headT = entranceTransform({ preset: 'settle', frame: f, startFrame: 0, fps });
+
+  // Impact check across actions for global subtle camera shake
+  let camShakeX = 0;
+  let camShakeY = 0;
+  for (let i = 0; i < scene.actions.length; i++) {
+    const a = scene.actions[i];
+    const start = Math.max(0, Math.round(a.start * fps));
+    const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose');
+    if (hasImpact) {
+      const impactKind = a.impact === 'mistake' || a.color === 'rose' ? 'mistake' : 'reveal';
+      const imp = computeImpact(f, start, fps, impactKind);
+      camShakeX += imp.shakeX * 0.55;
+      camShakeY += imp.shakeY * 0.55;
+    }
+  }
+
+  return (
+    <AbsoluteFill style={{ background: theme.navy, color: theme.ink, fontFamily: 'Arial, sans-serif', overflow: 'hidden' }}>
+      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
+        <defs>
+          <pattern id="board-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <circle cx="3" cy="3" r="1.2" fill={theme.line} />
+          </pattern>
+          <radialGradient id="board-glow" cx="50%" cy="45%" r="65%">
+            <stop offset="0%" stopColor="#162242" stopOpacity="0.65" />
+            <stop offset="100%" stopColor={theme.navyDeep} stopOpacity="0.95" />
+          </radialGradient>
+        </defs>
+
+        <rect width={width} height={height} fill="url(#board-glow)" />
+        <rect width={width} height={height} fill="url(#board-grid)" opacity=".35" />
+
+        {/* Scene transition + camera transform group */}
+        <g
+          opacity={sceneOpacity}
+          transform={`translate(${width / 2 + sceneTx + cam.panX + camShakeX} ${height / 2 + sceneTy + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-height / 2})`}
+        >
+          {/* Heading with crisp settle entrance */}
+          <g
+            opacity={headT.opacity}
+            transform={`translate(0 ${headT.ty})`}
+          >
+            <text
+              data-fit="heading"
+              x={width / 2}
+              y={vertical ? 245 : 196}
+              textAnchor="middle"
+              fill={theme.ink}
+              fontFamily="Arial"
+              fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.53))}
+              fontWeight="700"
+            >
+              {heading}
+            </text>
+            <line
+              x1={width / 2 - 64 * solveSpring(f, fps, 'stretch')}
+              y1={vertical ? 275 : 222}
+              x2={width / 2 + 64 * solveSpring(f, fps, 'stretch')}
+              y2={vertical ? 275 : 222}
+              stroke={theme.teal}
+              strokeWidth="4"
+              strokeLinecap="round"
+            />
+          </g>
+
+          {scene.actions.map((a, i) => {
+            const isCarriedIn = Boolean(a.carryId && carryInIds.has(a.carryId));
+            const start = isCarriedIn ? 0 : Math.max(0, Math.round(a.start * fps));
+            const seconds = a.seconds ?? Math.min(1.6, Math.max(0.35, scene.seconds - a.start - 0.15));
+            const p = isCarriedIn ? 1 : clamp((f - start + 1) / (seconds * fps));
+            if (!isCarriedIn && f < start) return null;
+
+            const isCarryInHidden = isCarriedIn && f < 10;
+            const isCarryOutHidden = a.carryId && carryOutIds.has(a.carryId) && f >= durationInFrames - 10;
+            if (isCarryInHidden || isCarryOutHidden) return null;
+
+            const bounds = computeActionBounds(scene, a, i, width, height, vertical);
+            const isWorking = a.steady ?? (['math', 'equation'].includes(a.kind) && !a.pop && !a.preset && !a.impact);
+            const preset = a.preset ?? (a.pop ? 'pop' : isWorking ? 'settle' : 'pop');
+
+            const ent = isCarriedIn
+              ? { visible: true, opacity: 1, tx: 0, ty: 0, scaleX: 1, scaleY: 1, rotate: 0 }
+              : entranceTransform({
+                  preset,
+                  entrance: a.entrance,
+                  frame: f,
+                  startFrame: start,
+                  fps,
+                  steady: Boolean(a.steady),
+                });
+            const ext = exitTransform({
+              exit: a.exit ?? 'shrinkPop',
+              frame: f,
+              exitStartFrame: durationInFrames - 10,
+              durationFrames: 9,
+              carry: Boolean(a.carryId && carryOutIds.has(a.carryId)),
+            });
+
+            // Focus & dimming: one active thing at a time
+            const isActive = i === activeIdx;
+            const isDimmed =
+              scene.focusMode !== 'all' &&
+              !isActive &&
+              !a.keepBright &&
+              i < activeIdx;
+            const focusOpacity = isDimmed ? 0.42 : 1;
+            const focusScale = isActive && !isWorking && scene.actions.length > 1 ? 1.02 : isDimmed ? 0.98 : 1;
+
+            // Impact moment (only on reveal / mistake)
+            const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose');
+            const impactKind = a.impact === 'mistake' || a.color === 'rose' ? 'mistake' : 'reveal';
+            const impact = hasImpact ? computeImpact(f, start, fps, impactKind) : { active: false, shakeX: 0, shakeY: 0, flash: 0, particles: [] };
+            const impactColor = impactKind === 'mistake' ? theme.rose : theme.teal;
+
+            const cx = bounds.w / 2;
+            const cy = bounds.h / 2;
+            const totalOpacity = ent.opacity * ext.opacity * focusOpacity;
+            const sx = ent.scaleX * ext.scaleX * focusScale;
+            const sy = ent.scaleY * ext.scaleY * focusScale;
+
+            return (
+              <g
+                key={i}
+                opacity={totalOpacity}
+                transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX} ${bounds.y + ent.ty + ext.ty + impact.shakeY}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
+              >
+                {/* Soft active spotlight accent bar for multi-step scenes */}
+                {isActive && scene.actions.length > 1 && scene.focusMode !== 'all' && (
+                  <rect
+                    x={-22}
+                    y={bounds.h * 0.18}
+                    width={5}
+                    height={bounds.h * 0.64}
+                    rx={3}
+                    fill={theme[a.color] ?? theme.teal}
+                    opacity={0.75}
+                  />
+                )}
+
+                <RenderActionContent
+                  a={a}
+                  p={p}
+                  bounds={bounds}
+                  index={index}
+                  i={i}
+                  fps={fps}
+                  frame={f}
+                  scene={scene}
+                />
+
+                {/* Impact flash + particles */}
+                {impact.active && (
+                  <g transform={`translate(${cx} ${cy})`} pointerEvents="none">
+                    <circle
+                      r={48 + (1 - impact.flash) * 90}
+                      fill="none"
+                      stroke={impactColor}
+                      strokeWidth={3}
+                      opacity={impact.flash}
+                    />
+                    {impact.particles.map((pt, pk) => (
+                      <circle key={pk} cx={pt.x} cy={pt.y} r={pt.r} fill={impactColor} opacity={pt.opacity} />
+                    ))}
+                  </g>
+                )}
+              </g>
+            );
+          })}
+        </g>
+
+        {/* Subtle non-intrusive edge chrome (minimal watermark + progress line) */}
+        <text
+          x={pad}
+          y={vertical ? 118 : 74}
+          fill={theme.teal}
+          opacity={0.68}
+          fontSize={vertical ? 22 : 19}
+          fontWeight="700"
+          letterSpacing="5"
+        >
+          MOTIONSALT
+        </text>
+        <line
+          x1={pad}
+          y1={height - (vertical ? 140 : 62)}
+          x2={width - pad}
+          y2={height - (vertical ? 140 : 62)}
+          stroke={theme.line}
+          strokeWidth="3"
+          strokeLinecap="round"
+        />
+        <line
+          x1={pad}
+          y1={height - (vertical ? 140 : 62)}
+          x2={pad + (w * (index + 1)) / total}
+          y2={height - (vertical ? 140 : 62)}
+          stroke={theme.teal}
+          strokeWidth="4"
+          strokeLinecap="round"
+        />
+      </svg>
+
+      {scene.audio && <Audio src={staticFile(scene.audio)} />}
+      {scene.actions.map(
+        (a, i) =>
+          a.audio && (
+            <Sequence
+              key={i}
+              from={Math.round(a.start * fps)}
+              durationInFrames={Math.max(
+                1,
+                Math.round((a.seconds ?? Math.min(1.6, Math.max(0.35, scene.seconds - a.start - 0.15))) * fps)
+              )}
+            >
+              <Audio
+                loop={Boolean(a.audio && (a.audio.endsWith('write.wav') || a.audio.endsWith('stroke.wav')))}
+                volume={a.audio && (a.audio.endsWith('write.wav') || a.audio.endsWith('stroke.wav')) ? 0.08 : 0.16}
+                src={staticFile(a.audio)}
+              />
+            </Sequence>
+          )
+      )}
+    </AbsoluteFill>
+  );
 }

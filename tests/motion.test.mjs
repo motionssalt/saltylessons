@@ -1,0 +1,53 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  SPRING_PRESETS,
+  solveSpring,
+  entranceTransform,
+  exitTransform,
+  computeImpact,
+  computeCamera,
+  easeNaturalStroke,
+} from '../engine/motion.mjs';
+
+test('spring presets pop, settle, drop, stretch show overshoot vs steady settle', () => {
+  assert.deepEqual(Object.keys(SPRING_PRESETS).sort(), ['drop', 'pop', 'settle', 'stretch']);
+  const popSamples = Array.from({ length: 20 }, (_, f) => solveSpring(f, 30, 'pop'));
+  const settleSamples = Array.from({ length: 20 }, (_, f) => solveSpring(f, 30, 'settle'));
+  assert.ok(Math.max(...popSamples) > 1.02, 'pop should overshoot 1.0');
+  assert.ok(Math.max(...settleSamples) <= 1.015, 'settle should stay steady without wild bounce');
+
+  // Drop has squash at landing
+  const dropLand = entranceTransform({ preset: 'drop', frame: 5, startFrame: 0, fps: 30 });
+  assert.ok(dropLand.scaleX > 1.02 && dropLand.scaleY < 0.98, 'drop squashes horizontally on impact');
+
+  // Pop has 2-frame anticipation before launch
+  const popAnt = entranceTransform({ preset: 'pop', frame: 1, startFrame: 0, fps: 30 });
+  assert.ok(popAnt.scaleY < 0.95 && popAnt.ty > 0, 'pop anticipates downward before spring launch');
+
+  // Purposeful exit shrinks and fades
+  const ext = exitTransform({ exit: 'shrinkPop', frame: 95, exitStartFrame: 90, durationFrames: 10 });
+  assert.ok(ext.opacity < 1 && ext.scaleX < 1);
+});
+
+test('camera modes pushIn, pan, pullBack and impact burst behave as expected', () => {
+  const pushStart = computeCamera({ camera: 'pushIn', frame: 0, fps: 30, durationInFrames: 90, width: 1920, height: 1080, focusX: 600, focusY: 320 });
+  const pushMid = computeCamera({ camera: 'pushIn', frame: 55, fps: 30, durationInFrames: 90, width: 1920, height: 1080, focusX: 600, focusY: 320 });
+  assert.ok(pushMid.zoom > pushStart.zoom && pushMid.panX > 0 && pushMid.panY > 0);
+
+  const panA = computeCamera({ camera: 'pan', frame: 5, fps: 30, durationInFrames: 90, width: 1920, height: 1080 });
+  const panB = computeCamera({ camera: 'pan', frame: 85, fps: 30, durationInFrames: 90, width: 1920, height: 1080 });
+  assert.notEqual(Math.round(panA.panX), Math.round(panB.panX));
+
+  const pullStart = computeCamera({ camera: 'pullBack', frame: 0, fps: 30, durationInFrames: 90, width: 1920, height: 1080 });
+  const pullEnd = computeCamera({ camera: 'pullBack', frame: 80, fps: 30, durationInFrames: 90, width: 1920, height: 1080 });
+  assert.ok(pullStart.zoom > pullEnd.zoom && Math.abs(pullEnd.zoom - 1) < 0.02);
+
+  const imp = computeImpact(33, 30, 30, 'reveal');
+  assert.ok(imp.active && imp.particles.length === 10 && imp.flash > 0);
+  const noImp = computeImpact(80, 30, 30, 'reveal');
+  assert.equal(noImp.active, false);
+
+  assert.equal(easeNaturalStroke(0), 0);
+  assert.equal(easeNaturalStroke(1), 1);
+});

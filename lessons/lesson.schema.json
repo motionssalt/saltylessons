@@ -164,6 +164,73 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 200
+        },
+        "transition": {
+          "enum": [
+            "slideLeft",
+            "wipe",
+            "zoomThrough",
+            "carry"
+          ]
+        },
+        "focusMode": {
+          "enum": [
+            "active",
+            "all"
+          ]
+        },
+        "layout": {
+          "enum": [
+            "stack",
+            "split"
+          ]
+        },
+        "camera": {
+          "anyOf": [
+            {
+              "enum": [
+                "static",
+                "followActive",
+                "pushIn",
+                "pan",
+                "pullBack"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "mode"
+              ],
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "static",
+                    "followActive",
+                    "pushIn",
+                    "pan",
+                    "pullBack"
+                  ]
+                },
+                "zoom": {
+                  "type": "number",
+                  "minimum": 0.9,
+                  "maximum": 1.35
+                },
+                "fromZoom": {
+                  "type": "number",
+                  "minimum": 0.9,
+                  "maximum": 1.35
+                },
+                "fromX": {
+                  "type": "number"
+                },
+                "toX": {
+                  "type": "number"
+                }
+              }
+            }
+          ]
         }
       }
     },
@@ -233,7 +300,8 @@
             "whoosh",
             "hit",
             "correct",
-            "wrong"
+            "wrong",
+            "none"
           ]
         },
         "pop": {
@@ -305,6 +373,85 @@
           "type": "number",
           "minimum": -2,
           "maximum": 10
+        },
+        "preset": {
+          "enum": [
+            "pop",
+            "settle",
+            "drop",
+            "stretch",
+            "slideLeft",
+            "slideRight"
+          ]
+        },
+        "entrance": {
+          "enum": [
+            "pop",
+            "settle",
+            "drop",
+            "stretch",
+            "slideLeft",
+            "slideRight"
+          ]
+        },
+        "exit": {
+          "enum": [
+            "shrinkPop",
+            "slideLeft",
+            "dropOut",
+            "none"
+          ]
+        },
+        "impact": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "enum": [
+                "reveal",
+                "mistake",
+                "none"
+              ]
+            }
+          ]
+        },
+        "steady": {
+          "type": "boolean"
+        },
+        "keepBright": {
+          "type": "boolean"
+        },
+        "carryId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "pos": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.95
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.95
+            },
+            "w": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 1
+            },
+            "h": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 1
+            }
+          }
         }
       },
       "allOf": [

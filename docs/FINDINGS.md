@@ -185,3 +185,9 @@
 - Added delivery style presets (`hook`, `obstacle`, `story`, `explain`, `hard_step`, `pre_reveal`, `reveal`, `practice`, `recap`), `prePause` before reveals, SHA-256 content-addressed caching in `.cache/voice/`, and measured PCM speech-island alignment for `at` word anchors.
 - Observed `key_1` returning HTTP 429 on one call while `key_2..key_6` succeeded immediately, confirming rotation across keys 1..6 handles independent quotas cleanly; `GEMINI_API_KEY_BACKUP` is only invoked if all 6 primary keys fail, and total failure exits non-zero (no robotic fallback).
 - Added `tests/voice.test.mjs`, updated `lessons/lesson.schema.json`, `scripts/render.mjs` (also exports MP3), and `.github/workflows/render.yml`.
+
+## 2026-12-18 — F4: Motion system rebuilt
+- Added `engine/motion.mjs`: shared spring presets (`pop`, `settle`, `drop`, `stretch`) with anticipation, overshoot, follow-through, and squash-and-stretch; purposeful entrances/exits; camera rig (`pushIn`, `pan`, `pullBack`, `followActive` with safe pan clamps); reveal/mistake impact bursts (shake + flash + radial particles).
+- Upgraded `engine/strokes.mjs` and `scripts/math.mjs`: natural variable-speed stroke easing + visible glowing pen tip; MathJax SVG per-glyph reveal in natural TeX reading order eliminating mid-character slicing.
+- Upgraded `engine/board.jsx` & `engine/index.jsx`: cross-scene `CarryBridge` object carry-over (`carryId`), completed-step dimming + spotlight bar, fixed `countdown` completion exit (no stuck `(0)`), fixed non-looping impact SFX.
+- Added `tests/motion.test.mjs` (11/11 tests passing) and `lessons/motion-demo/lesson.json`, verified visually via local draft frames.

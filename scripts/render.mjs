@@ -40,8 +40,10 @@ for(const format of requested.formats){
     if(parsed.voiceStats)voiceStats[format]=parsed.voiceStats;
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
     for(const scene of tracks[format]) for(const a of scene.actions){
-      const sound=a.sfx??({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",recap:"correct"}[a.kind]);
-      if(sound)a.audio=`sfx/${sound}.wav`;
+      const impactSound = a.impact==="mistake"||a.color==="rose" ? "wrong" : (a.impact==="reveal"||a.impact===true||a.pop) ? "hit" : null;
+      const defaultSound = impactSound ?? ({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",recap:"correct",swap:"whoosh",pointer:"whoosh",arrow:"whoosh"}[a.kind]);
+      const sound = a.sfx === "none" ? null : (a.sfx ?? defaultSound);
+      if(sound) a.audio = `sfx/${sound}.wav`;
     }
   } finally {await rm(temp,{force:true,recursive:true});}
 }

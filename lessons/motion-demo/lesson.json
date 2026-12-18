@@ -1,0 +1,272 @@
+{
+  "title": "SaltyLessons Motion System Demo",
+  "voice": "Charon",
+  "ttsModel": "gemini-3.8-flash-tts",
+  "formats": {
+    "long": [
+      {
+        "heading": "Four spring personalities",
+        "seconds": 2,
+        "transition": "slideLeft",
+        "focusMode": "all",
+        "camera": "static",
+        "actions": [
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "POP: snap + overshoot",
+            "color": "teal",
+            "preset": "pop",
+            "sfx": "pop",
+            "seconds": 0.9,
+            "pos": {
+              "x": 0.0,
+              "y": 0.05,
+              "w": 0.45,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "SETTLE: steady arrival",
+            "color": "ink",
+            "preset": "settle",
+            "steady": true,
+            "sfx": "write",
+            "seconds": 0.9,
+            "pos": {
+              "x": 0.55,
+              "y": 0.05,
+              "w": 0.45,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "write",
+            "start": 0,
+            "text": "DROP: gravity + squash",
+            "color": "gold",
+            "preset": "drop",
+            "sfx": "hit",
+            "seconds": 0.9,
+            "pos": {
+              "x": 0.0,
+              "y": 0.48,
+              "w": 0.45,
+              "h": 0.28
+            }
+          },
+          {
+            "kind": "swap",
+            "start": 0,
+            "words": [
+              "STRETCH",
+              "AND",
+              "SNAP"
+            ],
+            "color": "teal",
+            "preset": "stretch",
+            "sfx": "whoosh",
+            "seconds": 1.1,
+            "pos": {
+              "x": 0.55,
+              "y": 0.44,
+              "w": 0.45,
+              "h": 0.36
+            }
+          }
+        ],
+        "beats": [
+          {
+            "text": "Every element moves with weight: a snappy pop,",
+            "delivery": "hook",
+            "actions": [
+              0
+            ],
+            "pause": 0.15
+          },
+          {
+            "text": "a calm settle for working steps,",
+            "delivery": "explain",
+            "actions": [
+              1
+            ],
+            "pause": 0.15
+          },
+          {
+            "text": "a gravity drop with squash,",
+            "delivery": "explain",
+            "actions": [
+              2
+            ],
+            "pause": 0.15
+          },
+          {
+            "text": "and an elastic stretch.",
+            "delivery": "reveal",
+            "actions": [
+              3
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Push in, focus, carry",
+        "seconds": 2,
+        "transition": "wipe",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.15
+        },
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3) = \\,?",
+            "color": "gold",
+            "preset": "settle",
+            "steady": true,
+            "seconds": 1.2
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "2(-3) + (-2)(-3) = 0",
+            "color": "ink",
+            "preset": "settle",
+            "steady": true,
+            "seconds": 1.5
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3) = +6",
+            "color": "teal",
+            "preset": "pop",
+            "impact": "reveal",
+            "carryId": "result-eq",
+            "seconds": 1.1
+          }
+        ],
+        "beats": [
+          {
+            "text": "Working lines stay steady while completed steps dim out of the way.",
+            "delivery": "hard_step",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.2
+          },
+          {
+            "text": "Camera pushes in right onto the reveal, with impact shake and spark burst!",
+            "delivery": "reveal",
+            "prePause": 0.35,
+            "actions": [
+              2
+            ],
+            "pause": 0.4
+          }
+        ]
+      },
+      {
+        "heading": "Mistake vs reveal carry",
+        "seconds": 2,
+        "transition": "carry",
+        "camera": "pan",
+        "actions": [
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3) = +6",
+            "color": "teal",
+            "carryId": "result-eq",
+            "keepBright": true,
+            "sfx": "none",
+            "seconds": 0.6
+          },
+          {
+            "kind": "math",
+            "start": 0,
+            "tex": "(-2)(-3) \\neq -6",
+            "color": "rose",
+            "preset": "pop",
+            "impact": "mistake",
+            "seconds": 1.1
+          },
+          {
+            "kind": "arrow",
+            "start": 0,
+            "color": "teal",
+            "preset": "stretch",
+            "seconds": 0.9
+          }
+        ],
+        "beats": [
+          {
+            "text": "The confirmed answer glides straight into the next scene.",
+            "delivery": "explain",
+            "actions": [
+              0
+            ],
+            "pause": 0.2
+          },
+          {
+            "text": "Errors trigger a rose mistake impact, never a flat fade.",
+            "delivery": "obstacle",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.35
+          }
+        ]
+      },
+      {
+        "heading": "Pull back to recap",
+        "seconds": 2,
+        "transition": "zoomThrough",
+        "camera": "pullBack",
+        "focusMode": "all",
+        "actions": [
+          {
+            "kind": "recap",
+            "start": 0,
+            "text": "Motion directs the eye.",
+            "color": "teal",
+            "preset": "stretch",
+            "impact": "reveal",
+            "seconds": 1.1
+          },
+          {
+            "kind": "countdown",
+            "start": 0,
+            "seconds": 2,
+            "color": "gold",
+            "preset": "pop"
+          }
+        ],
+        "beats": [
+          {
+            "text": "Finally, the camera pulls back so the takeaway lands clean.",
+            "delivery": "recap",
+            "actions": [
+              0
+            ],
+            "pause": 0.2
+          },
+          {
+            "text": "And countdowns exit cleanly when time runs out.",
+            "delivery": "practice",
+            "actions": [
+              1
+            ],
+            "pause": 2.1
+          }
+        ]
+      }
+    ]
+  }
+}
