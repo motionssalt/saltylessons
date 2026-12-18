@@ -1,0 +1,480 @@
+{
+ "title": "What a derivative really is (benchmark 3)",
+ "voice": "Charon",
+ "ttsModel": "gemini-3.8-flash-tts",
+ "syncVersion": 3,
+ "formats": {
+  "long": [
+   {
+    "heading": "A slope at one point",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "A curve keeps bending, so how can it have a slope at just one point?",
+      "delivery": "hook",
+      "actions": [
+       0
+      ]
+     },
+     {
+      "text": "Here is the trick. Zoom in close enough, and any smooth curve starts to look like a straight line.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "prePause": 0.2
+     },
+     {
+      "text": "Pick a point on it. Now draw the one straight line that just touches the curve there.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "prePause": 0.2
+     },
+     {
+      "text": "That touching line is the tangent, and its steepness is the slope right here.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ]
+     },
+     {
+      "text": "Slide the point along, and watch the tangent tilt: steep going up, flat at the top, steep going down.",
+      "delivery": "explain",
+      "actions": [
+       4
+      ]
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "curve",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.1,
+       "w": 0.62,
+       "h": 0.78
+      },
+      "gen": "graph2",
+      "props": {
+       "fn": "1.6+1.2*sin(x)",
+       "xr": [
+        -0.3,
+        6.6
+       ],
+       "yr": [
+        -0.3,
+        3.4
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 0,
+       "x": null,
+       "tangent": 0
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "bending",
+         "rule": "noun"
+        },
+        "set": {
+         "draw": 1
+        },
+        "dur": 1.6
+       },
+       {
+        "cue": {
+         "word": "point",
+         "rule": "noun",
+         "beat": 2
+        },
+        "set": {
+         "x": 0.5
+        },
+        "dur": 0.5
+       },
+       {
+        "cue": {
+         "word": "touches",
+         "rule": "noun",
+         "beat": 2
+        },
+        "set": {
+         "tangent": 1
+        },
+        "dur": 0.7
+       },
+       {
+        "cue": {
+         "word": "Slide",
+         "rule": "noun",
+         "beat": 4
+        },
+        "set": {
+         "x": 1.1
+        },
+        "dur": 1.4,
+        "ease": "morph"
+       },
+       {
+        "cue": {
+         "word": "flat",
+         "rule": "punch",
+         "beat": 4
+        },
+        "set": {
+         "x": 1.5708
+        },
+        "dur": 0.9,
+        "ease": "morph"
+       },
+       {
+        "cue": {
+         "word": "down",
+         "rule": "noun",
+         "beat": 4
+        },
+        "set": {
+         "x": 3.3
+        },
+        "dur": 1.0,
+        "ease": "morph"
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "Zoom",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.7,
+       "y": 0.06,
+       "w": 0.26,
+       "h": 0.1
+      },
+      "text": "zoom in close",
+      "color": "teal"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "touches",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.7,
+       "y": 0.2,
+       "w": 0.26,
+       "h": 0.12
+      },
+      "text": "one touching line",
+      "color": "gold"
+     },
+     {
+      "kind": "arrow",
+      "cue": {
+       "word": "slope",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.68,
+       "y": 0.36,
+       "w": 0.14,
+       "h": 0.1
+      },
+      "color": "gold"
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "flat",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.68,
+       "y": 0.62,
+       "w": 0.3,
+       "h": 0.14
+      },
+      "tex": "\\text{steep}\\;\\to\\;\\text{flat}\\;\\to\\;\\text{steep}",
+      "color": "gold",
+      "impact": "reveal"
+     }
+    ],
+    "concept": "Slope at a single point",
+    "metaphor": {
+     "id": "hill-tangent-slider",
+     "why_this_visual": "A hill with a sliding touch-line lets you feel steepness change point by point."
+    }
+   },
+   {
+    "heading": "Slope is a rate",
+    "seconds": 8,
+    "transition": "carry",
+    "camera": {
+     "mode": "pushIn",
+     "zoom": 1.06
+    },
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Why care? Because slope is a rate. If the curve is distance travelled, the slope is speed.",
+      "delivery": "story",
+      "actions": [
+       0,
+       1
+      ]
+     },
+     {
+      "text": "A steep tangent means fast, and a flat tangent means stopped.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ]
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "curve",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.1,
+       "w": 0.56,
+       "h": 0.78
+      },
+      "gen": "graph2",
+      "props": {
+       "fn": "1.6+1.2*sin(x)",
+       "xr": [
+        -0.3,
+        6.6
+       ],
+       "yr": [
+        -0.3,
+        3.4
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 1,
+       "x": 1.1,
+       "tangent": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "steep",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "x": 0.4
+        },
+        "dur": 0.8,
+        "ease": "morph"
+       },
+       {
+        "cue": {
+         "word": "flat",
+         "rule": "punch",
+         "beat": 1
+        },
+        "set": {
+         "x": 1.5708
+        },
+        "dur": 1.0,
+        "ease": "morph"
+       }
+      ]
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "speed",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.66,
+       "y": 0.1,
+       "w": 0.3,
+       "h": 0.7
+      },
+      "gen": "meter",
+      "props": {
+       "min": 0,
+       "max": 1.5,
+       "step": 0.5,
+       "unit": "",
+       "label": "speed"
+      },
+      "init": {
+       "value": 0.0
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "steep",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "value": 1.1
+        },
+        "dur": 0.8,
+        "ease": "spring"
+       },
+       {
+        "cue": {
+         "word": "stopped",
+         "rule": "punch",
+         "beat": 1
+        },
+        "set": {
+         "value": 0.0
+        },
+        "dur": 0.9,
+        "ease": "spring"
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "steep",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.66,
+       "y": 0.84,
+       "w": 0.3,
+       "h": 0.1
+      },
+      "text": "steep = fast",
+      "color": "gold"
+     }
+    ],
+    "concept": "Slope is a rate of change",
+    "metaphor": {
+     "id": "distance-curve-speed-gauge",
+     "why_this_visual": "A speed gauge beside the curve shows that steepness is how fast something changes."
+    }
+   },
+   {
+    "heading": "The derivative",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "So the derivative is just a number that tells you how fast things change, right at that moment.",
+      "delivery": "pre_reveal",
+      "actions": [
+       0
+      ],
+      "prePause": 0.3
+     },
+     {
+      "text": "At the top, it reads zero, because for one instant nothing is changing.",
+      "delivery": "reveal",
+      "actions": [
+       1,
+       2
+      ]
+     },
+     {
+      "text": "Slope is the story of change.",
+      "delivery": "recap",
+      "actions": [
+       3
+      ],
+      "prePause": 0.3
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "derivative",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.18,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "tex": "f'(x)=\\text{slope at } x",
+      "color": "ink",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "zero",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.46,
+       "w": 0.4,
+       "h": 0.2
+      },
+      "tex": "f'(x)=0",
+      "color": "teal",
+      "impact": "reveal"
+     },
+     {
+      "kind": "underline",
+      "cue": {
+       "word": "nothing",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.46,
+       "w": 0.4,
+       "h": 0.2
+      },
+      "color": "gold"
+     },
+     {
+      "kind": "recap",
+      "cue": {
+       "word": "story",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.72,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "text": "Slope tells the story of change"
+     }
+    ],
+    "concept": "Slope is a rate of change",
+    "metaphor": {
+     "id": "derivative-as-number",
+     "why_this_visual": "One number read off the touching line says how fast things change at that instant."
+    }
+   }
+  ]
+ }
+}

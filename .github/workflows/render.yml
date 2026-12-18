@@ -26,6 +26,7 @@ jobs:
     outputs:
       lesson: ${{ steps.request.outputs.lesson }}
       quality: ${{ steps.request.outputs.quality }}
+      tag: ${{ steps.request.outputs.tag }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -121,8 +122,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           LESSON: ${{ needs.render.outputs.lesson }}
           QUALITY: ${{ needs.render.outputs.quality }}
+          REQ_TAG: ${{ needs.render.outputs.tag }}
         run: |
           tag="lesson-${LESSON}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          if [ -n "$REQ_TAG" ]; then
+            if gh release view "$REQ_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "::error title=tag exists::never overwrite release $REQ_TAG"; exit 1; fi
+            tag="$REQ_TAG"
+          fi
           extra=()
           if [[ "$QUALITY" == draft ]]; then extra+=(--prerelease); fi
           # gh cannot upload directories: zip each one, then upload plain files only
