@@ -271,3 +271,6 @@ final-gate.mjs requires lessons/<slug>/STATE.json approvals (draftRun, lessonSha
 
 ## G9 session 6
 negative-times-negative-v2 authored via lessons/negative-times-negative-v2/build.py (spoken text only there; SCRIPT.md and lesson.json generated). Stroke font is ASCII only (− and × are mapped); recap text max 42 chars; cue words are validated against beat text. `turn` generator now takes angle 0..2 half-turns and a `len` state.
+
+## Alignment cache bug (run 50294121433)
+Final render of benchmark-3 failed: "alignment source is estimate". Root cause: scripts/align.py returned cached entries whatever their source, so an earlier "estimate" entry (whisper not available at that moment) was reused forever. Consequence: the benchmark draft sync reports (rev1-rev3) were computed on ESTIMATED word times, not real alignment; only sync-test (run 50286288699) had real whisper. Fix: cached estimates are never trusted; whisper is retried. Benchmark sync must be re-verified on the final run's report.

@@ -63,7 +63,10 @@ def align_beat(wav: Path, text: str, duration: float):
     h = hashlib.sha256(wav.read_bytes() + text.encode()).hexdigest()
     f = CACHE / f"{h}.json"
     if f.exists():
-        d = json.loads(f.read_text()); return d["words"], d["source"]
+        d = json.loads(f.read_text())
+        if d["source"] == "whisper":
+            return d["words"], d["source"]
+        # a cached "estimate" is never trusted: retry real alignment (the model may simply not have been installed that time)
     try:
         asr = _transcribe(wav)
         mapped = map_asr_to_script(words, asr, duration)
