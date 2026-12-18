@@ -355,7 +355,11 @@ class GeminiTTSClient:
         delays = [8, 15, 25, 40, 60, 60, 60, 60]
         for attempt in range(len(delays) + 1):
             try:
-                return self._synthesize_once(*args, **kwargs)
+                calls_before = self.stats["apiCalls"]
+                result = self._synthesize_once(*args, **kwargs)
+                if self.stats["apiCalls"] > calls_before:
+                    time.sleep(4)  # pace real API calls (not cache hits) to stay under per-minute quotas
+                return result
             except RuntimeError as e:
                 transient = ("429" in str(e)) or ("503" in str(e)) or ("500" in str(e))
                 if not transient or attempt == len(delays):

@@ -44,7 +44,7 @@ for(const format of requested.formats){
     execFileSync(
       "python3",
       ["scripts/voice.py",src,dest,requested.slug,format,lesson.voice??"",lesson.ttsModel??""],
-      {stdio:"inherit",timeout:360000}
+      {stdio:"inherit",timeout:4200000}
     );
     const parsed=JSON.parse(await readFile(dest,"utf8"));
     tracks[format]=parsed.scenes??parsed;

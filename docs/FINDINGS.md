@@ -288,3 +288,6 @@ A ~60-beat lesson exhausted all six keys plus backup within one pass; synthesize
 
 ## G9 v2 draft failure 2 (run 50301519171): alignment matched only 75%
 TTS retry rounds worked (clips generated), but the sign-rule script is full of numbers. faster-whisper writes numerals ("-3", "+6", "30") while the verbatim script spells them ("minus three", "thirty"), so the word match fell under the 0.8 floor. Fix: align.expand_asr() turns numerals into spoken words (minus/plus prefix, 0..999999) and splits the time evenly, before mapping; tests in tests/test_align.py. The 0.8 floor stays: a low match still fails the render instead of falling back to an estimate.
+
+## G9 v2 draft failure 3 (run 50302085199): voice step timed out
+Alignment now passes; the ~45-beat lesson keeps hitting Gemini 429s across all keys and the 6-minute spawnSync timeout in render.mjs killed voice.py mid-retry. Fixes: timeout raised to 70 min (job limit 90); real API calls are paced 4 s apart; clips already generated survive in the voice cache (saved even on failure), so each re-run continues where the last stopped.
