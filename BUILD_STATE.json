@@ -1,539 +1,550 @@
 {
- "research": {
-  "project": "saltylessons",
-  "repo": "motionssalt/saltylessons",
-  "goal": "Content and delivery study of @calculusphile",
-  "status": "complete",
-  "queue": [
-   {
-    "id": "R1",
-    "title": "Collect video list and pick sample",
+  "research": {
+    "project": "saltylessons",
+    "repo": "motionssalt/saltylessons",
+    "goal": "Content and delivery study of @calculusphile",
     "status": "complete",
-    "notes": "Collected 9 regular uploads and selected 12 Shorts across newest, public-view, weak-view, and topic-diverse criteria."
-   },
-   {
-    "id": "R2",
-    "title": "Analyse long videos",
-    "status": "complete",
-    "notes": "Processed all 9 regular uploads audiovisually; 7 are clearly long-form and 2 are short visual uploads."
-   },
-   {
-    "id": "R3",
-    "title": "Analyse Shorts",
-    "status": "complete",
-    "notes": "Processed 11 of 12 Shorts audiovisually; one analyzer call failed with a 403 permission error and is explicitly marked inferred."
-   },
-   {
-    "id": "R4",
-    "title": "Write REPORT.md",
-    "status": "complete",
-    "notes": "Report answers hook, structure, explanation, voice, attention, memory, packaging, performance, and weaknesses separately for regular uploads and Shorts."
-   },
-   {
-    "id": "R5",
-    "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims",
-    "status": "complete",
-    "notes": "Playbook and self-contained package written; local unit tests and GitHub Actions workflow added."
-   }
-  ],
-  "next_steps": [],
-  "decisions": [
-   "Use only public, permitted sources; label each video claim watched, transcript only, or inferred.",
-   "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
-   "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
-   "Treat public views as a packaging signal only; do not claim private retention causes.",
-   "Use the channel page\u2019s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
-  ],
-  "known_issues": [
-   "YouTube transcript requests were blocked by IP restriction.",
-   "Direct video-page navigation returned an unusual-traffic page.",
-   "The analyzer failed for Short oVKv0ggFxEc with a 403 permission error; its entry contains no content claims.",
-   "Exact words-per-minute measurements and private retention data were unavailable."
-  ],
-  "last_updated": "2026-12-18T01:55:00+01:00",
-  "last_session_note": "All research deliverables written; validation tests and GitHub Actions workflow added. Run tests, commit, push, and verify the GitHub raw link."
- },
- "engine_build": {
-  "status": "complete",
-  "queue": [
-   {
-    "id": "E1",
-    "title": "Foundation",
-    "status": "complete",
-    "notes": "Verified 10-second private H.264 release."
-   },
-   {
-    "id": "E2",
-    "title": "Core board",
-    "status": "complete",
-    "notes": "Reviewed worked-equation frames in both formats, including cross-row term cue. Mid-flight layering can be improved."
-   },
-   {
-    "id": "E3",
-    "title": "Voice and sound",
-    "status": "complete",
-    "notes": "Edge TTS, eSpeak fallback, local CC0 effects, level thresholds, SRT timings and audible caption windows verified."
-   },
-   {
-    "id": "E4",
-    "title": "Library and schema",
-    "status": "complete",
-    "notes": "Schema and catalogue tested; expanded demo 50202307357 released and reviewed. Four-up diagrams use small labels."
-   },
-   {
-    "id": "E5",
-    "title": "Proof lessons",
-    "status": "complete",
-    "notes": "English and both maths finals verified and published."
-   },
-   {
-    "id": "E6",
-    "title": "Site",
-    "status": "complete",
-    "notes": "Production signed login succeeds; wrong passcode and unauthenticated prompts receive 401. Replace the temporary passcode."
-   },
-   {
-    "id": "E7",
-    "title": "End-to-end test",
-    "status": "complete",
-    "notes": "Production prompt generated and used to author slope video; final published. Duration overshot the requested range; template guidance strengthened."
-   }
-  ],
-  "completed": [
-   "E1",
-   "E2",
-   "E3",
-   "E4",
-   "E5",
-   "E6",
-   "E7"
-  ],
-  "next_steps": [
-   "Set a personal Production SITE_PASSCODE in the Cloudflare Dashboard."
-  ],
-  "decisions": [
-   "No host front-end is required here; do not modify host-frontend/.",
-   "Use pinned Remotion 4; individual creator is covered per https://www.remotion.dev/license."
-  ],
-  "known_issues": [
-   "Manual GitHub API workflow dispatch returned HTTP 404 with this credential; use .ci/render-request.json or a token with Actions write authorization.",
-   "One automated equation release returned 403 and was recovered by publishing the verified CI artifacts with the authorized repo credential.",
-   "eSpeak NG is the offline fallback, not a natural voice.",
-   "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
-   "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
-   "The slope final ran 80.53 s, over the generated brief\u2019s 45\u201365 s target. The deployed template now requires measuring against the target before final."
-  ],
-  "deployment": {
-   "urls": {
-    "site": "https://saltylessons.pages.dev"
-   },
-   "release_tags": [
-    "lesson-library-demo-50202307357-1",
-    "lesson-equation-demo-50202304777-1",
-    "lesson-slope-rate-of-change-50201979791-1",
-    "lesson-your-youre-50201869770-1",
-    "lesson-slope-rate-of-change-50201567484-1",
-    "lesson-negative-times-negative-50201565809-1",
-    "lesson-your-youre-50201286497-1",
-    "lesson-library-demo-50201262678-1",
-    "lesson-equation-demo-50200746323-1",
-    "lesson-smoke-50200530111-1",
-    "lesson-negative-times-negative-50202250092-1"
-   ],
-   "secret_names": [
-    "SITE_PASSCODE",
-    "SESSION_SECRET"
-   ],
-   "render_minutes": {
-    "smoke": 0.47,
-    "equation-demo": 0.6,
-    "library-demo": 1.29,
-    "negative-times-negative-draft": 3.25,
-    "your-youre-final": 1.91,
-    "slope-rate-of-change-final": 2.5,
-    "negative-times-negative-final": 5.47
-   }
+    "queue": [
+      {
+        "id": "R1",
+        "title": "Collect video list and pick sample",
+        "status": "complete",
+        "notes": "Collected 9 regular uploads and selected 12 Shorts across newest, public-view, weak-view, and topic-diverse criteria."
+      },
+      {
+        "id": "R2",
+        "title": "Analyse long videos",
+        "status": "complete",
+        "notes": "Processed all 9 regular uploads audiovisually; 7 are clearly long-form and 2 are short visual uploads."
+      },
+      {
+        "id": "R3",
+        "title": "Analyse Shorts",
+        "status": "complete",
+        "notes": "Processed 11 of 12 Shorts audiovisually; one analyzer call failed with a 403 permission error and is explicitly marked inferred."
+      },
+      {
+        "id": "R4",
+        "title": "Write REPORT.md",
+        "status": "complete",
+        "notes": "Report answers hook, structure, explanation, voice, attention, memory, packaging, performance, and weaknesses separately for regular uploads and Shorts."
+      },
+      {
+        "id": "R5",
+        "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims",
+        "status": "complete",
+        "notes": "Playbook and self-contained package written; local unit tests and GitHub Actions workflow added."
+      }
+    ],
+    "next_steps": [],
+    "decisions": [
+      "Use only public, permitted sources; label each video claim watched, transcript only, or inferred.",
+      "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
+      "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
+      "Treat public views as a packaging signal only; do not claim private retention causes.",
+      "Use the channel page’s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
+    ],
+    "known_issues": [
+      "YouTube transcript requests were blocked by IP restriction.",
+      "Direct video-page navigation returned an unusual-traffic page.",
+      "The analyzer failed for Short oVKv0ggFxEc with a 403 permission error; its entry contains no content claims.",
+      "Exact words-per-minute measurements and private retention data were unavailable."
+    ],
+    "last_updated": "2026-12-18T01:55:00+01:00",
+    "last_session_note": "All research deliverables written; validation tests and GitHub Actions workflow added. Run tests, commit, push, and verify the GitHub raw link."
   },
-  "last_updated": "2026-12-18T01:41:05.472Z",
-  "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
- },
- "fix_round_2": {
-  "status": "complete",
-  "queue": [
-   {
-    "id": "F1",
-    "title": "Passcode",
+  "engine_build": {
     "status": "complete",
-    "notes": "Run 50205999493: SITE_PASSCODE and fresh SESSION_SECRET set, redeployed; live check wrong=401, new=200. Old sessions invalid (cookie HMAC includes passcode and new session secret). Min length lowered 16->12."
-   },
-   {
-    "id": "F2",
-    "title": "Diagnose",
-    "status": "complete",
-    "notes": "Audited released MP4s (contact sheets + 0.5s sequences) and engine/voice source; 10 root causes with exact timestamps logged in docs/QUALITY_AUDIT.md."
-   },
-   {
-    "id": "F3",
-    "title": "Natural voice with Gemini TTS",
-    "status": "complete",
-    "notes": "Gemini TTS (gemini-3.8-flash-tts, Charon) with delivery presets, key rotation 1..6 + backup, SHA-256 cache, and speech-island alignment. Released 30s sample as lesson-voice-sample-50209095464-1 (renderMinutes=1.1)."
-   },
-   {
-    "id": "F4",
-    "title": "Motion system",
-    "status": "complete",
-    "notes": "Motion system complete & verified: springs (pop/settle/drop/stretch), camera rig (pushIn/pan/pullBack/followActive), impacts, CarryBridge, pen-tip glyph reveal. Released lesson-motion-demo-50212254467-1."
-   },
-   {
-    "id": "F5",
-    "title": "Story scenes",
-    "status": "complete",
-    "notes": "Rich layered StoryCar, StoryPerson (walk/think/aha/oops), StoryMoney, StoryClock, StoryScales, and StoryNumberLine released cleanly as lesson-library-demo-50213237411-1."
-   },
-   {
-    "id": "F6",
-    "title": "Benchmark scene",
-    "status": "complete",
-    "notes": "31.55s landscape negative x negative benchmark (3 audited revisions, timed storyboard, Gemini TTS, layered car/clock/numberLine/person, CarryBridge) released as lesson-benchmark-50214171558-1."
-   },
-   {
-    "id": "F7",
-    "title": "Full videos",
-    "status": "complete",
-    "notes": "Remade and released both proof lessons with storyboards, frame checks, and Gemini TTS: your-youre (lesson-your-youre-50216768549-1) and negative-times-negative long+teaser (lesson-negative-times-negative-50217961950-1)."
-   },
-   {
-    "id": "F8",
-    "title": "Make quality repeatable",
-    "status": "complete",
-    "notes": "Updated lesson.schema.json, docs/LIBRARY.md, scripts/validate.mjs, scripts/final-gate.mjs (requires STORYBOARD.md + frame-review notes), tests/quality-gate.test.mjs (13/13 pass), site/template.md, and auto-deploy workflow (50217961961 verified live)."
-   }
-  ],
-  "decisions": [
-   "Secrets stored as GitHub Actions secrets (CLOUDFLARE_*, FREESOUND_API_KEY, NEW_SITE_PASSCODE, GEMINI_API_KEY_1..6, GEMINI_API_KEY_BACKUP). Values never written to files."
-  ],
-  "known_issues": [
-   "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
-  ],
-  "next_step": "All fix_round_2 items F1-F8 complete.",
-  "last_updated": "2026-12-18T03:36:36Z",
-  "releases": {
-   "voice-sample": "lesson-voice-sample-50209095464-1",
-   "motion-demo": "lesson-motion-demo-50212254467-1",
-   "library-demo": "lesson-library-demo-50213237411-1",
-   "benchmark": "lesson-benchmark-50214171558-1",
-   "your-youre": "lesson-your-youre-50216768549-1",
-   "negative-times-negative": "lesson-negative-times-negative-50217961950-1"
+    "queue": [
+      {
+        "id": "E1",
+        "title": "Foundation",
+        "status": "complete",
+        "notes": "Verified 10-second private H.264 release."
+      },
+      {
+        "id": "E2",
+        "title": "Core board",
+        "status": "complete",
+        "notes": "Reviewed worked-equation frames in both formats, including cross-row term cue. Mid-flight layering can be improved."
+      },
+      {
+        "id": "E3",
+        "title": "Voice and sound",
+        "status": "complete",
+        "notes": "Edge TTS, eSpeak fallback, local CC0 effects, level thresholds, SRT timings and audible caption windows verified."
+      },
+      {
+        "id": "E4",
+        "title": "Library and schema",
+        "status": "complete",
+        "notes": "Schema and catalogue tested; expanded demo 50202307357 released and reviewed. Four-up diagrams use small labels."
+      },
+      {
+        "id": "E5",
+        "title": "Proof lessons",
+        "status": "complete",
+        "notes": "English and both maths finals verified and published."
+      },
+      {
+        "id": "E6",
+        "title": "Site",
+        "status": "complete",
+        "notes": "Production signed login succeeds; wrong passcode and unauthenticated prompts receive 401. Replace the temporary passcode."
+      },
+      {
+        "id": "E7",
+        "title": "End-to-end test",
+        "status": "complete",
+        "notes": "Production prompt generated and used to author slope video; final published. Duration overshot the requested range; template guidance strengthened."
+      }
+    ],
+    "completed": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "next_steps": [
+      "Set a personal Production SITE_PASSCODE in the Cloudflare Dashboard."
+    ],
+    "decisions": [
+      "No host front-end is required here; do not modify host-frontend/.",
+      "Use pinned Remotion 4; individual creator is covered per https://www.remotion.dev/license."
+    ],
+    "known_issues": [
+      "Manual GitHub API workflow dispatch returned HTTP 404 with this credential; use .ci/render-request.json or a token with Actions write authorization.",
+      "One automated equation release returned 403 and was recovered by publishing the verified CI artifacts with the authorized repo credential.",
+      "eSpeak NG is the offline fallback, not a natural voice.",
+      "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
+      "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
+      "The slope final ran 80.53 s, over the generated brief’s 45–65 s target. The deployed template now requires measuring against the target before final."
+    ],
+    "deployment": {
+      "urls": {
+        "site": "https://saltylessons.pages.dev"
+      },
+      "release_tags": [
+        "lesson-library-demo-50202307357-1",
+        "lesson-equation-demo-50202304777-1",
+        "lesson-slope-rate-of-change-50201979791-1",
+        "lesson-your-youre-50201869770-1",
+        "lesson-slope-rate-of-change-50201567484-1",
+        "lesson-negative-times-negative-50201565809-1",
+        "lesson-your-youre-50201286497-1",
+        "lesson-library-demo-50201262678-1",
+        "lesson-equation-demo-50200746323-1",
+        "lesson-smoke-50200530111-1",
+        "lesson-negative-times-negative-50202250092-1"
+      ],
+      "secret_names": [
+        "SITE_PASSCODE",
+        "SESSION_SECRET"
+      ],
+      "render_minutes": {
+        "smoke": 0.47,
+        "equation-demo": 0.6,
+        "library-demo": 1.29,
+        "negative-times-negative-draft": 3.25,
+        "your-youre-final": 1.91,
+        "slope-rate-of-change-final": 2.5,
+        "negative-times-negative-final": 5.47
+      }
+    },
+    "last_updated": "2026-12-18T01:41:05.472Z",
+    "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
   },
-  "render_minutes": {
-   "voice-sample-final": 1.1,
-   "motion-demo-final": 1.43,
-   "library-demo-final": 1.37,
-   "benchmark-final": 1.48,
-   "your-youre-final": 2.25,
-   "negative-times-negative-final": 2.36,
-   "round2_total_ci_minutes": 34.05
-  }
- },
- "differential_equations": {
-  "status": "complete",
-  "release": "lesson-differential-equations-50261693958-1",
-  "decisions": [
-   "Source brief truncated at Module 5; taught Modules 1-5 and bridged to second order.",
-   "Built both long and standalone teaser; teaser extended to 68 s to meet 60-120 s."
-  ],
-  "known_issues": [
-   "Long is ~155 s, shorter than playbook range.",
-   "Teaser lower third empty.",
-   "Engine ln glyph gap."
-  ]
- },
- "fix_round_3": {
-  "status": "complete",
-  "started": "2026-12-18",
-  "queue": [
-   {
-    "id": "G1",
-    "title": "Diagnose against the research",
+  "fix_round_2": {
     "status": "complete",
-    "notes": "docs/QUALITY_AUDIT_2.md; scripts/audit-video.py"
-   },
-   {
-    "id": "G2",
-    "title": "Script integrity and length gate",
-    "status": "complete",
-    "notes": "scripts/script-gate.mjs, tests/script-gate.test.mjs (7 tests incl. synthetic 1550-word lesson ~13 min; forced 2 min and 1.5x speed fail); wired into scripts/render.mjs before TTS (verbatim) and after TTS (duration/wpm/concept/step); schema caps relaxed; demo reels marked gateExempt"
-   },
-   {
-    "id": "G2b",
-    "title": "Switch voice to Fish Audio",
-    "status": "complete",
-    "notes": "FISH_AUDIO_API_KEY secret stored; s3-pro-free probe verified (docs/FISH_AUDIO_NOTES.md); 7 voices auditioned & published (fish-voice-audition-v1; default adrian @ 0.90, 2nd sarah @ 0.86); scripts/voice.py Fish Audio primary + Gemini fallback + streaming RIFF fix + SHA-256 hash cache; 60s sample verified 0 API calls / 7 cacheHits on 2nd run (lesson-voice-sample-50322934035-1, 71.5s, -14.0 LUFS); 3m sample verified (lesson-fish-3m-sample-50314974293-1, 193.6s, 416w, 136.7 WPM, ratio 0.99, 6/6 whisper, 29/29 cues ok)."
-   },
-   {
-    "id": "G3",
-    "title": "Sync system (forced alignment)",
-    "status": "complete",
-    "notes": "faster-whisper forced alignment verified on Fish Audio output across voice-sample, fish-3m-sample (29/29 cues), benchmark-3-v2 (18/18 cues, noun -213..-180ms, punch +153..+165ms, count -60..-40ms, cuts >=1278ms), your-youre-v2 (27/27 cues), negative-times-negative-v2 (145+17 checks). Fixed keyTimes emission + delay + scene duration extension in voice.py so keyframes animate on exact word times."
-   },
-   {
-    "id": "G4",
-    "title": "Light theme default & phone legibility",
-    "status": "complete",
-    "notes": "Light theme default (#FAF7F2/#E2DFD7/#1A1A1A/#E75E2E/#2E50E9); KEEP THIS / recap card deleted from board.jsx, schema, presets.mjs, LIBRARY.md, template.md; phone floors enforced (text>=26, labels>=36, eq>=64, strokes>=3px) via legibility-check.mjs (including settled keyframe states) + ~400px blur-check.py (0 blur errors across verified drafts)."
-   },
-   {
-    "id": "G5",
-    "title": "Motion system rebuilt",
-    "status": "complete",
-    "notes": "Editorial easing default for working text/equations/diagrams; expressive bounce (8-12% overshoot) and 4-8px impact shake (200-300ms, max 1/20s) on tactile/reveal/mistake; fixed critical keyTimes emission bug in voice.py plus fallbacks in board.jsx/mixer.py/motion-plan.mjs so every keyed action animates and plans pulses live; verified in motion-immersion-demo (50331250865), benchmark-3-v2, your-youre-v2, and negative-times-negative-v2 drafts & finals."
-   },
-   {
-    "id": "G5b",
-    "title": "Immersion (enacts, zoom scales, 3D layer)",
-    "status": "complete",
-    "notes": "enacts required on every cue (immersion-check.mjs + visual-review.mjs, 0 errors across all 6 Round 3 slugs); Graph2 1x->80x re-sampling zoom verified live in benchmark-3-v2 (80x flattening) and motion-immersion-demo (75x); Three.js Scene3D (12 shapes, orbit, tilted glass cut plane, TubeGeometry arch, axis label bounds clamp) verified live on CI; per-cue visual inspection performed on drafts and finals."
-   },
-   {
-    "id": "G6",
-    "title": "Fresh visuals per lesson",
-    "status": "complete",
-    "notes": "freshness-check.mjs (metaphor id + why_this_visual vs prior 5 in HISTORY.json) + 14 parameterized generators in engine/visuals.jsx; widened Tiles padding and scaled Person in tall boxes; benchmark-3-v2, your-youre-v2, negative-times-negative-v2 each use distinct metaphors."
-   },
-   {
-    "id": "G7",
-    "title": "Sound: Fish voice, foley, ambient music",
-    "status": "complete",
-    "notes": "mixer.py (-14 LUFS voice, 80Hz HPF, music beds {calm,curious,tense,resolve}-{0,1}.mp3 varied by hash/mood, -3dB ducking, pause swell, mute on timers, tactile foley <= -20.5 dBFS limited) + CI ebur128 loudness gate; replaced whoosh defaults with paper slide; verified across drafts (-14.0 to -14.1 LUFS, music -22.4 to -23.6 dB)."
-   },
-   {
-    "id": "G8",
-    "title": "Benchmark scene (merged round 3)",
-    "status": "complete",
-    "notes": "benchmark-3-v2 completed 4 audited revisions (draft rev 4: 50331242926) and released final 1920x1080 under new non-prerelease tag benchmark-3-v2 (run 50334722463, 16.15 MB, original benchmark-3 untouched). 79.3s vs T_expected 66.0s (ratio 1.20, 144w, 124 WPM, Fish adrian s3-pro-free, 6/6 cache hits), 5/5 real whisper, 22/22 sync checks ok (noun -213..-180ms, count -60..-40ms, punch +153..+165ms, cuts 1278..3260ms), 18/18 blur frames crisp, -14.04 LUFS, music -23.19 dB, SFX -21.0 dBFS (9 events), 12.19 render min."
-   },
-   {
-    "id": "G9",
-    "title": "Remake proof lessons",
-    "status": "complete",
-    "notes": "Both proof lessons remade and released at full 1080p under new non-prerelease tags: (1) your-youre-v2 (tag your-youre-v2, run 50334709862, 1920x1080, 29.00 MB): 170.4s vs T_expected 159.7s (ratio 1.07, 339w, 133.3 WPM, Fish sarah s3-pro-free, 17/17 cache hits), 6/6 whisper, 32/32 sync ok (noun -210..-185ms, count -65ms, punch +142..+157ms, cuts 1148..3435ms), 24/24 blur crisp, -14.01 LUFS, music -22.02 dB (-40 dB timer mute), SFX -21.0 dBFS (17 events), 7.89 render min. (2) negative-times-negative-v2 long (tag negative-times-negative-v2, run 50339530797, 1920x1080, 60.35 MB): 683.2s (11m23s) vs T_expected 635.6s (ratio 1.07, 1349w, 127.9 WPM, Fish adrian s3-pro-free, 49/49 cache hits), 31/31 whisper, 145/145 sync ok (noun -213..-180ms, count -67..-38ms, punch +133..+160ms, cuts 1052..1740ms), 24/24 blur crisp, -14.03 LUFS, music -22.67 dB (-40 dB timer mute), SFX -21.0 dBFS (47 events), 30.85 render min. (3) negative-times-negative-v2 teaser (tag negative-times-negative-v2-teaser, run 50334738194, 1080x1920, 8.04 MB): 85.5s (within 60-120s window, 156w, 126.4 WPM, Fish adrian), 4/4 whisper, 17/17 sync ok (noun -207..-183ms, punch +140..+153ms, cuts 1583..6050ms), 14/14 blur crisp, -14.05 LUFS, music -22.45 dB, SFX -21.0 dBFS (4 events), 5.06 render min."
-   },
-   {
-    "id": "G10",
-    "title": "Make repeatable, deploy site",
-    "status": "complete",
-    "notes": "Updated lessons/lesson.schema.json, docs/LIBRARY.md, scripts/final-gate.mjs (s3-pro-free requirement), lessons/HISTORY.json (added benchmark-3-v2, your-youre-v2), site/template.md, and deploy-site.yml. Deployed and verified live on https://saltylessons.pages.dev (run 50331188555: wrong=401, new=200, storyboard=1, fish=1, script=1, enacts=1, metaphor=1)."
-   }
-  ],
-  "decisions": [
-   "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
-   "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
-   "Credentials used only via env var + git credential helper; never written to files.",
-   "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected.",
-   "FISH_AUDIO_API_KEY stored as GitHub Actions secret; Fish Audio s3-pro-free is primary TTS with Gemini rotation as fallback.",
-   "Merged Round 3 benchmark will release under a new tag (benchmark-3-v2) rather than overwriting existing benchmark-3 release.",
-   "Published negative-times-negative-v2 long and teaser as separate non-prerelease tags (negative-times-negative-v2 and negative-times-negative-v2-teaser) so they render in parallel on separate runners without colliding on tag overwrite protection.",
-   "Removed transient ambient focus-pulse outer rectangle (showBox=false in engine/board.jsx), keeping only the thin animated bottom underline; added +18px Tree vertical offset, shifted Balance label y 0.14->0.20, clamped Scene3D axis labels inside the viewport, and clamped Turn dashed arc vertical radius below the top label."
-  ],
-  "known_issues": [
-   "Sandbox cannot download Actions artifacts/logs directly; all CI renders publish assets via GitHub Releases.",
-   "Long 1080p pure-SVG renders take ~31 render minutes (~33 min wall) for an 11-minute lesson even with concurrency 4 and full TTS cache hits; 3D scenes using software WebGL (swangle) take ~12 render minutes for ~80s.",
-   "In benchmark-3-v2 Scenes 0-1, the very bottom skirt of the 3D hill meets the bottom border of the 3D canvas above its caption like a cutaway.",
-   "The TTS audio cache restores only the newest voice-Linux-* cache entry, so running two different lessons back-to-back can miss cached clips from the older run unless the long lesson starts right after its own draft.",
-   "Earlier draft runs on older workflow commits hit HTTP 403 in gh release create after render.yml was edited mid-flight; all 9 runs on the final workflow commit released without errors.",
-   "motion-immersion-demo was not re-rendered after the Scene3D axis label clamp (only its draft 50331250865 was inspected); the clamp is live in engine/scene3d.jsx and verified in benchmark-3-v2 final."
-  ],
-  "next_step": "All fix_round_3 items G1-G10 complete.",
-  "last_session_note": "Completed visual polish (pulse box removal, Tree/Balance/Scene3D/Turn spacing), inspected all 5 post-fix drafts, recorded approvals and HISTORY.json entries, and published all 4 full-1080p final releases under new non-prerelease tags with 100% real whisper alignment and zero gate failures.",
-  "last_updated": "2026-12-18T17:09:31Z",
-  "completed": [
-   "G1",
-   "G2",
-   "G2b",
-   "G3",
-   "G4",
-   "G5",
-   "G5b",
-   "G6",
-   "G7",
-   "G8",
-   "G9",
-   "G10"
-  ],
-  "releases": {
-   "fish-voice-audition": "fish-voice-audition-v1",
-   "voice-sample-60s": "lesson-voice-sample-50322934035-1",
-   "voice-sample-3m": "lesson-fish-3m-sample-50314974293-1",
-   "motion-immersion-demo": "lesson-motion-immersion-demo-50331250865-1",
-   "benchmark-3-v2": "benchmark-3-v2",
-   "your-youre-v2": "your-youre-v2",
-   "negative-times-negative-v2": "negative-times-negative-v2",
-   "negative-times-negative-v2-teaser": "negative-times-negative-v2-teaser"
+    "queue": [
+      {
+        "id": "F1",
+        "title": "Passcode",
+        "status": "complete",
+        "notes": "Run 50205999493: SITE_PASSCODE and fresh SESSION_SECRET set, redeployed; live check wrong=401, new=200. Old sessions invalid (cookie HMAC includes passcode and new session secret). Min length lowered 16->12."
+      },
+      {
+        "id": "F2",
+        "title": "Diagnose",
+        "status": "complete",
+        "notes": "Audited released MP4s (contact sheets + 0.5s sequences) and engine/voice source; 10 root causes with exact timestamps logged in docs/QUALITY_AUDIT.md."
+      },
+      {
+        "id": "F3",
+        "title": "Natural voice with Gemini TTS",
+        "status": "complete",
+        "notes": "Gemini TTS (gemini-3.8-flash-tts, Charon) with delivery presets, key rotation 1..6 + backup, SHA-256 cache, and speech-island alignment. Released 30s sample as lesson-voice-sample-50209095464-1 (renderMinutes=1.1)."
+      },
+      {
+        "id": "F4",
+        "title": "Motion system",
+        "status": "complete",
+        "notes": "Motion system complete & verified: springs (pop/settle/drop/stretch), camera rig (pushIn/pan/pullBack/followActive), impacts, CarryBridge, pen-tip glyph reveal. Released lesson-motion-demo-50212254467-1."
+      },
+      {
+        "id": "F5",
+        "title": "Story scenes",
+        "status": "complete",
+        "notes": "Rich layered StoryCar, StoryPerson (walk/think/aha/oops), StoryMoney, StoryClock, StoryScales, and StoryNumberLine released cleanly as lesson-library-demo-50213237411-1."
+      },
+      {
+        "id": "F6",
+        "title": "Benchmark scene",
+        "status": "complete",
+        "notes": "31.55s landscape negative x negative benchmark (3 audited revisions, timed storyboard, Gemini TTS, layered car/clock/numberLine/person, CarryBridge) released as lesson-benchmark-50214171558-1."
+      },
+      {
+        "id": "F7",
+        "title": "Full videos",
+        "status": "complete",
+        "notes": "Remade and released both proof lessons with storyboards, frame checks, and Gemini TTS: your-youre (lesson-your-youre-50216768549-1) and negative-times-negative long+teaser (lesson-negative-times-negative-50217961950-1)."
+      },
+      {
+        "id": "F8",
+        "title": "Make quality repeatable",
+        "status": "complete",
+        "notes": "Updated lesson.schema.json, docs/LIBRARY.md, scripts/validate.mjs, scripts/final-gate.mjs (requires STORYBOARD.md + frame-review notes), tests/quality-gate.test.mjs (13/13 pass), site/template.md, and auto-deploy workflow (50217961961 verified live)."
+      }
+    ],
+    "decisions": [
+      "Secrets stored as GitHub Actions secrets (CLOUDFLARE_*, FREESOUND_API_KEY, NEW_SITE_PASSCODE, GEMINI_API_KEY_1..6, GEMINI_API_KEY_BACKUP). Values never written to files."
+    ],
+    "known_issues": [
+      "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
+    ],
+    "next_step": "All fix_round_2 items F1-F8 complete.",
+    "last_updated": "2026-12-18T03:36:36Z",
+    "releases": {
+      "voice-sample": "lesson-voice-sample-50209095464-1",
+      "motion-demo": "lesson-motion-demo-50212254467-1",
+      "library-demo": "lesson-library-demo-50213237411-1",
+      "benchmark": "lesson-benchmark-50214171558-1",
+      "your-youre": "lesson-your-youre-50216768549-1",
+      "negative-times-negative": "lesson-negative-times-negative-50217961950-1"
+    },
+    "render_minutes": {
+      "voice-sample-final": 1.1,
+      "motion-demo-final": 1.43,
+      "library-demo-final": 1.37,
+      "benchmark-final": 1.48,
+      "your-youre-final": 2.25,
+      "negative-times-negative-final": 2.36,
+      "round2_total_ci_minutes": 34.05
+    }
   },
-  "render_minutes": {
-   "benchmark-3-v2-final": 12.19,
-   "your-youre-v2-final": 7.89,
-   "negative-times-negative-v2-long-final": 30.85,
-   "negative-times-negative-v2-teaser-final": 5.06,
-   "finals_total_render_minutes": 55.99,
-   "finals_total_wall_minutes": 63.05,
-   "post_fix_drafts_total_render_minutes": 63.29,
-   "round3_all_completed_render_workflow_wall_minutes": 430.57,
-   "round3_completed_render_workflow_runs": 52
-  }
- },
- "last_updated": "2026-12-18T19:36:56.908235Z",
- "differentiation_lesson": {
-  "status": "complete",
-  "slug": "differentiation",
-  "queue": [
-   {
-    "id": "L1",
-    "title": "SCRIPT.md verbatim",
-    "status": "complete"
-   },
-   {
-    "id": "L2",
-    "title": "STORYBOARD.md",
-    "status": "complete"
-   },
-   {
-    "id": "L3",
-    "title": "lesson.json (8 scenes, 3 concepts, 2 steps)",
-    "status": "complete"
-   },
-   {
-    "id": "L4",
-    "title": "Draft render, frame review, fixes",
+  "differential_equations": {
     "status": "complete",
-    "notes": "Draft runs 50368833372 and 50371182403."
-   },
-   {
-    "id": "L5",
-    "title": "Approvals + HISTORY + final 1080p render",
-    "status": "complete",
-    "notes": "Final render run 50373244507 succeeded; release tag differentiation; 165.9s, 1920x1080, -14.1 LUFS, TP -1.8, 23/23 TTS cache hits, 7.96 render min."
-   }
-  ],
-  "decisions": [
-   "Numerals spelled out in narration so TTS and alignment agree.",
-   "Source omitted the function after 'Suppose we have the function:'; y=x^2 shown on screen.",
-   "'Pause the video...' treated as narration with 8 s countdown.",
-   "No teaser (input format long), no scene3d (not needed, faster CI).",
-   "host-frontend/index.html already exists and was left untouched; site/ untouched."
-  ],
-  "release": "https://github.com/motionssalt/saltylessons/releases/tag/differentiation",
-  "known_issues": [
-   "Duration 165.9s is ratio 1.25 of T_expected 133s (inside 0.85-1.35 gate) because narration pacing and an 8s practice countdown run longer than the script timestamps.",
-   "Source script omitted the function after \"Suppose we have the function:\"; y=x^2 was added on screen."
-  ]
- },
- "fix_round_4": {
-  "status": "complete",
-  "started": "2026-12-18",
-  "completed_at": "2026-12-18T21:32:00Z",
-  "queue": [
-   {
-    "id": "K1",
-    "title": "Two signature voices",
-    "status": "complete",
-    "started_at": "2026-12-18T20:16:06.850683Z",
-    "completed_at": "2026-12-18T21:31:21Z",
-    "notes": "Two matched Fish Audio signature voices: adrian (male, 130 WPM, 0.98s pause) + sarah (female, 133 WPM, 0.92s pause). Caught & fixed critical voice.py bug where list fishTags threw TypeError and silently fell back to Gemini Charon. Verified pure fish:s3-pro-free:sarah across both long (12/12 chunks) and teaser (7/7 chunks) in kinetic-demo draft-3 and final (100% cache hit, 0 Gemini calls)."
-   },
-   {
-    "id": "K2",
-    "title": "Kinetic energy",
-    "status": "complete",
-    "started_at": "2026-12-18T20:40:00Z",
-    "completed_at": "2026-12-18T21:31:21Z",
-    "notes": "Engine kinetic typography (5 styles), 3-layer parallax, CarryBridge echo/arc, matchCut, secondaryLag float, and per-scene motion energy report. Visual review of draft-1 caught & fixed KineticText proportional spacing, FractionBar shade/shaded alias, and multi-tile sequential alt stepping. Approved draft-3 and released final 1080p kinetic-demo (long 84s + teaser 74s, 0 blur failures, 0 sync failures, 0 mix errors)."
-   },
-   {
-    "id": "K3",
-    "title": "Skills review and mandatory docs",
-    "status": "complete",
-    "completed_at": "2026-12-18T20:46:30Z",
-    "notes": "Both reference collections reviewed in full. Created/updated START_HERE.md, VIDEO_CRAFT_GUIDE.md, SKILLS_DIGEST.md, LIBRARY.md, QUALITY_GATE.md. Added scripts/docs-gate.mjs (SHA-256 hash + takeaway check) wired into final-gate.mjs with passing tests/docs-gate.test.mjs."
-   },
-   {
-    "id": "K4",
-    "title": "Site form and prompt template",
-    "status": "complete",
-    "completed_at": "2026-12-18T20:52:40Z",
-    "notes": "Deployed & live verified in run 50385274435: wrong=401 new=200 tpl=200 start=1 docs_read=1 storyboard=1 fish=1 kinetic=1 enacts=1 metaphor=1. Live HTML confirms strictly 4 fields (localStorage-only GitHub token, Content, Level dropdown, Teaser toggle off by default)."
-   }
-  ],
-  "releases": {
-   "audition": "https://github.com/motionssalt/saltylessons/releases/tag/fish-voice-audition-v2-50379980014",
-   "kinetic_demo_long": "https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-long.mp4",
-   "kinetic_demo_teaser": "https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-teaser.mp4",
-   "sample_long": "https://github.com/motionssalt/saltylessons/releases/download/benchmark-3-v2/benchmark-3-v2-long.mp4",
-   "site": "https://saltylessons.pages.dev"
+    "release": "lesson-differential-equations-50261693958-1",
+    "decisions": [
+      "Source brief truncated at Module 5; taught Modules 1-5 and bridged to second order.",
+      "Built both long and standalone teaser; teaser extended to 68 s to meet 60-120 s."
+    ],
+    "known_issues": [
+      "Long is ~155 s, shorter than playbook range.",
+      "Teaser lower third empty.",
+      "Engine ln glyph gap."
+    ]
   },
-  "render_minutes": {
-   "kinetic_demo_draft_1": 10.27,
-   "kinetic_demo_draft_3": 9.35,
-   "kinetic_demo_final": 7.45,
-   "total_completed_render_minutes": 27.07
+  "fix_round_3": {
+    "status": "complete",
+    "started": "2026-12-18",
+    "queue": [
+      {
+        "id": "G1",
+        "title": "Diagnose against the research",
+        "status": "complete",
+        "notes": "docs/QUALITY_AUDIT_2.md; scripts/audit-video.py"
+      },
+      {
+        "id": "G2",
+        "title": "Script integrity and length gate",
+        "status": "complete",
+        "notes": "scripts/script-gate.mjs, tests/script-gate.test.mjs (7 tests incl. synthetic 1550-word lesson ~13 min; forced 2 min and 1.5x speed fail); wired into scripts/render.mjs before TTS (verbatim) and after TTS (duration/wpm/concept/step); schema caps relaxed; demo reels marked gateExempt"
+      },
+      {
+        "id": "G2b",
+        "title": "Switch voice to Fish Audio",
+        "status": "complete",
+        "notes": "FISH_AUDIO_API_KEY secret stored; s3-pro-free probe verified (docs/FISH_AUDIO_NOTES.md); 7 voices auditioned & published (fish-voice-audition-v1; default adrian @ 0.90, 2nd sarah @ 0.86); scripts/voice.py Fish Audio primary + Gemini fallback + streaming RIFF fix + SHA-256 hash cache; 60s sample verified 0 API calls / 7 cacheHits on 2nd run (lesson-voice-sample-50322934035-1, 71.5s, -14.0 LUFS); 3m sample verified (lesson-fish-3m-sample-50314974293-1, 193.6s, 416w, 136.7 WPM, ratio 0.99, 6/6 whisper, 29/29 cues ok)."
+      },
+      {
+        "id": "G3",
+        "title": "Sync system (forced alignment)",
+        "status": "complete",
+        "notes": "faster-whisper forced alignment verified on Fish Audio output across voice-sample, fish-3m-sample (29/29 cues), benchmark-3-v2 (18/18 cues, noun -213..-180ms, punch +153..+165ms, count -60..-40ms, cuts >=1278ms), your-youre-v2 (27/27 cues), negative-times-negative-v2 (145+17 checks). Fixed keyTimes emission + delay + scene duration extension in voice.py so keyframes animate on exact word times."
+      },
+      {
+        "id": "G4",
+        "title": "Light theme default & phone legibility",
+        "status": "complete",
+        "notes": "Light theme default (#FAF7F2/#E2DFD7/#1A1A1A/#E75E2E/#2E50E9); KEEP THIS / recap card deleted from board.jsx, schema, presets.mjs, LIBRARY.md, template.md; phone floors enforced (text>=26, labels>=36, eq>=64, strokes>=3px) via legibility-check.mjs (including settled keyframe states) + ~400px blur-check.py (0 blur errors across verified drafts)."
+      },
+      {
+        "id": "G5",
+        "title": "Motion system rebuilt",
+        "status": "complete",
+        "notes": "Editorial easing default for working text/equations/diagrams; expressive bounce (8-12% overshoot) and 4-8px impact shake (200-300ms, max 1/20s) on tactile/reveal/mistake; fixed critical keyTimes emission bug in voice.py plus fallbacks in board.jsx/mixer.py/motion-plan.mjs so every keyed action animates and plans pulses live; verified in motion-immersion-demo (50331250865), benchmark-3-v2, your-youre-v2, and negative-times-negative-v2 drafts & finals."
+      },
+      {
+        "id": "G5b",
+        "title": "Immersion (enacts, zoom scales, 3D layer)",
+        "status": "complete",
+        "notes": "enacts required on every cue (immersion-check.mjs + visual-review.mjs, 0 errors across all 6 Round 3 slugs); Graph2 1x->80x re-sampling zoom verified live in benchmark-3-v2 (80x flattening) and motion-immersion-demo (75x); Three.js Scene3D (12 shapes, orbit, tilted glass cut plane, TubeGeometry arch, axis label bounds clamp) verified live on CI; per-cue visual inspection performed on drafts and finals."
+      },
+      {
+        "id": "G6",
+        "title": "Fresh visuals per lesson",
+        "status": "complete",
+        "notes": "freshness-check.mjs (metaphor id + why_this_visual vs prior 5 in HISTORY.json) + 14 parameterized generators in engine/visuals.jsx; widened Tiles padding and scaled Person in tall boxes; benchmark-3-v2, your-youre-v2, negative-times-negative-v2 each use distinct metaphors."
+      },
+      {
+        "id": "G7",
+        "title": "Sound: Fish voice, foley, ambient music",
+        "status": "complete",
+        "notes": "mixer.py (-14 LUFS voice, 80Hz HPF, music beds {calm,curious,tense,resolve}-{0,1}.mp3 varied by hash/mood, -3dB ducking, pause swell, mute on timers, tactile foley <= -20.5 dBFS limited) + CI ebur128 loudness gate; replaced whoosh defaults with paper slide; verified across drafts (-14.0 to -14.1 LUFS, music -22.4 to -23.6 dB)."
+      },
+      {
+        "id": "G8",
+        "title": "Benchmark scene (merged round 3)",
+        "status": "complete",
+        "notes": "benchmark-3-v2 completed 4 audited revisions (draft rev 4: 50331242926) and released final 1920x1080 under new non-prerelease tag benchmark-3-v2 (run 50334722463, 16.15 MB, original benchmark-3 untouched). 79.3s vs T_expected 66.0s (ratio 1.20, 144w, 124 WPM, Fish adrian s3-pro-free, 6/6 cache hits), 5/5 real whisper, 22/22 sync checks ok (noun -213..-180ms, count -60..-40ms, punch +153..+165ms, cuts 1278..3260ms), 18/18 blur frames crisp, -14.04 LUFS, music -23.19 dB, SFX -21.0 dBFS (9 events), 12.19 render min."
+      },
+      {
+        "id": "G9",
+        "title": "Remake proof lessons",
+        "status": "complete",
+        "notes": "Both proof lessons remade and released at full 1080p under new non-prerelease tags: (1) your-youre-v2 (tag your-youre-v2, run 50334709862, 1920x1080, 29.00 MB): 170.4s vs T_expected 159.7s (ratio 1.07, 339w, 133.3 WPM, Fish sarah s3-pro-free, 17/17 cache hits), 6/6 whisper, 32/32 sync ok (noun -210..-185ms, count -65ms, punch +142..+157ms, cuts 1148..3435ms), 24/24 blur crisp, -14.01 LUFS, music -22.02 dB (-40 dB timer mute), SFX -21.0 dBFS (17 events), 7.89 render min. (2) negative-times-negative-v2 long (tag negative-times-negative-v2, run 50339530797, 1920x1080, 60.35 MB): 683.2s (11m23s) vs T_expected 635.6s (ratio 1.07, 1349w, 127.9 WPM, Fish adrian s3-pro-free, 49/49 cache hits), 31/31 whisper, 145/145 sync ok (noun -213..-180ms, count -67..-38ms, punch +133..+160ms, cuts 1052..1740ms), 24/24 blur crisp, -14.03 LUFS, music -22.67 dB (-40 dB timer mute), SFX -21.0 dBFS (47 events), 30.85 render min. (3) negative-times-negative-v2 teaser (tag negative-times-negative-v2-teaser, run 50334738194, 1080x1920, 8.04 MB): 85.5s (within 60-120s window, 156w, 126.4 WPM, Fish adrian), 4/4 whisper, 17/17 sync ok (noun -207..-183ms, punch +140..+153ms, cuts 1583..6050ms), 14/14 blur crisp, -14.05 LUFS, music -22.45 dB, SFX -21.0 dBFS (4 events), 5.06 render min."
+      },
+      {
+        "id": "G10",
+        "title": "Make repeatable, deploy site",
+        "status": "complete",
+        "notes": "Updated lessons/lesson.schema.json, docs/LIBRARY.md, scripts/final-gate.mjs (s3-pro-free requirement), lessons/HISTORY.json (added benchmark-3-v2, your-youre-v2), site/template.md, and deploy-site.yml. Deployed and verified live on https://saltylessons.pages.dev (run 50331188555: wrong=401, new=200, storyboard=1, fish=1, script=1, enacts=1, metaphor=1)."
+      }
+    ],
+    "decisions": [
+      "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
+      "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
+      "Credentials used only via env var + git credential helper; never written to files.",
+      "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected.",
+      "FISH_AUDIO_API_KEY stored as GitHub Actions secret; Fish Audio s3-pro-free is primary TTS with Gemini rotation as fallback.",
+      "Merged Round 3 benchmark will release under a new tag (benchmark-3-v2) rather than overwriting existing benchmark-3 release.",
+      "Published negative-times-negative-v2 long and teaser as separate non-prerelease tags (negative-times-negative-v2 and negative-times-negative-v2-teaser) so they render in parallel on separate runners without colliding on tag overwrite protection.",
+      "Removed transient ambient focus-pulse outer rectangle (showBox=false in engine/board.jsx), keeping only the thin animated bottom underline; added +18px Tree vertical offset, shifted Balance label y 0.14->0.20, clamped Scene3D axis labels inside the viewport, and clamped Turn dashed arc vertical radius below the top label."
+    ],
+    "known_issues": [
+      "Sandbox cannot download Actions artifacts/logs directly; all CI renders publish assets via GitHub Releases.",
+      "Long 1080p pure-SVG renders take ~31 render minutes (~33 min wall) for an 11-minute lesson even with concurrency 4 and full TTS cache hits; 3D scenes using software WebGL (swangle) take ~12 render minutes for ~80s.",
+      "In benchmark-3-v2 Scenes 0-1, the very bottom skirt of the 3D hill meets the bottom border of the 3D canvas above its caption like a cutaway.",
+      "The TTS audio cache restores only the newest voice-Linux-* cache entry, so running two different lessons back-to-back can miss cached clips from the older run unless the long lesson starts right after its own draft.",
+      "Earlier draft runs on older workflow commits hit HTTP 403 in gh release create after render.yml was edited mid-flight; all 9 runs on the final workflow commit released without errors.",
+      "motion-immersion-demo was not re-rendered after the Scene3D axis label clamp (only its draft 50331250865 was inspected); the clamp is live in engine/scene3d.jsx and verified in benchmark-3-v2 final."
+    ],
+    "next_step": "All fix_round_3 items G1-G10 complete.",
+    "last_session_note": "Completed visual polish (pulse box removal, Tree/Balance/Scene3D/Turn spacing), inspected all 5 post-fix drafts, recorded approvals and HISTORY.json entries, and published all 4 full-1080p final releases under new non-prerelease tags with 100% real whisper alignment and zero gate failures.",
+    "last_updated": "2026-12-18T17:09:31Z",
+    "completed": [
+      "G1",
+      "G2",
+      "G2b",
+      "G3",
+      "G4",
+      "G5",
+      "G5b",
+      "G6",
+      "G7",
+      "G8",
+      "G9",
+      "G10"
+    ],
+    "releases": {
+      "fish-voice-audition": "fish-voice-audition-v1",
+      "voice-sample-60s": "lesson-voice-sample-50322934035-1",
+      "voice-sample-3m": "lesson-fish-3m-sample-50314974293-1",
+      "motion-immersion-demo": "lesson-motion-immersion-demo-50331250865-1",
+      "benchmark-3-v2": "benchmark-3-v2",
+      "your-youre-v2": "your-youre-v2",
+      "negative-times-negative-v2": "negative-times-negative-v2",
+      "negative-times-negative-v2-teaser": "negative-times-negative-v2-teaser"
+    },
+    "render_minutes": {
+      "benchmark-3-v2-final": 12.19,
+      "your-youre-v2-final": 7.89,
+      "negative-times-negative-v2-long-final": 30.85,
+      "negative-times-negative-v2-teaser-final": 5.06,
+      "finals_total_render_minutes": 55.99,
+      "finals_total_wall_minutes": 63.05,
+      "post_fix_drafts_total_render_minutes": 63.29,
+      "round3_all_completed_render_workflow_wall_minutes": 430.57,
+      "round3_completed_render_workflow_runs": 52
+    }
   },
-  "weaknesses": [
-   "Longer scenes still have 12.17s (long scene 0) and 13.6s (teaser scene 2) stillness windows between narration cues and reading holds.",
-   "The kinetic-demo reel showcases sarah only; adrian is verified in the audition pre-release and Round 3 finals.",
-   "Mid-transition contact sheet frames briefly show the top terracotta progress rule sliding during zoomThrough/matchCut hand-offs."
-  ],
-  "decisions": [
-   "Updated brief supersedes catalogue K1 with exactly two signature Fish Audio voices: adrian (male, bf322df2096a46f18c579d0baa36f41d, 130 WPM, 0.98s pause) and sarah (female, 933563129e564b19a115bedd57b7406a, 133 WPM, 0.92s pause), selected from 11 auditioned voices in fish-voice-audition-v2-50379980014.",
-   "Kept voices/CATALOG.json as historical audition record only; runtime, schema, and voice gate strictly allow only adrian and sarah.",
-   "host-frontend/index.html used verbatim in the host applet per HARD RULE.",
-   "Rule precedence: Appendix A wins on sync/length/readability/theme; Round 4 kinetic bounce/energy wins over Appendix A calm style; working equations stay steady.",
-   "Build a concise kinetic-demo lesson (long + teaser in sarah) to verify K1 (both formats same signature voice), K2 (kinetic typography + momentum + parallax + energy report), and K3 (docs_read gate) together without wasting Actions minutes."
-  ],
-  "next_step": "Fix Round 4 complete."
- },
- "fix_round_5": {
-  "status": "in_progress",
-  "started": "2026-12-18",
-  "queue": [
-   {
-    "id": "B1",
-    "title": "The Expressive Blueprint stage",
+  "last_updated": "2026-12-18T19:36:56.908235Z",
+  "differentiation_lesson": {
     "status": "complete",
-    "notes": "Added lessons/blueprint.schema.json and scripts/blueprint-gate.mjs enforcing Imagination Rule header, banned self-censoring phrases, required beat fields (narration, emotion, visuals, camera, motion, 3D, transitions, sound, sync, wowFactor, complexity, status), signature moment per concept, narration-enacted camera/motion, camera/motion/emotion variety, 3D check for spatial topics, and teaser verticalLayout."
-   },
-   {
-    "id": "B2",
-    "title": "The no-excuses build stage",
+    "slug": "differentiation",
+    "queue": [
+      {
+        "id": "L1",
+        "title": "SCRIPT.md verbatim",
+        "status": "complete"
+      },
+      {
+        "id": "L2",
+        "title": "STORYBOARD.md",
+        "status": "complete"
+      },
+      {
+        "id": "L3",
+        "title": "lesson.json (8 scenes, 3 concepts, 2 steps)",
+        "status": "complete"
+      },
+      {
+        "id": "L4",
+        "title": "Draft render, frame review, fixes",
+        "status": "complete",
+        "notes": "Draft runs 50368833372 and 50371182403."
+      },
+      {
+        "id": "L5",
+        "title": "Approvals + HISTORY + final 1080p render",
+        "status": "complete",
+        "notes": "Final render run 50373244507 succeeded; release tag differentiation; 165.9s, 1920x1080, -14.1 LUFS, TP -1.8, 23/23 TTS cache hits, 7.96 render min."
+      }
+    ],
+    "decisions": [
+      "Numerals spelled out in narration so TTS and alignment agree.",
+      "Source omitted the function after 'Suppose we have the function:'; y=x^2 shown on screen.",
+      "'Pause the video...' treated as narration with 8 s countdown.",
+      "No teaser (input format long), no scene3d (not needed, faster CI).",
+      "host-frontend/index.html already exists and was left untouched; site/ untouched."
+    ],
+    "release": "https://github.com/motionssalt/saltylessons/releases/tag/differentiation",
+    "known_issues": [
+      "Duration 165.9s is ratio 1.25 of T_expected 133s (inside 0.85-1.35 gate) because narration pacing and an 8s practice countdown run longer than the script timestamps.",
+      "Source script omitted the function after \"Suppose we have the function:\"; y=x^2 was added on screen."
+    ]
+  },
+  "fix_round_4": {
     "status": "complete",
-    "notes": "Added optional blueprintVersion, scene/beat beatIds, and action beatId to lessons/lesson.schema.json; deviations.json validation + <=10% substitution budget + >=2 serious logged attempts required for extreme-complexity beats; beat statuses enforced before final render."
-   },
-   {
-    "id": "B3",
-    "title": "Blueprint-versus-video verification gate",
-    "status": "complete",
-    "notes": "Wired blueprintGate into scripts/final-gate.mjs and scripts/render.mjs (exempting frozen pre-Round-5 legacy slugs while enforcing on all new lessons). Checks strict git commit order (blueprint commit ancestor of lesson.json commit), beat completion, substitution budget, camera/3D/SFX coverage, and reports/<slug>/BLUEPRINT_REPORT.md. Added scripts/beat-frames.sh (start/mid/end beat frames) wired into .github/workflows/render.yml. 89/89 Node tests pass."
-   },
-   {
-    "id": "B4",
-    "title": "Docs, docs_read gate, and live site prompt",
-    "status": "complete",
-    "notes": "Created docs/BLUEPRINT_GUIDE.md; updated START_HERE.md, VIDEO_CRAFT_GUIDE.md, QUALITY_GATE.md, LIBRARY.md; added BLUEPRINT_GUIDE.md to docs-gate.mjs; updated site/template.md (4-field form untouched). Deployed & live verified via deploy-site.yml run 50399987828 on https://saltylessons.pages.dev."
-   },
-   {
-    "id": "B5",
-    "title": "Two proof lessons end to end",
+    "started": "2026-12-18",
+    "completed_at": "2026-12-18T21:32:00Z",
+    "queue": [
+      {
+        "id": "K1",
+        "title": "Two signature voices",
+        "status": "complete",
+        "started_at": "2026-12-18T20:16:06.850683Z",
+        "completed_at": "2026-12-18T21:31:21Z",
+        "notes": "Two matched Fish Audio signature voices: adrian (male, 130 WPM, 0.98s pause) + sarah (female, 133 WPM, 0.92s pause). Caught & fixed critical voice.py bug where list fishTags threw TypeError and silently fell back to Gemini Charon. Verified pure fish:s3-pro-free:sarah across both long (12/12 chunks) and teaser (7/7 chunks) in kinetic-demo draft-3 and final (100% cache hit, 0 Gemini calls)."
+      },
+      {
+        "id": "K2",
+        "title": "Kinetic energy",
+        "status": "complete",
+        "started_at": "2026-12-18T20:40:00Z",
+        "completed_at": "2026-12-18T21:31:21Z",
+        "notes": "Engine kinetic typography (5 styles), 3-layer parallax, CarryBridge echo/arc, matchCut, secondaryLag float, and per-scene motion energy report. Visual review of draft-1 caught & fixed KineticText proportional spacing, FractionBar shade/shaded alias, and multi-tile sequential alt stepping. Approved draft-3 and released final 1080p kinetic-demo (long 84s + teaser 74s, 0 blur failures, 0 sync failures, 0 mix errors)."
+      },
+      {
+        "id": "K3",
+        "title": "Skills review and mandatory docs",
+        "status": "complete",
+        "completed_at": "2026-12-18T20:46:30Z",
+        "notes": "Both reference collections reviewed in full. Created/updated START_HERE.md, VIDEO_CRAFT_GUIDE.md, SKILLS_DIGEST.md, LIBRARY.md, QUALITY_GATE.md. Added scripts/docs-gate.mjs (SHA-256 hash + takeaway check) wired into final-gate.mjs with passing tests/docs-gate.test.mjs."
+      },
+      {
+        "id": "K4",
+        "title": "Site form and prompt template",
+        "status": "complete",
+        "completed_at": "2026-12-18T20:52:40Z",
+        "notes": "Deployed & live verified in run 50385274435: wrong=401 new=200 tpl=200 start=1 docs_read=1 storyboard=1 fish=1 kinetic=1 enacts=1 metaphor=1. Live HTML confirms strictly 4 fields (localStorage-only GitHub token, Content, Level dropdown, Teaser toggle off by default)."
+      }
+    ],
+    "releases": {
+      "audition": "https://github.com/motionssalt/saltylessons/releases/tag/fish-voice-audition-v2-50379980014",
+      "kinetic_demo_long": "https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-long.mp4",
+      "kinetic_demo_teaser": "https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-teaser.mp4",
+      "sample_long": "https://github.com/motionssalt/saltylessons/releases/download/benchmark-3-v2/benchmark-3-v2-long.mp4",
+      "site": "https://saltylessons.pages.dev"
+    },
+    "render_minutes": {
+      "kinetic_demo_draft_1": 10.27,
+      "kinetic_demo_draft_3": 9.35,
+      "kinetic_demo_final": 7.45,
+      "total_completed_render_minutes": 27.07
+    },
+    "weaknesses": [
+      "Longer scenes still have 12.17s (long scene 0) and 13.6s (teaser scene 2) stillness windows between narration cues and reading holds.",
+      "The kinetic-demo reel showcases sarah only; adrian is verified in the audition pre-release and Round 3 finals.",
+      "Mid-transition contact sheet frames briefly show the top terracotta progress rule sliding during zoomThrough/matchCut hand-offs."
+    ],
+    "decisions": [
+      "Updated brief supersedes catalogue K1 with exactly two signature Fish Audio voices: adrian (male, bf322df2096a46f18c579d0baa36f41d, 130 WPM, 0.98s pause) and sarah (female, 933563129e564b19a115bedd57b7406a, 133 WPM, 0.92s pause), selected from 11 auditioned voices in fish-voice-audition-v2-50379980014.",
+      "Kept voices/CATALOG.json as historical audition record only; runtime, schema, and voice gate strictly allow only adrian and sarah.",
+      "host-frontend/index.html used verbatim in the host applet per HARD RULE.",
+      "Rule precedence: Appendix A wins on sync/length/readability/theme; Round 4 kinetic bounce/energy wins over Appendix A calm style; working equations stay steady.",
+      "Build a concise kinetic-demo lesson (long + teaser in sarah) to verify K1 (both formats same signature voice), K2 (kinetic typography + momentum + parallax + energy report), and K3 (docs_read gate) together without wasting Actions minutes."
+    ],
+    "next_step": "Fix Round 4 complete."
+  },
+  "fix_round_5": {
     "status": "in_progress",
-    "notes": "Proof lesson 1 (eigen-directions, college linear algebra, adrian) SCRIPT.md + BLUEPRINT.md + blueprint.json (11 beats) passed stage=plan and committed BEFORE lesson.json."
-   }
-  ],
-  "decisions": [
-   "Credentials used only via env vars/GIT_ASKPASS; redacted in docs/FIX_ROUND_5_PROMPT.md.",
-   "host-frontend/index.html already exists and is copied verbatim to the applet /index.html per HARD RULE.",
-   "docs/DECISIONS.md does not exist in repo; decisions are recorded in BUILD_STATE.json and docs/FINDINGS.md.",
-   "Two proof lessons will cover distinct subjects and levels: college-level maths (with adrian) and primary-level English (with sarah), both using fresh metaphors distinct from HISTORY.json.",
-   "Pre-Round-5 lessons stay frozen in PRE_ROUND_5_LEGACY_SLUGS so their approved SHA-256 hashes remain untouched; every new lesson slug is automatically enforced by the Expressive Blueprint gate."
-  ],
-  "known_issues": [],
-  "next_step": "Build reusable matrixWarp + 3D linear transform helpers and eigen-directions lesson.json matching all 11 blueprint beats."
- }
+    "started": "2026-12-18",
+    "queue": [
+      {
+        "id": "B1",
+        "title": "The Expressive Blueprint stage",
+        "status": "complete",
+        "notes": "Added lessons/blueprint.schema.json and scripts/blueprint-gate.mjs enforcing Imagination Rule header, banned self-censoring phrases, required beat fields (narration, emotion, visuals, camera, motion, 3D, transitions, sound, sync, wowFactor, complexity, status), signature moment per concept, narration-enacted camera/motion, camera/motion/emotion variety, 3D check for spatial topics, and teaser verticalLayout."
+      },
+      {
+        "id": "B2",
+        "title": "The no-excuses build stage",
+        "status": "complete",
+        "notes": "Added optional blueprintVersion, scene/beat beatIds, and action beatId to lessons/lesson.schema.json; deviations.json validation + <=10% substitution budget + >=2 serious logged attempts required for extreme-complexity beats; beat statuses enforced before final render."
+      },
+      {
+        "id": "B3",
+        "title": "Blueprint-versus-video verification gate",
+        "status": "complete",
+        "notes": "Wired blueprintGate into scripts/final-gate.mjs and scripts/render.mjs (exempting frozen pre-Round-5 legacy slugs while enforcing on all new lessons). Checks strict git commit order (blueprint commit ancestor of lesson.json commit), beat completion, substitution budget, camera/3D/SFX coverage, and reports/<slug>/BLUEPRINT_REPORT.md. Added scripts/beat-frames.sh (start/mid/end beat frames) wired into .github/workflows/render.yml. 89/89 Node tests pass."
+      },
+      {
+        "id": "B4",
+        "title": "Docs, docs_read gate, and live site prompt",
+        "status": "complete",
+        "notes": "Created docs/BLUEPRINT_GUIDE.md; updated START_HERE.md, VIDEO_CRAFT_GUIDE.md, QUALITY_GATE.md, LIBRARY.md; added BLUEPRINT_GUIDE.md to docs-gate.mjs; updated site/template.md (4-field form untouched). Deployed & live verified via deploy-site.yml run 50399987828 on https://saltylessons.pages.dev."
+      },
+      {
+        "id": "B5",
+        "title": "Two proof lessons end to end",
+        "status": "in_progress",
+        "notes": "eigen-directions FINAL 1080p RELEASED: https://github.com/motionssalt/saltylessons/releases/tag/eigen-directions (50.28 MB, 11/11 beats verified, 0 substituted, 26 render min, run 50405626908). simile-metaphor-spark (8/8 beats verified, 0 substituted) approved after draft-1..4 cold fixes and FINAL 1080p rendering now in run 50409916812 (tag: simile-metaphor-spark)."
+      }
+    ],
+    "decisions": [
+      "Credentials used only via env vars/GIT_ASKPASS; redacted in docs/FIX_ROUND_5_PROMPT.md.",
+      "host-frontend/index.html already exists and is copied verbatim to the applet /index.html per HARD RULE.",
+      "docs/DECISIONS.md does not exist in repo; decisions are recorded in BUILD_STATE.json and docs/FINDINGS.md.",
+      "Two proof lessons will cover distinct subjects and levels: college-level maths (with adrian) and primary-level English (with sarah), both using fresh metaphors distinct from HISTORY.json.",
+      "Pre-Round-5 lessons stay frozen in PRE_ROUND_5_LEGACY_SLUGS so their approved SHA-256 hashes remain untouched; every new lesson slug is automatically enforced by the Expressive Blueprint gate."
+    ],
+    "known_issues": [],
+    "next_step": "Verify GitHub Release tag simile-metaphor-spark once run 50409916812 completes and flip B5/fix_round_5 status to complete.",
+    "eigen_directions_release": "https://github.com/motionssalt/saltylessons/releases/tag/eigen-directions",
+    "simile_metaphor_spark_final_run": 50409916812,
+    "render_minutes_so_far": {
+      "eigen_directions_draft_1": 8.81,
+      "eigen_directions_draft_2": 9.24,
+      "eigen_directions_final": 26,
+      "simile_metaphor_spark_draft_1": 5.76,
+      "simile_metaphor_spark_draft_2": 6.51,
+      "simile_metaphor_spark_draft_3": 5.38,
+      "simile_metaphor_spark_draft_4": 6.93
+    }
+  }
 }
