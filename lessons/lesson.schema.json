@@ -48,6 +48,14 @@
    "minimum": 1,
    "maximum": 3,
    "description": "3 = every action must bind to a word via cue; hand-typed start is rejected"
+  },
+  "theme": {
+   "enum": [
+    "light",
+    "dark"
+   ],
+   "default": "light",
+   "description": "light (cream paper) is the default; dark is the legacy board"
   }
  },
  "definitions": {

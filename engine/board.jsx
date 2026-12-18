@@ -1,5 +1,6 @@
-import React from 'react';
-import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import React, { useEffect, useState } from 'react';
+import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { FLOORS, FONTS, FONT_FILES, applyTheme, theme } from './theme.mjs';
 import { glyphs, strokeTipAt } from './strokes.mjs';
 import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
@@ -13,16 +14,18 @@ import {
   solveSpring,
 } from './motion.mjs';
 
-export const theme = {
-  navy: '#0c1223',
-  navyDeep: '#080d1a',
-  ink: '#f6f8ff',
-  teal: '#54e3cb',
-  gold: '#ffd166',
-  rose: '#ff6b8b',
-  line: '#273756',
-  muted: '#8da2c9',
-};
+export { theme };
+
+function FontFaces() {
+  const [handle] = useState(() => delayRender('fonts'));
+  useEffect(() => {
+    Promise.all(FONT_FILES.map(([fam, wt, st]) => document.fonts.load(`${st} ${wt} 32px '${fam}'`)))
+      .catch(() => {})
+      .finally(() => continueRender(handle));
+  }, [handle]);
+  const css = FONT_FILES.map(([fam, wt, st, file]) => `@font-face{font-family:'${fam}';font-weight:${wt};font-style:${st};src:url(${staticFile(`fonts/${file}.woff2`)}) format('woff2');font-display:block}`).join('');
+  return <style>{css}</style>;
+}
 
 function PenTip({ x, y, color, r = 5 }) {
   return (
@@ -309,7 +312,7 @@ export function computeActionBounds(scene, a, i, width, height, vertical) {
   const pad = vertical ? 88 : 152;
   const w = width - 2 * pad;
   const contentTop = vertical ? 360 : 280;
-  const contentH = vertical ? 1140 : 640;
+  const contentH = vertical ? 1140 : 600; // keeps the bottom 18% clear
 
   if (a.pos) {
     const px = pad + (a.pos.x ?? 0) * w;
@@ -385,7 +388,8 @@ function verticalHeightClamp(h) {
   return Math.min(h, 130);
 }
 
-export function LessonBoard({ scene, vertical, index, total, carryOutIds = new Set(), carryInIds = new Set() }) {
+export function LessonBoard({ scene, vertical, index, total, themeName = 'light', carryOutIds = new Set(), carryInIds = new Set() }) {
+  applyTheme(themeName);
   const f = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const heading = scene.heading;
@@ -456,20 +460,22 @@ export function LessonBoard({ scene, vertical, index, total, carryOutIds = new S
   }
 
   return (
-    <AbsoluteFill style={{ background: theme.navy, color: theme.ink, fontFamily: 'Arial, sans-serif', overflow: 'hidden' }}>
+    <AbsoluteFill style={{ background: theme.navy, color: theme.ink, fontFamily: FONTS.sans, overflow: 'hidden' }}>
+      <FontFaces />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`}>
         <defs>
-          <pattern id="board-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-            <circle cx="3" cy="3" r="1.2" fill={theme.line} />
+          <pattern id="board-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+            <circle cx="13" cy="13" r="1.5" fill={theme.dot} />
           </pattern>
           <radialGradient id="board-glow" cx="50%" cy="45%" r="65%">
-            <stop offset="0%" stopColor="#162242" stopOpacity="0.65" />
-            <stop offset="100%" stopColor={theme.navyDeep} stopOpacity="0.95" />
+            <stop offset="0%" stopColor={theme.glow} stopOpacity="1" />
+            <stop offset="100%" stopColor={theme.navyDeep} stopOpacity="1" />
           </radialGradient>
         </defs>
 
-        <rect width={width} height={height} fill="url(#board-glow)" />
-        <rect width={width} height={height} fill="url(#board-grid)" opacity=".35" />
+        <rect width={width} height={height} fill={theme.navy} />
+        <rect width={width} height={height} fill="url(#board-glow)" opacity={theme.isLight ? 0.9 : 0.65} />
+        <rect width={width} height={height} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} />
 
         {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
         <g opacity={sceneOpacity}>
@@ -485,8 +491,8 @@ export function LessonBoard({ scene, vertical, index, total, carryOutIds = new S
                 y={vertical ? 255 : 210}
                 textAnchor="middle"
                 fill={theme.ink}
-                fontFamily="Arial"
-                fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.53))}
+                fontFamily={FONTS.display}
+                fontSize={Math.min(vertical ? 70 : 84, w / (Math.max(11, heading.length) * 0.5))}
                 fontWeight="700"
               >
                 {heading}
@@ -617,29 +623,29 @@ export function LessonBoard({ scene, vertical, index, total, carryOutIds = new S
         {/* Subtle non-intrusive edge chrome (minimal watermark + progress line) */}
         <text
           x={pad}
-          y={vertical ? 118 : 74}
-          fill={theme.teal}
-          opacity={0.68}
-          fontSize={vertical ? 22 : 19}
-          fontWeight="700"
+          y={vertical ? 120 : 84}
+          fill={theme.muted}
+          fontFamily={FONTS.sans}
+          fontSize={FLOORS.minText + 2}
+          fontWeight="600"
           letterSpacing="5"
         >
-          MOTIONSALT
+          {`N\u00B0 ${String(index + 1).padStart(2, '0')}  \u00B7  MOTIONSALT`}
         </text>
         <line
           x1={pad}
-          y1={height - (vertical ? 140 : 62)}
+          y1={(vertical ? 156 : 110)}
           x2={width - pad}
-          y2={height - (vertical ? 140 : 62)}
+          y2={(vertical ? 156 : 110)}
           stroke={theme.line}
           strokeWidth="3"
           strokeLinecap="round"
         />
         <line
           x1={pad}
-          y1={height - (vertical ? 140 : 62)}
+          y1={(vertical ? 156 : 110)}
           x2={pad + (w * (index + 1)) / total}
-          y2={height - (vertical ? 140 : 62)}
+          y2={(vertical ? 156 : 110)}
           stroke={theme.teal}
           strokeWidth="4"
           strokeLinecap="round"

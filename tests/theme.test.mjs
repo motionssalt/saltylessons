@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {TOKENS, FLOORS, applyTheme, theme} from '../engine/theme.mjs';
+
+const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+
+test('light theme follows the spec tokens', () => {
+  const t = TOKENS.light;
+  assert.equal(t.navy, '#FAF7F2'); assert.equal(t.ink, '#1A1A1A'); assert.equal(t.gold, '#E75E2E'); assert.equal(t.teal, '#2E50E9');
+  assert.equal(t.dot, '#E2DFD7'); assert.equal(t.surface, '#F3F0E8'); assert.equal(t.muted, '#7A7873'); assert.equal(t.goldText, '#C44318');
+  assert.notEqual(t.navy.toUpperCase(), '#FFFFFF'); assert.notEqual(t.ink.toUpperCase(), '#000000');
+});
+test('contrast floors on the canvas', () => {
+  const t = TOKENS.light;
+  assert.ok(contrast(t.ink, t.navy) > 15); assert.ok(contrast(t.teal, t.navy) > 5.5);
+  assert.ok(contrast(t.goldText, t.navy) >= 4.5, 'small terracotta text must reach 4.5:1');
+  assert.ok(contrast(t.green, t.navy) >= 4.5);
+});
+test('light and dark expose the same keys so lessons run on either', () => {
+  assert.deepEqual(Object.keys(TOKENS.light).sort(), Object.keys(TOKENS.dark).sort());
+});
+test('applyTheme switches the shared object; light is the default', () => {
+  assert.equal(theme.navy, '#FAF7F2');
+  applyTheme('dark'); assert.equal(theme.navy, '#0c1223'); applyTheme('light'); assert.equal(theme.navy, '#FAF7F2');
+  assert.throws(() => applyTheme('neon'));
+});
+test('phone floors', () => {
+  assert.ok(FLOORS.minText >= 26 && FLOORS.minStroke >= 2.5 && FLOORS.safeBottom >= 0.18 && FLOORS.maxGroups <= 6);
+});

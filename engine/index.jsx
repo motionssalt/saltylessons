@@ -1,6 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Composition, registerRoot, Sequence, useCurrentFrame, interpolate } from 'remotion';
 import { LessonBoard, computeActionBounds, RenderActionContent } from './board.jsx';
+import { applyTheme } from './theme.mjs';
 import { easeInOutCubic } from './motion.mjs';
 
 function CarryBridge({ fromScene, toScene, fromIdx, toIdx, fromFrameOffset, vertical, width, height }) {
@@ -53,6 +54,8 @@ function CarryBridge({ fromScene, toScene, fromIdx, toIdx, fromFrameOffset, vert
 export function Board({ lesson, format }) {
   const frame = useCurrentFrame();
   const vertical = format === 'teaser';
+  const themeName = lesson.theme ?? 'light';
+  applyTheme(themeName);
   const [width, height] = dimensions[format] ?? dimensions.long;
 
   if (lesson.scenes) {
@@ -83,6 +86,7 @@ export function Board({ lesson, format }) {
             <LessonBoard
               scene={scene}
               vertical={vertical}
+              themeName={themeName}
               index={index}
               total={lesson.scenes.length}
               carryInIds={carrySets[index].carryInIds}
@@ -117,9 +121,9 @@ export function Board({ lesson, format }) {
   return (
     <AbsoluteFill
       style={{
-        background: '#0c1223',
-        color: '#f6f8ff',
-        fontFamily: 'sans-serif',
+        background: '#FAF7F2',
+        color: '#1A1A1A',
+        fontFamily: 'Georgia, serif',
         justifyContent: 'center',
         alignItems: 'center',
         textAlign: 'center',
@@ -127,12 +131,12 @@ export function Board({ lesson, format }) {
       }}
     >
       <h1 style={{ fontSize: 72, margin: 0 }}>{lesson.title}</h1>
-      <div style={{ marginTop: 32, width: 360, height: 6, background: '#273756', borderRadius: 8 }}>
+      <div style={{ marginTop: 32, width: 360, height: 6, background: '#D8D3C8', borderRadius: 8 }}>
         <div
           style={{
             height: '100%',
             width: `${interpolate(frame, [0, 240], [0, 100], { extrapolateRight: 'clamp' })}%`,
-            background: '#54e3cb',
+            background: '#E75E2E',
             borderRadius: 8,
           }}
         />

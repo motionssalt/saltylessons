@@ -37,7 +37,7 @@ export function StoryCar({ p, reverse, theme, a = {} }) {
       ))}
 
       {/* Road surface */}
-      <rect x="16" y="148" width="688" height="34" rx="8" fill="#121b33" stroke={theme.line} strokeWidth="1.5" />
+      <rect x="16" y="148" width="688" height="34" rx="8" fill={theme.surface2} stroke={theme.line} strokeWidth="1.5" />
       <path d="M30 165 H690" stroke={theme.muted} strokeWidth="3" strokeDasharray="18 16" opacity="0.55" />
 
       {/* Mileposts */}
@@ -59,7 +59,7 @@ export function StoryCar({ p, reverse, theme, a = {} }) {
       {/* Moving car with suspension, turning wheels, lights, speed lines */}
       <g transform={`translate(${carX} ${126 + bounce}) rotate(${pitch})`}>
         {/* Ground shadow */}
-        <ellipse cx="0" cy="34" rx="64" ry="7" fill="#050812" opacity="0.65" />
+        <ellipse cx="0" cy="34" rx="64" ry="7" fill={theme.shadowInk} opacity="0.65" />
 
         {/* Rewind badge if rewinding */}
         {rewind && speedEnv > 0.15 && (
@@ -88,7 +88,7 @@ export function StoryCar({ p, reverse, theme, a = {} }) {
           <path
             d="M-64 22 V-2 Q-64 -10 -50 -12 L-28 -36 H22 L48 -11 Q62 -10 64 5 V22 Z"
             fill={theme.teal}
-            stroke="#9ef7e8"
+            stroke={theme.tealSoft}
             strokeWidth="2"
           />
           {/* Cabin windows */}
@@ -104,7 +104,7 @@ export function StoryCar({ p, reverse, theme, a = {} }) {
           {/* Rotating Wheels (rear & front) */}
           {[-36, 36].map((wx) => (
             <g key={wx} transform={`translate(${wx} 23) rotate(${wheelAngle})`}>
-              <circle r="14" fill="#10182b" stroke={theme.ink} strokeWidth="3" />
+              <circle r="14" fill={theme.surface} stroke={theme.ink} strokeWidth="3" />
               <circle r="6" fill={theme.gold} />
               <line x1="-11" y1="0" x2="11" y2="0" stroke={theme.muted} strokeWidth="2" />
               <line x1="0" y1="-11" x2="0" y2="11" stroke={theme.muted} strokeWidth="2" />
@@ -153,7 +153,7 @@ export function StoryPerson({ p, reverse, theme, a = {} }) {
 
       <g transform={`translate(${px} ${118 + bob}) scale(0.84)`}>
         {/* Floor shadow */}
-        <ellipse cx="0" cy={66 - bob} rx="28" ry="6" fill="#050812" opacity="0.6" />
+        <ellipse cx="0" cy={66 - bob} rx="28" ry="6" fill={theme.shadowInk} opacity="0.6" />
 
         <g transform={`scale(${dir} 1) rotate(${lean})`}>
           {/* Legs */}
@@ -247,8 +247,8 @@ export function StoryMoney({ p, reverse, theme, a = {} }) {
 
       {/* Left bill stack */}
       <g transform="translate(182 128)">
-        <rect x="0" y="16" width="98" height="36" rx="6" fill="#173a36" stroke={theme.teal} strokeWidth="2" />
-        <rect x="4" y="6" width="98" height="36" rx="6" fill="#1e4d47" stroke={theme.teal} strokeWidth="2" />
+        <rect x="0" y="16" width="98" height="36" rx="6" fill={theme.tealFillDark} stroke={theme.teal} strokeWidth="2" />
+        <rect x="4" y="6" width="98" height="36" rx="6" fill={theme.tealFill} stroke={theme.teal} strokeWidth="2" />
         <text x="53" y="31" fill={theme.teal} fontSize="20" fontWeight="700" textAnchor="middle">
           $$$
         </text>
@@ -257,7 +257,7 @@ export function StoryMoney({ p, reverse, theme, a = {} }) {
       {/* Right coin stack growing as coin arrives */}
       <g transform="translate(445 156)">
         {[0, 1, 2].map((k) => (
-          <ellipse key={k} cx="32" cy={-k * 10} rx="34" ry="11" fill="#3a2f15" stroke={theme.gold} strokeWidth="2.5" />
+          <ellipse key={k} cx="32" cy={-k * 10} rx="34" ry="11" fill={theme.goldFill} stroke={theme.gold} strokeWidth="2.5" />
         ))}
         {landBurst > 0 && (
           <ellipse
@@ -275,7 +275,7 @@ export function StoryMoney({ p, reverse, theme, a = {} }) {
 
       {/* Arcing spinning coin */}
       <g transform={`translate(${coinX} ${coinY}) scale(${spinX} 1)`}>
-        <circle r="30" fill="#2c2410" stroke={theme.gold} strokeWidth="4" />
+        <circle r="30" fill={theme.goldFillDark} stroke={theme.gold} strokeWidth="4" />
         <circle r="22" fill="none" stroke={theme.gold} strokeWidth="1.5" opacity="0.6" />
         <text x="0" y="10" fill={theme.gold} fontSize="30" fontWeight="700" textAnchor="middle">
           $
