@@ -126,6 +126,8 @@ function projectVec(vec3, cam, w, h) {
   };
 }
 
+const clampZ = (v, lim) => Math.max(-lim * 0.85, Math.min(lim * 0.85, v));
+
 function sliceContour3D(a, s) {
   const hasCut = s.cut != null || s.sliceY != null || a.slice != null;
   if (!hasCut) return null;
@@ -184,8 +186,15 @@ function sliceContour3D(a, s) {
       new THREE.Vector3(-hr, y0, hr),
       new THREE.Vector3(-hr, y0, -hr),
     );
+  } else if (shape === 'paraboloid' || shape === 'hill') {
+    const span = a.span ?? 1.55;
+    const zCut = Math.abs(Math.sin(tilt)) > 0.5 ? clampZ(offset, span) : 0;
+    for (let i = 0; i <= N; i++) {
+      const x = -span + (2 * span * i) / N;
+      pts.push(new THREE.Vector3(x, evalSurface(shape, x, zCut), zCut));
+    }
   }
-  return { plane, normal, offset, tilt, pts };
+  return { plane, normal, offset, tilt, pts, openPath: shape === 'paraboloid' || shape === 'hill' };
 }
 
 function buildThreeScene(a, s, objColor, accentColor) {
@@ -347,7 +356,7 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
       ? slice.pts.map((p, i) => {
           const q = proj(p, true);
           return `${i === 0 ? 'M' : 'L'}${q.x.toFixed(1)} ${q.y.toFixed(1)}`;
-        }).join(' ') + (a.shape === 'cube' ? '' : ' Z')
+        }).join(' ') + (slice.openPath || a.shape === 'cube' ? '' : ' Z')
       : '';
 
   // SSR / no-WebGL crisp vector fallback edges from actual Three.js geometry so tests + legibility scan always inspect real bounds
@@ -423,7 +432,7 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
       {slicePath && (
         <path
           d={slicePath}
-          fill={accentColor}
+          fill={slice?.openPath ? 'none' : accentColor}
           fillOpacity={0.14}
           stroke={theme.goldText}
           strokeWidth={5}

@@ -1,0 +1,490 @@
+{
+ "title": "Why Smooth Curves Turn Flat Up Close",
+ "voice": "adrian",
+ "ttsModel": "s3-pro-free",
+ "syncVersion": 3,
+ "music": {
+  "enabled": true,
+  "mood": "curious"
+ },
+ "sfx": "foley",
+ "formats": {
+  "long": [
+   {
+    "heading": "A mountain in three dimensions",
+    "concept": "Local linearity connects 3D surfaces and calculus slopes",
+    "seconds": 13,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "metaphor": {
+     "id": "mountain-ridge-slice-microscope",
+     "why_this_visual": "Rotating a 3D mountain hill, slicing it into a 2D curve, and zooming 80x proves local linearity across dimensions."
+    },
+    "beats": [
+     {
+      "text": "Look at a steep curved mountain hill in three dimensions. From far away, its ridges twist and bend sharply in every single direction.",
+      "delivery": "hook",
+      "actions": [
+       0
+      ],
+      "pause": 0.5
+     }
+    ],
+    "actions": [
+     {
+      "kind": "scene3d",
+      "shape": "hill",
+      "props": {
+       "label": "3D curved ridge"
+      },
+      "color": "teal",
+      "init": {
+       "orbitDeg": 22,
+       "elevDeg": 26,
+       "camDist": 4.8,
+       "xProbe": 0.25,
+       "yProbe": 0.25
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "dimensions",
+         "rule": "noun"
+        },
+        "set": {
+         "orbitDeg": 112,
+         "camDist": 4.4
+        },
+        "dur": 3.0,
+        "ease": "morph",
+        "sfx": "whoosh"
+       },
+       {
+        "cue": {
+         "word": "bend",
+         "rule": "noun"
+        },
+        "set": {
+         "elevDeg": 34,
+         "xProbe": -0.45
+        },
+        "dur": 1.8,
+        "ease": "editorial"
+       }
+      ],
+      "cue": {
+       "word": "mountain",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.08,
+       "y": 0.04,
+       "w": 0.84,
+       "h": 0.9
+      },
+      "enacts": "Orbits smooth 3D mountain ridge from 22 deg to 112 deg while moving probe across curvature"
+     }
+    ]
+   },
+   {
+    "heading": "Slicing out one curve",
+    "concept": "Local linearity connects 3D surfaces and calculus slopes",
+    "seconds": 13,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Slice straight through that curved hill with a clear glass plane, and the cut leaves behind a single clean arch curve rising right up the middle.",
+      "delivery": "story",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.5
+     }
+    ],
+    "actions": [
+     {
+      "kind": "scene3d",
+      "shape": "hill",
+      "props": {
+       "sliceTiltDeg": 90,
+       "sliceColor": "gold",
+       "label": "Vertical slice: smooth arch"
+      },
+      "color": "teal",
+      "init": {
+       "orbitDeg": 34,
+       "elevDeg": 24,
+       "camDist": 4.7
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "Slice",
+         "rule": "noun"
+        },
+        "set": {
+         "cut": 0.5,
+         "orbitDeg": 62
+        },
+        "dur": 2.0,
+        "ease": "morph",
+        "sfx": "whoosh"
+       }
+      ],
+      "cue": {
+       "word": "curved",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.04,
+       "w": 0.58,
+       "h": 0.9
+      },
+      "enacts": "Applies tilted 3D cutting plane across solid revealing terracotta slice contour"
+     },
+     {
+      "kind": "write",
+      "text": "Slice = 2D curve",
+      "color": "gold",
+      "preset": "pop",
+      "cue": {
+       "word": "single",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.65,
+       "y": 0.34,
+       "w": 0.32,
+       "h": 0.3
+      },
+      "enacts": "Writes Slice = 2D curve beside the glowing cut plane"
+     }
+    ]
+   },
+   {
+    "heading": "Kissing the curve at one point",
+    "concept": "Local linearity connects 3D surfaces and calculus slopes",
+    "seconds": 12,
+    "transition": "slideLeft",
+    "camera": "followActive",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now watch one bright point on that arch curve. Draw the golden tangent line kissing it gently right near the peak.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.5
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "graph2",
+      "props": {
+       "fn": "2.6-0.5*(x-1)^2",
+       "xr": [
+        -2,
+        4
+       ],
+       "yr": [
+        -0.5,
+        3.6
+       ],
+       "focus": [
+        0.2,
+        2.28
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 0,
+       "x": 0.2,
+       "tangent": 0,
+       "zoom": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "curve",
+         "rule": "noun"
+        },
+        "set": {
+         "draw": 1
+        },
+        "dur": 1.4,
+        "ease": "editorial"
+       },
+       {
+        "cue": {
+         "word": "tangent",
+         "rule": "noun"
+        },
+        "set": {
+         "tangent": 1
+        },
+        "dur": 1.0,
+        "ease": "editorial",
+        "sfx": "stroke"
+       }
+      ],
+      "cue": {
+       "word": "watch",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.04,
+       "w": 0.62,
+       "h": 0.9
+      },
+      "enacts": "Draws arch curve from slice and extends golden tangent kissing x=0.2"
+     },
+     {
+      "kind": "math",
+      "tex": "\\begin{gathered}\\text{tangent}\\\\\\text{kisses } x_0\\end{gathered}",
+      "color": "gold",
+      "preset": "pop",
+      "cue": {
+       "word": "kissing",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.67,
+       "y": 0.24,
+       "w": 0.31,
+       "h": 0.48
+      },
+      "enacts": "Highlights point-slope tangent anchor equation"
+     }
+    ]
+   },
+   {
+    "heading": "Zooming eighty times closer",
+    "concept": "Local linearity connects 3D surfaces and calculus slopes",
+    "seconds": 18,
+    "transition": "zoomThrough",
+    "camera": {
+     "mode": "zoomFocus",
+     "focusX": 0.36,
+     "focusY": 0.45,
+     "fromZoom": 1.0,
+     "toZoom": 1.24,
+     "fromSec": 1.5,
+     "toSec": 7.5
+    },
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Zoom straight into that single point—ten times, forty times, eighty times closer.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Something remarkable happens right before your eyes: the steep bend unwinds and flattens into a dead-straight line, merging seamlessly with its tangent!",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       1
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "graph2",
+      "props": {
+       "fn": "2.6-0.5*(x-1)^2",
+       "xr": [
+        -2,
+        4
+       ],
+       "yr": [
+        -0.5,
+        3.6
+       ],
+       "focus": [
+        0.2,
+        2.28
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 1,
+       "x": 0.2,
+       "tangent": 1,
+       "zoom": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "ten",
+         "rule": "count"
+        },
+        "set": {
+         "zoom": 10
+        },
+        "dur": 1.4,
+        "ease": "morph",
+        "sfx": "whoosh"
+       },
+       {
+        "cue": {
+         "word": "forty",
+         "rule": "count"
+        },
+        "set": {
+         "zoom": 40
+        },
+        "dur": 1.4,
+        "ease": "morph"
+       },
+       {
+        "cue": {
+         "word": "eighty",
+         "rule": "count"
+        },
+        "set": {
+         "zoom": 80
+        },
+        "dur": 1.6,
+        "ease": "morph"
+       }
+      ],
+      "cue": {
+       "word": "Zoom",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.04,
+       "w": 0.62,
+       "h": 0.9
+      },
+      "enacts": "Zooms graph window through 10x, 40x, and 80x scales around x=0.2 until curve becomes straight against tangent"
+     },
+     {
+      "kind": "math",
+      "tex": "\\begin{gathered}\\text{curve } \\approx\\\\\\text{straight line}\\end{gathered}",
+      "color": "teal",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "line",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.67,
+       "y": 0.24,
+       "w": 0.31,
+       "h": 0.48
+      },
+      "enacts": "Reveals curve-equals-line approximation with impact burst as zoom hits 80x"
+     }
+    ]
+   },
+   {
+    "heading": "One slope captures the bend",
+    "concept": "Local linearity connects 3D surfaces and calculus slopes",
+    "seconds": 18,
+    "transition": "slideLeft",
+    "camera": "pullBack",
+    "mood": "resolve",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Zoom back out to the full mountain, and the secret is crystal clear: calculus never approximates bends by guessing—every smooth curve literally turns straight under a microscope, so one slope number captures its exact steepness.",
+      "delivery": "recap",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.6
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "graph2",
+      "props": {
+       "fn": "2.6-0.5*(x-1)^2",
+       "xr": [
+        -2,
+        4
+       ],
+       "yr": [
+        -0.5,
+        3.6
+       ],
+       "focus": [
+        0.2,
+        2.28
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 1,
+       "x": 0.2,
+       "tangent": 1,
+       "zoom": 60
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "out",
+         "rule": "noun"
+        },
+        "set": {
+         "zoom": 1
+        },
+        "dur": 2.2,
+        "ease": "morph",
+        "sfx": "whoosh"
+       }
+      ],
+      "cue": {
+       "word": "Zoom",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.5,
+       "h": 0.86
+      },
+      "enacts": "Pulls zoom back out from 60x to 1x restoring full curve view"
+     },
+     {
+      "kind": "equation",
+      "tex": "f'(x_0) = \\text{local slope}",
+      "color": "gold",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "slope",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.57,
+       "y": 0.26,
+       "w": 0.4,
+       "h": 0.44
+      },
+      "enacts": "Reveals derivative slope identity in bold gold display typography"
+     }
+    ]
+   }
+  ]
+ }
+}
