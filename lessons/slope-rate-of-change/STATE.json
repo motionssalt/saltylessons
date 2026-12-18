@@ -1,1 +1,22 @@
-{"status":"draft_queued","prompt":"Generated with the production SaltyLessons site after authenticated API login","review":{"math":true,"facts":true,"visual":false,"audio":false},"releases":[]}
+{
+  "status": "final_queued",
+  "prompt": "Generated with the production SaltyLessons site after authenticated API login",
+  "review": {
+    "math": true,
+    "facts": true,
+    "visual": false,
+    "audio": false
+  },
+  "releases": [],
+  "approvals": {
+    "long": {
+      "draftRun": 50201567484,
+      "lessonSha256": "c0933a28de152815aca9cea081561f0ec13e5fbe4810b0ba1ff8428e1aab5798",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true
+    }
+  }
+}
