@@ -44,7 +44,7 @@
 - **Sync:** `Freeze` (`punch`, `+150 ms`) -> grey-out & pause; `Two` (`count`, `-50 ms`) -> dual tracks glow; `eigenvectors` (`punch`, `+150 ms`) -> kinetic slam + impact; `eigenvalue` (`noun`, `-200 ms`) -> `3×` badge locks.
 - **Wow factor:** The instant the noisy grid fades back and the two stubborn vectors blaze like iron railroad tracks through the shear.
 
-### B004 · Leap to 3D — "Move from flat paper into three-dimensional space. Imagine a tilted cloud of basis vectors anchored at the origin."
+### B004 · Leap to 3D — "Move from flat paper into three-dimensional space. Imagine a tilted cloud of basis vectors anchored at the origin, pointing out in different directions."
 - **Concept:** `three_d_axes` · **Complexity:** `high` · **Emotion:** `curious` (`medium`)
 - **Visuals:** The canvas opens into a sunlit 3D Three.js stage (`scene3d`, `shape: "vectors"`). A constellation of crisp 3D vectors radiates from the origin inside muted wireframe axes (`x`, `y`, `z` clamped inside safe margins at `>= 44 px`). Ordinary arrows sit in slate/cobalt; two signature axes glow terracotta `#E75E2E` and cobalt `#2E50E9`.
 - **Camera:** Dramatic `orbit` (`-35° -> +28°`) and `tilt` (`18° -> 32°`) lifting off flat paper into three-quarter studio space.
@@ -55,7 +55,7 @@
 - **Sync:** `three-dimensional` (`noun`, `-200 ms`) -> camera crane rises; `anchored` (`noun`, `-200 ms`) -> origin halo locks.
 - **Wow factor:** Leaving the flat sheet entirely so vectors occupy tangible sunlit volume with real perspective depth.
 
-### B005 · 3D Pull & Steel Rails — "As the linear map pulls the space open, ordinary arrows twist sideways through the air. Only the eigenvector axes remain rigid steel rails pointing straight through the distortion."
+### B005 · 3D Pull & Steel Rails — "As the linear map pulls the space open, ordinary arrows twist sideways through the air and leave their starting lines behind. Only the eigenvector axes remain rigid steel rails pointing straight through the distortion from every viewing angle."
 - **Concept:** `three_d_axes` · **Signature moment:** **yes** · **Complexity:** `extreme` · **Emotion:** `surprising` (`peak`)
 - **Visuals:** Inside the same 3D space, the `vectors` scene animates `vectorScale` / **live 3D linear deformation** (ordinary vectors swing through 3D arcs off their faded ghost lines; the terracotta eigenvector extends straight out to `1.8×` along its rigid rail, and the cobalt eigenvector holds cleanly along its orthogonal rail). A clean bold caption `"RIGID RAILS"` grounds the bottom above the safe zone.
 - **Camera:** Sweeping `orbit` (`+28° -> +78°`) while `pull` zooms gently (`5.4 -> 4.6`) to inspect the invariant rail straight down its length as ordinary arrows veer sideways past it.
@@ -111,7 +111,7 @@
 - **Sync:** `Factor` (`noun`, `-200 ms`) -> factored row writes; `three` (`count`, `-50 ms`) -> `\lambda_1=3`; `one` (`count`, `-50 ms`) -> `\lambda_2=1`.
 - **Wow factor:** Clean three-step ladder landing on twin cobalt eigenvalues with effortless symmetry.
 
-### B010 · Geometric Payoff — "Lambda equals three stretches the diagonal direction to triple its length. Lambda equals one leaves the opposite diagonal completely untouched."
+### B010 · Geometric Payoff — "Now step back and watch those two numbers come alive on the grid. Lambda equals three stretches the diagonal direction to triple its original length, while staying glued to the same straight track. Lambda equals one leaves the opposite diagonal completely untouched at its exact starting size."
 - **Concept:** `geometric_payoff` · **Signature moment:** **yes** · **Complexity:** `high` · **Emotion:** `triumphant` (`peak`)
 - **Visuals:** Returns to the custom **matrix grid warp visual** — now stripped clean to just the two perpendicular diagonal axes! The terracotta diagonal expands cleanly along `y = x` to a bold `3×` ruler callout (`\lambda = 3`), while the cobalt diagonal along `y = -x` holds calm and steady at `1×` (`\lambda = 1`).
 - **Camera:** `push` slowly (`1.00 -> 1.08`) sweeping diagonally along the `3×` stretch arrow, then `pull` back framing both perpendicular lines as one balanced cross.
@@ -122,7 +122,7 @@
 - **Sync:** `three` (`count`, `-50 ms`) -> terracotta shoots to `3×`; `one` (`count`, `-50 ms`) -> cobalt locks at `1×`.
 - **Wow factor:** Algebra and geometry snap together in full circle — the abstract numbers `3` and `1` physically become the exact stretches on the screen.
 
-### B011 · Closing Insight — "When you know those two secret axes, a messy matrix becomes pure, simple stretching along two perpendicular lines."
+### B011 · Closing Insight — "When you know those two secret axes, a messy matrix becomes pure, simple stretching along two perpendicular lines you can picture in one glance."
 - **Concept:** `geometric_payoff` · **Complexity:** `low` · **Emotion:** `reflective` (`calm`)
 - **Visuals:** Open cream canvas holding the serene perpendicular cross (`3×` terracotta, `1×` cobalt) at center-left while bold kinetic typography `"PURE STRETCHING"` lands calmly beside it (`>= 48 px`), fading out gracefully on breathing space.
 - **Camera:** Gentle `pull` (`1.04 -> 1.00`) exhaling into wide paper margins.

@@ -35,3 +35,16 @@ test('turn arrow ends pointing at the negative after a half turn and never uses 
   assert.ok(start.includes('>3<') && end.includes('\u22123'));
   for (const m of (start + end).matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
 });
+
+test('matrixwarp generator renders live sheared grid, ghost rays, swing arcs, and eigenvector ruler >= 26px', () => {
+  assert.ok(GEN_NAMES.includes('matrixwarp'));
+  const warped = draw(
+    'matrixwarp',
+    { matrix: [[2, 1], [1, 2]], label: 'Shear' },
+    { bloom: 1, warp: 1, ghosts: 1, arcs: 1, focusEigen: 0.9, ruler: 1 },
+  );
+  assert.ok(warped.includes('3x'));
+  assert.ok(warped.includes('1x'));
+  assert.ok(warped.includes('Shear'));
+  for (const m of warped.matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
+});

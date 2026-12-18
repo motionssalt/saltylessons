@@ -1,0 +1,631 @@
+{
+  "title": "Eigenvectors: The Arrows That Refuse to Turn",
+  "voice": "adrian",
+  "voice_choice_reason": "Adrian's measured 130 WPM warm baritone suits college-level linear algebra intuition, geometric explanations, and the steady determinant derivation.",
+  "ttsModel": "s3-pro-free",
+  "blueprintVersion": 1,
+  "syncVersion": 3,
+  "theme": "light",
+  "sfx": "foley",
+  "music": { "enabled": true, "mood": "curious", "variant": 0 },
+  "formats": {
+    "long": [
+      {
+        "heading": "Arrows On Paper",
+        "concept": "invariant_arrows",
+        "beatIds": ["B001"],
+        "seconds": 8,
+        "transition": "matchCut",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.06 },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-rails-in-elastic-space",
+          "why_this_visual": "A live-shearing drafting grid with frozen ghost rays makes invariant eigenvector directions visibly pop out from twisting arrows."
+        },
+        "beats": [
+          {
+            "text": "Picture a sheet of graph paper filled with glowing arrows.",
+            "actions": [0, 1],
+            "delivery": "hook",
+            "prePause": 0.15,
+            "pause": 0.55,
+            "fishTags": ["[curious]"],
+            "beatIds": ["B001"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B001",
+            "text": "The arrows that refuse to turn",
+            "kineticStyle": "maskSlide",
+            "emphasis": ["refuse", "turn"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "Picture", "rule": "noun" },
+            "pos": { "x": 0.1, "y": 0.13, "w": 0.8, "h": 0.14 },
+            "sfx": "paper",
+            "enacts": "Kinetic opening headline slides cleanly into view introducing the stubborn-arrow mystery."
+          },
+          {
+            "kind": "visual",
+            "beatId": "B001",
+            "gen": "matrixwarp",
+            "carryId": "eigen-grid",
+            "cue": { "word": "sheet", "rule": "noun" },
+            "pos": { "x": 0.14, "y": 0.27, "w": 0.72, "h": 0.52 },
+            "sfx": "tick",
+            "props": {
+              "matrix": [[2, 1], [1, 2]],
+              "showGrid": true,
+              "range": 3.4
+            },
+            "init": { "bloom": 0.15, "warp": 0, "ghosts": 0, "arcs": 0, "focusEigen": 0, "railsOnly": 0, "ruler": 0 },
+            "keys": [
+              { "cue": { "word": "arrows", "rule": "noun" }, "set": { "bloom": 1 }, "dur": 0.9, "ease": "spring", "sfx": "tick" }
+            ],
+            "enacts": "Drafting lattice draws onto cream paper while eight radial compass arrows bloom outward from the origin."
+          }
+        ]
+      },
+      {
+        "heading": "Matrix Warps Space",
+        "concept": "invariant_arrows",
+        "beatIds": ["B002"],
+        "seconds": 12,
+        "transition": "zoomThrough",
+        "camera": { "mode": "zoomFocus", "fromZoom": 1.0, "toZoom": 1.04, "focusX": 0.44 },
+        "focusMode": "all",
+        "mood": "tense",
+        "beats": [
+          {
+            "text": "Multiply every point by a matrix, and the whole sheet stretches, tilts, and shears at once. Almost every arrow swings off its original line.",
+            "actions": [0, 1],
+            "delivery": "story",
+            "prePause": 0.25,
+            "pause": 0.65,
+            "fishTags": ["[curious]"],
+            "beatIds": ["B002"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B002",
+            "gen": "matrixwarp",
+            "carryId": "eigen-grid",
+            "cue": { "word": "Multiply", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.20, "w": 0.56, "h": 0.59 },
+            "sfx": "stroke",
+            "props": {
+              "matrix": [[2, 1], [1, 2]],
+              "showGrid": true,
+              "range": 3.5
+            },
+            "init": { "bloom": 1, "warp": 0, "ghosts": 1, "arcs": 0, "focusEigen": 0, "railsOnly": 0, "ruler": 0 },
+            "keys": [
+              { "cue": { "word": "stretches", "rule": "count" }, "set": { "warp": 0.72 }, "dur": 1.15, "ease": "morph", "sfx": "stroke" },
+              { "cue": { "word": "shears", "rule": "count" }, "set": { "warp": 1, "arcs": 0.4 }, "dur": 0.85, "ease": "spring", "sfx": "paper" },
+              { "cue": { "word": "swings", "rule": "punch" }, "set": { "arcs": 1 }, "dur": 0.55, "ease": "tactile", "sfx": "wrong" }
+            ],
+            "enacts": "The entire coordinate lattice shears and stretches under matrix A while dotted ghost rays reveal ordinary arrows swinging off track with rose arcs."
+          },
+          {
+            "kind": "math",
+            "beatId": "B002",
+            "tex": "A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}",
+            "steady": true,
+            "cue": { "word": "matrix", "rule": "noun" },
+            "pos": { "x": 0.67, "y": 0.34, "w": 0.25, "h": 0.26 },
+            "sfx": "pop",
+            "enacts": "Matrix A draws steady beside the deforming grid so viewers tie the transformation to its exact numbers."
+          }
+        ]
+      },
+      {
+        "heading": "Two Stubborn Tracks",
+        "concept": "invariant_arrows",
+        "beatIds": ["B003"],
+        "seconds": 18,
+        "transition": "zoomThrough",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.06 },
+        "focusMode": "all",
+        "mood": "resolve",
+        "beats": [
+          {
+            "text": "Wait. Freeze the motion and look closely. Two special arrows never leave their tracks.",
+            "actions": [0],
+            "delivery": "pre_reveal",
+            "prePause": 0.25,
+            "pause": 0.4,
+            "fishTags": ["[calm]"],
+            "beatIds": ["B003"]
+          },
+          {
+            "text": "They stay locked on their exact starting line, only stretching longer or shrinking shorter. Those stubborn directions are eigenvectors, and their stretch factor is the eigenvalue.",
+            "actions": [1],
+            "delivery": "reveal",
+            "prePause": 0.1,
+            "pause": 0.7,
+            "fishTags": ["[confident]"],
+            "beatIds": ["B003"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B003",
+            "gen": "matrixwarp",
+            "carryId": "eigen-grid",
+            "cue": { "word": "Freeze", "rule": "punch" },
+            "pos": { "x": 0.10, "y": 0.26, "w": 0.80, "h": 0.53 },
+            "sfx": "hit",
+            "props": {
+              "matrix": [[2, 1], [1, 2]],
+              "showGrid": true,
+              "range": 3.5
+            },
+            "init": { "bloom": 1, "warp": 1, "ghosts": 1, "arcs": 0.8, "focusEigen": 0.15, "railsOnly": 0, "ruler": 0 },
+            "keys": [
+              { "cue": { "word": "Two", "rule": "count" }, "set": { "focusEigen": 0.9, "arcs": 0.15 }, "dur": 0.8, "ease": "editorial", "sfx": "pop" },
+              { "cue": { "word": "longer", "rule": "count", "beat": 1 }, "set": { "ruler": 1 }, "dur": 0.8, "ease": "spring", "sfx": "chime" }
+            ],
+            "enacts": "Ordinary arrows dim back as two stubborn invariant rails blaze in terracotta (3x) and cobalt (1x) with crisp ruler ticks."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B003",
+            "text": "Eigenvectors + Eigenvalue",
+            "kineticStyle": "slam",
+            "emphasis": ["Eigenvectors", "Eigenvalue"],
+            "accentColor": "gold",
+            "align": "center",
+            "impact": "reveal",
+            "cue": { "word": "eigenvectors", "rule": "punch" },
+            "pos": { "x": 0.12, "y": 0.13, "w": 0.76, "h": 0.13 },
+            "sfx": "chime",
+            "enacts": "Kinetic slam headline stamps the terms Eigenvectors and Eigenvalue directly above the blazing rails."
+          }
+        ]
+      },
+      {
+        "heading": "Three-Dimensional Space",
+        "concept": "three_d_axes",
+        "beatIds": ["B004", "B005"],
+        "seconds": 26,
+        "transition": "slideLeft",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.04 },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "steel-rails-3d-vector-cloud",
+          "why_this_visual": "Orbiting around real 3D arrows shows ordinary vectors twisting out of plane while eigenvector shafts hold collinear rails from every angle."
+        },
+        "beats": [
+          {
+            "text": "Move from flat paper into three-dimensional space. Imagine a tilted cloud of basis vectors anchored at the origin, pointing out in different directions.",
+            "actions": [0],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.35,
+            "fishTags": ["[curious]"],
+            "beatIds": ["B004"]
+          },
+          {
+            "text": "As the linear map pulls the space open, ordinary arrows twist sideways through the air and leave their starting lines behind. Only the eigenvector axes remain rigid steel rails pointing straight through the distortion from every viewing angle.",
+            "actions": [1],
+            "delivery": "reveal",
+            "prePause": 0.1,
+            "pause": 0.75,
+            "fishTags": ["[confident]"],
+            "beatIds": ["B005"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "beatId": "B004",
+            "shape": "vectors",
+            "cue": { "word": "three-dimensional", "rule": "noun" },
+            "pos": { "x": 0.12, "y": 0.23, "w": 0.76, "h": 0.56 },
+            "sfx": "stroke",
+            "props": {
+              "showAxes": true,
+              "axisLen": 2.15,
+              "label": "3D Vector Space",
+              "vectors": [
+                { "to": [0.95, 0.95, 0.0], "to2": [1.85, 1.85, 0.0], "color": "gold", "eigen": true },
+                { "to": [-0.95, 0.95, 0.0], "to2": [-1.05, 1.05, 0.0], "color": "teal", "eigen": true },
+                { "to": [1.3, 0.2, 0.9], "to2": [0.65, 1.25, 1.35], "color": "muted" },
+                { "to": [0.25, 1.35, -0.8], "to2": [1.45, 0.65, -0.15], "color": "muted" },
+                { "to": [-1.2, -0.25, 0.9], "to2": [-0.55, -1.25, 0.3], "color": "muted" },
+                { "to": [0.3, -1.15, -1.0], "to2": [-0.9, -0.45, -1.35], "color": "muted" }
+              ]
+            },
+            "init": { "orbitDeg": -35, "elevDeg": 18, "camDist": 5.4, "vectorScale": 0.4, "matrixT": 0 },
+            "keys": [
+              { "cue": { "word": "anchored", "rule": "noun" }, "set": { "vectorScale": 1, "orbitDeg": 18, "elevDeg": 28 }, "dur": 1.3, "ease": "editorial", "sfx": "pop" },
+              { "cue": { "word": "pulls", "rule": "count", "beat": 1 }, "set": { "matrixT": 0.6, "orbitDeg": 48, "camDist": 5.0 }, "dur": 1.2, "ease": "morph", "sfx": "stroke" },
+              { "cue": { "word": "twist", "rule": "punch", "beat": 1 }, "set": { "matrixT": 1.0, "orbitDeg": 72, "elevDeg": 32, "camDist": 4.7 }, "dur": 1.1, "ease": "spring", "sfx": "chime" }
+            ],
+            "enacts": "Orbits around six origin-anchored 3D arrows while ordinary arrows twist out of plane off ghost rays and eigenvector rails stretch strictly collinear."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B005",
+            "text": "Rigid steel rails",
+            "kineticStyle": "reveal",
+            "emphasis": ["Rigid", "rails"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "steel", "rule": "noun" },
+            "pos": { "x": 0.22, "y": 0.11, "w": 0.56, "h": 0.11 },
+            "sfx": "chime",
+            "enacts": "Reveals the kinetic title Rigid steel rails above the orbiting 3D eigenvector shafts."
+          }
+        ]
+      },
+      {
+        "heading": "Why It Matters",
+        "concept": "three_d_axes",
+        "beatIds": ["B006"],
+        "seconds": 9,
+        "transition": "wipe",
+        "camera": { "mode": "pan", "fromX": -18, "toX": 18 },
+        "focusMode": "all",
+        "mood": "calm",
+        "beats": [
+          {
+            "text": "That is why rotating bodies, vibrating bridges, and principal axes all live along eigenvectors.",
+            "actions": [0, 1, 2, 3],
+            "delivery": "explain",
+            "prePause": 0.25,
+            "pause": 0.7,
+            "fishTags": ["[calm]"],
+            "beatIds": ["B006"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "beatId": "B006",
+            "shape": "torus",
+            "color": "teal",
+            "cue": { "word": "rotating", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.16, "w": 0.28, "h": 0.34 },
+            "sfx": "stroke",
+            "props": {
+              "showAxes": true,
+              "axisLen": 1.65,
+              "radius": 0.92,
+              "vectors": [
+                { "to": [0, 1.55, 0], "color": "gold", "eigen": true }
+              ]
+            },
+            "init": { "orbitDeg": -24, "elevDeg": 24, "spinDeg": 0, "camDist": 4.9 },
+            "keys": [
+              { "cue": { "word": "rotating", "rule": "noun" }, "set": { "spinDeg": 180, "orbitDeg": 20 }, "dur": 2.6, "ease": "linear", "sfx": "none" }
+            ],
+            "enacts": "Spins a 3D flywheel torus steadily around its vertical terracotta eigenvector axis."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B006",
+            "text": "Rotating bodies",
+            "kineticStyle": "beatPop",
+            "emphasis": ["Rotating"],
+            "accentColor": "teal",
+            "align": "center",
+            "cue": { "word": "rotating", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.54, "w": 0.26, "h": 0.20 },
+            "sfx": "pop",
+            "enacts": "Pops the first real-world domain callout Rotating bodies underneath the spinning wheel."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B006",
+            "text": "Vibrating bridges",
+            "kineticStyle": "beatPop",
+            "emphasis": ["Vibrating"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "vibrating", "rule": "noun" },
+            "pos": { "x": 0.37, "y": 0.42, "w": 0.26, "h": 0.22 },
+            "sfx": "pop",
+            "enacts": "Pops the second domain callout Vibrating bridges in rhythmic stagger."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B006",
+            "text": "Principal axes",
+            "kineticStyle": "beatPop",
+            "emphasis": ["Principal"],
+            "accentColor": "teal",
+            "align": "center",
+            "cue": { "word": "principal", "rule": "noun" },
+            "pos": { "x": 0.66, "y": 0.42, "w": 0.26, "h": 0.22 },
+            "sfx": "pop",
+            "enacts": "Pops the third domain callout Principal axes completing the trio."
+          }
+        ]
+      },
+      {
+        "heading": "Matrix Setup",
+        "step": true,
+        "beatIds": ["B007"],
+        "seconds": 13,
+        "transition": "matchCut",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.04 },
+        "focusMode": "all",
+        "mood": "calm",
+        "metaphor": {
+          "id": "diagonal-spotlight-determinant-ladder",
+          "why_this_visual": "Live glyph-by-glyph matrix notation paired with a terracotta diagonal spotlight leads directly into the factored eigenvalues."
+        },
+        "beats": [
+          {
+            "text": "Take the matrix with top row two and one, and bottom row one and two. To catch the arrows that refuse to turn, we solve A times v equals lambda times v.",
+            "actions": [0, 1, 2],
+            "delivery": "hard_step",
+            "prePause": 0.3,
+            "pause": 0.55,
+            "fishTags": ["[calm]"],
+            "beatIds": ["B007"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "math",
+            "beatId": "B007",
+            "tex": "A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}",
+            "steady": true,
+            "carryId": "matrix-a",
+            "cue": { "word": "matrix", "rule": "noun" },
+            "pos": { "x": 0.14, "y": 0.24, "w": 0.32, "h": 0.28 },
+            "sfx": "stroke",
+            "enacts": "Writes the 2x2 matrix A steadily glyph-by-glyph at left."
+          },
+          {
+            "kind": "equation",
+            "beatId": "B007",
+            "tex": "A\\mathbf{v} = \\lambda\\mathbf{v}",
+            "steady": true,
+            "cue": { "word": "equals", "rule": "count" },
+            "pos": { "x": 0.48, "y": 0.27, "w": 0.40, "h": 0.22 },
+            "sfx": "stroke",
+            "enacts": "Writes the defining eigenvalue equation steadily beside matrix A."
+          },
+          {
+            "kind": "underline",
+            "beatId": "B007",
+            "color": "gold",
+            "cue": { "word": "lambda", "rule": "noun" },
+            "pos": { "x": 0.67, "y": 0.44, "w": 0.16, "h": 0.06 },
+            "sfx": "paper",
+            "enacts": "Draws a crisp terracotta underline directly beneath the eigenvalue symbol."
+          }
+        ]
+      },
+      {
+        "heading": "Set Determinant Zero",
+        "beatIds": ["B008"],
+        "seconds": 13,
+        "transition": "matchCut",
+        "camera": "followActive",
+        "focusMode": "all",
+        "mood": "calm",
+        "beats": [
+          {
+            "text": "Subtract lambda from the diagonal and set the determinant to zero. That gives two minus lambda squared minus one equals zero.",
+            "actions": [0, 1, 2],
+            "delivery": "hard_step",
+            "prePause": 0.2,
+            "pause": 0.55,
+            "fishTags": ["[calm]"],
+            "beatIds": ["B008"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "math",
+            "beatId": "B008",
+            "tex": "\\det\\begin{pmatrix} 2-\\lambda & 1 \\\\ 1 & 2-\\lambda \\end{pmatrix} = 0",
+            "steady": true,
+            "carryId": "matrix-a",
+            "cue": { "word": "Subtract", "rule": "noun" },
+            "pos": { "x": 0.14, "y": 0.21, "w": 0.72, "h": 0.27 },
+            "sfx": "pencil",
+            "enacts": "Writes the determinant matrix subtracting lambda cleanly along the diagonal."
+          },
+          {
+            "kind": "highlight",
+            "beatId": "B008",
+            "color": "gold",
+            "cue": { "word": "diagonal", "rule": "noun" },
+            "pos": { "x": 0.30, "y": 0.23, "w": 0.36, "h": 0.22 },
+            "sfx": "paper",
+            "enacts": "Highlights the diagonal terms where lambda is subtracted."
+          },
+          {
+            "kind": "equation",
+            "beatId": "B008",
+            "tex": "(2-\\lambda)^2 - 1 = 0",
+            "steady": true,
+            "cue": { "word": "squared", "rule": "count" },
+            "pos": { "x": 0.18, "y": 0.53, "w": 0.64, "h": 0.20 },
+            "sfx": "stroke",
+            "enacts": "Writes the simplified characteristic polynomial steadily below the determinant."
+          }
+        ]
+      },
+      {
+        "heading": "Factor And Solve",
+        "beatIds": ["B009"],
+        "seconds": 13,
+        "transition": "zoomThrough",
+        "camera": { "mode": "pullBack", "fromZoom": 1.04, "toZoom": 1.0 },
+        "focusMode": "all",
+        "mood": "resolve",
+        "beats": [
+          {
+            "text": "Factor it cleanly: three minus lambda times one minus lambda equals zero. So the eigenvalues are lambda equals three and lambda equals one.",
+            "actions": [0, 1, 2],
+            "delivery": "reveal",
+            "prePause": 0.2,
+            "pause": 0.7,
+            "fishTags": ["[confident]"],
+            "beatIds": ["B009"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "math",
+            "beatId": "B009",
+            "tex": "(3-\\lambda)(1-\\lambda) = 0",
+            "steady": true,
+            "cue": { "word": "Factor", "rule": "noun" },
+            "pos": { "x": 0.16, "y": 0.24, "w": 0.68, "h": 0.20 },
+            "sfx": "stroke",
+            "enacts": "Writes the factored characteristic equation steadily across the upper stage."
+          },
+          {
+            "kind": "equation",
+            "beatId": "B009",
+            "tex": "\\lambda_1 = 3",
+            "color": "teal",
+            "steady": true,
+            "cue": { "word": "three", "nth": 2, "rule": "count" },
+            "pos": { "x": 0.18, "y": 0.52, "w": 0.28, "h": 0.20 },
+            "sfx": "correct",
+            "enacts": "Locks the first cobalt eigenvalue lambda equals 3 on the left."
+          },
+          {
+            "kind": "equation",
+            "beatId": "B009",
+            "tex": "\\lambda_2 = 1",
+            "color": "teal",
+            "steady": true,
+            "cue": { "word": "one", "nth": 2, "rule": "count" },
+            "pos": { "x": 0.54, "y": 0.52, "w": 0.28, "h": 0.20 },
+            "sfx": "pop",
+            "enacts": "Locks the second cobalt eigenvalue lambda equals 1 symmetrically on the right."
+          }
+        ]
+      },
+      {
+        "heading": "Geometric Payoff",
+        "concept": "geometric_payoff",
+        "beatIds": ["B010"],
+        "seconds": 17,
+        "transition": "matchCut",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.06 },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "perpendicular-ruler-cross",
+          "why_this_visual": "Stripping away the grid leaves only the two perpendicular eigenvector lines so the eigenvalues 3 and 1 literally measure length."
+        },
+        "beats": [
+          {
+            "text": "Now step back and watch those two numbers come alive on the grid. Lambda equals three stretches the diagonal direction to triple its original length, while staying glued to the same straight track. Lambda equals one leaves the opposite diagonal completely untouched at its exact starting size.",
+            "actions": [0, 1],
+            "delivery": "reveal",
+            "prePause": 0.25,
+            "pause": 0.65,
+            "fishTags": ["[satisfied]"],
+            "beatIds": ["B010"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B010",
+            "gen": "matrixwarp",
+            "carryId": "eigen-cross",
+            "cue": { "word": "numbers", "rule": "noun" },
+            "pos": { "x": 0.14, "y": 0.24, "w": 0.72, "h": 0.55 },
+            "sfx": "paper",
+            "props": {
+              "matrix": [[2, 1], [1, 2]],
+              "showGrid": true,
+              "range": 3.5
+            },
+            "init": { "bloom": 1, "warp": 0, "ghosts": 1, "arcs": 0, "focusEigen": 1, "railsOnly": 1, "ruler": 0 },
+            "keys": [
+              { "cue": { "word": "three", "rule": "count" }, "set": { "warp": 1, "ruler": 1 }, "dur": 1.1, "ease": "spring", "sfx": "chime" },
+              { "cue": { "word": "one", "rule": "count" }, "set": { "warp": 1, "ruler": 1, "railsOnly": 1 }, "dur": 0.4, "ease": "editorial", "sfx": "tick" }
+            ],
+            "enacts": "Shows only the two perpendicular eigenvector lines as terracotta stretches cleanly to 3x and cobalt stays anchored at 1x."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B010",
+            "text": "Triple length, zero turn",
+            "kineticStyle": "wave",
+            "emphasis": ["Triple", "zero"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "triple", "rule": "punch" },
+            "pos": { "x": 0.14, "y": 0.12, "w": 0.72, "h": 0.12 },
+            "sfx": "chime",
+            "enacts": "Wave kinetic title lands above the cross highlighting triple stretch with zero turn."
+          }
+        ]
+      },
+      {
+        "heading": "Pure Stretching",
+        "concept": "geometric_payoff",
+        "beatIds": ["B011"],
+        "seconds": 10,
+        "transition": "slideLeft",
+        "camera": { "mode": "pullBack", "fromZoom": 1.04, "toZoom": 1.0 },
+        "focusMode": "all",
+        "mood": "calm",
+        "beats": [
+          {
+            "text": "When you know those two secret axes, a messy matrix becomes pure, simple stretching along two perpendicular lines you can picture in one glance.",
+            "actions": [0, 1],
+            "delivery": "recap",
+            "prePause": 0.25,
+            "pause": 0.9,
+            "fishTags": ["[calm]"],
+            "beatIds": ["B011"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B011",
+            "gen": "matrixwarp",
+            "carryId": "eigen-cross",
+            "cue": { "word": "axes", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.24, "w": 0.44, "h": 0.54 },
+            "sfx": "none",
+            "props": {
+              "matrix": [[2, 1], [1, 2]],
+              "showGrid": false,
+              "range": 3.5
+            },
+            "init": { "bloom": 1, "warp": 1, "ghosts": 0.8, "arcs": 0, "focusEigen": 1, "railsOnly": 1, "ruler": 1 },
+            "keys": [],
+            "enacts": "Holds the serene perpendicular 3x and 1x eigenvector cross steadily beside the closing phrase."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B011",
+            "text": "Pure stretching",
+            "kineticStyle": "reveal",
+            "emphasis": ["Pure"],
+            "accentColor": "teal",
+            "align": "left",
+            "cue": { "word": "pure", "rule": "punch" },
+            "pos": { "x": 0.56, "y": 0.36, "w": 0.36, "h": 0.24 },
+            "sfx": "none",
+            "enacts": "Reveals the calm closing takeaway phrase Pure stretching beside the invariant axes."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -689,6 +689,206 @@ function Person({ s, a, w, h, t }) {
   );
 }
 
+// ---------- matrixwarp: live 2D linear transformation lattice, ghost rays, swing arcs, and invariant eigenvector rails ----------
+function MatrixWarp({ s, a, w, h, t }) {
+  const mat = a.matrix ?? [[2, 1], [1, 2]];
+  const [[m00, m01], [m10, m11]] = mat;
+  const warp = clamp(s.warp ?? 0, 0, 1);
+  const bloom = clamp(s.bloom ?? 1, 0, 1);
+  const ghosts = clamp(s.ghosts ?? 0, 0, 1);
+  const arcs = clamp(s.arcs ?? 0, 0, 1);
+  const focusEigen = clamp(s.focusEigen ?? 0, 0, 1);
+  const railsOnly = clamp(s.railsOnly ?? 0, 0, 1);
+  const ruler = clamp(s.ruler ?? 0, 0, 1);
+  const caption = s.label ?? a.label;
+
+  const spanX = a.range ?? 3.6;
+  const padTop = caption ? 78 : 34;
+  const padBot = 36;
+  const cx = w / 2;
+  const cy = padTop + (h - padTop - padBot) / 2;
+  const unit = Math.min((w - 130) / (spanX * 2.15), (h - padTop - padBot - 64) / (spanX * 2.05));
+
+  const mapPt = (x, y, u = warp) => {
+    const a00 = lerp(1, m00, u);
+    const a01 = lerp(0, m01, u);
+    const a10 = lerp(0, m10, u);
+    const a11 = lerp(1, m11, u);
+    const nx = a00 * x + a01 * y;
+    const ny = a10 * x + a11 * y;
+    return [cx + nx * unit, cy - ny * unit];
+  };
+
+  const gridLines = [];
+  const gLim = a.gridLim ?? 3;
+  const gAlpha = (1 - railsOnly * 0.85) * (1 - focusEigen * 0.52);
+  if (a.showGrid !== false && gAlpha > 0.04) {
+    for (let k = -gLim; k <= gLim; k++) {
+      const major = k === 0;
+      const [x1, y1] = mapPt(k, -gLim);
+      const [x2, y2] = mapPt(k, gLim);
+      const [x3, y3] = mapPt(-gLim, k);
+      const [x4, y4] = mapPt(gLim, k);
+      gridLines.push(
+        <line key={`v-${k}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke={major ? theme.ink : theme.line} strokeWidth={major ? 3.5 : 3} opacity={major ? gAlpha * 0.9 : gAlpha * 0.72} />,
+        <line key={`h-${k}`} x1={x3} y1={y3} x2={x4} y4={y4} stroke={major ? theme.ink : theme.line} strokeWidth={major ? 3.5 : 3} opacity={major ? gAlpha * 0.9 : gAlpha * 0.72} />,
+      );
+    }
+  }
+
+  const vecs = a.vectors ?? [
+    { x: 1, y: 1, role: 'eigen', color: 'gold', label: '3x' },
+    { x: -1, y: 1, role: 'eigen', color: 'teal', label: '1x' },
+    { x: 1, y: 0, role: 'ordinary', color: 'muted' },
+    { x: 0, y: 1, role: 'ordinary', color: 'muted' },
+    { x: 1, y: 0.35, role: 'ordinary', color: 'muted' },
+    { x: -0.35, y: 1, role: 'ordinary', color: 'muted' },
+    { x: -1, y: -0.35, role: 'ordinary', color: 'muted' },
+    { x: 0.35, y: -1, role: 'ordinary', color: 'muted' },
+  ];
+
+  const drawArrow = (x0, y0, x1, y1, stroke, sw, op, key) => {
+    const dx = x1 - x0;
+    const dy = y1 - y0;
+    const len = Math.hypot(dx, dy);
+    if (len < 6) return null;
+    const ang = Math.atan2(dy, dx);
+    const hl = Math.min(26, Math.max(15, len * 0.22));
+    const p1 = `${(x1 - hl * Math.cos(ang + 0.45)).toFixed(1)},${(y1 - hl * Math.sin(ang + 0.45)).toFixed(1)}`;
+    const p2 = `${(x1 - hl * Math.cos(ang - 0.45)).toFixed(1)},${(y1 - hl * Math.sin(ang - 0.45)).toFixed(1)}`;
+    return (
+      <g key={key} opacity={op}>
+        <line x1={x0} y1={y0} x2={x1} y2={y1} stroke={stroke} strokeWidth={sw} strokeLinecap="round" />
+        <polyline points={`${p1} ${x1.toFixed(1)},${y1.toFixed(1)} ${p2}`} fill="none" stroke={stroke} strokeWidth={sw} strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+    );
+  };
+
+  const trackLine = (v, stroke, key) => {
+    const mag = Math.hypot(v.x, v.y) || 1;
+    const ux = v.x / mag;
+    const uy = v.y / mag;
+    const L = Math.max(spanX * 0.95, 3.2);
+    const [x1, y1] = mapPt(-ux * L, -uy * L, 0);
+    const [x2, y2] = mapPt(ux * L, uy * L, 0);
+    return (
+      <line
+        key={key}
+        x1={x1}
+        y1={y1}
+        x2={x2}
+        y2={y2}
+        stroke={stroke}
+        strokeWidth={4}
+        strokeDasharray="10 10"
+        opacity={Math.max(focusEigen, railsOnly) * 0.65}
+      />
+    );
+  };
+
+  const clipId = `mw-clip-${Math.round(w)}x${Math.round(h)}`;
+  return (
+    <g>
+      <clipPath id={clipId}><rect x={16} y={Math.max(4, padTop - 20)} width={Math.max(20, w - 32)} height={Math.max(20, h - padTop - padBot + 28)} rx={12} /></clipPath>
+      <g clipPath={`url(#${clipId})`}>
+        {gridLines}
+        {/* Invariant rail guide tracks */}
+        {Math.max(focusEigen, railsOnly) > 0.04 &&
+          vecs.filter((v) => v.role === 'eigen').map((v, i) => trackLine(v, col(v.color ?? 'gold'), `rail-${i}`))}
+
+        {/* Ghost baseline rays */}
+        {ghosts > 0.04 &&
+          vecs.map((v, i) => {
+            if (railsOnly > 0.5 && v.role !== 'eigen') return null;
+            const [gx, gy] = mapPt(v.x, v.y, 0);
+            const gOp = v.role === 'eigen' ? ghosts * 0.65 : ghosts * (1 - focusEigen * 0.65) * 0.5;
+            return <line key={`g-${i}`} x1={cx} y1={cy} x2={gx} y2={gy} stroke={theme.muted} strokeWidth={3} strokeDasharray="6 8" opacity={gOp} />;
+          })}
+
+        {/* Rose angular swing arcs on ordinary vectors */}
+        {arcs > 0.04 && warp > 0.08 &&
+          vecs.map((v, i) => {
+            if (v.role === 'eigen' || railsOnly > 0.4) return null;
+            const [ox, oy] = mapPt(v.x, v.y, 0);
+            const [tx, ty] = mapPt(v.x, v.y, warp);
+            const a0 = Math.atan2(oy - cy, ox - cx);
+            const a1 = Math.atan2(ty - cy, tx - cx);
+            const dA = Math.abs(a1 - a0);
+            if (dA < 0.05) return null;
+            const rArc = Math.min(Math.hypot(ox - cx, oy - cy), 92);
+            const sx = cx + rArc * Math.cos(a0);
+            const sy = cy + rArc * Math.sin(a0);
+            const ex = cx + rArc * Math.cos(a1);
+            const ey = cy + rArc * Math.sin(a1);
+            const sweep = Math.sin(a1 - a0) >= 0 ? 1 : 0;
+            return (
+              <path
+                key={`arc-${i}`}
+                d={`M${sx.toFixed(1)} ${sy.toFixed(1)} A${rArc.toFixed(1)} ${rArc.toFixed(1)} 0 0 ${sweep} ${ex.toFixed(1)} ${ey.toFixed(1)}`}
+                fill="none"
+                stroke={theme.rose}
+                strokeWidth={4}
+                opacity={arcs * (1 - focusEigen * 0.6)}
+              />
+            );
+          })}
+
+        {/* Transformed vectors */}
+        {vecs.map((v, i) => {
+          const isEigen = v.role === 'eigen';
+          if (railsOnly > 0.85 && !isEigen) return null;
+          const staggerStart = i * 0.07;
+          const grow = clamp((bloom - staggerStart) / Math.max(0.25, 1 - staggerStart), 0, 1);
+          if (grow <= 0.02) return null;
+          const [tx, ty] = mapPt(v.x, v.y, warp);
+          const x1 = lerp(cx, tx, grow);
+          const y1 = lerp(cy, ty, grow);
+          const stroke = col(v.color ?? (isEigen ? 'gold' : 'teal'));
+          const sw = isEigen ? lerp(5, 8.5, Math.max(focusEigen, railsOnly)) : 4.2;
+          const op = isEigen ? 1 : (1 - focusEigen * 0.72) * (1 - railsOnly);
+          return drawArrow(cx, cy, x1, y1, stroke, sw, op, `vec-${i}`);
+        })}
+
+        {/* Origin anchor */}
+        <circle cx={cx} cy={cy} r={8.5} fill={theme.ink} />
+
+        {/* Ruler scale ticks on primary eigenvector */}
+        {ruler > 0.05 && (() => {
+          const ev = vecs.find((v) => v.role === 'eigen') ?? { x: 1, y: 1, color: 'gold' };
+          const maxK = Math.max(2, Math.round(ruler * 3));
+          return [1, 2, 3].filter((k) => k <= maxK).map((k) => {
+            const [rx, ry] = mapPt(ev.x * k, ev.y * k, 0);
+            const showLabel = k === 3 || k === 1;
+            return (
+              <g key={`rk-${k}`} opacity={ruler}>
+                <circle cx={rx} cy={ry} r={k === 3 ? 9 : 6} fill={theme.gold} stroke={theme.surface} strokeWidth={3} />
+                {showLabel && (
+                  <T x={rx + (k === 3 ? 42 : 42)} y={ry + (k === 3 ? 16 : 36)} size={40} weight={800} fill={theme.goldText} font={FONTS.display} halo>
+                    {k}x
+                  </T>
+                )}
+              </g>
+            );
+          });
+        })()}
+
+        {/* Label on secondary cobalt eigenvector when rails focus */}
+        {Math.max(focusEigen, railsOnly) > 0.35 && (() => {
+          const ev2 = vecs.filter((v) => v.role === 'eigen')[1];
+          if (!ev2?.label) return null;
+          const [lx, ly] = mapPt(ev2.x, ev2.y, warp);
+          return (
+            <T x={lx - 42} y={ly - 22 + idle(t, 2, 2)} size={40} weight={800} fill={theme.teal} font={FONTS.display} halo>
+              {ev2.label}
+            </T>
+          );
+        })()}
+      </g>
+      {caption && <T x={w / 2} y={42} size={42} weight={700} fill={theme.ink}>{caption}</T>}
+    </g>
+  );
+}
+
 export const GENERATORS = {
   chips: Chips,
   meter: Meter,
@@ -704,6 +904,7 @@ export const GENERATORS = {
   clock: Clock,
   vehicle: Vehicle,
   person: Person,
+  matrixwarp: MatrixWarp,
 };
 export const GEN_NAMES = Object.keys(GENERATORS);
 

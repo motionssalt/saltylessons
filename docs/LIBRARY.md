@@ -121,6 +121,9 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
 | `clock` | Clock hands sweeping forward or backward | `props`: `label`. `state`: `minutes`, `label`. |
 | `vehicle` | Car driving forward/backward on a numbered velocity track | `props`: `dir`, `label`. `state`: `x`, `dir`, `label`. |
 | `person` | Articulated figure on stage (auto-scales in tall boxes) | `props`: `pose`, `label`. `state`: `x`, `dir`, `pose`, `thought`. |
+| `matrixwarp` | Live 2D matrix grid shear/stretch with ghost rays, rose swing arcs, invariant eigenvector rails, and ruler ticks | `props`: `matrix`, `vectors`, `showGrid`, `range`, `label`. `state`: `bloom`, `warp`, `ghosts`, `arcs`, `focusEigen`, `railsOnly`, `ruler`, `label`. |
+
+*Note:* `scene3d` `shape: "vectors"` also supports per-vector `to2` + animated `matrixT` (`0..1`) to interpolate 3D arrows under a linear transformation while drawing faint ghost rays and `eigen: true` collinear rails.
 
 ---
 

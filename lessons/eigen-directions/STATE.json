@@ -1,0 +1,38 @@
+{
+  "slug": "eigen-directions",
+  "round": 5,
+  "status": "draft_ready",
+  "voice": "adrian",
+  "purpose": "Fix Round 5 B5 Proof Lesson 1 (college-level linear algebra, adrian) built strictly from committed Expressive Blueprint (11/11 beats built, 0 substituted).",
+  "docs_read": {
+    "docs/START_HERE.md": {
+      "sha256": "84a58c14dc8070e178d1101401434015e981ecfebdd1869467a49bd70368fe79",
+      "takeaway": "Followed Expressive Blueprint first workflow, two signature voices, word-bound sync, and quality gates."
+    },
+    "docs/BLUEPRINT_GUIDE.md": {
+      "sha256": "5e1ff523901a7d6a96b9ae7253d5c6927790b567418ffb69f448feb0d7c4df3e",
+      "takeaway": "Wrote and committed BLUEPRINT.md + blueprint.json with Imagination Rule before lesson.json; built all 11 beats with zero downgrades."
+    },
+    "docs/VIDEO_CRAFT_GUIDE.md": {
+      "sha256": "3cfb88a3e9b0282340692a22bbdc5091d0d7ce7bfda2dc17d77878c01800a74f",
+      "takeaway": "Kept working determinant equations steady, added kinetic emphasis, 3-layer parallax, and >=400ms scene cut silence."
+    },
+    "docs/SKILLS_DIGEST.md": {
+      "sha256": "f09dbbd9b172495492645f34c96c6e49317849a4741efcbec165b45102ff481f",
+      "takeaway": "Applied directional easing, arc carry momentum, and draft contact-sheet inspection workflow."
+    },
+    "docs/LIBRARY.md": {
+      "sha256": "90791b4334a336f0293bc268828a88228748909f0172679095828cf08b6bfb26",
+      "takeaway": "Added reusable MatrixWarp generator and 3D vector linear transform interpolation (to2 + matrixT) and documented both."
+    },
+    "docs/VOICES.md": {
+      "sha256": "74d6e6a49e8d61a9fac43c20dcd699ab859f30d33595a5367b197c59c140b61a",
+      "takeaway": "Selected adrian (male signature Fish Audio voice, s3-pro-free) for analytical college linear algebra tone."
+    },
+    "docs/QUALITY_GATE.md": {
+      "sha256": "51b9e86e29eac31e45ad409daad912fea9f18bce2584dccd16b3866dc47d4a13",
+      "takeaway": "Verified schema, docs_read, freshness, immersion, legibility, script, and blueprint build gates before CI draft render."
+    }
+  },
+  "approvals": {}
+}

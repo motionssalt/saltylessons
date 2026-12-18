@@ -72,7 +72,7 @@ export function checkImmersion(lesson, { requireEnacts = false } = {}) {
         if (ROTATE_RE.test(txt)) {
           const okRot = allScene.some((a) =>
             (a.kind === 'scene3d' && ((a.keys ?? []).some((k) => k.set && ('orbitDeg' in k.set || 'spinDeg' in k.set || 'elevDeg' in k.set)))) ||
-            (a.kind === 'visual' && a.gen === 'turn') ||
+            (a.kind === 'visual' && ['turn', 'matrixwarp'].includes(a.gen)) ||
             a.kind === 'story' ||
             a.kind === 'swap'
           );

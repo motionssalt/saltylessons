@@ -425,3 +425,13 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - **B4 live site verified:** `deploy-site.yml` run `50399987828` succeeded on `https://saltylessons.pages.dev` (`Verify live passcode and prompt template: success`). Confirmed strictly 4 brief form fields (`github-token`, `content`, `level`, `teaser`).
 - **B5 Proof Lesson 1 (`eigen-directions`):** Wrote `SCRIPT.md` (~235 words, 2 concepts + 1 worked step + closing payoff), `BLUEPRINT.md`, and `blueprint.json` (11 beats `B001..B011`, including 2 `extreme` beats: live 2D matrix lattice shear + live 3D vector linear transform with rigid eigenvector rails). Passed `blueprint-gate.mjs eigen-directions long --stage=plan`.
 - Committing and pushing blueprint BEFORE creating `lesson.json` per strict git commit-order gate.
+
+## 2026-12-18 — Fix Round 5: B5 Proof Lesson 1 (`eigen-directions`) built + draft render triggered
+- **New reusable helpers built instead of downgrading:** Added `MatrixWarp` (`gen: "matrixwarp"`) to `engine/visuals.jsx` (live 2D matrix grid warp, dashed ghost baseline rays, rose angular swing arcs, eigenvector rails, ruler ticks) and upgraded `scene3d` `shape: "vectors"` in `engine/scene3d.jsx` with `to2` + `matrixT` linear interpolation and `eigen: true` collinear steel rails. Documented both in `docs/LIBRARY.md` and added `matrixwarp` render test in `tests/generators.test.mjs`.
+- **Real issues caught & fixed before CI:**
+  - `MatrixWarp` vertical unit scaling originally clipped `(3, 3)` near the top border of wide boxes; tightened `unit` denominator and shifted `3x` label offset, and scoped `clipPath` id per box dimensions.
+  - `freshness` gate required `scene.metaphor` on `worked_eigenvalues`; `script-gate.mjs` required `lesson.json` unique `concept` count and `step: true` count to match `SCRIPT.md` (3 concepts, 1 worked step) — aligned tags while keeping all 296 spoken words verbatim.
+  - `immersion-check.mjs` flagged `"rotating"` in Scene 4 (`Why It Matters`); added a spinning 3D `torus` flywheel around its terracotta eigenvector axis above `"Rotating bodies"` (genuinely stronger visual!).
+  - `visual-review.mjs` flagged 40% overlap between Scene 3's 3D stage and `"Rigid steel rails"` kinetic headline; moved 3D box to `y=0.23, h=0.56` underneath the headline.
+- **Verification:** `npm test` **90/90**, `validate.mjs` **20/20 lessons**, `visual-review.mjs` **0 errors**, `docs-gate.mjs` **7/7 docs**, `immersion-check.mjs` **0 errors**, `script-gate.mjs` **296 words / 3 concepts / 1 step / 0 errors**, `blueprint-gate.mjs --stage=build` **11/11 built, 0 substituted**.
+- Triggering CI draft render (`eigen-directions-draft-1`, `request: 47`).

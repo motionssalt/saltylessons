@@ -295,17 +295,34 @@ function buildThreeScene(a, s, objColor, accentColor) {
     }
   }
 
-  // Optional 3D vectors
+  // Optional 3D vectors (supports live linear transform interpolation via vec.to2 + s.matrixT)
   const vScale = Math.max(0.05, Math.min(1, s.vectorScale ?? 1));
+  const matrixT = Math.max(0, Math.min(1, s.matrixT ?? 0));
   for (const vec of a.vectors ?? []) {
     const from = new THREE.Vector3(...(vec.from ?? [0, 0, 0]));
-    const toRaw = new THREE.Vector3(...vec.to);
-    const dir = toRaw.clone().sub(from);
+    const toA = new THREE.Vector3(...vec.to);
+    const toB = vec.to2 ? new THREE.Vector3(...vec.to2) : toA;
+    const target = toA.clone().lerp(toB, matrixT);
+    const dir = target.clone().sub(from);
     const len = dir.length() * vScale;
+
+    if (vec.to2 && matrixT > 0.04) {
+      const ghostGeom = new THREE.BufferGeometry().setFromPoints([from, toA]);
+      group.add(new THREE.Line(ghostGeom, new THREE.LineBasicMaterial({ color: 0x7a7873, transparent: true, opacity: 0.42 })));
+    }
     if (len > 0.02) {
       const hex = new THREE.Color(resolveHex(vec.color, accentColor)).getHex();
-      const arrow = new THREE.ArrowHelper(dir.normalize(), from, len, hex, Math.min(0.32, len * 0.25), 0.16);
+      const headLen = vec.eigen ? Math.min(0.38, len * 0.28) : Math.min(0.30, len * 0.24);
+      const headWid = vec.eigen ? 0.21 : 0.15;
+      const arrow = new THREE.ArrowHelper(dir.normalize(), from, len, hex, headLen, headWid);
       group.add(arrow);
+      if (vec.eigen) {
+        const railGeom = new THREE.BufferGeometry().setFromPoints([
+          toA.clone().multiplyScalar(-1.6),
+          toA.clone().multiplyScalar(2.1),
+        ]);
+        group.add(new THREE.Line(railGeom, new THREE.LineBasicMaterial({ color: hex, transparent: true, opacity: 0.38 })));
+      }
     }
   }
 
