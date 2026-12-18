@@ -3,9 +3,10 @@
 Consolidated craft standards with exact numbers, presets, and source attributions.
 
 **Rule precedence when sources conflict:**
+- **Imagination & ambition before implementation:** Expressive Blueprint (`docs/BLUEPRINT_GUIDE.md`) wins — never lower a beat for build effort.
 - **Sync, length, readability, clutter, and light theme:** Appendix A (`research/margin/MARGIN_RESEARCH.md`) wins.
 - **Bounce, kinetic typography, parallax, and scene-to-scene momentum:** Victor's Fix Round 4 brief (`docs/FIX_ROUND_4.md`) wins over Appendix A's calm/minimalist style.
-- **Signatures voices & rendering pipeline:** `voices/VOICES.json` and `scripts/render.mjs` win.
+- **Signature voices & rendering pipeline:** `voices/VOICES.json` and `scripts/render.mjs` win.
 
 ---
 

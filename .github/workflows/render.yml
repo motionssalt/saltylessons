@@ -104,6 +104,12 @@ jobs:
             [ -e "$al" ] || continue
             base="${al%-alignment.json}"
             bash scripts/cue-frames.sh "$base.mp4" "$al" "out/cue-frames-$(basename "$base")" 12
+            fmt="${base#out/${LESSON}-}"
+            bp_file="lessons/${LESSON}/blueprint.json"
+            if [ "$fmt" = "teaser" ]; then bp_file="lessons/${LESSON}/blueprint.teaser.json"; fi
+            if [ -f "$bp_file" ]; then
+              bash scripts/beat-frames.sh "$base.mp4" "$al" "$bp_file" "out/beats-${LESSON}-${fmt}"
+            fi
           done
       - name: Save TTS audio cache (even if render failed)
         if: always() && steps.request.outputs.lesson != 'smoke'

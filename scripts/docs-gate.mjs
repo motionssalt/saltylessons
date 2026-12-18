@@ -8,6 +8,7 @@ import { pathToFileURL } from 'node:url';
 
 export const REQUIRED_DOCS = [
   'docs/START_HERE.md',
+  'docs/BLUEPRINT_GUIDE.md',
   'docs/VIDEO_CRAFT_GUIDE.md',
   'docs/SKILLS_DIGEST.md',
   'docs/LIBRARY.md',

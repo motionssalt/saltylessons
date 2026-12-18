@@ -4,20 +4,34 @@ import { preRenderCheck } from './script-gate.mjs';
 import { freshnessCheck, loadPrevious } from './freshness-check.mjs';
 import { runVisualReview } from './visual-review.mjs';
 import { checkDocsRead } from './docs-gate.mjs';
+import { blueprintGate, requiresBlueprint } from './blueprint-gate.mjs';
 
 export async function finalGate(slug, formats, baseDir = 'lessons') {
   const root = `${baseDir}/${slug}`;
-  let storyboard = '';
-  try {
-    storyboard = await readFile(`${root}/STORYBOARD.md`, 'utf8');
-  } catch {
-    throw Error(`Final prohibited: write ${root}/STORYBOARD.md before final render`);
-  }
-  if (storyboard.trim().length < 40) {
-    throw Error(`Final prohibited: ${root}/STORYBOARD.md is too brief to guide animation and sound`);
-  }
   const lessonBytes = await readFile(`${root}/lesson.json`);
   const lesson = JSON.parse(lessonBytes.toString('utf8'));
+  const needsBlueprint = requiresBlueprint(slug, lesson);
+  if (needsBlueprint) {
+    let bpMd = '';
+    try {
+      bpMd = await readFile(`${root}/BLUEPRINT.md`, 'utf8');
+    } catch {
+      throw Error(`Final prohibited: write ${root}/BLUEPRINT.md (and blueprint.json) before scene code and final render`);
+    }
+    if (bpMd.trim().length < 200) {
+      throw Error(`Final prohibited: ${root}/BLUEPRINT.md is too brief (< 200 chars)`);
+    }
+  } else {
+    let storyboard = '';
+    try {
+      storyboard = await readFile(`${root}/STORYBOARD.md`, 'utf8');
+    } catch {
+      throw Error(`Final prohibited: write ${root}/STORYBOARD.md before final render`);
+    }
+    if (storyboard.trim().length < 40) {
+      throw Error(`Final prohibited: ${root}/STORYBOARD.md is too brief to guide animation and sound`);
+    }
+  }
   if (lesson.archivedPreRound3) {
     throw Error(`Final prohibited: ${slug} is archived pre-round-3; rebuild for round 3 under a new version`);
   }
@@ -57,6 +71,12 @@ export async function finalGate(slug, formats, baseDir = 'lessons') {
     const fe = freshnessCheck({ lesson, previous: loadPrevious(slug, baseDir) });
     if (fe.length) {
       throw Error(`Final prohibited (freshness failed):\n- ${fe.join('\n- ')}`);
+    }
+    if (needsBlueprint) {
+      const bpRes = blueprintGate(slug, formats, baseDir, { stage: 'final' });
+      if (bpRes.errors.length) {
+        throw Error(`Final prohibited (blueprint gate failed):\n- ${bpRes.errors.join('\n- ')}`);
+      }
     }
     for (const fmt of formats) {
       const scriptFile = `${root}/SCRIPT${fmt === 'teaser' ? '.teaser' : ''}.md`;

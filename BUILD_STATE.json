@@ -498,26 +498,26 @@
    {
     "id": "B1",
     "title": "The Expressive Blueprint stage",
-    "status": "pending",
-    "notes": ""
+    "status": "complete",
+    "notes": "Added lessons/blueprint.schema.json and scripts/blueprint-gate.mjs enforcing Imagination Rule header, banned self-censoring phrases, required beat fields (narration, emotion, visuals, camera, motion, 3D, transitions, sound, sync, wowFactor, complexity, status), signature moment per concept, narration-enacted camera/motion, camera/motion/emotion variety, 3D check for spatial topics, and teaser verticalLayout."
    },
    {
     "id": "B2",
     "title": "The no-excuses build stage",
-    "status": "pending",
-    "notes": ""
+    "status": "complete",
+    "notes": "Added optional blueprintVersion, scene/beat beatIds, and action beatId to lessons/lesson.schema.json; deviations.json validation + <=10% substitution budget + >=2 serious logged attempts required for extreme-complexity beats; beat statuses enforced before final render."
    },
    {
     "id": "B3",
     "title": "Blueprint-versus-video verification gate",
-    "status": "pending",
-    "notes": ""
+    "status": "complete",
+    "notes": "Wired blueprintGate into scripts/final-gate.mjs and scripts/render.mjs (exempting frozen pre-Round-5 legacy slugs while enforcing on all new lessons). Checks strict git commit order (blueprint commit ancestor of lesson.json commit), beat completion, substitution budget, camera/3D/SFX coverage, and reports/<slug>/BLUEPRINT_REPORT.md. Added scripts/beat-frames.sh (start/mid/end beat frames) wired into .github/workflows/render.yml. 89/89 Node tests pass."
    },
    {
     "id": "B4",
     "title": "Docs, docs_read gate, and live site prompt",
-    "status": "pending",
-    "notes": ""
+    "status": "in_progress",
+    "notes": "Created docs/BLUEPRINT_GUIDE.md (Imagination Rule, beat template, ambitious worked odd-squares sample, no-excuses build rule); updated START_HERE.md, VIDEO_CRAFT_GUIDE.md, QUALITY_GATE.md, LIBRARY.md; added docs/BLUEPRINT_GUIDE.md to scripts/docs-gate.mjs REQUIRED_DOCS; updated site/template.md (4-field form untouched), deploy-site.yml, and tests/site.test.mjs. Deploying to Cloudflare Pages via GitHub Actions."
    },
    {
     "id": "B5",
@@ -530,9 +530,10 @@
    "Credentials used only via env vars/GIT_ASKPASS; redacted in docs/FIX_ROUND_5_PROMPT.md.",
    "host-frontend/index.html already exists and is copied verbatim to the applet /index.html per HARD RULE.",
    "docs/DECISIONS.md does not exist in repo; decisions are recorded in BUILD_STATE.json and docs/FINDINGS.md.",
-   "Two proof lessons will cover distinct subjects and levels: college-level maths (with adrian) and primary-level English (with sarah), both using fresh metaphors distinct from HISTORY.json."
+   "Two proof lessons will cover distinct subjects and levels: college-level maths (with adrian) and primary-level English (with sarah), both using fresh metaphors distinct from HISTORY.json.",
+   "Pre-Round-5 lessons stay frozen in PRE_ROUND_5_LEGACY_SLUGS so their approved SHA-256 hashes remain untouched; every new lesson slug is automatically enforced by the Expressive Blueprint gate."
   ],
   "known_issues": [],
-  "next_step": "B1: Design Expressive Blueprint schema, validator, and checks."
+  "next_step": "Verify B4 live site deployment on https://saltylessons.pages.dev, then build proof lesson 1 (college-level maths) in B5."
  }
 }

@@ -1,0 +1,234 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "slug",
+    "format",
+    "aspect",
+    "title",
+    "imaginationRuleAcknowledged",
+    "beats"
+  ],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "slug": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "format": { "enum": ["long", "teaser"] },
+    "aspect": { "enum": ["1920x1080", "1080x1920"] },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "level": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "voice": { "enum": ["adrian", "sarah"] },
+    "verticalLayout": { "type": "string", "minLength": 12, "maxLength": 400 },
+    "imaginationRuleAcknowledged": { "type": "boolean", "const": true },
+    "summary": { "type": "string", "maxLength": 600 },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": { "$ref": "#/definitions/beat" }
+    }
+  },
+  "definitions": {
+    "beat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "concept",
+        "narration",
+        "emotion",
+        "visuals",
+        "camera",
+        "motion",
+        "threeD",
+        "transitions",
+        "sound",
+        "sync",
+        "wowFactor",
+        "complexity",
+        "status"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[BT][0-9]{3}$" },
+        "sceneHeading": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "sceneIndex": { "type": "integer", "minimum": 0, "maximum": 120 },
+        "concept": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "narration": { "type": "string", "minLength": 3, "maxLength": 1200 },
+        "emotion": {
+          "enum": [
+            "curious",
+            "building",
+            "surprising",
+            "calm",
+            "triumphant",
+            "playful",
+            "tense",
+            "reflective"
+          ]
+        },
+        "energy": { "enum": ["low", "medium", "high", "peak"] },
+        "signatureMoment": { "type": "boolean" },
+        "visuals": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["description", "drawOrder", "palette", "sizes"],
+          "properties": {
+            "description": { "type": "string", "minLength": 12, "maxLength": 800 },
+            "drawOrder": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 12,
+              "items": { "type": "string", "minLength": 2, "maxLength": 160 }
+            },
+            "palette": { "type": "string", "minLength": 4, "maxLength": 240 },
+            "sizes": { "type": "string", "minLength": 4, "maxLength": 240 },
+            "readabilityNote": { "type": "string", "maxLength": 240 }
+          }
+        },
+        "camera": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["moves", "when", "why"],
+          "properties": {
+            "moves": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 6,
+              "items": {
+                "enum": [
+                  "static",
+                  "push",
+                  "pull",
+                  "pan",
+                  "tilt",
+                  "orbit",
+                  "rackFocus",
+                  "zoom",
+                  "follow",
+                  "whipPan"
+                ]
+              }
+            },
+            "when": { "type": "string", "minLength": 3, "maxLength": 240 },
+            "why": { "type": "string", "minLength": 6, "maxLength": 320 }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["techniques", "feel"],
+          "properties": {
+            "techniques": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 10,
+              "items": {
+                "enum": [
+                  "editorial",
+                  "bounce",
+                  "overshoot",
+                  "snap",
+                  "stagger",
+                  "kineticType",
+                  "parallax",
+                  "secondaryMotion",
+                  "squashStretch",
+                  "impactShake",
+                  "arcCarry",
+                  "morph",
+                  "drawLive",
+                  "particleBurst"
+                ]
+              }
+            },
+            "feel": { "type": "string", "minLength": 6, "maxLength": 320 }
+          }
+        },
+        "threeD": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["object", "material", "action", "angle", "why3dBeats2d"],
+              "properties": {
+                "object": { "type": "string", "minLength": 3, "maxLength": 160 },
+                "material": { "type": "string", "minLength": 3, "maxLength": 160 },
+                "action": { "type": "string", "minLength": 6, "maxLength": 260 },
+                "angle": { "type": "string", "minLength": 3, "maxLength": 160 },
+                "why3dBeats2d": { "type": "string", "minLength": 12, "maxLength": 320 }
+              }
+            }
+          ]
+        },
+        "transitions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in", "out"],
+          "properties": {
+            "in": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["type", "motivation"],
+              "properties": {
+                "type": { "type": "string", "minLength": 2, "maxLength": 60 },
+                "motivation": { "type": "string", "minLength": 6, "maxLength": 240 }
+              }
+            },
+            "out": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["type", "motivation"],
+              "properties": {
+                "type": { "type": "string", "minLength": 2, "maxLength": 60 },
+                "motivation": { "type": "string", "minLength": 6, "maxLength": 240 }
+              }
+            }
+          }
+        },
+        "sound": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sfx", "music"],
+          "properties": {
+            "sfx": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["cue", "moment"],
+                "properties": {
+                  "cue": { "type": "string", "minLength": 2, "maxLength": 40 },
+                  "word": { "type": "string", "maxLength": 40 },
+                  "moment": { "type": "string", "minLength": 4, "maxLength": 180 }
+                }
+              }
+            },
+            "music": { "type": "string", "minLength": 4, "maxLength": 200 }
+          }
+        },
+        "sync": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["word", "rule", "visual"],
+            "properties": {
+              "word": { "type": "string", "minLength": 1, "maxLength": 60 },
+              "rule": { "enum": ["noun", "count", "punch"] },
+              "visual": { "type": "string", "minLength": 4, "maxLength": 200 }
+            }
+          }
+        },
+        "wowFactor": { "type": "string", "maxLength": 360 },
+        "complexity": { "enum": ["low", "medium", "high", "extreme"] },
+        "status": { "enum": ["planned", "built", "verified", "substituted"] },
+        "deviationRef": { "type": "string", "minLength": 1, "maxLength": 40 }
+      }
+    }
+  }
+}

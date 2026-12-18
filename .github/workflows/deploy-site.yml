@@ -48,11 +48,14 @@ jobs:
           tpl_code=$(curl -s -b "$cookie" -o /tmp/tpl.json -w '%{http_code}' https://saltylessons.pages.dev/api/template)
           prompt_json=$(curl -s -b "$cookie" -X POST https://saltylessons.pages.dev/api/prompt -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"content":"Slope is rise over run.","level":"Senior secondary","teaser":false}')
           has_start=$(printf '%s' "$prompt_json" | grep -c 'START_HERE.md')
+          has_bp_guide=$(printf '%s' "$prompt_json" | grep -c 'BLUEPRINT_GUIDE.md')
+          has_bp_md=$(printf '%s' "$prompt_json" | grep -c 'BLUEPRINT.md')
+          has_bp_json=$(printf '%s' "$prompt_json" | grep -c 'blueprint.json')
+          has_dev=$(printf '%s' "$prompt_json" | grep -c 'deviations.json')
           has_docs_read=$(printf '%s' "$prompt_json" | grep -c 'docs_read')
-          has_storyboard=$(printf '%s' "$prompt_json" | grep -c 'STORYBOARD.md')
           has_fish=$(printf '%s' "$prompt_json" | grep -c 's3-pro-free')
           has_kinetic=$(printf '%s' "$prompt_json" | grep -c 'kinetic')
           has_enacts=$(printf '%s' "$prompt_json" | grep -c 'enacts')
           has_metaphor=$(printf '%s' "$prompt_json" | grep -c 'metaphor')
-          echo "::notice::wrong=$bad new=$good tpl=$tpl_code start=$has_start docs_read=$has_docs_read storyboard=$has_storyboard fish=$has_fish kinetic=$has_kinetic enacts=$has_enacts metaphor=$has_metaphor"
-          test "$bad" = 401 && test "$good" = 200 && test "$tpl_code" = 200 && test "$has_start" -ge 1 && test "$has_docs_read" -ge 1 && test "$has_storyboard" -ge 1 && test "$has_fish" -ge 1 && test "$has_kinetic" -ge 1 && test "$has_enacts" -ge 1 && test "$has_metaphor" -ge 1
+          echo "::notice::wrong=$bad new=$good tpl=$tpl_code start=$has_start bp_guide=$has_bp_guide bp_md=$has_bp_md bp_json=$has_bp_json dev=$has_dev docs_read=$has_docs_read fish=$has_fish kinetic=$has_kinetic enacts=$has_enacts metaphor=$has_metaphor"
+          test "$bad" = 401 && test "$good" = 200 && test "$tpl_code" = 200 && test "$has_start" -ge 1 && test "$has_bp_guide" -ge 1 && test "$has_bp_md" -ge 1 && test "$has_bp_json" -ge 1 && test "$has_dev" -ge 1 && test "$has_docs_read" -ge 1 && test "$has_fish" -ge 1 && test "$has_kinetic" -ge 1 && test "$has_enacts" -ge 1 && test "$has_metaphor" -ge 1

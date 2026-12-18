@@ -32,11 +32,12 @@ Start with **`docs/START_HERE.md`** before creating any lesson. Make **one big v
   - `voice`: **strictly `"adrian"` (male) or `"sarah"` (female)** — see `voices/VOICES.json` and `docs/VOICES.md`. No other voices or raw 32-hex IDs allowed.
   - `voice_choice_reason`: **required** (`>= 20` chars explaining why `adrian` or `sarah` fits this lesson's subject, level, and mood). Long and teaser share the same voice.
   - `ttsModel: "s3-pro-free"` (**never** paid `s3-pro` or `drama-3`).
-  - `syncVersion: 3`, `theme: "light"`
+  - `syncVersion: 3`, `blueprintVersion: 1`, `theme: "light"`
   - `music: { enabled, mood, variant? }` (`mood`: `calm` | `curious` | `tense` | `resolve`)
   - `sfx: "foley" | "none"`
   - `formats: { long, teaser? }`
 - **Scene:**
+  - `beatIds?`: array of blueprint beat IDs (`["B001", "B002"]`) enacted in this scene (verified by `scripts/blueprint-gate.mjs`).
   - `heading` (max 42 chars, shown in top-left chapter tag `N° 01 · HEADING`)
   - `concept` (scenes sharing an id are summed for the 30 s minimum)
   - `step` (`true` for worked steps, min 10 s)
@@ -79,7 +80,7 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
   - `accentColor`: optional semantic token (`gold` | `teal` | `rose` | `ink`)
 - **Motion energy report (`scripts/motion-plan.mjs`):** Writes `out/<slug>-<format>-motion-report.json` with per-scene `energyScore` (`0–100`), `events`, `eventsPer10s`, `avgGapSec`, `minGapSec`, `maxGapSec`, `longestStillnessSec`, `kineticWords`, `emphasisWords`, `hasCarryIn`, `hasCarryOut`, `hasParallax`, `cameraMode`, and `transition`.
 - **Expressive impact shake:** `impact: "reveal" | "mistake"` (`4–8 px` / `200–300 ms`), rate-limited to **at most once per 20 s**.
-- **Other action fields:** `pos: { x, y, w, h }`, `exit` (`shrinkPop` | `slideLeft` | `dropOut` | `none`), `keepBright`, `carryId`, `noShake`, `delay`, `sfx`.
+- **Other action fields:** `pos: { x, y, w, h }`, `beatId` (blueprint beat ID like `"B001"` for coverage checks), `exit` (`shrinkPop` | `slideLeft` | `dropOut` | `none`), `keepBright`, `carryId`, `noShake`, `delay`, `sfx`.
 
 ---
 
@@ -134,16 +135,17 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
 
 ## Mandatory Pre-Render & Release Workflow
 
-1. **Read docs & record `docs_read`:** Read every doc listed in `docs/START_HERE.md` and record its one-line takeaway + current SHA-256 hash in `lessons/<slug>/STATE.json` under `docs_read`. (`node scripts/docs-gate.mjs <slug>` verifies!)
+1. **Read docs & record `docs_read`:** Read every doc listed in `docs/START_HERE.md` (including `docs/BLUEPRINT_GUIDE.md`) and record its one-line takeaway + current SHA-256 hash in `lessons/<slug>/STATE.json` under `docs_read`. (`node scripts/docs-gate.mjs <slug>` verifies!)
 2. **Verbatim script (`SCRIPT.md` / `SCRIPT.teaser.md`):** Include `## Concept:` and `### Step:` markers. If the input was a breakdown, save the written full script to `lessons/<slug>/script.md` and `SCRIPT.md`.
-3. **Timed storyboard (`STORYBOARD.md`):** Plan every scene's metaphor, kinetic keywords, momentum carry-over, camera, and foley.
-4. **Validate locally:**
+3. **Expressive Blueprint FIRST (`BLUEPRINT.md` + `blueprint.json`):** Imagine the best possible animation with zero regard for difficulty (`docs/BLUEPRINT_GUIDE.md`). Run `node scripts/blueprint-gate.mjs <slug> <format> --stage=plan`, then **commit and push the blueprint before creating `lesson.json`**. Teasers get their own `BLUEPRINT.teaser.md` + `blueprint.teaser.json`.
+4. **Build without silent downgrades & validate locally:** Tag `beatIds` / `beatId`, update beat statuses, log any rare impossible substitution in `deviations.json`, and run:
    ```bash
    npm test
    node scripts/validate.mjs
    node scripts/visual-review.mjs <slug>
    node scripts/docs-gate.mjs <slug>
+   node scripts/blueprint-gate.mjs <slug> <format> --stage=build
    python3 tests/validate_research.py
    ```
-5. **Render `draft` & inspect frames/contact sheets:** Review PNGs / contact sheets (`reference/motion-skills/skills/explainer-video/scripts/contact-sheet.sh`), `motion-report.json`, `sync-report.json`, and `mix-report.json`.
-6. **Approve & release `final`:** Record `approvals.<format>` + current `docs_read` hashes in `STATE.json`, append to `lessons/HISTORY.json`, and trigger `final` (1080p) under a unique release tag.
+5. **Render `draft` & cold second-look review:** Inspect beat frame grabs (`scripts/beat-frames.sh`), contact sheets (`reference/motion-skills/skills/explainer-video/scripts/contact-sheet.sh`), `motion-report.json`, `sync-report.json`, and `mix-report.json` against `BLUEPRINT.md` cold. Fix weaker beats.
+6. **Write `reports/<slug>/BLUEPRINT_REPORT.md`, approve & release `final`:** Record `approvals.<format>` + current `docs_read` hashes in `STATE.json`, append to `lessons/HISTORY.json`, pass `--stage=final`, and trigger `final` (1080p) under a unique release tag.

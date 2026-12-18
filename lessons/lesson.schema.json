@@ -47,6 +47,11 @@
    "type": "string",
    "description": "Reference or summary linking to lessons/<slug>/STORYBOARD.md"
   },
+  "blueprintVersion": {
+   "type": "integer",
+   "minimum": 1,
+   "description": "1 = lesson follows Expressive Blueprint pipeline (BLUEPRINT.md + blueprint.json)"
+  },
   "gateExempt": {
    "type": "boolean",
    "description": "Only for engine demo reels that have no teaching script; real lessons must not set it"
@@ -219,6 +224,15 @@
          "maxLength": 32
         },
         "description": "Optional Fish Audio s3-pro-free inline emotion/delivery tags (e.g. [curious], [calm], [confident], [satisfied])"
+       },
+       "beatIds": {
+        "type": "array",
+        "maxItems": 12,
+        "items": {
+         "type": "string",
+         "pattern": "^[BT][0-9]{3}$"
+        },
+        "description": "Blueprint beat IDs covered by this narration beat"
        }
       }
      }
@@ -408,6 +422,15 @@
       "foley",
       "none"
      ]
+    },
+    "beatIds": {
+     "type": "array",
+     "maxItems": 24,
+     "items": {
+      "type": "string",
+      "pattern": "^[BT][0-9]{3}$"
+     },
+     "description": "Blueprint beat IDs enacted in this scene"
     }
    }
   },
@@ -947,6 +970,11 @@
       "ink"
      ],
      "description": "Accent color for emphasized words in kind=kinetic"
+    },
+    "beatId": {
+     "type": "string",
+     "pattern": "^[BT][0-9]{3}$",
+     "description": "Primary blueprint beat ID enacted by this action"
     }
    },
    "allOf": [

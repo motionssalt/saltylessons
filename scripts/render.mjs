@@ -11,6 +11,7 @@ import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
 import {checkSync,buildAlignment} from './sync-check.mjs';
 import {planMotion} from './motion-plan.mjs';
 import {checkVoice,loadCatalog} from './voice-gate.mjs';
+import {blueprintGate,requiresBlueprint} from './blueprint-gate.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -27,6 +28,12 @@ if(requested.slug!=="smoke"){
   await mkdir("out",{recursive:true});
   await writeFile(`out/${requested.slug}-visual-review.json`,JSON.stringify(vr,null,1));
   if(vr.errors.length&&!lesson.gateExempt)throw Error(`Visual review failed before render:\n- ${vr.errors.join("\n- ")}`);
+  if(requiresBlueprint(requested.slug,lesson)){
+    const bpStage=requested.quality==='final'?'final':'build';
+    const bpRes=blueprintGate(requested.slug,requested.formats,'lessons',{stage:bpStage,skipReport:requested.quality!=='final'});
+    if(bpRes.errors.length)throw Error(`Blueprint gate failed (${bpStage}):\n- ${bpRes.errors.join('\n- ')}`);
+    console.log('blueprint gate ok',requested.slug,bpStage,JSON.stringify(bpRes.summary.formats));
+  }
 }
 if(requested.slug!=="smoke"&&!lesson.gateExempt&&!lesson.archivedLegacyVoice){
   const hist=JSON.parse(await readFile('lessons/HISTORY.json','utf8')).filter(x=>x!==requested.slug);

@@ -8,9 +8,10 @@ Every non-exempt `syncVersion >= 3` lesson must pass **all** checks below before
 
 | Check | Script | What Fails the Build |
 | --- | --- | --- |
+| **Expressive Blueprint gate (B1–B3)** | `scripts/blueprint-gate.mjs` + `lessons/blueprint.schema.json` | Missing `BLUEPRINT.md` / `blueprint.json` (or `.teaser` equivalents), missing Imagination Rule header, banned self-censoring phrase (`keep simple`, `static for now`, etc.), missing signature moment per concept, narration claiming camera move with static camera, low camera/motion/emotion variety, missing 3D spec for spatial concepts, blueprint committed **after or in same commit as** `lesson.json`, any `planned` beat left unbuilt, coverage mismatch (missing mapped scene/camera/3D/SFX), `> 10%` substituted beats, or `extreme` beat substituted without `>= 2` serious attempts in `deviations.json`. |
 | **Schema validation** | `scripts/validate.mjs` + `lessons/lesson.schema.json` | Invalid fields, missing required properties, `voice` outside `["adrian", "sarah"]`, `kinetic` missing `text`, `text` over length cap, `scene3d` missing `shape`, hand-typed `start` on `syncVersion: 3`. |
 | **Signature voice gate** | `scripts/voice-gate.mjs` | Missing `voice`, voice not in `voices/VOICES.json` (`adrian` or `sarah`), missing or short `voice_choice_reason` (`< 20` chars), or teaser voice mismatching `long`. |
-| **Mandatory `docs_read` gate** | `scripts/docs-gate.mjs` | Missing `STATE.json` `docs_read` section, any doc from `docs/START_HERE.md` omitted, missing/short takeaway (`< 12` chars), or **stale SHA-256 hash** (a doc was updated after the agent recorded reading it). *(Blocks `final` renders; run manually before `draft`.)* |
+| **Mandatory `docs_read` gate** | `scripts/docs-gate.mjs` | Missing `STATE.json` `docs_read` section, any doc from `docs/START_HERE.md` (including **`docs/BLUEPRINT_GUIDE.md`**) omitted, missing/short takeaway (`< 12` chars), or **stale SHA-256 hash** (a doc was updated after the agent recorded reading it). *(Blocks `final` renders; run manually before `draft`.)* |
 | **Freshness & metaphor gate** | `scripts/freshness-check.mjs` | `concept` scene missing `metaphor: { id, why_this_visual }`, or reusing a metaphor ID / hero visual signature from the previous 5 lessons in `lessons/HISTORY.json` without `reuse_reason`. |
 | **Immersion & `enacts` gate** | `scripts/immersion-check.mjs` | Action missing concrete `enacts` sentence, or narration claiming zoom / 3D / slicing / rotation / motion without a matching animated mechanism. |
 | **Legibility & layout review** | `scripts/visual-review.mjs` + `scripts/legibility-check.mjs` | Any text `< 26 px`, label `< 36 px`, equation `< 64 px`, stroke `< 3 px` at 1080p, banned `"KEEP THIS"` text, action extending into bottom `18%` player safe zone, horizontal overflow, or unintentional sibling overlap (`> 28%`). |
@@ -32,26 +33,28 @@ Every non-exempt `syncVersion >= 3` lesson must pass **all** checks below before
 
 A `final` render (`1920×1080` / `1080×1920`) is additionally blocked if any of these fail:
 
-1. **`STORYBOARD.md`** missing or `< 40` characters.
-2. **`STATE.json` `approvals.<format>`** missing, stale `lessonSha256`, missing numeric `draftRun`, any of `math`/`facts`/`visual`/`audio`/`sync` not `true`, or frame-review `notes` `< 12` characters.
-3. **`STATE.json` `docs_read`** missing, incomplete, short takeaway, or stale SHA-256 hash (`scripts/docs-gate.mjs`).
-4. **`ttsModel`** is not `"s3-pro-free"`.
-5. **`syncVersion`** is `< 3`.
-6. **Lesson is flagged `archivedPreRound3`.**
+1. **`BLUEPRINT.md` + `blueprint.json`** (and `.teaser` equivalents when rendering teaser) missing, invalid, committed after `lesson.json`, containing any `planned` beat, missing mapped scene/camera/3D/SFX coverage, or exceeding the `10%` substitution budget. *(Pre-Round-5 archived lessons still check `STORYBOARD.md`.)*
+2. **`reports/<slug>/BLUEPRINT_REPORT.md`** missing, `< 150` chars, or lacking planned/built/substituted counts, Round 4 motion-energy summary, or second-look cold review.
+3. **`STATE.json` `approvals.<format>`** missing, stale `lessonSha256`, missing numeric `draftRun`, any of `math`/`facts`/`visual`/`audio`/`sync` not `true`, or frame-review `notes` `< 12` characters.
+4. **`STATE.json` `docs_read`** missing, incomplete (must include `docs/BLUEPRINT_GUIDE.md`), short takeaway, or stale SHA-256 hash (`scripts/docs-gate.mjs`).
+5. **`ttsModel`** is not `"s3-pro-free"`.
+6. **`syncVersion`** is `< 3`.
+7. **Lesson is flagged `archivedPreRound3`.**
 
 ---
 
-## Post-Render Video & Audio Gates (`scripts/verify-video.sh`, `scripts/blur-check.py`, `scripts/mixer.py`)
+## Post-Render Video & Audio Gates (`scripts/verify-video.sh`, `scripts/beat-frames.sh`, `scripts/blur-check.py`, `scripts/mixer.py`)
 
 | Check | What Fails the Build |
 | --- | --- |
+| **Beat frame grabs** | `scripts/beat-frames.sh` writes start, middle, and end frames for every blueprint beat (`out/beats-<slug>-<format>/` in CI; archived to `reports/<slug>/beats/<format>/` for review). |
 | **Video stream & dimensions** | Wrong resolution (`1920×1080` / `1080×1920` for `final`; half for `draft`), missing audio stream, duration mismatch, or unparseable MP4. |
 | **Programme loudness** | Final muxed audio outside **`-15.5` to `-12.5 LUFS`**, or true peak **`> -1.0 dBTP`**. |
 | **Voice stem loudness** | Voice stem outside **`-14 ± 1 LUFS`**. |
 | **Music ducking balance** | Ambient music louder than **`-20 dB`** vs voice during speech (target `-27` to `-20 dB`), or failing to mute during countdowns. |
 | **SFX peak limit** | Any foley stem exceeding **`-20.0 dBFS`** peak (mixer limits to `-20.5 dBFS`). |
 | **Phone blur legibility** | `scripts/blur-check.py` flags illegible text/strokes on sampled frames downscaled to ~400 px width. |
-| **Visual contact-sheet pass** | Agent must visually inspect draft contact sheets / review PNGs (helper: `reference/motion-skills/skills/explainer-video/scripts/contact-sheet.sh`) before setting `approvals.<format>.visual = true`. |
+| **Visual contact-sheet & cold blueprint pass** | Agent must visually inspect draft contact sheets + beat frame grabs against `BLUEPRINT.md` cold, fix weaker beats, and record findings in `reports/<slug>/BLUEPRINT_REPORT.md` before setting `approvals.<format>.visual = true`. |
 
 ---
 
@@ -62,6 +65,8 @@ npm test
 node scripts/validate.mjs
 node scripts/visual-review.mjs <slug>
 node scripts/docs-gate.mjs <slug>
+node scripts/blueprint-gate.mjs <slug> <long|teaser|both> --stage=build
+node scripts/blueprint-gate.mjs <slug> <long|teaser|both> --stage=final
 python3 tests/validate_research.py
 ```
 
