@@ -20,38 +20,71 @@
       "signatureMoment": false,
       "visuals": {
         "description": "Cream drafting paper opens with crisp orthogonal axes and a radial compass fan of eight arrows blooming outward from the origin under a kinetic headline.",
-        "drawOrder": ["kinetic headline sweeps top", "drafting grid draws live", "eight radial arrows bloom in stagger"],
+        "drawOrder": [
+          "kinetic headline sweeps top",
+          "drafting grid draws live",
+          "eight radial arrows bloom in stagger"
+        ],
         "palette": "cream #FAF7F2, charcoal ink #1A1A1A, cobalt #2E50E9, muted #7A7873",
         "sizes": "kinetic headline >= 52px, axis labels >= 36px, arrow strokes >= 4px"
       },
       "camera": {
-        "moves": ["push"],
+        "moves": [
+          "push"
+        ],
         "when": "across the blooming arrows",
         "why": "Pulls the viewer into the origin as the vector field awakens."
       },
       "motion": {
-        "techniques": ["kineticType", "drawLive", "stagger", "parallax"],
+        "techniques": [
+          "kineticType",
+          "drawLive",
+          "stagger",
+          "parallax"
+        ],
         "feel": "Precision compass needles unfurling across heavy cotton paper."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "fadePaper", "motivation": "Opens on a fresh clean drafting sheet." },
-        "out": { "type": "matchCut", "motivation": "Holds the origin anchored straight into the warp." }
+        "in": {
+          "type": "fadePaper",
+          "motivation": "Opens on a fresh clean drafting sheet."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Holds the origin anchored straight into the warp."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "paper", "word": "sheet", "moment": "Drafting grid draws onto cream paper" },
-          { "cue": "tick", "word": "arrows", "moment": "Soft shimmer as compass arrows bloom" }
+          {
+            "cue": "paper",
+            "word": "sheet",
+            "moment": "Drafting grid draws onto cream paper"
+          },
+          {
+            "cue": "tick",
+            "word": "arrows",
+            "moment": "Soft shimmer as compass arrows bloom"
+          }
         ],
         "music": "Curious ambient bed enters warmly at -24 dB."
       },
       "sync": [
-        { "word": "sheet", "rule": "noun", "visual": "Grid and axes appear" },
-        { "word": "arrows", "rule": "noun", "visual": "Radial vector fan blooms outward" }
+        {
+          "word": "sheet",
+          "rule": "noun",
+          "visual": "Grid and axes appear"
+        },
+        {
+          "word": "arrows",
+          "rule": "noun",
+          "visual": "Radial vector fan blooms outward"
+        }
       ],
       "wowFactor": "A crisp radial compass rose of arrows unfurling from the origin like inked needles.",
       "complexity": "medium",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B002",
@@ -64,40 +97,83 @@
       "signatureMoment": true,
       "visuals": {
         "description": "Dotted grey ghost rays stay frozen behind every original vector while the entire 2D lattice continuously shears and stretches under matrix A = [[2,1],[1,2]]. Ordinary arrows veer off their tracks with rose swing arcs.",
-        "drawOrder": ["matrix A equation snaps top-right", "ghost baseline rays lock", "grid lines and vectors warp live", "rose angular swing arcs flash on off-axis arrows"],
+        "drawOrder": [
+          "matrix A equation snaps top-right",
+          "ghost baseline rays lock",
+          "grid lines and vectors warp live",
+          "rose angular swing arcs flash on off-axis arrows"
+        ],
         "palette": "cream #FAF7F2, charcoal ink #1A1A1A, muted #7A7873 ghosts, rose #C62845 deviation arcs, cobalt #2E50E9 warped vectors",
         "sizes": "matrix equation >= 68px, vector strokes >= 4px, labels >= 36px"
       },
       "camera": {
-        "moves": ["follow", "zoom"],
+        "moves": [
+          "follow",
+          "zoom"
+        ],
         "when": "as the matrix shears the lattice",
         "why": "Follows the stretched diagonal so angular deviations read unmistakably on phones."
       },
       "motion": {
-        "techniques": ["morph", "secondaryMotion", "snap", "overshoot"],
+        "techniques": [
+          "morph",
+          "secondaryMotion",
+          "snap",
+          "overshoot"
+        ],
         "feel": "Elastic silk drafting grid pulled taut along a diagonal."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "matchCut", "motivation": "Continues seamlessly from the unwarped compass rose." },
-        "out": { "type": "zoomThrough", "motivation": "Dives tighter into the origin to expose the invariant rails." }
+        "in": {
+          "type": "matchCut",
+          "motivation": "Continues seamlessly from the unwarped compass rose."
+        },
+        "out": {
+          "type": "zoomThrough",
+          "motivation": "Dives tighter into the origin to expose the invariant rails."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "pop", "word": "matrix", "moment": "Matrix equation locks cleanly" },
-          { "cue": "stroke", "word": "stretches", "moment": "Elastic shear glide" },
-          { "cue": "wrong", "word": "swings", "moment": "Subtle alert as ordinary arrows leave their lines" }
+          {
+            "cue": "pop",
+            "word": "matrix",
+            "moment": "Matrix equation locks cleanly"
+          },
+          {
+            "cue": "stroke",
+            "word": "stretches",
+            "moment": "Elastic shear glide"
+          },
+          {
+            "cue": "wrong",
+            "word": "swings",
+            "moment": "Subtle alert as ordinary arrows leave their lines"
+          }
         ],
         "music": "Music rises subtly in tension during the warp."
       },
       "sync": [
-        { "word": "matrix", "rule": "noun", "visual": "2x2 matrix locks into view" },
-        { "word": "stretches", "rule": "count", "visual": "Coordinate lattice begins live warp" },
-        { "word": "swings", "rule": "punch", "visual": "Rose deviation arcs appear on off-axis vectors" }
+        {
+          "word": "matrix",
+          "rule": "noun",
+          "visual": "2x2 matrix locks into view"
+        },
+        {
+          "word": "stretches",
+          "rule": "count",
+          "visual": "Coordinate lattice begins live warp"
+        },
+        {
+          "word": "swings",
+          "rule": "punch",
+          "visual": "Rose deviation arcs appear on off-axis vectors"
+        }
       ],
       "wowFactor": "Every grid line deforms smoothly in real time while frozen dotted ghost rays betray every arrow that swings off track.",
       "complexity": "extreme",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B003",
@@ -110,41 +186,89 @@
       "signatureMoment": true,
       "visuals": {
         "description": "Ordinary arrows dim to 25% while two bold invariant tracks blaze in terracotta (y=x, stretching 3x) and cobalt (y=-x, holding 1x). Kinetic stamp EIGENVECTORS lands with clean impact; ruler ticks verify exact 3x scaling.",
-        "drawOrder": ["motion freezes and ordinary arrows fade", "terracotta and cobalt invariant rails ignite", "terracotta arrow slides to 3x tick", "kinetic EIGENVECTORS stamp hits"],
+        "drawOrder": [
+          "motion freezes and ordinary arrows fade",
+          "terracotta and cobalt invariant rails ignite",
+          "terracotta arrow slides to 3x tick",
+          "kinetic EIGENVECTORS stamp hits"
+        ],
         "palette": "cream #FAF7F2, terracotta #E75E2E (3x eigenvector), cobalt #2E50E9 (1x eigenvector), muted #7A7873 dimmed grid",
         "sizes": "kinetic headline >= 48px, rail strokes >= 6px, scale labels >= 38px"
       },
       "camera": {
-        "moves": ["zoom", "pull"],
+        "moves": [
+          "zoom",
+          "pull"
+        ],
         "when": "zooms on freeze, pulls back on eigenvalue",
         "why": "Locks on the stubborn rails first, then steps back to show both invariant directions together."
       },
       "motion": {
-        "techniques": ["snap", "kineticType", "bounce", "impactShake", "overshoot"],
+        "techniques": [
+          "snap",
+          "kineticType",
+          "bounce",
+          "impactShake",
+          "overshoot"
+        ],
         "feel": "Vault tumblers locking sharply onto exact notches."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "zoomThrough", "motivation": "Pushes straight into the origin reveal." },
-        "out": { "type": "matchCut", "motivation": "Lifts the two flat rails smoothly into 3D studio space." }
+        "in": {
+          "type": "zoomThrough",
+          "motivation": "Pushes straight into the origin reveal."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Lifts the two flat rails smoothly into 3D studio space."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "hit", "word": "Freeze", "moment": "Crisp impact freeze" },
-          { "cue": "chime", "word": "eigenvectors", "moment": "Invariant rail revelation chime" },
-          { "cue": "pop", "word": "eigenvalue", "moment": "3x scale badge lands" }
+          {
+            "cue": "hit",
+            "word": "Freeze",
+            "moment": "Crisp impact freeze"
+          },
+          {
+            "cue": "chime",
+            "word": "eigenvectors",
+            "moment": "Invariant rail revelation chime"
+          },
+          {
+            "cue": "pop",
+            "word": "eigenvalue",
+            "moment": "3x scale badge lands"
+          }
         ],
         "music": "Swells +2 dB on reveal chord then settles warm."
       },
       "sync": [
-        { "word": "Freeze", "rule": "punch", "visual": "Ordinary vectors dim back" },
-        { "word": "Two", "rule": "count", "visual": "Dual invariant tracks illuminate" },
-        { "word": "eigenvectors", "rule": "punch", "visual": "Kinetic stamp slams with gentle impact shake" },
-        { "word": "eigenvalue", "rule": "noun", "visual": "3x ruler badge pops onto terracotta rail" }
+        {
+          "word": "Freeze",
+          "rule": "punch",
+          "visual": "Ordinary vectors dim back"
+        },
+        {
+          "word": "Two",
+          "rule": "count",
+          "visual": "Dual invariant tracks illuminate"
+        },
+        {
+          "word": "eigenvectors",
+          "rule": "punch",
+          "visual": "Kinetic stamp slams with gentle impact shake"
+        },
+        {
+          "word": "eigenvalue",
+          "rule": "noun",
+          "visual": "3x ruler badge pops onto terracotta rail"
+        }
       ],
       "wowFactor": "The instant the warped clutter fades out and two stubborn arrows burn bright along exact straight rails.",
       "complexity": "high",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B004",
@@ -157,17 +281,27 @@
       "signatureMoment": false,
       "visuals": {
         "description": "Sunlit Three.js studio volume showing crisp origin-anchored 3D arrows in terracotta, cobalt, and muted slate inside clean projected x, y, z reference axes.",
-        "drawOrder": ["3D reference axes appear", "origin anchor dot pulses", "six 3D arrows extend outward as camera lifts"],
+        "drawOrder": [
+          "3D reference axes appear",
+          "origin anchor dot pulses",
+          "six 3D arrows extend outward as camera lifts"
+        ],
         "palette": "cream #FAF7F2 background, terracotta #E75E2E, cobalt #2E50E9, muted #7A7873 axes",
         "sizes": "projected axis labels >= 44px, caption >= 44px"
       },
       "camera": {
-        "moves": ["orbit", "tilt"],
+        "moves": [
+          "orbit",
+          "tilt"
+        ],
         "when": "as narration enters three-dimensional space",
         "why": "Lifts off the flat page so overlapping vectors separate cleanly in perspective depth."
       },
       "motion": {
-        "techniques": ["morph", "parallax"],
+        "techniques": [
+          "morph",
+          "parallax"
+        ],
         "feel": "Smooth crane shot gliding around a brass sculpture of vectors."
       },
       "threeD": {
@@ -178,22 +312,40 @@
         "why3dBeats2d": "True perspective separates vectors that overlap flatly, showing their distinct 3D orientations immediately."
       },
       "transitions": {
-        "in": { "type": "zoomThrough", "motivation": "Lifts from flat 2D tracks straight into depth." },
-        "out": { "type": "carry", "motivation": "Holds the exact 3D scene open for live distortion." }
+        "in": {
+          "type": "zoomThrough",
+          "motivation": "Lifts from flat 2D tracks straight into depth."
+        },
+        "out": {
+          "type": "carry",
+          "motivation": "Holds the exact 3D scene open for live distortion."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "stroke", "word": "three-dimensional", "moment": "Smooth upward lift into 3D space" }
+          {
+            "cue": "stroke",
+            "word": "three-dimensional",
+            "moment": "Smooth upward lift into 3D space"
+          }
         ],
         "music": "Ambient bed opens slightly warmer for spatial discovery."
       },
       "sync": [
-        { "word": "three-dimensional", "rule": "noun", "visual": "3D volume orbits into view" },
-        { "word": "anchored", "rule": "noun", "visual": "Arrows lock to origin" }
+        {
+          "word": "three-dimensional",
+          "rule": "noun",
+          "visual": "3D volume orbits into view"
+        },
+        {
+          "word": "anchored",
+          "rule": "noun",
+          "visual": "Arrows lock to origin"
+        }
       ],
       "wowFactor": "Leaving the flat page behind into a clean sunlit 3D sculpture of vectors.",
       "complexity": "high",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B005",
@@ -206,17 +358,30 @@
       "signatureMoment": true,
       "visuals": {
         "description": "Inside the live 3D vector space, ordinary arrows swing outward through true 3D arcs while the terracotta eigenvector shaft extends cleanly straight along its axis and the cobalt rail holds firm.",
-        "drawOrder": ["camera orbits deeper around scene", "ordinary arrows deform off-axis", "terracotta rail extends strictly collinear", "kinetic RIGID RAILS caption reveals"],
+        "drawOrder": [
+          "camera orbits deeper around scene",
+          "ordinary arrows deform off-axis",
+          "terracotta rail extends strictly collinear",
+          "kinetic RIGID RAILS caption reveals"
+        ],
         "palette": "cream #FAF7F2, terracotta #E75E2E rail, cobalt #2E50E9 rail, muted slate off-axis vectors",
         "sizes": "projected axis labels >= 44px, caption >= 44px"
       },
       "camera": {
-        "moves": ["orbit", "pull"],
+        "moves": [
+          "orbit",
+          "pull"
+        ],
         "when": "across the entire spatial distortion",
         "why": "Sweeping around the rails proves geometrically that eigenvectors stay collinear from every viewing angle."
       },
       "motion": {
-        "techniques": ["morph", "drawLive", "secondaryMotion", "kineticType"],
+        "techniques": [
+          "morph",
+          "drawLive",
+          "secondaryMotion",
+          "kineticType"
+        ],
         "feel": "Steel girder standing steady amidst sweeping wind ribbons."
       },
       "threeD": {
@@ -227,24 +392,50 @@
         "why3dBeats2d": "Only live 3D orbit confirms an eigenvector stays collinear in all three dimensions while off-axis arrows peel out of plane."
       },
       "transitions": {
-        "in": { "type": "carry", "motivation": "Seamless continuation inside the same 3D space." },
-        "out": { "type": "slideLeft", "motivation": "Returns crisply to flat cream paper for the algebraic step." }
+        "in": {
+          "type": "carry",
+          "motivation": "Seamless continuation inside the same 3D space."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Returns crisply to flat cream paper for the algebraic step."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "stroke", "word": "pulls", "moment": "Spatial stretching sweep" },
-          { "cue": "chime", "word": "rails", "moment": "Pure confirmation chime on rigid rails" }
+          {
+            "cue": "stroke",
+            "word": "pulls",
+            "moment": "Spatial stretching sweep"
+          },
+          {
+            "cue": "chime",
+            "word": "rails",
+            "moment": "Pure confirmation chime on rigid rails"
+          }
         ],
         "music": "Swells cleanly to spatial peak then eases down."
       },
       "sync": [
-        { "word": "pulls", "rule": "count", "visual": "3D vector deformation begins" },
-        { "word": "twist", "rule": "punch", "visual": "Off-axis arrows swing noticeably sideways" },
-        { "word": "rails", "rule": "noun", "visual": "Invariant axes caption highlights" }
+        {
+          "word": "pulls",
+          "rule": "count",
+          "visual": "3D vector deformation begins"
+        },
+        {
+          "word": "twist",
+          "rule": "punch",
+          "visual": "Off-axis arrows swing noticeably sideways"
+        },
+        {
+          "word": "rails",
+          "rule": "noun",
+          "visual": "Invariant axes caption highlights"
+        }
       ],
       "wowFactor": "Orbiting around a twisting 3D cloud of arrows while one bold terracotta shaft never wobbles a single degree.",
       "complexity": "extreme",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B006",
@@ -257,40 +448,80 @@
       "signatureMoment": false,
       "visuals": {
         "description": "Three crisp open editorial kinetic callouts appear sequentially with wide cream breathing room — Spinning Bodies, Vibrating Bridges, Principal Axes.",
-        "drawOrder": ["Spinning Bodies pops left", "Vibrating Bridges lands center", "Principal Axes locks right"],
+        "drawOrder": [
+          "Spinning Bodies pops left",
+          "Vibrating Bridges lands center",
+          "Principal Axes locks right"
+        ],
         "palette": "cream #FAF7F2, ink #1A1A1A, terracotta #E75E2E, cobalt #2E50E9",
         "sizes": "kinetic phrases >= 46px with wide margins"
       },
       "camera": {
-        "moves": ["pan"],
+        "moves": [
+          "pan"
+        ],
         "when": "left to right across each phrase",
         "why": "Guides the eye smoothly across the three real-world domains."
       },
       "motion": {
-        "techniques": ["kineticType", "stagger", "secondaryMotion"],
+        "techniques": [
+          "kineticType",
+          "stagger",
+          "secondaryMotion"
+        ],
         "feel": "Museum wall titles lighting sequentially in quiet rhythm."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "slideLeft", "motivation": "Breathing transition back onto flat editorial paper." },
-        "out": { "type": "wipe", "motivation": "Clears canvas cleanly for worked matrix calculation." }
+        "in": {
+          "type": "slideLeft",
+          "motivation": "Breathing transition back onto flat editorial paper."
+        },
+        "out": {
+          "type": "wipe",
+          "motivation": "Clears canvas cleanly for worked matrix calculation."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "pop", "word": "rotating", "moment": "First domain label pops" },
-          { "cue": "pop", "word": "vibrating", "moment": "Second domain label pops" },
-          { "cue": "pop", "word": "principal", "moment": "Third domain label pops" }
+          {
+            "cue": "pop",
+            "word": "rotating",
+            "moment": "First domain label pops"
+          },
+          {
+            "cue": "pop",
+            "word": "vibrating",
+            "moment": "Second domain label pops"
+          },
+          {
+            "cue": "pop",
+            "word": "principal",
+            "moment": "Third domain label pops"
+          }
         ],
         "music": "Calm underscore at -25 dB."
       },
       "sync": [
-        { "word": "rotating", "rule": "noun", "visual": "Spinning Bodies appears" },
-        { "word": "vibrating", "rule": "noun", "visual": "Vibrating Bridges appears" },
-        { "word": "principal", "rule": "noun", "visual": "Principal Axes appears" }
+        {
+          "word": "rotating",
+          "rule": "noun",
+          "visual": "Spinning Bodies appears"
+        },
+        {
+          "word": "vibrating",
+          "rule": "noun",
+          "visual": "Vibrating Bridges appears"
+        },
+        {
+          "word": "principal",
+          "rule": "noun",
+          "visual": "Principal Axes appears"
+        }
       ],
       "wowFactor": "Clean negative space reset that connects abstract linear algebra to bridges and spinning worlds.",
       "complexity": "low",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B007",
@@ -303,38 +534,70 @@
       "signatureMoment": false,
       "visuals": {
         "description": "Display MathJax matrix A = [[2,1],[1,2]] draws glyph-by-glyph at steady top position; below it Av = lambda v renders steady with a terracotta underline beneath lambda.",
-        "drawOrder": ["matrix A draws glyph-by-glyph", "eigenvalue equation writes steady", "terracotta underline draws under lambda"],
+        "drawOrder": [
+          "matrix A draws glyph-by-glyph",
+          "eigenvalue equation writes steady",
+          "terracotta underline draws under lambda"
+        ],
         "palette": "cream #FAF7F2, charcoal ink #1A1A1A, terracotta #E75E2E underline",
         "sizes": "equations >= 72px, underline >= 4px"
       },
       "camera": {
-        "moves": ["push"],
+        "moves": [
+          "push"
+        ],
         "when": "as the eigenvalue equation writes",
         "why": "Keeps every symbol sharp and comfortably legible on phones."
       },
       "motion": {
-        "techniques": ["editorial", "drawLive", "snap"],
+        "techniques": [
+          "editorial",
+          "drawLive",
+          "snap"
+        ],
         "feel": "Fountain pen inscribing clean textbook notation."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "wipe", "motivation": "Fresh paper sheet opens the worked example." },
-        "out": { "type": "matchCut", "motivation": "Anchors the matrix right into the determinant step." }
+        "in": {
+          "type": "wipe",
+          "motivation": "Fresh paper sheet opens the worked example."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Anchors the matrix right into the determinant step."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "stroke", "word": "matrix", "moment": "Matrix glyphs draw live" },
-          { "cue": "paper", "word": "lambda", "moment": "Subtle underline sweep" }
+          {
+            "cue": "stroke",
+            "word": "matrix",
+            "moment": "Matrix glyphs draw live"
+          },
+          {
+            "cue": "paper",
+            "word": "lambda",
+            "moment": "Subtle underline sweep"
+          }
         ],
         "music": "Ducks to -26 dB so focused algebra reads cleanly."
       },
       "sync": [
-        { "word": "matrix", "rule": "noun", "visual": "2x2 matrix writes" },
-        { "word": "equals", "rule": "count", "visual": "Av = lambda v draws steady" }
+        {
+          "word": "matrix",
+          "rule": "noun",
+          "visual": "2x2 matrix writes"
+        },
+        {
+          "word": "equals",
+          "rule": "count",
+          "visual": "Av = lambda v draws steady"
+        }
       ],
       "wowFactor": "Live glyph-by-glyph pen tip inscribing crisp matrix notation.",
       "complexity": "medium",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B008",
@@ -347,38 +610,72 @@
       "signatureMoment": true,
       "visuals": {
         "description": "Previous setup parks quietly top-left; det(A - lambda I) = 0 draws clearly with terracotta emphasis highlighting the diagonal terms, followed by (2 - lambda)^2 - 1 = 0 steady below.",
-        "drawOrder": ["setup equation parks top-left", "determinant matrix writes", "terracotta highlight marks diagonal", "characteristic polynomial locks below"],
+        "drawOrder": [
+          "setup equation parks top-left",
+          "determinant matrix writes",
+          "terracotta highlight marks diagonal",
+          "characteristic polynomial locks below"
+        ],
         "palette": "cream #FAF7F2, ink #1A1A1A, terracotta #E75E2E focus ring",
         "sizes": "equations >= 68px, strokes >= 4px"
       },
       "camera": {
-        "moves": ["follow"],
+        "moves": [
+          "follow"
+        ],
         "when": "drops smoothly to new row",
         "why": "Follows the live derivation line down while keeping whitespace open."
       },
       "motion": {
-        "techniques": ["arcCarry", "editorial", "drawLive", "bounce"],
+        "techniques": [
+          "arcCarry",
+          "editorial",
+          "drawLive",
+          "bounce"
+        ],
         "feel": "Structured algebraic step gliding cleanly downward."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "matchCut", "motivation": "Carries setup matrix into determinant." },
-        "out": { "type": "matchCut", "motivation": "Feeds polynomial cleanly into factoring." }
+        "in": {
+          "type": "matchCut",
+          "motivation": "Carries setup matrix into determinant."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Feeds polynomial cleanly into factoring."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "pencil", "word": "diagonal", "moment": "Diagonal highlight tick" },
-          { "cue": "stroke", "word": "squared", "moment": "Characteristic equation draws" }
+          {
+            "cue": "pencil",
+            "word": "diagonal",
+            "moment": "Diagonal highlight tick"
+          },
+          {
+            "cue": "stroke",
+            "word": "squared",
+            "moment": "Characteristic equation draws"
+          }
         ],
         "music": "Quiet focused underscore builds gently toward answer."
       },
       "sync": [
-        { "word": "diagonal", "rule": "noun", "visual": "Diagonal highlight circle appears" },
-        { "word": "squared", "rule": "count", "visual": "(2-lambda)^2 - 1 = 0 writes" }
+        {
+          "word": "diagonal",
+          "rule": "noun",
+          "visual": "Diagonal highlight circle appears"
+        },
+        {
+          "word": "squared",
+          "rule": "count",
+          "visual": "(2-lambda)^2 - 1 = 0 writes"
+        }
       ],
       "wowFactor": "Terracotta spotlight isolates the exact diagonal entries before collapsing into the characteristic equation.",
       "complexity": "high",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B009",
@@ -391,39 +688,76 @@
       "signatureMoment": false,
       "visuals": {
         "description": "Factored equation (3 - lambda)(1 - lambda) = 0 draws steady, then twin cobalt answer formulas lambda = 3 and lambda = 1 pop into balanced symmetry with crisp cobalt underline.",
-        "drawOrder": ["factored line draws steady", "lambda = 3 pops cobalt left", "lambda = 1 pops cobalt right", "underline sweeps across answer pair"],
+        "drawOrder": [
+          "factored line draws steady",
+          "lambda = 3 pops cobalt left",
+          "lambda = 1 pops cobalt right",
+          "underline sweeps across answer pair"
+        ],
         "palette": "cream #FAF7F2, charcoal ink #1A1A1A, cobalt #2E50E9 answers",
         "sizes": "equations >= 72px, underline >= 4px"
       },
       "camera": {
-        "moves": ["pull"],
+        "moves": [
+          "pull"
+        ],
         "when": "on final eigenvalues",
         "why": "Frames the complete clean solution symmetrically."
       },
       "motion": {
-        "techniques": ["editorial", "bounce", "particleBurst"],
+        "techniques": [
+          "editorial",
+          "bounce",
+          "particleBurst"
+        ],
         "feel": "Precision brass stamp locking twin exact answers."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "matchCut", "motivation": "Continues from characteristic polynomial." },
-        "out": { "type": "zoomThrough", "motivation": "Carries numeric values 3 and 1 straight back into visual geometry." }
+        "in": {
+          "type": "matchCut",
+          "motivation": "Continues from characteristic polynomial."
+        },
+        "out": {
+          "type": "zoomThrough",
+          "motivation": "Carries numeric values 3 and 1 straight back into visual geometry."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "correct", "word": "three", "moment": "Confirms first eigenvalue" },
-          { "cue": "pop", "word": "one", "moment": "Confirms second eigenvalue" }
+          {
+            "cue": "correct",
+            "word": "three",
+            "moment": "Confirms first eigenvalue"
+          },
+          {
+            "cue": "pop",
+            "word": "one",
+            "moment": "Confirms second eigenvalue"
+          }
         ],
         "music": "Lifts gently on resolution."
       },
       "sync": [
-        { "word": "Factor", "rule": "noun", "visual": "Factored equation writes" },
-        { "word": "three", "rule": "count", "visual": "lambda = 3 snaps cobalt" },
-        { "word": "one", "rule": "count", "visual": "lambda = 1 snaps cobalt" }
+        {
+          "word": "Factor",
+          "rule": "noun",
+          "visual": "Factored equation writes"
+        },
+        {
+          "word": "three",
+          "rule": "count",
+          "visual": "lambda = 3 snaps cobalt"
+        },
+        {
+          "word": "one",
+          "rule": "count",
+          "visual": "lambda = 1 snaps cobalt"
+        }
       ],
       "wowFactor": "Twin cobalt eigenvalues locking down symmetrically like finished proofs.",
       "complexity": "medium",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B010",
@@ -436,40 +770,83 @@
       "signatureMoment": true,
       "visuals": {
         "description": "Clean full-circle return to the warping diagonal grid showing ONLY the two perpendicular axes: terracotta shoots outward to 3x length with kinetic TRIPLE stamp; cobalt stays calmly at 1x.",
-        "drawOrder": ["perpendicular rails appear", "terracotta extends smoothly to 3x", "kinetic TRIPLE label waves", "cobalt locks at 1x"],
+        "drawOrder": [
+          "perpendicular rails appear",
+          "terracotta extends smoothly to 3x",
+          "kinetic TRIPLE label waves",
+          "cobalt locks at 1x"
+        ],
         "palette": "cream #FAF7F2, terracotta #E75E2E (3x), cobalt #2E50E9 (1x), muted #7A7873 grid",
         "sizes": "kinetic word >= 52px, axis strokes >= 6px, labels >= 38px"
       },
       "camera": {
-        "moves": ["push", "pull"],
+        "moves": [
+          "push",
+          "pull"
+        ],
         "when": "pushes on 3x stretch, pulls back for both",
         "why": "Celebrates the scale jump physically then shows perpendicular balance."
       },
       "motion": {
-        "techniques": ["morph", "kineticType", "overshoot", "secondaryMotion"],
+        "techniques": [
+          "morph",
+          "kineticType",
+          "overshoot",
+          "secondaryMotion"
+        ],
         "feel": "Measuring tape zinging cleanly to 3x and locking dead on the mark."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "zoomThrough", "motivation": "Translates algebra back into living motion." },
-        "out": { "type": "matchCut", "motivation": "Holds the clean perpendicular cross into the close." }
+        "in": {
+          "type": "zoomThrough",
+          "motivation": "Translates algebra back into living motion."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Holds the clean perpendicular cross into the close."
+        }
       },
       "sound": {
         "sfx": [
-          { "cue": "paper", "word": "three", "moment": "Ruler stretch glide" },
-          { "cue": "chime", "word": "triple", "moment": "Lock chime at 3x" },
-          { "cue": "tick", "word": "one", "moment": "Calm anchor tick at 1x" }
+          {
+            "cue": "paper",
+            "word": "three",
+            "moment": "Ruler stretch glide"
+          },
+          {
+            "cue": "chime",
+            "word": "triple",
+            "moment": "Lock chime at 3x"
+          },
+          {
+            "cue": "tick",
+            "word": "one",
+            "moment": "Calm anchor tick at 1x"
+          }
         ],
         "music": "Warm resolve chord swells gently."
       },
       "sync": [
-        { "word": "three", "rule": "count", "visual": "Terracotta rail stretches to 3x" },
-        { "word": "triple", "rule": "punch", "visual": "Kinetic TRIPLE pops" },
-        { "word": "one", "rule": "count", "visual": "Cobalt rail pulses steadily at 1x" }
+        {
+          "word": "three",
+          "rule": "count",
+          "visual": "Terracotta rail stretches to 3x"
+        },
+        {
+          "word": "triple",
+          "rule": "punch",
+          "visual": "Kinetic TRIPLE pops"
+        },
+        {
+          "word": "one",
+          "rule": "count",
+          "visual": "Cobalt rail pulses steadily at 1x"
+        }
       ],
       "wowFactor": "The numbers 3 and 1 physically become the exact stretches along two perpendicular glowing lines.",
       "complexity": "high",
-      "status": "built"
+      "status": "verified"
     },
     {
       "id": "B011",
@@ -482,34 +859,53 @@
       "signatureMoment": false,
       "visuals": {
         "description": "Serene perpendicular cross anchored left while clean kinetic typography Pure Stretching rests calmly beside it with wide cream breathing room.",
-        "drawOrder": ["perpendicular rails hold quietly", "kinetic PURE STRETCHING reveals gently"],
+        "drawOrder": [
+          "perpendicular rails hold quietly",
+          "kinetic PURE STRETCHING reveals gently"
+        ],
         "palette": "cream #FAF7F2, charcoal ink #1A1A1A, terracotta #E75E2E, cobalt #2E50E9",
         "sizes": "kinetic headline >= 52px, generous 8% margins and bottom 18% clear"
       },
       "camera": {
-        "moves": ["pull"],
+        "moves": [
+          "pull"
+        ],
         "when": "across the closing line",
         "why": "Exhales gently into clean paper margins to let the intuition sink in."
       },
       "motion": {
-        "techniques": ["kineticType", "editorial", "parallax"],
+        "techniques": [
+          "kineticType",
+          "editorial",
+          "parallax"
+        ],
         "feel": "Closing plate of a finely printed mathematics monograph."
       },
       "threeD": null,
       "transitions": {
-        "in": { "type": "matchCut", "motivation": "Calm continuation of the finished perpendicular axes." },
-        "out": { "type": "fadePaper", "motivation": "Quiet closing exhale." }
+        "in": {
+          "type": "matchCut",
+          "motivation": "Calm continuation of the finished perpendicular axes."
+        },
+        "out": {
+          "type": "fadePaper",
+          "motivation": "Quiet closing exhale."
+        }
       },
       "sound": {
         "sfx": [],
         "music": "Resolve bed fades cleanly to silence."
       },
       "sync": [
-        { "word": "pure", "rule": "punch", "visual": "Kinetic closing title settles" }
+        {
+          "word": "pure",
+          "rule": "punch",
+          "visual": "Kinetic closing title settles"
+        }
       ],
       "wowFactor": "Distilling a dense matrix down to calm perpendicular elegance.",
       "complexity": "low",
-      "status": "built"
+      "status": "verified"
     }
   ]
 }

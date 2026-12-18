@@ -903,11 +903,11 @@ function ComparisonBridge({ s, a, w, h, t }) {
   const cy = h * (fuse > 0.35 ? 0.61 : 0.63);
   const padX = Math.max(150, w * 0.21);
   const sepX = Math.max(120, (w / 2) - padX);
-  const boxW = Math.min(340, Math.max(200, w * 0.28));
+  const boxW = Math.min(360, Math.max(196, w * 0.30));
   const boxH = Math.min(126, Math.max(92, h * 0.25));
 
-  // Slide medallions together when fusing into a metaphor
-  const curSep = lerp(sepX, boxW * 0.34, EASE_EDITORIAL(fuse));
+  // Slide medallions together edge-to-edge when fusing into a metaphor (clear room for = badge)
+  const curSep = lerp(sepX, boxW * 0.56, EASE_EDITORIAL(fuse));
   const lx = w / 2 - curSep;
   const rx = w / 2 + curSep;
 
@@ -1029,8 +1029,8 @@ function ComparisonBridge({ s, a, w, h, t }) {
       {/* Center equals/spark lock when fully fused */}
       {fuse > 0.7 && (
         <g transform={`translate(${w / 2} ${cy}) scale(${popIn(clamp((fuse - 0.7) / 0.3, 0, 1))})`}>
-          <circle r={30} fill={theme.gold} stroke={theme.surface} strokeWidth={4} />
-          <T x={0} y={13} size={42} weight={900} fill={theme.surface} font={FONTS.display}>=</T>
+          <circle r={28} fill={theme.gold} stroke={theme.surface} strokeWidth={4} />
+          <T x={0} y={13} size={40} weight={900} fill={theme.surface} font={FONTS.display}>=</T>
         </g>
       )}
     </g>

@@ -1,7 +1,7 @@
 {
   "slug": "eigen-directions",
   "round": 5,
-  "status": "draft_ready",
+  "status": "approved",
   "voice": "adrian",
   "purpose": "Fix Round 5 B5 Proof Lesson 1 (college-level linear algebra, adrian) built strictly from committed Expressive Blueprint (11/11 beats built, 0 substituted).",
   "docs_read": {
@@ -34,5 +34,17 @@
       "takeaway": "Verified schema, docs_read, freshness, immersion, legibility, script, and blueprint build gates before CI draft render."
     }
   },
-  "approvals": {}
+  "approvals": {
+    "long": {
+      "lessonSha256": "d5b5f8b7bc1f8de4da0bddd91827447c579ff53a7a49c6b9adafa0698fa439f8",
+      "draftRun": 50403568213,
+      "approvedAt": "2026-12-18",
+      "notes": "Cold-reviewed draft-1 (fixed MatrixWarp scale, beat-frames end offset, empty openings, algebra hold times, Scene 4 baseline) and verified 11/11 beats in draft-2 (0 substituted, 46/46 whisper sync, -14.02 LUFS, 24/24 crisp blur).",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true
+    }
+  }
 }
