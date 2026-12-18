@@ -1,0 +1,467 @@
+{
+  "title": "Similes & Metaphors: Painting Pictures With Words",
+  "voice": "sarah",
+  "voice_choice_reason": "Sarah's warm, clear 133 WPM delivery fits primary-school English storytelling and brings vivid simile and metaphor comparisons warmly to life.",
+  "ttsModel": "s3-pro-free",
+  "blueprintVersion": 1,
+  "syncVersion": 3,
+  "theme": "light",
+  "sfx": "foley",
+  "music": { "enabled": true, "mood": "curious", "variant": 0 },
+  "formats": {
+    "long": [
+      {
+        "heading": "Plain To Vivid",
+        "concept": "plain_vs_simile",
+        "beatIds": ["B001"],
+        "seconds": 9,
+        "transition": "matchCut",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.06 },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "comparison-bridge-and-spotlight",
+          "why_this_visual": "A LIKE/AS suspension bridge connects two distinct picture worlds side by side, then physically snaps away and fuses under one spotlight cone for metaphors."
+        },
+        "beats": [
+          {
+            "text": "A plain sentence simply tells you what happened. Watch it suddenly come alive when we paint with a vivid comparison.",
+            "actions": [0, 1],
+            "delivery": "hook",
+            "prePause": 0.15,
+            "pause": 0.6,
+            "fishTags": ["[curious]"],
+            "beatIds": ["B001"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B001",
+            "text": "Paint with words",
+            "kineticStyle": "maskSlide",
+            "emphasis": ["Paint"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "plain", "rule": "noun" },
+            "pos": { "x": 0.14, "y": 0.15, "w": 0.72, "h": 0.16 },
+            "sfx": "paper",
+            "enacts": "Sweeps the warm storybook opening headline Paint with words across the cream sheet."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B001",
+            "text": "The runner was fast.",
+            "kineticStyle": "beatPop",
+            "emphasis": ["fast"],
+            "accentColor": "teal",
+            "align": "center",
+            "cue": { "word": "alive", "rule": "punch" },
+            "pos": { "x": 0.12, "y": 0.42, "w": 0.76, "h": 0.24 },
+            "sfx": "chime",
+            "enacts": "Pops the plain starter sentence awake with a bright cobalt accent highlight on fast."
+          }
+        ]
+      },
+      {
+        "heading": "The Simile Bridge",
+        "concept": "plain_vs_simile",
+        "beatIds": ["B002"],
+        "seconds": 20,
+        "transition": "slideLeft",
+        "camera": { "mode": "pullBack", "fromZoom": 1.05, "toZoom": 1.0 },
+        "focusMode": "all",
+        "mood": "curious",
+        "beats": [
+          {
+            "text": "Say the runner moved like lightning. Notice that magic bridge word, like. A simile builds a glowing arch between two very different things using like or as, so your brain sees both pictures side by side without confusing them.",
+            "actions": [0, 1],
+            "delivery": "explain",
+            "prePause": 0.25,
+            "pause": 0.7,
+            "fishTags": ["[warm]"],
+            "beatIds": ["B002"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B002",
+            "text": "Simile: glowing LIKE bridge",
+            "kineticStyle": "slam",
+            "emphasis": ["Simile", "LIKE"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "simile", "rule": "punch" },
+            "pos": { "x": 0.12, "y": 0.12, "w": 0.76, "h": 0.13 },
+            "sfx": "chime",
+            "enacts": "Stamps the kinetic headline Simile: glowing LIKE bridge overhead when simile is named."
+          },
+          {
+            "kind": "visual",
+            "beatId": "B002",
+            "gen": "comparisonbridge",
+            "carryId": "word-bridge",
+            "cue": { "word": "Say", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.26, "w": 0.84, "h": 0.56 },
+            "sfx": "stroke",
+            "props": {
+              "left": "RUNNER",
+              "right": "LIGHTNING",
+              "bridgeWord": "LIKE"
+            },
+            "init": { "show": 0.35, "bridge": 0, "fuse": 0, "scan": 0 },
+            "keys": [
+              { "cue": { "word": "lightning", "rule": "noun" }, "set": { "show": 1 }, "dur": 0.65, "ease": "spring", "sfx": "pop" },
+              { "cue": { "word": "like", "nth": 2, "rule": "noun" }, "set": { "bridge": 0.55 }, "dur": 0.75, "ease": "morph", "sfx": "stroke" },
+              { "cue": { "word": "bridge", "rule": "noun" }, "set": { "bridge": 1 }, "dur": 0.85, "ease": "spring", "sfx": "pop" }
+            ],
+            "enacts": "Draws a terracotta suspension arch bridge stamped LIKE between RUNNER and LIGHTNING medallions."
+          }
+        ]
+      },
+      {
+        "heading": "Another Simile Bridge",
+        "concept": "plain_vs_simile",
+        "beatIds": ["B003"],
+        "seconds": 11,
+        "transition": "zoomThrough",
+        "camera": { "mode": "pan", "fromX": -18, "toX": 18 },
+        "focusMode": "all",
+        "mood": "calm",
+        "beats": [
+          {
+            "text": "Her laugh sparkled as bright as morning water. Two vivid images linked across a friendly bridge.",
+            "actions": [0, 1],
+            "delivery": "explain",
+            "prePause": 0.25,
+            "pause": 0.65,
+            "fishTags": ["[warm]"],
+            "beatIds": ["B003"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B003",
+            "text": "AS works just like LIKE",
+            "kineticStyle": "wave",
+            "emphasis": ["AS", "LIKE"],
+            "accentColor": "teal",
+            "align": "center",
+            "cue": { "word": "bright", "rule": "punch" },
+            "pos": { "x": 0.14, "y": 0.12, "w": 0.72, "h": 0.13 },
+            "sfx": "pop",
+            "enacts": "Waves the playful AS headline above the second comparison bridge."
+          },
+          {
+            "kind": "visual",
+            "beatId": "B003",
+            "gen": "comparisonbridge",
+            "carryId": "word-bridge",
+            "cue": { "word": "Her", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.26, "w": 0.84, "h": 0.56 },
+            "sfx": "paper",
+            "props": {
+              "left": "LAUGH",
+              "right": "WATER",
+              "bridgeWord": "AS"
+            },
+            "init": { "show": 1, "bridge": 0.25, "fuse": 0, "scan": 0 },
+            "keys": [
+              { "cue": { "word": "laugh", "rule": "noun" }, "set": { "bridge": 0.65 }, "dur": 0.7, "ease": "editorial", "sfx": "paper" },
+              { "cue": { "word": "water", "rule": "noun" }, "set": { "bridge": 1 }, "dur": 0.8, "ease": "spring", "sfx": "chime" }
+            ],
+            "enacts": "Swaps the suspension bridge cleanly to LAUGH and WATER linked across an AS keystone arch."
+          }
+        ]
+      },
+      {
+        "heading": "Fuse In 3D Space",
+        "concept": "metaphor_fuse",
+        "beatIds": ["B004"],
+        "seconds": 17,
+        "transition": "matchCut",
+        "camera": { "mode": "pushIn", "fromZoom": 1.0, "toZoom": 1.05 },
+        "focusMode": "all",
+        "mood": "tense",
+        "metaphor": {
+          "id": "3d-converging-bolt-fusion",
+          "why_this_visual": "Two separate 3D idea rays orbiting in perspective physically swing inward and fuse into one collinear lightning bolt shaft."
+        },
+        "beats": [
+          {
+            "text": "Now dare to snap away the bridge. Watch what happens in three-dimensional space when we pull the words straight together with no like and no as. The runner is a bolt of lightning.",
+            "actions": [0, 1],
+            "delivery": "reveal",
+            "prePause": 0.25,
+            "pause": 1.1,
+            "fishTags": ["[excited]"],
+            "beatIds": ["B004"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B004",
+            "text": "Runner = Lightning",
+            "kineticStyle": "slam",
+            "emphasis": ["Runner", "Lightning"],
+            "accentColor": "gold",
+            "align": "center",
+            "impact": "reveal",
+            "cue": { "word": "bolt", "rule": "punch" },
+            "pos": { "x": 0.16, "y": 0.11, "w": 0.68, "h": 0.12 },
+            "sfx": "correct",
+            "enacts": "Slams Runner = Lightning overhead with crisp reveal impact the instant both 3D rays fuse."
+          },
+          {
+            "kind": "scene3d",
+            "beatId": "B004",
+            "shape": "vectors",
+            "cue": { "word": "Now", "rule": "noun" },
+            "pos": { "x": 0.10, "y": 0.23, "w": 0.80, "h": 0.58 },
+            "sfx": "hit",
+            "props": {
+              "showAxes": true,
+              "axisLen": 1.85,
+              "label": "Two Ideas Fuse Into One",
+              "vectors": [
+                { "to": [-1.2, 0.9, 0.6], "to2": [0.95, 1.25, 0.0], "color": "teal", "eigen": true },
+                { "to": [1.25, 0.35, -0.55], "to2": [1.15, 1.5, 0.0], "color": "gold", "eigen": true }
+              ]
+            },
+            "init": { "orbitDeg": -32, "elevDeg": 20, "camDist": 4.9, "vectorScale": 0.9, "matrixT": 0 },
+            "keys": [
+              { "cue": { "word": "three-dimensional", "rule": "noun" }, "set": { "orbitDeg": 8, "elevDeg": 26, "camDist": 4.65 }, "dur": 1.3, "ease": "editorial", "sfx": "stroke" },
+              { "cue": { "word": "together", "rule": "count" }, "set": { "matrixT": 0.95, "orbitDeg": 42, "elevDeg": 30, "camDist": 4.45 }, "dur": 1.25, "ease": "morph", "sfx": "stroke" },
+              { "cue": { "word": "bolt", "rule": "punch" }, "set": { "matrixT": 1.0, "orbitDeg": 55, "camDist": 4.35 }, "dur": 0.7, "ease": "spring", "sfx": "chime" }
+            ],
+            "enacts": "Orbits two distinct cobalt and terracotta 3D rays until they swing together and fuse into one unified lightning bolt axis."
+          }
+        ]
+      },
+      {
+        "heading": "One Spotlight Beam",
+        "concept": "metaphor_fuse",
+        "beatIds": ["B005"],
+        "seconds": 17,
+        "transition": "wipe",
+        "camera": { "mode": "pullBack", "fromZoom": 1.05, "toZoom": 1.0 },
+        "focusMode": "all",
+        "mood": "resolve",
+        "beats": [
+          {
+            "text": "That bold leap is a metaphor. Instead of keeping two pictures side by side, a metaphor fuses them together into one unforgettable beam of light, turning an ordinary everyday moment directly into something vivid, surprising, and extraordinary.",
+            "actions": [0, 1],
+            "delivery": "reveal",
+            "prePause": 0.25,
+            "pause": 1.1,
+            "fishTags": ["[confident]"],
+            "beatIds": ["B005"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B005",
+            "text": "Metaphor: one fused beam",
+            "kineticStyle": "reveal",
+            "emphasis": ["Metaphor", "fused"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "metaphor", "rule": "punch" },
+            "pos": { "x": 0.12, "y": 0.12, "w": 0.76, "h": 0.13 },
+            "sfx": "chime",
+            "enacts": "Reveals the bold title Metaphor: one fused beam directly above the glowing spotlight."
+          },
+          {
+            "kind": "visual",
+            "beatId": "B005",
+            "gen": "comparisonbridge",
+            "carryId": "word-bridge",
+            "cue": { "word": "That", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.26, "w": 0.84, "h": 0.56 },
+            "sfx": "paper",
+            "props": {
+              "left": "RUNNER",
+              "right": "LIGHTNING"
+            },
+            "init": { "show": 1, "bridge": 0.4, "fuse": 0.15, "scan": 0 },
+            "keys": [
+              { "cue": { "word": "fuses", "rule": "count" }, "set": { "bridge": 0, "fuse": 1 }, "dur": 1.0, "ease": "spring", "sfx": "chime" }
+            ],
+            "enacts": "Dissolves the arch bridge and slides RUNNER and LIGHTNING together beneath a single glowing spotlight cone."
+          }
+        ]
+      },
+      {
+        "heading": "Two-Second Test",
+        "step": true,
+        "beatIds": ["B006"],
+        "seconds": 21,
+        "transition": "slideLeft",
+        "camera": "followActive",
+        "focusMode": "all",
+        "mood": "calm",
+        "beats": [
+          {
+            "text": "Let us test a new sentence: the classroom was a buzzing beehive. Scan carefully for like or as. Neither word is hiding inside. Because the bridge is completely gone, this sentence fuses classroom and beehive directly, making it a pure metaphor.",
+            "actions": [0, 1, 2],
+            "delivery": "hard_step",
+            "prePause": 0.25,
+            "pause": 1.3,
+            "fishTags": ["[warm]"],
+            "beatIds": ["B006"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B006",
+            "text": "The classroom was a buzzing beehive.",
+            "kineticStyle": "maskSlide",
+            "emphasis": ["classroom", "beehive"],
+            "accentColor": "teal",
+            "align": "center",
+            "cue": { "word": "Let", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.12, "w": 0.84, "h": 0.12 },
+            "sfx": "pencil",
+            "enacts": "Presents the steady test sentence across the top with classroom and beehive highlighted."
+          },
+          {
+            "kind": "visual",
+            "beatId": "B006",
+            "gen": "comparisonbridge",
+            "cue": { "word": "Scan", "rule": "noun" },
+            "pos": { "x": 0.10, "y": 0.25, "w": 0.80, "h": 0.44 },
+            "sfx": "wrong",
+            "props": {
+              "left": "CLASSROOM",
+              "right": "BEEHIVE"
+            },
+            "init": { "show": 1, "bridge": 0, "fuse": 0, "scan": 0.2 },
+            "keys": [
+              { "cue": { "word": "Neither", "rule": "count" }, "set": { "scan": 1 }, "dur": 0.6, "ease": "tactile", "sfx": "wrong" },
+              { "cue": { "word": "fuses", "rule": "count" }, "set": { "fuse": 1 }, "dur": 0.9, "ease": "spring", "sfx": "correct" }
+            ],
+            "enacts": "Crosses out missing LIKE and AS badges in rose then snaps CLASSROOM and BEEHIVE together under a spotlight."
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B006",
+            "text": "Pure metaphor!",
+            "kineticStyle": "beatPop",
+            "emphasis": ["Pure", "metaphor"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "metaphor", "rule": "punch" },
+            "pos": { "x": 0.24, "y": 0.71, "w": 0.52, "h": 0.10 },
+            "sfx": "correct",
+            "enacts": "Pops the bright verdict stamp Pure metaphor right beneath the fused spotlight."
+          }
+        ]
+      },
+      {
+        "heading": "Pick Your Spark",
+        "concept": "choose_your_spark",
+        "beatIds": ["B007"],
+        "seconds": 17,
+        "transition": "matchCut",
+        "camera": { "mode": "pullBack", "fromZoom": 1.04, "toZoom": 1.0 },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "dual-spark-toolbox",
+          "why_this_visual": "Side-by-side comparison lets young writers literally choose between the arched LIKE/AS bridge and the fused spotlight cone."
+        },
+        "beats": [
+          {
+            "text": "Whenever you write, pick the tool that fits your mood. Use a simile with like or as when you want a gentle, playful hint. Use a bold metaphor when you want one picture to leap straight into another.",
+            "actions": [0, 1],
+            "delivery": "reveal",
+            "prePause": 0.25,
+            "pause": 1.0,
+            "fishTags": ["[warm]"],
+            "beatIds": ["B007"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B007",
+            "gen": "comparisonbridge",
+            "cue": { "word": "Whenever", "rule": "noun" },
+            "pos": { "x": 0.05, "y": 0.24, "w": 0.43, "h": 0.56 },
+            "sfx": "pop",
+            "props": {
+              "left": "A",
+              "right": "B",
+              "bridgeWord": "LIKE / AS",
+              "label": "SIMILE"
+            },
+            "init": { "show": 0.5, "bridge": 0.4, "fuse": 0, "scan": 0 },
+            "keys": [
+              { "cue": { "word": "simile", "rule": "noun" }, "set": { "show": 1, "bridge": 1 }, "dur": 0.85, "ease": "spring", "sfx": "pop" }
+            ],
+            "enacts": "Displays the arched LIKE / AS comparison bridge on the left representing gentle similes."
+          },
+          {
+            "kind": "visual",
+            "beatId": "B007",
+            "gen": "comparisonbridge",
+            "cue": { "word": "bold", "rule": "noun" },
+            "pos": { "x": 0.52, "y": 0.24, "w": 0.43, "h": 0.56 },
+            "sfx": "chime",
+            "props": {
+              "left": "A",
+              "right": "B",
+              "label": "METAPHOR"
+            },
+            "init": { "show": 0.6, "bridge": 0, "fuse": 0.2, "scan": 0 },
+            "keys": [
+              { "cue": { "word": "metaphor", "rule": "noun" }, "set": { "show": 1, "fuse": 1 }, "dur": 0.9, "ease": "spring", "sfx": "chime" }
+            ],
+            "enacts": "Displays the fused spotlight beam on the right representing bold metaphors."
+          }
+        ]
+      },
+      {
+        "heading": "Bright Pictures",
+        "concept": "choose_your_spark",
+        "beatIds": ["B008"],
+        "seconds": 13,
+        "transition": "slideLeft",
+        "camera": { "mode": "pullBack", "fromZoom": 1.04, "toZoom": 1.0 },
+        "focusMode": "all",
+        "mood": "calm",
+        "beats": [
+          {
+            "text": "Both tools turn quiet, flat grey sentences into bright moving pictures that your readers can truly feel and remember long after the last line fades gently away from the page.",
+            "actions": [0],
+            "delivery": "recap",
+            "prePause": 0.25,
+            "pause": 1.2,
+            "fishTags": ["[warm]"],
+            "beatIds": ["B008"]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B008",
+            "text": "Bright moving pictures",
+            "kineticStyle": "reveal",
+            "emphasis": ["Bright", "pictures"],
+            "accentColor": "gold",
+            "align": "center",
+            "cue": { "word": "Both", "rule": "noun" },
+            "pos": { "x": 0.12, "y": 0.34, "w": 0.76, "h": 0.28 },
+            "sfx": "none",
+            "enacts": "Reveals the calm closing takeaway Bright moving pictures across wide cream paper."
+          }
+        ]
+      }
+    ]
+  }
+}

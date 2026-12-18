@@ -48,3 +48,20 @@ test('matrixwarp generator renders live sheared grid, ghost rays, swing arcs, an
   assert.ok(warped.includes('Shear'));
   for (const m of warped.matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
 });
+
+test('comparisonbridge generator renders simile bridge and fused metaphor spotlight >= 26px', () => {
+  assert.ok(GEN_NAMES.includes('comparisonbridge'));
+  const arch = draw(
+    'comparisonbridge',
+    { left: 'RUNNER', right: 'LIGHTNING', bridgeWord: 'LIKE', label: 'Simile' },
+    { show: 1, bridge: 1, fuse: 0, scan: 0 },
+  );
+  assert.ok(arch.includes('RUNNER') && arch.includes('LIGHTNING') && arch.includes('LIKE'));
+  const fused = draw(
+    'comparisonbridge',
+    { left: 'CLASSROOM', right: 'BEEHIVE', label: 'Metaphor' },
+    { show: 1, bridge: 0, fuse: 1, scan: 1 },
+  );
+  assert.ok(fused.includes('CLASSROOM') && fused.includes('BEEHIVE') && fused.includes('LIKE?'));
+  for (const m of (arch + fused).matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
+});

@@ -889,6 +889,154 @@ function MatrixWarp({ s, a, w, h, t }) {
   );
 }
 
+// ---------- comparisonbridge: tactile LIKE/AS suspension arch bridge that morphs into a fused metaphor spotlight ----------
+function ComparisonBridge({ s, a, w, h, t }) {
+  const leftText = String(s.left ?? a.left ?? 'RUNNER');
+  const rightText = String(s.right ?? a.right ?? 'LIGHTNING');
+  const bridgeWord = String(s.bridgeWord ?? a.bridgeWord ?? 'LIKE');
+  const show = clamp(s.show ?? 1, 0, 1);
+  const bridge = clamp(s.bridge ?? 0, 0, 1);
+  const fuse = clamp(s.fuse ?? 0, 0, 1);
+  const scan = clamp(s.scan ?? 0, 0, 1);
+  const caption = s.label ?? a.label;
+
+  const cy = h * (fuse > 0.35 ? 0.61 : 0.63);
+  const padX = Math.max(150, w * 0.21);
+  const sepX = Math.max(120, (w / 2) - padX);
+  const boxW = Math.min(340, Math.max(200, w * 0.28));
+  const boxH = Math.min(126, Math.max(92, h * 0.25));
+
+  // Slide medallions together when fusing into a metaphor
+  const curSep = lerp(sepX, boxW * 0.34, EASE_EDITORIAL(fuse));
+  const lx = w / 2 - curSep;
+  const rx = w / 2 + curSep;
+
+  const archOpacity = clamp((bridge - fuse * 1.15), 0, 1);
+  const archTopY = Math.max(caption ? 105 : 70, cy - boxH * 1.65);
+  const p0x = lx + boxW * 0.14;
+  const p2x = rx - boxW * 0.14;
+  const pBaseY = cy - boxH * 0.52;
+  const ctrlX = w / 2;
+  const ctrlY = archTopY - Math.max(55, (pBaseY - archTopY) * 0.62);
+
+  // Sample quadratic bezier for live draw progression
+  const segs = 28;
+  const maxSeg = Math.max(1, Math.round(segs * EASE_EDITORIAL(bridge)));
+  const pts = [];
+  for (let i = 0; i <= maxSeg; i++) {
+    const u = i / segs;
+    const inv = 1 - u;
+    const x = inv * inv * p0x + 2 * inv * u * ctrlX + u * u * p2x;
+    const y = inv * inv * pBaseY + 2 * inv * u * ctrlY + u * u * pBaseY;
+    pts.push(`${i === 0 ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`);
+  }
+  const archPath = pts.join(' ');
+  const keyX = w / 2;
+  const keyY = 0.25 * pBaseY + 0.5 * ctrlY + 0.25 * pBaseY;
+
+  // Suspension cable anchors
+  const cableFracs = [0.22, 0.36, 0.64, 0.78];
+  const floatL = idle(t, 2.5, 0.8) * (1 - fuse);
+  const floatR = idle(t, 2.5, 2.2) * (1 - fuse);
+  const spotAlpha = EASE_EDITORIAL(fuse);
+  const spotW = boxW * 1.62;
+  const spotTopW = boxW * 0.36;
+
+  return (
+    <g>
+      {caption && <T x={w / 2} y={48} size={42} weight={700} fill={theme.ink}>{caption}</T>}
+
+      {/* Metaphor spotlight cone radiating down over fused pair */}
+      {spotAlpha > 0.03 && (
+        <g opacity={spotAlpha}>
+          <polygon
+            points={`${w / 2 - spotTopW},${Math.max(24, h * 0.08)} ${w / 2 + spotTopW},${Math.max(24, h * 0.08)} ${w / 2 + spotW},${cy + boxH * 0.68} ${w / 2 - spotW},${cy + boxH * 0.68}`}
+            fill={theme.gold}
+            opacity={0.14 + 0.03 * Math.sin(t * 2.8)}
+          />
+          <ellipse cx={w / 2} cy={cy + boxH * 0.64} rx={spotW * 0.92} ry={22} fill={theme.gold} opacity={0.16} />
+          <line x1={w / 2 - spotTopW * 1.05} y1={Math.max(24, h * 0.08)} x2={w / 2 + spotTopW * 1.05} y2={Math.max(24, h * 0.08)} stroke={theme.gold} strokeWidth={8} strokeLinecap="round" />
+        </g>
+      )}
+
+      {/* Glowing simile arch bridge + suspension cables */}
+      {archOpacity > 0.03 && (
+        <g opacity={archOpacity}>
+          {cableFracs.map((u, i) => {
+            const inv = 1 - u;
+            const cxu = inv * inv * p0x + 2 * inv * u * ctrlX + u * u * p2x;
+            const cyu = inv * inv * pBaseY + 2 * inv * u * ctrlY + u * u * pBaseY;
+            const vis = clamp((bridge - u * 0.55) / 0.35, 0, 1);
+            return vis > 0.02 ? (
+              <line key={`cb-${i}`} x1={cxu} y1={cyu} x2={cxu} y2={lerp(cyu, pBaseY + 2, vis)} stroke={theme.gold} strokeWidth={3.5} strokeDasharray="6 6" opacity={0.65} />
+            ) : null;
+          })}
+          <path d={archPath} fill="none" stroke={theme.gold} strokeWidth={8} strokeLinecap="round" />
+          {/* Keystone LIKE / AS badge */}
+          {bridge > 0.42 && (() => {
+            const kp = popIn(clamp((bridge - 0.42) / 0.36, 0, 1));
+            const bw = Math.max(126, bridgeWord.length * 30 + 44);
+            return (
+              <g transform={`translate(${keyX} ${keyY + idle(t, 2, 1.4)}) scale(${kp})`}>
+                <rect x={-bw / 2} y={-34} width={bw} height={68} rx={34} fill={theme.gold} stroke={theme.surface} strokeWidth={5} />
+                <T x={0} y={13} size={42} weight={800} fill={theme.surface} font={FONTS.display}>
+                  {bridgeWord}
+                </T>
+              </g>
+            );
+          })()}
+        </g>
+      )}
+
+      {/* Subtle dotted bridge-missing check badges (for worked step test) */}
+      {scan > 0.04 && (
+        <g opacity={scan} transform={`translate(${w / 2} ${Math.max(92, cy - boxH * 1.48)})`}>
+          {['LIKE', 'AS'].map((wd, idx) => {
+            const ox = idx === 0 ? -112 : 112;
+            const bw = 152;
+            return (
+              <g key={wd} transform={`translate(${ox} 0)`}>
+                <rect x={-bw / 2} y={-32} width={bw} height={64} rx={14} fill={theme.surface} stroke={theme.rose} strokeWidth={4} strokeDasharray="8 6" />
+                <T x={0} y={13} size={38} weight={700} fill={theme.rose} font={FONTS.sans}>{wd}?</T>
+                <line x1={-54} y1={-22} x2={54} y2={22} stroke={theme.rose} strokeWidth={6} strokeLinecap="round" />
+                <line x1={54} y1={-22} x2={-54} y2={22} stroke={theme.rose} strokeWidth={6} strokeLinecap="round" />
+              </g>
+            );
+          })}
+        </g>
+      )}
+
+      {/* Left cobalt medallion */}
+      {show > 0.02 && (
+        <g transform={`translate(${lx} ${cy + floatL}) scale(${popIn(show)})`}>
+          <rect x={-boxW / 2} y={-boxH / 2} width={boxW} height={boxH} rx={24} fill={theme.surface} stroke={theme.teal} strokeWidth={fuse > 0.6 ? 7 : 5} />
+          <T x={0} y={14} size={Math.min(44, Math.max(36, Math.round(boxW / Math.max(4.5, leftText.length * 0.68))))} weight={800} fill={theme.teal} font={FONTS.display}>
+            {leftText}
+          </T>
+        </g>
+      )}
+
+      {/* Right terracotta medallion */}
+      {show > 0.02 && (
+        <g transform={`translate(${rx} ${cy + floatR}) scale(${popIn(clamp((show - 0.14) / 0.86, 0, 1))})`}>
+          <rect x={-boxW / 2} y={-boxH / 2} width={boxW} height={boxH} rx={24} fill={theme.surface} stroke={theme.gold} strokeWidth={fuse > 0.6 ? 7 : 5} />
+          <T x={0} y={14} size={Math.min(44, Math.max(36, Math.round(boxW / Math.max(4.5, rightText.length * 0.68))))} weight={800} fill={theme.goldText} font={FONTS.display}>
+            {rightText}
+          </T>
+        </g>
+      )}
+
+      {/* Center equals/spark lock when fully fused */}
+      {fuse > 0.7 && (
+        <g transform={`translate(${w / 2} ${cy}) scale(${popIn(clamp((fuse - 0.7) / 0.3, 0, 1))})`}>
+          <circle r={30} fill={theme.gold} stroke={theme.surface} strokeWidth={4} />
+          <T x={0} y={13} size={42} weight={900} fill={theme.surface} font={FONTS.display}>=</T>
+        </g>
+      )}
+    </g>
+  );
+}
+
 export const GENERATORS = {
   chips: Chips,
   meter: Meter,
@@ -905,6 +1053,7 @@ export const GENERATORS = {
   vehicle: Vehicle,
   person: Person,
   matrixwarp: MatrixWarp,
+  comparisonbridge: ComparisonBridge,
 };
 export const GEN_NAMES = Object.keys(GENERATORS);
 
