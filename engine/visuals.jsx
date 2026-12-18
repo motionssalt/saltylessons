@@ -138,12 +138,16 @@ function Tiles({ s, a, w, h, t }) {
   const hl = Math.round(s.hl ?? -1);
   const altStep = s.alt ?? 0;
   const mark = s.mark ?? '';
+  const altIndices = list.reduce((acc, it, idx) => {
+    if (typeof it === 'object' && it !== null && it.alt) acc.push(idx);
+    return acc;
+  }, []);
   return (
     <g>
       {list.map((item, i) => {
-        const txt = typeof item === 'object' && item !== null
-          ? (item.alt && (altStep > i || (altStep >= 0.5 && i === list.length - 1)) ? item.alt : item.t)
-          : String(item);
+        const altRank = altIndices.indexOf(i);
+        const showAlt = altRank >= 0 && (altIndices.length === 1 ? altStep >= 0.5 : altStep >= altRank + 1);
+        const txt = typeof item === 'object' && item !== null ? (showAlt ? item.alt : item.t) : String(item);
         const slot = order.indexOf(i);
         const x = lerp(x0 + i * (tw + gap), x0 + slot * (tw + gap), clamp(s.swap ?? 0));
         const lift = slot !== i ? -Math.sin(Math.PI * clamp(s.swap ?? 0)) * 52 : 0;
@@ -452,7 +456,7 @@ function Shape({ s, a, w, h, t }) {
 function FractionBar({ s, a, w, h, t }) {
   const mode = a.mode ?? 'bar';
   const cuts = Math.max(1, Math.round(s.cuts ?? 1));
-  const shade = s.shade ?? 0;
+  const shade = s.shade ?? s.shaded ?? 0;
   if (mode === 'pie') {
     const r = Math.min(w, h) * 0.42, cx = w / 2, cy = h / 2;
     return (

@@ -27,6 +27,21 @@ function wrapWords(words, maxCharsPerLine) {
   return lines;
 }
 
+function measureWordWidth(text, fontSize, isEmph) {
+  let units = 0;
+  for (const ch of String(text || '')) {
+    if ("ilI!.,:;·|'".includes(ch)) units += 0.30;
+    else if ('fjrt1/()-'.includes(ch)) units += 0.42;
+    else if ('mwMWGOQ@%→←↔÷×+='.includes(ch)) units += 0.80;
+    else if (ch >= 'A' && ch <= 'Z') units += 0.70;
+    else if (ch >= '0' && ch <= '9') units += 0.62;
+    else units += 0.58;
+  }
+  const emphScale = isEmph ? 1.12 : 1.0;
+  const pillPad = isEmph ? fontSize * 0.22 : 0;
+  return Math.max(fontSize * 0.50, units * fontSize * emphScale + pillPad);
+}
+
 /**
  * KineticText: beat-synced kinetic typography for key terms, hooks, definitions, and punchlines.
  * Pure frame-driven SVG component (safe for Remotion and SSR tests).
@@ -59,14 +74,17 @@ export function KineticText({ a, w, h, tScene, startSec = 0 }) {
     isEmph: emphasisSet.has(cleanWord(text)),
   }));
   const lines = wrapWords(rawWords, targetMaxChars);
-  const longestLine = Math.max(...lines.map((ln) => ln.map((x) => x.text).join(' ').length), 1);
+  const unitLineWidths = lines.map((ln) => {
+    const wordsW = ln.reduce((sum, wd) => sum + measureWordWidth(wd.text, 1, wd.isEmph), 0);
+    return wordsW + Math.max(0, ln.length - 1) * 0.34;
+  });
+  const widestLineUnits = Math.max(...unitLineWidths, 1);
 
-  const widthLimit = (w * 0.90) / (longestLine * 0.56);
+  const widthLimit = (w * 0.90) / widestLineUnits;
   const heightLimit = (h * 0.80) / Math.max(1, lines.length * 1.24);
   const fontSize = Math.round(Math.max(42, Math.min(116, widthLimit, heightLimit)));
   const lineH = fontSize * 1.24;
-  const charW = fontSize * 0.53;
-  const spaceW = fontSize * 0.30;
+  const spaceW = fontSize * 0.34;
 
   // Word start times: prefer resolved alignment timestamps (a.wordTimes), else rhythmic stagger
   const wordTimes = Array.isArray(a.wordTimes) && a.wordTimes.length === n ? a.wordTimes : null;
@@ -79,7 +97,7 @@ export function KineticText({ a, w, h, tScene, startSec = 0 }) {
   return (
     <g data-role="kinetic" data-kinetic-style={style}>
       {lines.map((ln, li) => {
-        const widths = ln.map((wd) => Math.max(fontSize * 0.45, wd.text.length * charW * (wd.isEmph ? 1.07 : 1)));
+        const widths = ln.map((wd) => measureWordWidth(wd.text, fontSize, wd.isEmph));
         const totalLineW = widths.reduce((sum, x) => sum + x, 0) + Math.max(0, ln.length - 1) * spaceW;
         let xCursor = align === 'left' ? w * 0.04 : (w - totalLineW) / 2;
         const baseY = firstBaselineY + li * lineH;

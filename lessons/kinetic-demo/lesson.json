@@ -125,12 +125,12 @@
             "props": { "cuts": 6, "label": "6 halves in 3 wholes" },
             "pos": { "x": 0.05, "y": 0.28, "w": 0.9, "h": 0.38 },
             "cue": { "word": "ribbon", "rule": "noun" },
-            "init": { "draw": 1, "cuts": 3, "shaded": 0 },
+            "init": { "draw": 1, "cuts": 3, "shade": 0 },
             "keys": [
               { "cue": { "word": "slice", "beat": 1, "rule": "count" }, "set": { "cuts": 6 }, "dur": 0.55, "ease": "tactile", "sfx": "stroke" },
-              { "cue": { "word": "two", "beat": 2, "rule": "count" }, "set": { "shaded": 2 }, "dur": 0.35, "ease": "spring", "sfx": "tick" },
-              { "cue": { "word": "four", "beat": 2, "rule": "count" }, "set": { "shaded": 4 }, "dur": 0.35, "ease": "spring", "sfx": "tick" },
-              { "cue": { "word": "six", "beat": 2, "rule": "count" }, "set": { "shaded": 6 }, "dur": 0.4, "ease": "spring", "sfx": "tick" }
+              { "cue": { "word": "two", "beat": 2, "rule": "count" }, "set": { "shade": 2 }, "dur": 0.35, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "four", "beat": 2, "rule": "count" }, "set": { "shade": 4 }, "dur": 0.35, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "six", "beat": 2, "rule": "count" }, "set": { "shade": 6 }, "dur": 0.4, "ease": "spring", "sfx": "tick" }
             ],
             "enacts": "Ribbon bar splits from 3 wholes into 6 equal halves and fills shaded pairs in lockstep with the spoken count."
           },
@@ -217,7 +217,7 @@
             "init": { "show": 3, "hl": 0, "alt": 0, "mark": "" },
             "keys": [
               { "cue": { "word": "Change", "beat": 1, "rule": "count" }, "set": { "hl": 1, "alt": 1 }, "dur": 0.45, "ease": "spring", "sfx": "paper" },
-              { "cue": { "word": "Flip", "beat": 2, "rule": "count" }, "set": { "hl": 2, "alt": 1 }, "dur": 0.5, "ease": "spring", "sfx": "paper" }
+              { "cue": { "word": "Flip", "beat": 2, "rule": "count" }, "set": { "hl": 2, "alt": 2 }, "dur": 0.5, "ease": "spring", "sfx": "paper" }
             ],
             "enacts": "Algebra tiles highlight the operation and divisor in turn, morphing divide to multiply and one-half to two-over-one."
           },
@@ -389,12 +389,12 @@
             "props": { "cuts": 6, "label": "6 halves" },
             "pos": { "x": 0.05, "y": 0.34, "w": 0.90, "h": 0.38 },
             "cue": { "word": "ribbon", "rule": "noun" },
-            "init": { "draw": 1, "cuts": 3, "shaded": 0 },
+            "init": { "draw": 1, "cuts": 3, "shade": 0 },
             "keys": [
               { "cue": { "word": "Slice", "beat": 1, "rule": "count" }, "set": { "cuts": 6 }, "dur": 0.5, "ease": "tactile", "sfx": "stroke" },
-              { "cue": { "word": "Two", "beat": 2, "rule": "count" }, "set": { "shaded": 2 }, "dur": 0.3, "ease": "spring", "sfx": "tick" },
-              { "cue": { "word": "Four", "beat": 2, "rule": "count" }, "set": { "shaded": 4 }, "dur": 0.3, "ease": "spring", "sfx": "tick" },
-              { "cue": { "word": "Six", "beat": 2, "rule": "count" }, "set": { "shaded": 6 }, "dur": 0.35, "ease": "spring", "sfx": "correct" }
+              { "cue": { "word": "Two", "beat": 2, "rule": "count" }, "set": { "shade": 2 }, "dur": 0.3, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "Four", "beat": 2, "rule": "count" }, "set": { "shade": 4 }, "dur": 0.3, "ease": "spring", "sfx": "tick" },
+              { "cue": { "word": "Six", "beat": 2, "rule": "count" }, "set": { "shade": 6 }, "dur": 0.35, "ease": "spring", "sfx": "correct" }
             ],
             "enacts": "Slices 3 ribbon bars into 6 halves and fills two halves at a time on the spoken numbers."
           }
@@ -446,7 +446,7 @@
             "init": { "show": 3, "hl": 0, "alt": 0, "mark": "" },
             "keys": [
               { "cue": { "word": "Flip", "beat": 0, "rule": "count" }, "set": { "hl": 1, "alt": 1 }, "dur": 0.45, "ease": "spring", "sfx": "paper" },
-              { "cue": { "word": "Turn", "beat": 0, "rule": "count" }, "set": { "hl": 2, "alt": 1 }, "dur": 0.45, "ease": "spring", "sfx": "paper" }
+              { "cue": { "word": "Turn", "beat": 0, "rule": "count" }, "set": { "hl": 2, "alt": 2 }, "dur": 0.45, "ease": "spring", "sfx": "paper" }
             ],
             "enacts": "Flips operation and divisor tiles in sync with the narration."
           },
