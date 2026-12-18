@@ -22,7 +22,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     outputs:
       lesson: ${{ steps.request.outputs.lesson }}
       quality: ${{ steps.request.outputs.quality }}
@@ -37,7 +37,23 @@ jobs:
       - run: npm ci
       - name: Install ffmpeg tools
         run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - run: npm test && node scripts/validate.mjs && python3 tests/validate_research.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install forced-alignment model runtime
+        run: pip install --quiet faster-whisper==1.1.1
+      - name: Cache alignment model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-en-v1
+      - run: npm test && node scripts/validate.mjs && python3 tests/validate_research.py && python3 -m unittest discover -s tests -p "test_*.py"
+      - name: Cache word alignments
+        uses: actions/cache@v4
+        with:
+          path: .cache/align
+          key: align-${{ hashFiles('scripts/align.py') }}-${{ github.run_id }}
+          restore-keys: align-${{ hashFiles('scripts/align.py') }}-
       - name: Resolve trusted render request
         id: request
         env:
@@ -71,6 +87,11 @@ jobs:
           for file in out/*.mp4; do
             ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json "$file"
             bash scripts/verify-video.sh "$file" "$QUALITY" "$LESSON"
+          done
+          for al in out/*-alignment.json; do
+            [ -e "$al" ] || continue
+            base="${al%-alignment.json}"
+            bash scripts/cue-frames.sh "$base.mp4" "$al" "out/cue-frames-$(basename "$base")" 12
           done
       - uses: actions/upload-artifact@v4
         with:

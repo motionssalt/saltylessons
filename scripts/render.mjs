@@ -7,6 +7,7 @@ import {captions} from './captions.mjs';
 import {validateLesson} from './validate.mjs';
 import {finalGate} from './final-gate.mjs';
 import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
+import {checkSync,buildAlignment} from './sync-check.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -48,6 +49,12 @@ for(const format of requested.formats){
     if(gated){ // stage 2, after TTS and before the expensive video render: duration, concept/step minimums, words per minute
       gateInfo[format]=await gateFromFiles(requested.slug,format,scenes.map((s,i)=>({...s,...{}})),tracks[format]);
       console.log('length gate',format,gateInfo[format]);
+      const al=buildAlignment(format,tracks[format]);
+      await writeFile(`out/${requested.slug}-${format}-alignment.json`,JSON.stringify(al));
+      const sync=checkSync(al,{final:requested.quality==='final',requireBound:lesson.syncVersion>=3});
+      await writeFile(`out/${requested.slug}-${format}-sync-report.json`,JSON.stringify(sync.report,null,1));
+      if(sync.errors.length)throw Error(`Sync check failed for ${format}:\n- ${sync.errors.join('\n- ')}`);
+      console.log('sync ok',format,sync.report.length,'checks');
     }
     if(parsed.voiceStats)voiceStats[format]=parsed.voiceStats;
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];

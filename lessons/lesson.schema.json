@@ -42,6 +42,12 @@
   "gateExempt": {
    "type": "boolean",
    "description": "Only for engine demo reels that have no teaching script; real lessons must not set it"
+  },
+  "syncVersion": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 3,
+   "description": "3 = every action must bind to a word via cue; hand-typed start is rejected"
   }
  },
  "definitions": {
@@ -557,6 +563,34 @@
         "minLength": 1,
         "maxLength": 16
        }
+      }
+     }
+    },
+    "cue": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "word"
+     ],
+     "properties": {
+      "word": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 60,
+       "description": "Word or short phrase from the beat text this cue binds to"
+      },
+      "nth": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 9
+      },
+      "rule": {
+       "enum": [
+        "noun",
+        "count",
+        "punch"
+       ],
+       "description": "noun: starts 200 ms before the word; count: on the word; punch: 150 ms after"
       }
      }
     }

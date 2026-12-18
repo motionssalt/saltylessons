@@ -267,8 +267,8 @@
       {
         "id": "G3",
         "title": "Sync system (forced alignment)",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Done: scripts/align.py (+tests), cue binding in voice.py (cue{word,nth,rule}), scripts/sync-check.mjs (+tests), alignment.json + sync-report.json emitted by render.mjs, validate syncVersion 3, cue-frames.sh, workflow installs faster-whisper. TODO: run on CI against a real lesson (cannot download whisper weights in sandbox), review cue frames."
       },
       {
         "id": "G4",
@@ -320,7 +320,7 @@
       "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected."
     ],
     "known_issues": [],
-    "next_step": "G3: alignment.json via faster-whisper on CI, cue binding (cue: {word, rule}), scripts/sync-check, tests",
+    "next_step": "Push; run CI test render of a small synthetic lesson with syncVersion 3 to verify alignment on real Gemini audio; then G4.",
     "last_session_note": "Brief saved to docs/FIX_ROUND_3.md, appendix to research/margin/MARGIN_RESEARCH.md."
   }
 }

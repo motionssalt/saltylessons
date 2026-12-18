@@ -3,6 +3,7 @@ import {readFileSync,readdirSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {glyphs} from '../engine/strokes.mjs';
 import {mathSvg} from './math.mjs';
+import {wordsOf} from './script-gate.mjs';
 const schema=JSON.parse(readFileSync('lessons/lesson.schema.json','utf8'));
 const validate=new Ajv({allErrors:true,strictRequired:false}).compile(schema);
 export function validateLesson(lesson){
@@ -13,7 +14,13 @@ export function validateLesson(lesson){
   if(refs&&(refs.some(x=>x>=scene.actions.length)||new Set(refs).size!==refs.length))throw Error(`Invalid or duplicate beat/action reference: ${fmt}/${scene.heading}`);
   for(const [index,a] of scene.actions.entries()){
    if (a.carry&&(a.kind!=="equation"||!Number.isInteger(a.sourceRow)||a.sourceRow>=index||!["equation","math"].includes(scene.actions[a.sourceRow]?.kind)))throw Error("Carry must come from an earlier equation row");
-   if(a.start>=scene.seconds)throw Error(`Action starts after scene: ${scene.heading}`);
+   if(lesson.syncVersion>=3){
+    if(!a.cue)throw Error(`syncVersion 3: action ${index} in "${scene.heading}" needs a word-bound cue`);
+    if(a.start!==undefined||a.at!==undefined)throw Error(`syncVersion 3: hand-typed start/at is not allowed (${scene.heading} action ${index})`);
+    const owner=scene.beats?.find(b=>(b.actions??[]).includes(index));
+    if(!owner)throw Error(`syncVersion 3: action ${index} in "${scene.heading}" is not attached to a beat`);
+    if(!wordsOf(owner.text).join(' ').includes(wordsOf(a.cue.word).join(' ')))throw Error(`Cue word "${a.cue.word}" is not in its beat text (${scene.heading})`);
+   } else if(a.start>=scene.seconds)throw Error(`Action starts after scene: ${scene.heading}`);
    if(a.kind==='write'){
     const {width,strokes}=glyphs(a.text);
     if(!strokes.length||width>(fmt==='teaser'?850:1400))throw Error(`Writing exceeds safe readable width: ${a.text}`);

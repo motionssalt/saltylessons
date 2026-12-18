@@ -229,3 +229,6 @@
 ## G2 done
 - scripts/script-gate.mjs: parseScript, verbatim word-for-word check, T_expected (words/135*60 + 1.5*steps + 2*concepts), 0.85-1.35 window, concept>=30s, step>=10s, 95-165 wpm, tempo<=1.05. Runs before TTS (verbatim) and after TTS (length) inside render.mjs for every non-smoke lesson. Old lessons have no SCRIPT.md so final renders of them now fail by design.
 - Schema caps raised (actions 10, beats 24, beat text 700, scenes 80). New scene fields: concept, step.
+
+## G3 code done
+- align.py maps faster-whisper word times onto the known script words (difflib), falls back to flagged 'estimate' if the library is missing; estimates fail final renders. Cues bind with cue:{word,nth,rule}; leads noun -200ms, count -50ms, punch +150ms, quantised to 1/30 s. sync-check.mjs enforces windows (noun [-350,0], count +-100, punch [0,300]) and >=400 ms silence at every cut; render.mjs writes out/<slug>-<fmt>-alignment.json and sync-report.json and fails on violations. Whisper weights are on HuggingFace (blocked in sandbox network) so real alignment is verified on CI only.

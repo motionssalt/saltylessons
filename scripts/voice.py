@@ -15,6 +15,9 @@ import urllib.request
 import wave
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import align as alignmod
+
 DEFAULT_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
 DEFAULT_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Charon")
 CACHE_DIR = Path(os.environ.get("SALTY_VOICE_CACHE", ".cache/voice"))
@@ -317,6 +320,29 @@ class GeminiTTSClient:
         return wav_path, dur, islands
 
 
+LEAD = {"noun": -0.20, "count": -0.05, "punch": 0.15}  # seconds relative to the word start (Appendix A 3.3)
+FPS = 30.0
+
+def find_word_index(words: list, anchor: str, nth: int = 1) -> int:
+    toks = alignmod.script_words(anchor)
+    if not toks:
+        return -1
+    seen = 0
+    for i in range(len(words) - len(toks) + 1):
+        if all(words[i + k]["w"] == toks[k] for k in range(len(toks))):
+            seen += 1
+            if seen == nth:
+                return i
+    return -1
+
+def cue_spec(act: dict):
+    c = act.get("cue")
+    if c:
+        return c.get("word"), int(c.get("nth", 1)), c.get("rule", "noun")
+    if act.get("at"):
+        return act["at"], 1, "noun"
+    return None
+
 def resolve_ratio_offset(ratio: float, duration: float, islands: list) -> float:
     ratio = max(0.0, min(1.0, ratio))
     if not islands:
@@ -366,6 +392,9 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
             {"text": scene["narration"], "actions": list(range(len(scene["actions"])))}
         ]
         subtitles = []
+        scene_words = []
+        cues = []
+        sources = set()
         assets = []
         providers = []
         t = 0.18
@@ -389,13 +418,26 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
                 providers.append(f"gemini:{beat_model}:{beat_voice}")
                 subtitles.append({"start": round(t, 3), "end": round(t + length, 3), "text": text})
 
+                words, source = alignmod.align_beat(local_wav, text, length)
+                sources.add(source)
+                for w in words:
+                    scene_words.append({"w": w["w"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)})
                 if scene.get("beats"):
                     beat_actions = beat.get("actions", [])
                     for j, index in enumerate(beat_actions):
                         act = scene["actions"][index]
-                        if act.get("at"):
-                            offset = resolve_anchor_offset(text, act["at"], length, islands)
-                        elif len(beat_actions) > 1:
+                        spec = cue_spec(act)
+                        if spec:
+                            wi = find_word_index(words, spec[0], spec[1])
+                            if wi < 0:
+                                raise SystemExit(f"Cue word not found in beat: {spec[0]!r} in {text!r}")
+                            t_word = t + words[wi]["start"]
+                            start = max(0.0, t_word + LEAD.get(spec[2], LEAD["noun"]) + float(act.get("delay", 0.0)))
+                            start = round(round(start * FPS) / FPS, 3)
+                            act["start"] = start
+                            cues.append({"scene": i, "action": index, "word": spec[0], "rule": spec[2], "tWord": round(t_word, 3), "start": start})
+                            continue
+                        if len(beat_actions) > 1:
                             offset = resolve_ratio_offset(j / len(beat_actions), length, islands)
                         else:
                             offset = 0.0
@@ -444,6 +486,8 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
                 str(scene["seconds"]),
                 str(target),
             )
+            scene["alignment"] = {"source": "whisper" if sources == {"whisper"} else "estimate", "words": scene_words, "cues": cues,
+                                  "unbound": [k for k, a in enumerate(scene["actions"]) if not cue_spec(a)]}
             scene.update(
                 audio=str(target.relative_to("public")),
                 subtitles=subtitles,
