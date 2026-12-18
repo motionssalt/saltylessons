@@ -123,6 +123,7 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
 | `person` | Articulated figure on stage (auto-scales in tall boxes) | `props`: `pose`, `label`. `state`: `x`, `dir`, `pose`, `thought`. |
 | `matrixwarp` | Live 2D matrix grid shear/stretch with ghost rays, rose swing arcs, invariant eigenvector rails, and ruler ticks | `props`: `matrix`, `vectors`, `showGrid`, `range`, `label`. `state`: `bloom`, `warp`, `ghosts`, `arcs`, `focusEigen`, `railsOnly`, `ruler`, `label`. |
 | `comparisonbridge` | Two editorial medallions linked by an animated LIKE/AS suspension arch bridge that morphs into a fused metaphor spotlight cone | `props`: `left`, `right`, `bridgeWord`, `label`. `state`: `show`, `bridge`, `fuse`, `scan`, `left`, `right`, `bridgeWord`, `label`. |
+| `layoutmorph` | Labelled rectangles that fly (with a slight arc) between two layouts: tile heap -> area rectangle, L-shape -> rectangle, strips -> square; optional dimension rulers | `props`: `pieces: [{ a:{x,y,w,h}, b:{x,y,w,h}, label, color }]`, `dims: [{ from:[x,y], to:[x,y], side, text, color }]`, `label`. `state`: `m` (0 layout a -> 1 layout b), `show` (pieces visible), `hl` (glowing piece), `dims`, `label`. Layout units are abstract; the generator scales both layouts to fit. |
 
 *Note:* `scene3d` `shape: "vectors"` also supports per-vector `to2` + animated `matrixT` (`0..1`) to interpolate 3D arrows under a linear transformation while drawing faint ghost rays and `eigen: true` collinear rails.
 

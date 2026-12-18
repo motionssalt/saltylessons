@@ -65,3 +65,19 @@ test('comparisonbridge generator renders simile bridge and fused metaphor spotli
   assert.ok(fused.includes('CLASSROOM') && fused.includes('BEEHIVE') && fused.includes('LIKE?'));
   for (const m of (arch + fused).matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
 });
+
+test('layoutmorph renders pieces in both layouts with dimension rulers >= 26px', () => {
+  assert.ok(GEN_NAMES.includes('layoutmorph'));
+  const props = {
+    pieces: [
+      {a: {x: 0, y: 3, w: 2, h: 2}, b: {x: 0, y: 0, w: 2, h: 2}, label: 'x\u00b2', color: 'gold'},
+      {a: {x: 3, y: 3, w: 2, h: 1}, b: {x: 2, y: 0, w: 2, h: 1}, label: '2x', color: 'teal'},
+    ],
+    dims: [{from: [0, 0], to: [4, 0], side: 'top', text: 'x + 2', color: 'teal'}],
+  };
+  const heap = draw('layoutmorph', props, {m: 0, show: 2, dims: 0});
+  const done = draw('layoutmorph', props, {m: 1, show: 2, dims: 1});
+  assert.ok(heap.includes('x\u00b2') && done.includes('x + 2') && done.includes('2x'));
+  assert.notEqual(heap, done);
+  for (const mm of (heap + done).matchAll(/font-size=\"(\d+(?:\.\d+)?)\"/g)) assert.ok(Number(mm[1]) >= 26, `font ${mm[1]}`);
+});

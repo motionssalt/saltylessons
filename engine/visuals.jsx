@@ -1038,6 +1038,86 @@ function ComparisonBridge({ s, a, w, h, t }) {
   );
 }
 
+
+// ---------- layoutmorph: labelled rectangles that fly between two layouts (tile heap -> area rectangle, L-shape -> rectangle, strips -> square) ----------
+const FILLS = {
+  gold: () => [theme.goldFill, theme.gold],
+  teal: () => [theme.tealFill, theme.teal],
+  ink: () => [theme.surface2, theme.ink],
+  rose: () => ['#F6D5D0', theme.rose],
+  green: () => ['#D3EBDD', theme.green],
+};
+function LayoutMorph({ s, a, w, h, t }) {
+  const pieces = Array.isArray(a.pieces) ? a.pieces : [];
+  const dimsList = Array.isArray(a.dims) ? a.dims : [];
+  const m = clamp(s.m ?? 0, 0, 1);
+  const shown = Math.round(s.show ?? pieces.length);
+  const hl = Math.round(s.hl ?? -1);
+  const dimA = clamp(s.dims ?? 0, 0, 1);
+  const caption = s.label ?? a.label;
+  const pop = clamp(s.pop ?? 1, 0, 1);
+
+  // bounding box over both layouts and the dimension rulers, so nothing leaves the frame in either state
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  const grow = (x, y) => { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); };
+  for (const p of pieces) for (const L of [p.a, p.b]) if (L) { grow(L.x, L.y); grow(L.x + L.w, L.y + L.h); }
+  if (!isFinite(x0)) { x0 = 0; y0 = 0; x1 = 1; y1 = 1; }
+  const topPad = caption ? 96 : 48;
+  const sidePad = 150, botPad = 120;
+  const unit = Math.max(20, Math.min((w - sidePad * 2) / Math.max(0.1, x1 - x0), (h - topPad - botPad) / Math.max(0.1, y1 - y0)));
+  const ox = (w - (x1 - x0) * unit) / 2 - x0 * unit;
+  const oy = topPad + (h - topPad - botPad - (y1 - y0) * unit) / 2 - y0 * unit;
+  const me = EASE_EDITORIAL(m);
+  const arc = Math.sin(Math.PI * m) * 18;
+
+  const rect = (p, i) => {
+    const A = p.a ?? p.b, B = p.b ?? p.a;
+    const x = lerp(A.x, B.x, me), y = lerp(A.y, B.y, me);
+    const ww = lerp(A.w, B.w, me), hh = lerp(A.h, B.h, me);
+    const vis = i < shown ? 1 : 0;
+    const k = vis ? popIn(clamp((shown - i) * 0.9 * pop + (pop >= 1 ? 1 : 0))) : 0;
+    const [fill, stroke] = (FILLS[p.color] ?? FILLS.teal)();
+    const px = ox + x * unit, py = oy + y * unit - arc * (i % 2 ? 1 : -1);
+    const pw = Math.max(2, ww * unit - 6), ph = Math.max(2, hh * unit - 6);
+    const lit = i === hl;
+    const size = Math.max(36, Math.min(64, Math.min(pw, ph) * 0.46));
+    const fits = Math.min(pw, ph) >= 44 || (String(p.label ?? '').length <= 2 && Math.min(pw, ph) >= 38);
+    return (
+      <g key={i} opacity={k} transform={`translate(${px + 3 + pw / 2},${py + 3 + ph / 2}) scale(${0.82 + 0.18 * k}) translate(${-(px + 3 + pw / 2)},${-(py + 3 + ph / 2)})`}>
+        <rect x={px + 3} y={py + 3} width={pw} height={ph} rx={8} fill={fill} stroke={stroke} strokeWidth={lit ? 8 : SW} />
+        {fits && p.label != null && <T x={px + 3 + pw / 2} y={py + 3 + ph / 2 + size * 0.34} size={size} weight={700} fill={theme.ink} role="label">{p.label}</T>}
+      </g>
+    );
+  };
+
+  const ruler = (d, i) => {
+    const [ax, ay] = d.from, [bx, by] = d.to;
+    const X1 = ox + ax * unit, Y1 = oy + ay * unit, X2 = ox + bx * unit, Y2 = oy + by * unit;
+    const horiz = Math.abs(Y2 - Y1) < Math.abs(X2 - X1);
+    const off = d.side === 'bottom' ? 52 : d.side === 'right' ? 52 : -52;
+    const lx1 = horiz ? X1 : X1 + off, ly1 = horiz ? Y1 + off : Y1;
+    const lx2 = horiz ? X2 : X2 + off, ly2 = horiz ? Y2 + off : Y2;
+    const cx = (lx1 + lx2) / 2, cy = (ly1 + ly2) / 2;
+    const [, stroke] = (FILLS[d.color] ?? FILLS.ink)();
+    return (
+      <g key={`d${i}`} opacity={dimA}>
+        <line x1={lx1} y1={ly1} x2={lx2} y2={ly2} stroke={stroke} strokeWidth={SW} strokeLinecap="round" />
+        <line x1={horiz ? lx1 : lx1 - 12} y1={horiz ? ly1 - 12 : ly1} x2={horiz ? lx1 : lx1 + 12} y2={horiz ? ly1 + 12 : ly1} stroke={stroke} strokeWidth={SW} strokeLinecap="round" />
+        <line x1={horiz ? lx2 : lx2 - 12} y1={horiz ? ly2 - 12 : ly2} x2={horiz ? lx2 : lx2 + 12} y2={horiz ? ly2 + 12 : ly2} stroke={stroke} strokeWidth={SW} strokeLinecap="round" />
+        <T x={horiz ? cx : cx + (off < 0 ? -18 : 18)} y={horiz ? cy + (off < 0 ? -18 : 54) : cy + 14} size={44} weight={700} fill={stroke === theme.ink ? theme.ink : stroke} anchor={horiz ? 'middle' : off < 0 ? 'end' : 'start'} halo>{d.text}</T>
+      </g>
+    );
+  };
+
+  return (
+    <g>
+      {caption && <T x={w / 2} y={48} size={42} weight={700} fill={theme.ink}>{caption}</T>}
+      {pieces.map(rect)}
+      {dimsList.map(ruler)}
+    </g>
+  );
+}
+
 export const GENERATORS = {
   chips: Chips,
   meter: Meter,
@@ -1055,6 +1135,7 @@ export const GENERATORS = {
   person: Person,
   matrixwarp: MatrixWarp,
   comparisonbridge: ComparisonBridge,
+  layoutmorph: LayoutMorph,
 };
 export const GEN_NAMES = Object.keys(GENERATORS);
 
