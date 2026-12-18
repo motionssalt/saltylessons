@@ -382,5 +382,44 @@
    "round3_completed_render_workflow_runs": 52
   }
  },
- "last_updated": "2026-12-18T17:09:31Z"
+ "last_updated": "2026-12-18T19:36:56.908235Z",
+ "differentiation_lesson": {
+  "status": "final_render_requested",
+  "slug": "differentiation",
+  "queue": [
+   {
+    "id": "L1",
+    "title": "SCRIPT.md verbatim",
+    "status": "complete"
+   },
+   {
+    "id": "L2",
+    "title": "STORYBOARD.md",
+    "status": "complete"
+   },
+   {
+    "id": "L3",
+    "title": "lesson.json (8 scenes, 3 concepts, 2 steps)",
+    "status": "complete"
+   },
+   {
+    "id": "L4",
+    "title": "Draft render, frame review, fixes",
+    "status": "complete",
+    "notes": "Draft runs 50368833372 and 50371182403."
+   },
+   {
+    "id": "L5",
+    "title": "Approvals + HISTORY + final 1080p render",
+    "status": "in_progress"
+   }
+  ],
+  "decisions": [
+   "Numerals spelled out in narration so TTS and alignment agree.",
+   "Source omitted the function after 'Suppose we have the function:'; y=x^2 shown on screen.",
+   "'Pause the video...' treated as narration with 8 s countdown.",
+   "No teaser (input format long), no scene3d (not needed, faster CI).",
+   "host-frontend/index.html already exists and was left untouched; site/ untouched."
+  ]
+ }
 }

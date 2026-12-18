@@ -19,6 +19,23 @@
    "tts": "23 Fish calls, 0 cache hits",
    "summary": "All automated gates passed. Frame inspection found scene 1 'speedometer' label overlapping the car-track tick '0', and scene 6 top equation small beside the others.",
    "status": "needs_revision"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-18",
+   "runId": "50371182403",
+   "release": "lesson-differentiation-50371182403-1",
+   "durationSec": 165.9,
+   "T_expected": 133,
+   "ratio": 1.25,
+   "wpm": 130.4,
+   "syncChecks": "44/44 ok",
+   "blur": "24/24 crisp",
+   "loudness": "-14.04 LUFS, music -23.29 dB, SFX -21.0 dBFS, TP -1.95",
+   "tts": "23/23 cache hits, 0 API calls",
+   "render_minutes": 7.92,
+   "summary": "Moved vehicle box up and meter/writes down so the speedometer label clears the track ticks; enlarged scene 6 top equation. Inspected end-of-scene frames for all 8 scenes: no overlap or clipping, all alignment real whisper.",
+   "status": "released"
   }
  ],
  "blockers": [],
@@ -29,5 +46,17 @@
   "'Pause the video and try solving it yourself.' treated as spoken narration with an 8 s silent countdown.",
   "No teaser: input format was long only. No scene3d: nothing in the script needs 3D, which also keeps CI fast."
  ],
- "lessonSha256Draft0": "81525f33ab15643d7b7d52550bee2827454eb9f00ba805f83edbfc4f9276a62f"
+ "lessonSha256Draft0": "81525f33ab15643d7b7d52550bee2827454eb9f00ba805f83edbfc4f9276a62f",
+ "approvals": {
+  "long": {
+   "draftRun": "50371182403",
+   "lessonSha256": "873fd611f05dc003d0e48ec1daeba364201df7568c218872f37faf364350ed76",
+   "math": true,
+   "facts": true,
+   "visual": true,
+   "audio": true,
+   "sync": true,
+   "notes": "Inspected end-of-scene frames of all 8 scenes plus cue frames from draft runs 50368833372 and 50371182403: car drives slow then fast while speedometer fills 20 to 60 km/h; distance curve draws and tangent glides to slope 2.5 at t=4.2 (0.6 t = 2.52); y=x^2 parabola, power rule formula, 2x1=2, 2-1=1, dy/dx=2x, practice y=x^3 with 8 s ring, dy/dx=3x^2 all correct. Scene 1 label overlap fixed in rev 2. 44/44 sync ok, 24/24 blur crisp, 100% whisper alignment, -14.04 LUFS, music -23.29 dB, SFX -21.0 dBFS, 279 words 165.9 s vs T_expected 133 s (ratio 1.25)."
+  }
+ }
 }

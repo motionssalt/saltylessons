@@ -322,3 +322,10 @@ Alignment now passes; the ~45-beat lesson keeps hitting Gemini 429s across all k
   - `negative-times-negative-v2` (run `50339530797`, 1920×1080, 60.35 MB): 683.2 s vs 635.6 s expected (ratio 1.07, 1349 w, 127.9 WPM), 145/145 sync ok (noun −213..−180 ms, count −67..−38 ms, punch +133..+160 ms, cuts 1052..1740 ms), 24/24 blur crisp, −14.03 LUFS, music −22.67 dB (−40 dB countdown mute), SFX −21.0 dBFS (47 events), 49/49 cache hits, 30.85 render min.
   - `negative-times-negative-v2-teaser` (run `50334738194`, 1080×1920, 8.04 MB): 85.5 s (within 60–120 s target, 156 w, 126.4 WPM), 17/17 sync ok (noun −207..−183 ms, punch +140..+153 ms, cuts 1583..6050 ms), 14/14 blur crisp, −14.05 LUFS, music −22.45 dB, SFX −21.0 dBFS (4 events), 5.06 render min.
 - **Release 403 note:** All 9 post-fix CI runs (5 drafts + 4 finals, up to 40.7 min wall time) published releases without hitting HTTP 403.
+
+## Lesson: differentiation (Round 3, long)
+
+- Built from the Differentiation breakdown: 8 scenes, 3 concepts, 2 worked steps, 279 words, no teaser, no 3D.
+- Decisions: numerals spelled out in narration (two, two x) so Fish TTS and whisper alignment agree; the missing function in the source is shown on screen as y = x^2 on the word "function"; "Pause the video..." is narrated with an 8 s countdown.
+- Draft 1 (run 50368833372): 165.9 s vs T_expected 133 s (ratio 1.25), 44/44 sync ok, 24/24 blur crisp, -14.04 LUFS. Frame review found the speedometer label overlapping the car track tick "0". Draft 2 (run 50371182403) fixed it with 23/23 TTS cache hits.
+- Known weaknesses: vehicle generator always draws a -2..2 track, which has no meaning for a car on a road; fraction equations render smaller than single-line ones because they are height-limited; Hershey "write" has no exclamation mark, so "Correct" appears without "!".
