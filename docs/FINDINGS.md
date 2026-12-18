@@ -61,3 +61,9 @@
 - **Selection:** shortest regular visual upload.
 - **Metadata observed:** title `Morphing 3D Surfaces: Sphere, Torus, Trefoil Knot & Ripple`; displayed duration `0:34`; public view count `1700`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/kzQDo8t98SI.md`.
+
+## VZoMHgTg1dY — short sample item
+
+- **Selection:** newest/high-view Short with public metadata.
+- **Metadata observed:** title `How Alan Turing Actually Broke Enigma Cryptography`; displayed duration `unknown`; public view count `2053`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/VZoMHgTg1dY.md`.
