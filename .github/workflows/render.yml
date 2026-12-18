@@ -94,13 +94,23 @@ jobs:
           }
           for file in out/*.mp4; do
             ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json "$file"
-            bash scripts/verify-video.sh "$file" "$QUALITY" "$LESSON"
+            bash scripts/verify-video.sh "$file" "$QUALITY" "$LESSON" 2>&1 | tee verify.log || {
+              msg=$(tail -c 1500 verify.log | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+              echo "::error title=verify failed::${msg}"
+              exit 1
+            }
           done
           for al in out/*-alignment.json; do
             [ -e "$al" ] || continue
             base="${al%-alignment.json}"
             bash scripts/cue-frames.sh "$base.mp4" "$al" "out/cue-frames-$(basename "$base")" 12
           done
+      - name: Save TTS audio cache (even if render failed)
+        if: always() && steps.request.outputs.lesson != 'smoke'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/voice
+          key: voice-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
         with:
           name: lesson-render
@@ -118,12 +128,6 @@ jobs:
         with:
           name: lesson-render
           path: out
-      - name: Save TTS audio cache (even if render failed)
-        if: always() && steps.request.outputs.lesson != 'smoke'
-        uses: actions/cache/save@v4
-        with:
-          path: .cache/voice
-          key: voice-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Publish unique release
         env:
