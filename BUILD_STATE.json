@@ -158,7 +158,7 @@
     "last_session_note": "All releases verified. Known quality limits and owner setup are noted."
   },
   "fix_round_2": {
-    "status": "in_progress",
+    "status": "complete",
     "queue": [
       {
         "id": "F1",
@@ -199,14 +199,14 @@
       {
         "id": "F7",
         "title": "Full videos",
-        "status": "in_progress",
-        "notes": "your-youre long final released (lesson-your-youre-50216768549-1); negative-times-negative long+teaser visually checked locally and queued for Actions draft."
+        "status": "complete",
+        "notes": "Remade and released both proof lessons with storyboards, frame checks, and Gemini TTS: your-youre (lesson-your-youre-50216768549-1) and negative-times-negative long+teaser (lesson-negative-times-negative-50217961950-1)."
       },
       {
         "id": "F8",
         "title": "Make quality repeatable",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "Updated lesson.schema.json, docs/LIBRARY.md, scripts/validate.mjs, scripts/final-gate.mjs (requires STORYBOARD.md + frame-review notes), tests/quality-gate.test.mjs (13/13 pass), site/template.md, and auto-deploy workflow (50217961961 verified live)."
       }
     ],
     "decisions": [
@@ -215,21 +215,24 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "Visually audit F7 drafts (your-youre long, negative-times-negative long + teaser), revise any visual issues, and release finals on Actions.",
-    "last_updated": "2026-12-18T03:27:14Z",
+    "next_step": "All fix_round_2 items F1-F8 complete.",
+    "last_updated": "2026-12-18T03:36:36Z",
     "releases": {
       "voice-sample": "lesson-voice-sample-50209095464-1",
       "motion-demo": "lesson-motion-demo-50212254467-1",
       "library-demo": "lesson-library-demo-50213237411-1",
       "benchmark": "lesson-benchmark-50214171558-1",
-      "your-youre": "lesson-your-youre-50216768549-1"
+      "your-youre": "lesson-your-youre-50216768549-1",
+      "negative-times-negative": "lesson-negative-times-negative-50217961950-1"
     },
     "render_minutes": {
       "voice-sample-final": 1.1,
-      "motion-demo-final": 2.0,
-      "library-demo-final": 2.0,
-      "benchmark-final": 1.6,
-      "your-youre-final": 2.0
+      "motion-demo-final": 1.43,
+      "library-demo-final": 1.37,
+      "benchmark-final": 1.48,
+      "your-youre-final": 2.25,
+      "negative-times-negative-final": 2.36,
+      "round2_total_ci_minutes": 34.05
     }
   }
 }

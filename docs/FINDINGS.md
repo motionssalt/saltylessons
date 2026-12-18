@@ -206,3 +206,12 @@
   1. **Rev 1 -> Rev 2:** Eliminated 3s opening dead hold on small character by triggering mistake slam at `0.55s` and zooming `StoryPerson` (`viewBox="220 12 280 208"` + trimmed sidewalk); switched Scene 2 to `focusMode: "all"` and `5.6s` car travel so car stays bright during clock rewind; tightened duration `36.44s -> 31.55s`.
   2. **Rev 2 -> Rev 3:** Fixed left-edge clipping of `2(-3)` during side-by-side `pushIn` by center-stacking Scene 3 proof vertically under the number line (`zoom: 1.07`) and adding a gold `pre_reveal` underline anticipation cue before `(-2)(-3) = +6`.
   3. **Rev 3 polish:** Suppressed vertical spotlight bar (`|`) on ornament primitives (`underline`, `circle`, `highlight`, `arrow`, `pointer`) in `engine/board.jsx` so the pre-reveal underline never crosses `+` inside `2(-3) + (-2)(-3) = 0`.
+
+## 2026-12-18 — F7 & F8: Proof lessons, teaser, quality gate, and live template deploy
+- **Voice rate-limit hardening (`scripts/voice.py`):** Added lazy API-key check (cached lessons render offline without keys) and 1.5s 429 cooldown with automatic `gemini-3.8-flash-lite-tts` retry after primary+backup 429 exhaustion, preserving zero robotic fallback.
+- **Proof lessons remade & visually verified (`F7`):**
+  - `your-youre` (`lesson-your-youre-50216768549-1`, `2.25m` render): `StoryPerson` `oops`/`think`/`aha`, `cross` slash over mistake, `swap` ordering `"YOU ARE LATE"`, `StoryCar` `"YOUR bus"`, crisp gold `underline`, 3s `countdown` clean exit.
+  - `negative-times-negative` (`lesson-negative-times-negative-50217961950-1`, `2.36m` render for `long` + `teaser`): standalone `1080×1920` teaser with its own curiosity hook, rewinding car + reverse clock, two `+3` numberLine jumps + zero balance proof, and 3s brain check + YouTube bridge.
+- **Repeatable quality pipeline (`F8`):**
+  - Enforced `STORYBOARD.md` + non-empty frame-review `notes` in `scripts/final-gate.mjs` and Gemini `ttsModel` check in `lessons/lesson.schema.json` + `scripts/validate.mjs`; added `tests/quality-gate.test.mjs` (13/13 tests pass).
+  - Updated `docs/LIBRARY.md` and `site/template.md` and pushed `deploy-site.yml` (run `50217961961` succeeded; live `/api/login` wrong=401 new=200 and live `/api/prompt` confirmed returning the updated storyboard + motion + Gemini TTS brief).
