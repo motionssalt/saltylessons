@@ -1,585 +1,599 @@
 {
-  "$schema": "http://json-schema.org/draft-07/schema#",
-  "type": "object",
-  "required": [
-    "title",
-    "formats"
-  ],
-  "additionalProperties": false,
-  "properties": {
-    "title": {
-      "type": "string",
-      "minLength": 1,
-      "maxLength": 100
-    },
-    "formats": {
-      "type": "object",
-      "minProperties": 1,
-      "additionalProperties": false,
-      "properties": {
-        "long": {
-          "$ref": "#/definitions/scenes"
-        },
-        "teaser": {
-          "$ref": "#/definitions/scenes"
-        }
-      }
-    },
-    "voice": {
-      "type": "string",
-      "minLength": 1,
-      "maxLength": 40
-    },
-    "ttsModel": {
-      "type": "string",
-      "pattern": "^gemini-",
-      "description": "Gemini TTS model (e.g. gemini-3.8-flash-tts)"
-    },
-    "storyboard": {
-      "type": "string",
-      "description": "Reference or summary linking to lessons/<slug>/STORYBOARD.md"
-    }
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "type": "object",
+ "required": [
+  "title",
+  "formats"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "title": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 100
   },
-  "definitions": {
-    "scenes": {
-      "type": "array",
-      "minItems": 1,
-      "maxItems": 32,
-      "items": {
-        "$ref": "#/definitions/scene"
-      }
+  "formats": {
+   "type": "object",
+   "minProperties": 1,
+   "additionalProperties": false,
+   "properties": {
+    "long": {
+     "$ref": "#/definitions/scenes"
     },
-    "scene": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "heading",
-        "seconds",
-        "actions"
-      ],
-      "anyOf": [
-        {
-          "required": [
-            "narration"
-          ]
-        },
-        {
-          "required": [
-            "beats"
-          ]
-        }
-      ],
-      "properties": {
-        "heading": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 42
-        },
-        "seconds": {
-          "type": "number",
-          "minimum": 2,
-          "maximum": 40
-        },
-        "narration": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 500
-        },
-        "actions": {
-          "type": "array",
-          "minItems": 1,
-          "maxItems": 4,
-          "items": {
-            "$ref": "#/definitions/action"
-          }
-        },
-        "beats": {
-          "type": "array",
-          "minItems": 1,
-          "maxItems": 8,
-          "items": {
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "text"
-            ],
-            "properties": {
-              "text": {
-                "type": "string",
-                "minLength": 1,
-                "maxLength": 240
-              },
-              "actions": {
-                "type": "array",
-                "maxItems": 4,
-                "uniqueItems": true,
-                "items": {
-                  "type": "integer",
-                  "minimum": 0,
-                  "maximum": 3
-                }
-              },
-              "pause": {
-                "type": "number",
-                "minimum": 0.05,
-                "maximum": 8
-              },
-              "delivery": {
-                "enum": [
-                  "hook",
-                  "obstacle",
-                  "story",
-                  "explain",
-                  "hard_step",
-                  "pre_reveal",
-                  "reveal",
-                  "practice",
-                  "recap"
-                ]
-              },
-              "style": {
-                "type": "string",
-                "minLength": 1,
-                "maxLength": 200
-              },
-              "prePause": {
-                "type": "number",
-                "minimum": 0,
-                "maximum": 5
-              }
-            }
-          }
-        },
-        "delivery": {
-          "enum": [
-            "hook",
-            "obstacle",
-            "story",
-            "explain",
-            "hard_step",
-            "pre_reveal",
-            "reveal",
-            "practice",
-            "recap"
-          ]
-        },
-        "style": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 200
-        },
-        "transition": {
-          "enum": [
-            "slideLeft",
-            "wipe",
-            "zoomThrough",
-            "carry"
-          ]
-        },
-        "focusMode": {
-          "enum": [
-            "active",
-            "all"
-          ]
-        },
-        "layout": {
-          "enum": [
-            "stack",
-            "split"
-          ]
-        },
-        "camera": {
-          "anyOf": [
-            {
-              "enum": [
-                "static",
-                "followActive",
-                "pushIn",
-                "pan",
-                "pullBack"
-              ]
-            },
-            {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "mode"
-              ],
-              "properties": {
-                "mode": {
-                  "enum": [
-                    "static",
-                    "followActive",
-                    "pushIn",
-                    "pan",
-                    "pullBack"
-                  ]
-                },
-                "zoom": {
-                  "type": "number",
-                  "minimum": 0.9,
-                  "maximum": 1.35
-                },
-                "fromZoom": {
-                  "type": "number",
-                  "minimum": 0.9,
-                  "maximum": 1.35
-                },
-                "fromX": {
-                  "type": "number"
-                },
-                "toX": {
-                  "type": "number"
-                }
-              }
-            }
-          ]
-        }
-      }
-    },
-    "action": {
-      "type": "object",
-      "required": [
-        "kind",
-        "start"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "kind": {
-          "enum": [
-            "write",
-            "math",
-            "equation",
-            "cancel",
-            "cross",
-            "circle",
-            "underline",
-            "highlight",
-            "arrow",
-            "pointer",
-            "numberLine",
-            "graph",
-            "geometry",
-            "diagram",
-            "swap",
-            "story",
-            "countdown",
-            "recap"
-          ]
-        },
-        "start": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 38
-        },
-        "seconds": {
-          "type": "number",
-          "minimum": 0.15,
-          "maximum": 10
-        },
-        "text": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 54
-        },
-        "tex": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 260
-        },
-        "color": {
-          "enum": [
-            "ink",
-            "teal",
-            "gold",
-            "rose"
-          ]
-        },
-        "sfx": {
-          "enum": [
-            "write",
-            "stroke",
-            "pop",
-            "whoosh",
-            "hit",
-            "correct",
-            "wrong",
-            "none"
-          ]
-        },
-        "pop": {
-          "type": "boolean"
-        },
-        "reverse": {
-          "type": "boolean"
-        },
-        "prop": {
-          "enum": [
-            "car",
-            "person",
-            "coin",
-            "money",
-            "clock",
-            "scales",
-            "numberLine",
-            "box"
-          ]
-        },
-        "carry": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 12
-        },
-        "sourceRow": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 2
-        },
-        "words": {
-          "type": "array",
-          "minItems": 2,
-          "maxItems": 3,
-          "items": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 10
-          }
-        },
-        "points": {
-          "type": "array",
-          "minItems": 2,
-          "maxItems": 48,
-          "items": {
-            "type": "array",
-            "minItems": 2,
-            "maxItems": 2,
-            "items": {
-              "type": "number",
-              "minimum": -2.7,
-              "maximum": 2.7
-            }
-          }
-        },
-        "from": {
-          "type": "number",
-          "minimum": -6,
-          "maximum": 6
-        },
-        "to": {
-          "type": "number",
-          "minimum": -6,
-          "maximum": 6
-        },
-        "at": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 80
-        },
-        "delay": {
-          "type": "number",
-          "minimum": -2,
-          "maximum": 10
-        },
-        "preset": {
-          "enum": [
-            "pop",
-            "settle",
-            "drop",
-            "stretch",
-            "slideLeft",
-            "slideRight"
-          ]
-        },
-        "entrance": {
-          "enum": [
-            "pop",
-            "settle",
-            "drop",
-            "stretch",
-            "slideLeft",
-            "slideRight"
-          ]
-        },
-        "exit": {
-          "enum": [
-            "shrinkPop",
-            "slideLeft",
-            "dropOut",
-            "none"
-          ]
-        },
-        "impact": {
-          "anyOf": [
-            {
-              "type": "boolean"
-            },
-            {
-              "enum": [
-                "reveal",
-                "mistake",
-                "none"
-              ]
-            }
-          ]
-        },
-        "steady": {
-          "type": "boolean"
-        },
-        "keepBright": {
-          "type": "boolean"
-        },
-        "carryId": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 40
-        },
-        "pos": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "x": {
-              "type": "number",
-              "minimum": 0,
-              "maximum": 0.95
-            },
-            "y": {
-              "type": "number",
-              "minimum": 0,
-              "maximum": 0.95
-            },
-            "w": {
-              "type": "number",
-              "minimum": 0.05,
-              "maximum": 1
-            },
-            "h": {
-              "type": "number",
-              "minimum": 0.05,
-              "maximum": 1
-            }
-          }
-        },
-        "reaction": {
-          "enum": [
-            "walk",
-            "think",
-            "aha",
-            "oops"
-          ]
-        },
-        "facing": {
-          "enum": [
-            "east",
-            "west"
-          ]
-        },
-        "rewind": {
-          "type": "boolean"
-        },
-        "label": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 40
-        },
-        "midLabel": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 20
-        },
-        "leftLabel": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 20
-        },
-        "rightLabel": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 20
-        },
-        "labels": {
-          "type": "array",
-          "minItems": 2,
-          "maxItems": 2,
-          "items": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 16
-          }
-        },
-        "tiltFrom": {
-          "type": "number",
-          "minimum": -30,
-          "maximum": 30
-        },
-        "tiltTo": {
-          "type": "number",
-          "minimum": -30,
-          "maximum": 30
-        },
-        "jumps": {
-          "type": "array",
-          "minItems": 1,
-          "maxItems": 6,
-          "items": {
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "from",
-              "to"
-            ],
-            "properties": {
-              "from": {
-                "type": "number",
-                "minimum": -6,
-                "maximum": 6
-              },
-              "to": {
-                "type": "number",
-                "minimum": -6,
-                "maximum": 6
-              },
-              "label": {
-                "type": "string",
-                "minLength": 1,
-                "maxLength": 16
-              }
-            }
-          }
-        }
-      },
-      "allOf": [
-        {
-          "if": {
-            "properties": {
-              "kind": {
-                "const": "write"
-              }
-            }
-          },
-          "then": {
-            "required": [
-              "text"
-            ]
-          }
-        },
-        {
-          "if": {
-            "properties": {
-              "kind": {
-                "enum": [
-                  "math",
-                  "equation"
-                ]
-              }
-            }
-          },
-          "then": {
-            "required": [
-              "tex"
-            ]
-          }
-        }
-      ]
+    "teaser": {
+     "$ref": "#/definitions/scenes"
     }
+   }
+  },
+  "voice": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 40
+  },
+  "ttsModel": {
+   "type": "string",
+   "pattern": "^gemini-",
+   "description": "Gemini TTS model (e.g. gemini-3.8-flash-tts)"
+  },
+  "storyboard": {
+   "type": "string",
+   "description": "Reference or summary linking to lessons/<slug>/STORYBOARD.md"
+  },
+  "gateExempt": {
+   "type": "boolean",
+   "description": "Only for engine demo reels that have no teaching script; real lessons must not set it"
   }
+ },
+ "definitions": {
+  "scenes": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 80,
+   "items": {
+    "$ref": "#/definitions/scene"
+   }
+  },
+  "scene": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "heading",
+    "seconds",
+    "actions"
+   ],
+   "anyOf": [
+    {
+     "required": [
+      "narration"
+     ]
+    },
+    {
+     "required": [
+      "beats"
+     ]
+    }
+   ],
+   "properties": {
+    "heading": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 42
+    },
+    "seconds": {
+     "type": "number",
+     "minimum": 2,
+     "maximum": 180
+    },
+    "narration": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 2000
+    },
+    "actions": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 10,
+     "items": {
+      "$ref": "#/definitions/action"
+     }
+    },
+    "beats": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 24,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "text"
+      ],
+      "properties": {
+       "text": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 700
+       },
+       "actions": {
+        "type": "array",
+        "maxItems": 10,
+        "uniqueItems": true,
+        "items": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 9
+        }
+       },
+       "pause": {
+        "type": "number",
+        "minimum": 0.05,
+        "maximum": 8
+       },
+       "delivery": {
+        "enum": [
+         "hook",
+         "obstacle",
+         "story",
+         "explain",
+         "hard_step",
+         "pre_reveal",
+         "reveal",
+         "practice",
+         "recap"
+        ]
+       },
+       "style": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "prePause": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 5
+       }
+      }
+     }
+    },
+    "delivery": {
+     "enum": [
+      "hook",
+      "obstacle",
+      "story",
+      "explain",
+      "hard_step",
+      "pre_reveal",
+      "reveal",
+      "practice",
+      "recap"
+     ]
+    },
+    "style": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "transition": {
+     "enum": [
+      "slideLeft",
+      "wipe",
+      "zoomThrough",
+      "carry"
+     ]
+    },
+    "focusMode": {
+     "enum": [
+      "active",
+      "all"
+     ]
+    },
+    "layout": {
+     "enum": [
+      "stack",
+      "split"
+     ]
+    },
+    "camera": {
+     "anyOf": [
+      {
+       "enum": [
+        "static",
+        "followActive",
+        "pushIn",
+        "pan",
+        "pullBack"
+       ]
+      },
+      {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "mode"
+       ],
+       "properties": {
+        "mode": {
+         "enum": [
+          "static",
+          "followActive",
+          "pushIn",
+          "pan",
+          "pullBack"
+         ]
+        },
+        "zoom": {
+         "type": "number",
+         "minimum": 0.9,
+         "maximum": 1.35
+        },
+        "fromZoom": {
+         "type": "number",
+         "minimum": 0.9,
+         "maximum": 1.35
+        },
+        "fromX": {
+         "type": "number"
+        },
+        "toX": {
+         "type": "number"
+        }
+       }
+      }
+     ]
+    },
+    "concept": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 60,
+     "description": "Concept id this scene teaches; scenes sharing an id are summed for the 30 s minimum"
+    },
+    "step": {
+     "type": "boolean",
+     "description": "Worked step: must get at least 10 s"
+    }
+   }
+  },
+  "action": {
+   "type": "object",
+   "required": [
+    "kind",
+    "start"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "kind": {
+     "enum": [
+      "write",
+      "math",
+      "equation",
+      "cancel",
+      "cross",
+      "circle",
+      "underline",
+      "highlight",
+      "arrow",
+      "pointer",
+      "numberLine",
+      "graph",
+      "geometry",
+      "diagram",
+      "swap",
+      "story",
+      "countdown",
+      "recap"
+     ]
+    },
+    "start": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 38
+    },
+    "seconds": {
+     "type": "number",
+     "minimum": 0.15,
+     "maximum": 10
+    },
+    "text": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 54
+    },
+    "tex": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 260
+    },
+    "color": {
+     "enum": [
+      "ink",
+      "teal",
+      "gold",
+      "rose"
+     ]
+    },
+    "sfx": {
+     "enum": [
+      "write",
+      "stroke",
+      "pop",
+      "whoosh",
+      "hit",
+      "correct",
+      "wrong",
+      "none"
+     ]
+    },
+    "pop": {
+     "type": "boolean"
+    },
+    "reverse": {
+     "type": "boolean"
+    },
+    "prop": {
+     "enum": [
+      "car",
+      "person",
+      "coin",
+      "money",
+      "clock",
+      "scales",
+      "numberLine",
+      "box"
+     ]
+    },
+    "carry": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 12
+    },
+    "sourceRow": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 2
+    },
+    "words": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 3,
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10
+     }
+    },
+    "points": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 48,
+     "items": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+       "type": "number",
+       "minimum": -2.7,
+       "maximum": 2.7
+      }
+     }
+    },
+    "from": {
+     "type": "number",
+     "minimum": -6,
+     "maximum": 6
+    },
+    "to": {
+     "type": "number",
+     "minimum": -6,
+     "maximum": 6
+    },
+    "at": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 80
+    },
+    "delay": {
+     "type": "number",
+     "minimum": -2,
+     "maximum": 10
+    },
+    "preset": {
+     "enum": [
+      "pop",
+      "settle",
+      "drop",
+      "stretch",
+      "slideLeft",
+      "slideRight"
+     ]
+    },
+    "entrance": {
+     "enum": [
+      "pop",
+      "settle",
+      "drop",
+      "stretch",
+      "slideLeft",
+      "slideRight"
+     ]
+    },
+    "exit": {
+     "enum": [
+      "shrinkPop",
+      "slideLeft",
+      "dropOut",
+      "none"
+     ]
+    },
+    "impact": {
+     "anyOf": [
+      {
+       "type": "boolean"
+      },
+      {
+       "enum": [
+        "reveal",
+        "mistake",
+        "none"
+       ]
+      }
+     ]
+    },
+    "steady": {
+     "type": "boolean"
+    },
+    "keepBright": {
+     "type": "boolean"
+    },
+    "carryId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 40
+    },
+    "pos": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "x": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 0.95
+      },
+      "y": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 0.95
+      },
+      "w": {
+       "type": "number",
+       "minimum": 0.05,
+       "maximum": 1
+      },
+      "h": {
+       "type": "number",
+       "minimum": 0.05,
+       "maximum": 1
+      }
+     }
+    },
+    "reaction": {
+     "enum": [
+      "walk",
+      "think",
+      "aha",
+      "oops"
+     ]
+    },
+    "facing": {
+     "enum": [
+      "east",
+      "west"
+     ]
+    },
+    "rewind": {
+     "type": "boolean"
+    },
+    "label": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 40
+    },
+    "midLabel": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 20
+    },
+    "leftLabel": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 20
+    },
+    "rightLabel": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 20
+    },
+    "labels": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 2,
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 16
+     }
+    },
+    "tiltFrom": {
+     "type": "number",
+     "minimum": -30,
+     "maximum": 30
+    },
+    "tiltTo": {
+     "type": "number",
+     "minimum": -30,
+     "maximum": 30
+    },
+    "jumps": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 6,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "from",
+       "to"
+      ],
+      "properties": {
+       "from": {
+        "type": "number",
+        "minimum": -6,
+        "maximum": 6
+       },
+       "to": {
+        "type": "number",
+        "minimum": -6,
+        "maximum": 6
+       },
+       "label": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 16
+       }
+      }
+     }
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "kind": {
+        "const": "write"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "kind": {
+        "enum": [
+         "math",
+         "equation"
+        ]
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "tex"
+      ]
+     }
+    }
+   ]
+  }
+ }
 }

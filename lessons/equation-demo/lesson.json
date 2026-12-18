@@ -21,7 +21,7 @@
             "kind": "equation",
             "tex": "x+2-2=4-2",
             "start": 3.3,
-            "carry": "−2",
+            "carry": "\u22122",
             "sourceRow": 1
           },
           {
@@ -54,7 +54,7 @@
             "kind": "equation",
             "tex": "x+2-2=4-2",
             "start": 3.3,
-            "carry": "−2",
+            "carry": "\u22122",
             "sourceRow": 0
           },
           {
@@ -67,5 +67,6 @@
         ]
       }
     ]
-  }
+  },
+  "gateExempt": true
 }

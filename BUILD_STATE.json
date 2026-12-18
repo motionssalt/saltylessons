@@ -261,8 +261,8 @@
       {
         "id": "G2",
         "title": "Script integrity and length gate",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "scripts/script-gate.mjs, tests/script-gate.test.mjs (7 tests incl. synthetic 1550-word lesson ~13 min; forced 2 min and 1.5x speed fail); wired into scripts/render.mjs before TTS (verbatim) and after TTS (duration/wpm/concept/step); schema caps relaxed; demo reels marked gateExempt"
       },
       {
         "id": "G3",
@@ -316,10 +316,11 @@
     "decisions": [
       "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
       "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
-      "Credentials used only via env var + git credential helper; never written to files."
+      "Credentials used only via env var + git credential helper; never written to files.",
+      "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected."
     ],
     "known_issues": [],
-    "next_step": "G2: script parser + duration gate + tests",
+    "next_step": "G3: alignment.json via faster-whisper on CI, cue binding (cue: {word, rule}), scripts/sync-check, tests",
     "last_session_note": "Brief saved to docs/FIX_ROUND_3.md, appendix to research/margin/MARGIN_RESEARCH.md."
   }
 }

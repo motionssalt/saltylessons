@@ -225,3 +225,7 @@
 
 ## G1 done
 - Root cause of 12min->2min: schema caps (4 actions/8 beats per scene), no word-count guidance in template, no length gate. Audio is not sped up. Sync uses char-ratio estimates (voice.py resolve_anchor_offset). See docs/QUALITY_AUDIT_2.md.
+
+## G2 done
+- scripts/script-gate.mjs: parseScript, verbatim word-for-word check, T_expected (words/135*60 + 1.5*steps + 2*concepts), 0.85-1.35 window, concept>=30s, step>=10s, 95-165 wpm, tempo<=1.05. Runs before TTS (verbatim) and after TTS (length) inside render.mjs for every non-smoke lesson. Old lessons have no SCRIPT.md so final renders of them now fail by design.
+- Schema caps raised (actions 10, beats 24, beat text 700, scenes 80). New scene fields: concept, step.

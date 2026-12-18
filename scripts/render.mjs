@@ -6,6 +6,7 @@ import {mathSvg} from './math.mjs';
 import {captions} from './captions.mjs';
 import {validateLesson} from './validate.mjs';
 import {finalGate} from './final-gate.mjs';
+import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -21,6 +22,7 @@ const outputs=[];
 const tracks={};
 const providers={};
 const voiceStats={};
+const gateInfo={};
 
 for(const format of requested.formats){
   const scenes=lesson.formats?.[format];
@@ -29,6 +31,12 @@ for(const format of requested.formats){
   const temp=await mkdtemp(join(tmpdir(),"salty-"));
   try {
     const src=join(temp,"src.json"),dest=join(temp,"ready.json");
+    const gated=requested.slug!=="smoke"&&!lesson.gateExempt;
+    if(gated){ // stage 1, before any TTS call: the whole input script must be present word for word
+      let md;try{md=await readFile(`lessons/${requested.slug}/SCRIPT${format==="teaser"?".teaser":""}.md`,'utf8');}catch{throw Error(`Render prohibited: lessons/${requested.slug}/SCRIPT${format==="teaser"?".teaser":""}.md (verbatim input script) is missing`);}
+      const pre=preRenderCheck({format,scriptMd:md,scenes});
+      if(pre.errors.length)throw Error(`Script gate failed before render:\n- ${pre.errors.join('\n- ')}`);
+    }
     await writeFile(src,JSON.stringify(scenes));
     execFileSync(
       "python3",
@@ -37,6 +45,10 @@ for(const format of requested.formats){
     );
     const parsed=JSON.parse(await readFile(dest,"utf8"));
     tracks[format]=parsed.scenes??parsed;
+    if(gated){ // stage 2, after TTS and before the expensive video render: duration, concept/step minimums, words per minute
+      gateInfo[format]=await gateFromFiles(requested.slug,format,scenes.map((s,i)=>({...s,...{}})),tracks[format]);
+      console.log('length gate',format,gateInfo[format]);
+    }
     if(parsed.voiceStats)voiceStats[format]=parsed.voiceStats;
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
     for(const scene of tracks[format]) for(const a of scene.actions){
@@ -62,6 +74,6 @@ for(const format of requested.formats){
   if(ready){const mp3=`${requested.slug}-${format}.mp3`;execFileSync("ffmpeg",["-nostdin","-v","error","-y","-i",`out/${name}`,"-vn","-c:a","libmp3lame","-b:a","160k",`out/${mp3}`]);outputs.push(mp3);}
 }
 
-const metrics={...requested,outputs,providers,voiceStats,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
+const metrics={...requested,outputs,providers,voiceStats,gateInfo,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
 await writeFile('out/render-metrics.json',JSON.stringify(metrics,null,2)+'\n');
 console.log(metrics);
