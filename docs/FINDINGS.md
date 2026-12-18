@@ -143,3 +143,9 @@
 - `research/REPORT.md`, `research/PLAYBOOK.md`, `research/SALTYLESSONS_RESEARCH.md`, and `research/videos.md` are complete.
 - Added `tests/validate_research.py` and `.github/workflows/research-validate.yml`. The tests check required files, 21 video URLs, evidence labels, report/playbook sections, and a complete queue.
 - The self-contained package uses relative links so it remains useful when downloaded from GitHub.
+
+## Engine build — foundation
+
+- The private repository was reachable with scoped project authorization; the historical state is preserved under `research` and the existing validator checks that key.
+- Read the research handoff and playbook. Our lessons will show the move visually first and avoid reusing the reference creator's wording or identity.
+- Remotion's official license page confirms the free license for individuals. The first checkpoint will render a ten-second synthetic board slate through Actions; it is not a teaching or voice demo.

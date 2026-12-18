@@ -30,7 +30,7 @@ class ResearchPackageTests(unittest.TestCase):
         self.assertIn('Vertical teaser template', playbook)
 
     def test_state_is_complete_and_queue_is_done(self):
-        state = json.loads((ROOT / 'BUILD_STATE.json').read_text())
+        state = json.loads((ROOT / 'BUILD_STATE.json').read_text())['research']
         self.assertEqual(state['status'], 'complete')
         self.assertTrue(all(item['status'] == 'complete' for item in state['queue']))
         self.assertTrue(state['known_issues'])
