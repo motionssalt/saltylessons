@@ -12,6 +12,7 @@ if [[ $lesson == smoke ]]; then
   exit
 fi
 test -s "${file%.mp4}.srt"
+python3 scripts/check-sync.py "$file" "${file%.mp4}.srt"
 test "$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$file")" = aac
 log=$(ffmpeg -nostdin -hide_banner -i "$file" -af volumedetect -vn -f null - 2>&1)
 printf '%s\n' "$log" | grep -E 'mean_volume|max_volume' > "${file%.mp4}-audio.txt"

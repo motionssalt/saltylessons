@@ -16,3 +16,7 @@ test('schema rejects unsafe data and incompatible beat indices',()=>{
  }
  const x=structuredClone(lesson);x.formats.long[0].beats[0].actions=[2];assert.throws(()=>validateLesson(x),/beat/);
 });
+test('Edge sentence offsets are clipped to the next caption start',()=>{
+ const srt=captions([{seconds:5,subtitles:[{start:.1,end:1.2,text:'First'},{start:1.1,end:2,text:'Second'}]}]);
+ assert.match(srt,/00:00:00,100 --> 00:00:01,100/);
+});
