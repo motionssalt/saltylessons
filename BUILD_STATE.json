@@ -169,14 +169,14 @@
       {
         "id": "F2",
         "title": "Diagnose",
-        "status": "in_progress",
-        "notes": "docs/QUALITY_AUDIT.md written from code (10 root causes); frame timestamps pending audit-frames workflow."
+        "status": "complete",
+        "notes": "Audited released MP4s (contact sheets + 0.5s sequences) and engine/voice source; 10 root causes with exact timestamps logged in docs/QUALITY_AUDIT.md."
       },
       {
         "id": "F3",
         "title": "Natural voice with Gemini TTS",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Testing Gemini TTS models (gemini-3.8-flash-tts / gemini-3.8-flash-lite-tts) with key rotation and local alignment."
       },
       {
         "id": "F4",
@@ -215,6 +215,7 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "F2: create audit-frames.yml workflow (gh release download, ffmpeg contact sheets committed to audit/frames/), add timestamps to QUALITY_AUDIT.md; then F3: scripts/voice.py rewrite for Gemini TTS run inside Actions (sandbox blocks generativelanguage.googleapis.com)."
+    "next_step": "F3: Implement Gemini TTS in scripts/voice.py with style direction, key rotation 1..6 + backup, hash cache, and local word/line alignment; produce and verify 30s sample.",
+    "last_updated": "2026-12-18T02:10:00Z"
   }
 }

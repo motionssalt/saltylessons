@@ -173,3 +173,9 @@
 - Added `.github/workflows/deploy-site.yml`: sets SITE_PASSCODE and a fresh random SESSION_SECRET (invalidates old sessions), redeploys, then checks wrong=401 and new=200 on the live site.
 - F1 complete: run 50205999493 verified wrong=401 new=200.
 - F2 partial: audit written from code; timestamps need frames. Sandbox cannot download release/artifact blobs (redirect host blocked).
+
+## 2026-12-18 — F2 complete: visual & audio audit of released videos
+- Sandbox can reach GitHub, Cloudflare Pages (`saltylessons.pages.dev`), and `generativelanguage.googleapis.com` directly, and `ffmpeg`/`ffprobe` are installed locally.
+- Downloaded all released MP4s (`negative-times-negative` long & teaser, `your-youre`, `slope-rate-of-change`, `library-demo`, `equation-demo`) and inspected frame contact sheets plus 0.5s close-up sequences.
+- Verified F1 live on `https://saltylessons.pages.dev/api/login`: wrong passcode -> `401`, new passcode -> `200`.
+- Key visual findings logged in `docs/QUALITY_AUDIT.md` with timestamps: MathJax `Formula` slices characters vertically (`width={ww*p}`), `countdown` freezes at `(0)` for ~3s, `Story` car slides backwards with static wheels, `voice.py` spreads actions evenly over beat duration causing 3.5s dead holds or premature reveals, and `LessonBoard` stacks every action in rigid equal slots with zero camera motion or focus dimming.
