@@ -13,7 +13,7 @@
    "rev": 2,
    "date": "2026-12-18",
    "summary": "Re-rendering after engine keyTimes fix (so ladder, turn, chips, vehicle, clock, and tiles keyframes animate + fire SFX), pulse box cleanup, Tiles padding fix, verify-video.sh final resolution fix, and higher pure-SVG render concurrency (up to 4).",
-   "status": "approved_for_final",
+   "status": "released",
    "runId": "50331276130",
    "release": "lesson-negative-times-negative-v2-50331276130-1"
   }
@@ -41,6 +41,10 @@
   }
  },
  "finalReleases": {
+  "long": {
+   "tag": "negative-times-negative-v2",
+   "runId": "50339530797"
+  },
   "teaser": {
    "tag": "negative-times-negative-v2-teaser",
    "runId": "50334738194"
