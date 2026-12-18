@@ -380,7 +380,7 @@ function Graph2({ s, a, w, h, t }) {
       ))}
 
       {zoom > 1.05 && (
-        <T x={w - padR - 4} y={padT - 14} size={40} anchor="end" weight={700} fill={theme.teal} font={FONTS.mono} halo>
+        <T x={padL + 6} y={padT - 16} size={40} anchor="start" weight={700} fill={theme.teal} font={FONTS.mono} halo>
           {`${Math.round(zoom)}x`}
         </T>
       )}

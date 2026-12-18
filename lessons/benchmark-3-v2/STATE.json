@@ -13,7 +13,15 @@
   {
    "rev": 2,
    "date": "2026-12-18",
-   "summary": "Fixed Scene3D bottom caption reserve, WebGL TubeGeometry cut contour + glass frame, axis labels x/z/y, Graph2 padT=54 + clear haloed slope label, removed vertical spotlight bar, raised music bed to -19.5 dB, expanded script to 154 words, cued Scene 1 immediately on Slice.",
+   "summary": "Rev 2 rendered cleanly (80.1s, 144 words, -14.02 LUFS, -23.18 dB music, 18/18 blur frames crisp). Visual inspection showed 3D hill + TubeGeometry cut arch + tangent + slope 0.8 crisp with zero overlap; caught 60x zoom badge brushing curve top-right exit and final equation landing too late on word slope in Scene 4.",
+   "status": "needs_revision",
+   "runId": "50321303377",
+   "release": "lesson-benchmark-3-v2-50321303377-1"
+  },
+  {
+   "rev": 3,
+   "date": "2026-12-18",
+   "summary": "Moved Graph2 zoom badge to top-left (padL+6, padT-16) clear of upward-right curve exits, and moved Scene 4 f'(x_0)=local slope cue earlier to word calculus so the identity settles alongside the pull-back.",
    "status": "ready_for_draft"
   }
  ],
