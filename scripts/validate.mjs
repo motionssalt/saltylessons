@@ -19,7 +19,9 @@ export function validateLesson(lesson){
     if(a.start!==undefined||a.at!==undefined)throw Error(`syncVersion 3: hand-typed start/at is not allowed (${scene.heading} action ${index})`);
     const owner=scene.beats?.find(b=>(b.actions??[]).includes(index));
     if(!owner)throw Error(`syncVersion 3: action ${index} in "${scene.heading}" is not attached to a beat`);
-    if(!wordsOf(owner.text).join(' ').includes(wordsOf(a.cue.word).join(' ')))throw Error(`Cue word "${a.cue.word}" is not in its beat text (${scene.heading})`);
+    const hay=wordsOf(owner.text),needle=wordsOf(a.cue.word);let seen=0;
+    for(let k=0;k+needle.length<=hay.length;k++)if(needle.every((w,j)=>hay[k+j]===w))seen++;
+    if(seen<(a.cue.nth??1))throw Error(`Cue word "${a.cue.word}" (occurrence ${a.cue.nth??1}) is not in its beat text, found ${seen} (${scene.heading})`);
    } else if(a.start>=scene.seconds)throw Error(`Action starts after scene: ${scene.heading}`);
    if(a.kind==='write'){
     const {width,strokes}=glyphs(a.text);

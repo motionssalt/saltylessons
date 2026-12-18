@@ -165,6 +165,47 @@ def extract_audio_b64(res: dict):
     return None
 
 
+OFFLINE = os.environ.get("SALTY_OFFLINE_TTS") == "1"
+OFFLINE_WORDS = {}
+
+
+def offline_speech(text: str, wav_path: Path):
+    """PREVIEW ONLY (SALTY_OFFLINE_TTS=1, used when no Gemini key is reachable): speech-like audio with exact word times.
+    Rendered alignment is flagged source 'offline'; final renders refuse it (they need whisper)."""
+    import numpy as np
+    sr = 48000
+    toks = re.findall(r"[^\s]+", text)
+    segs, t = [], 0.0
+    words = []
+    for tok in toks:
+        clean = alignmod.script_words(tok)
+        d = 0.11 + 0.052 * len(re.sub(r"[^A-Za-z0-9]", "", tok))
+        if clean:
+            words.append({"w": clean[0], "start": round(t, 3), "end": round(t + d, 3), "matched": True})
+            segs.append((t, d))
+        t += d + 0.05
+        if tok.endswith((",", ";", ":")):
+            t += 0.22
+        elif tok.endswith((".", "?", "!")):
+            t += 0.42
+    n = int((t + 0.1) * sr)
+    y = np.zeros(n, dtype=np.float64)
+    rng = np.random.default_rng(7)
+    for a, d in segs:
+        i0, i1 = int(a * sr), int((a + d) * sr)
+        k = np.arange(i1 - i0) / sr
+        f0 = 105 + 18 * np.sin(2 * np.pi * 2.1 * k + a)
+        ph = 2 * np.pi * np.cumsum(f0) / sr
+        v = sum(np.sin(h * ph) / h for h in range(1, 14))
+        env = np.sin(np.pi * np.clip(k / d, 0, 1)) ** 0.6
+        y[i0:i1] += 0.2 * v * env * (0.75 + 0.25 * np.sin(2 * np.pi * 5.5 * k))
+        y[i0:i1] += 0.02 * rng.standard_normal(i1 - i0) * env
+    pcm = (np.clip(y, -1, 1) * 32767).astype("<i2")
+    with wave.open(str(wav_path), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
+    return words
+
+
 class GeminiTTSClient:
     def __init__(self):
         self.primaries, self.backup = load_keys()
@@ -222,6 +263,13 @@ class GeminiTTSClient:
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             self.stats["cacheHits"] += 1
             return wav_path, float(meta["duration"]), meta.get("islands", [])
+
+        if OFFLINE and not self.primaries and not self.backup:
+            off_wav = CACHE_DIR / f"offline_{cache_key}.wav"
+            words = offline_speech(text, off_wav)
+            OFFLINE_WORDS[str(off_wav)] = words
+            self.stats["cacheHits"] += 1
+            return off_wav, wav_duration(off_wav), measure_speech_islands(off_wav)
 
         if not self.primaries and not self.backup:
             raise RuntimeError(
@@ -418,7 +466,10 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
                 providers.append(f"gemini:{beat_model}:{beat_voice}")
                 subtitles.append({"start": round(t, 3), "end": round(t + length, 3), "text": text})
 
-                words, source = alignmod.align_beat(local_wav, text, length)
+                if str(cached_wav) in OFFLINE_WORDS:
+                    words, source = OFFLINE_WORDS[str(cached_wav)], "offline"
+                else:
+                    words, source = alignmod.align_beat(local_wav, text, length)
                 sources.add(source)
                 for w in words:
                     scene_words.append({"w": w["w"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)})

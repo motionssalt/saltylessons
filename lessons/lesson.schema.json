@@ -268,8 +268,7 @@
   "action": {
    "type": "object",
    "required": [
-    "kind",
-    "start"
+    "kind"
    ],
    "additionalProperties": false,
    "properties": {
