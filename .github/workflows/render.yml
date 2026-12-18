@@ -35,7 +35,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npm test && python3 tests/validate_research.py
+      - run: npm test && node scripts/validate.mjs && python3 tests/validate_research.py
       - name: Resolve trusted render request
         id: request
         env:
@@ -50,7 +50,7 @@ jobs:
         run: |
           command -v espeak-ng >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng)
           python3 -m venv /tmp/salty-voice
-          /tmp/salty-voice/bin/pip install --no-input edge-tts==7.2.7
+          /tmp/salty-voice/bin/pip install --no-input edge-tts==7.4.2
           echo "/tmp/salty-voice/bin" >> "$GITHUB_PATH"
       - name: Render and verify
         env:
@@ -62,7 +62,6 @@ jobs:
           for file in out/*.mp4; do
             ffprobe -v error -show_entries stream=codec_type,codec_name,width,height:format=duration -of json "$file"
             if [[ "$LESSON" = smoke ]]; then
-              :
               test "$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$file")" = 10.000000
             else
               test -s "${file%.mp4}.srt"

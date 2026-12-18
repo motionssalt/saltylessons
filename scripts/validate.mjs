@@ -1,0 +1,29 @@
+import Ajv from 'ajv';
+import {readFileSync,readdirSync,existsSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {glyphs} from '../engine/strokes.mjs';
+import {mathSvg} from './math.mjs';
+const schema=JSON.parse(readFileSync('lessons/lesson.schema.json','utf8'));
+const validate=new Ajv({allErrors:true,strictRequired:false}).compile(schema);
+export function validateLesson(lesson){
+ if(!validate(lesson))throw Error(JSON.stringify(validate.errors));
+ for (const [fmt,scenes] of Object.entries(lesson.formats))for(const scene of scenes){
+  const refs=scene.beats?.flatMap(b=>b.actions??[]);
+  if(refs&&(refs.some(x=>x>=scene.actions.length)||new Set(refs).size!==refs.length))throw Error(`Invalid or duplicate beat/action reference: ${fmt}/${scene.heading}`);
+  for(const a of scene.actions){
+   if(a.start>=scene.seconds)throw Error(`Action starts after scene: ${scene.heading}`);
+   if(a.kind==='write'){
+    const {width,strokes}=glyphs(a.text);
+    if(!strokes.length||width>(fmt==='teaser'?850:1400))throw Error(`Writing exceeds safe readable width: ${a.text}`);
+   }
+   if(a.kind==='math'||a.kind==='equation'){
+    const {view:[,,w,h]}=mathSvg(a.tex);if (!(w>0&&h>0&&w/h<29))throw Error(`Split wide equation: ${a.tex}`);
+   }
+   if(a.sfx&&!existsSync(`public/sfx/${a.sfx}.wav`))throw Error(`Missing SFX: ${a.sfx}`);
+   if(a.kind==='recap'&&a.text?.length>42)throw Error('Recap line exceeds safe width');
+  }
+ }
+}
+if(process.argv[1]===fileURLToPath(import.meta.url))for(const slug of readdirSync('lessons',{withFileTypes:true}).filter(e=>e.isDirectory()&&e.name!=='smoke').map(e=>e.name)){
+ validateLesson(JSON.parse(readFileSync(`lessons/${slug}/lesson.json`,'utf8')));console.log(`Validated ${slug}`);
+}
