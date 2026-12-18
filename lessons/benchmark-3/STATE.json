@@ -1,0 +1,34 @@
+{
+ "slug": "benchmark-3",
+ "status": "in_progress",
+ "lessonSha256": "a0661689a7157a1054c063a3d7efad83831ea54ec32f18b7abf931be8c5ee193",
+ "approvals": {
+  "long": {
+   "draftRun": "50292832934",
+   "lessonSha256": "a0661689a7157a1054c063a3d7efad83831ea54ec32f18b7abf931be8c5ee193",
+   "math": true,
+   "facts": true,
+   "visual": true,
+   "audio": true,
+   "sync": true,
+   "notes": "Draft 50292832934 (rev3): frames 1,3,5 of review sheets inspected plus rev2 sheets; hill, sliding tangent, gauge and parked mini-graph with f'(x) readable; sync report 11 cues in window; loudness -14.2 LUFS, TP -1.3 dBTP; gate ratio 0.89 (68.4 s for 164 words)."
+  }
+ },
+ "revisions": [
+  {
+   "rev": 1,
+   "run": "50290608388",
+   "changes": "fixed doubled glyph transform in math.mjs, graph layout, slope label wording, underline position"
+  },
+  {
+   "rev": 2,
+   "run": "50291778870",
+   "changes": "no blank scene openings (first cue on first word), tangent length/placement, labels instead of faint arrows"
+  },
+  {
+   "rev": 3,
+   "run": "50292832934",
+   "changes": "derivative scene gets a parked mini-graph whose point slides to the peak on 'top'; 0.3 s breaths between beats"
+  }
+ ]
+}

@@ -265,3 +265,6 @@ Findings: gates and sync all pass (11 cue offsets inside windows, -14.2 LUFS, tr
 
 ## G9 start: two new generators (designed for the sign-rule lesson, reusable)
 `ladder` (pattern rows a x b = r with step arrows; question rows stay "?" until `fill`) and `turn` (number line with an arrow that swings a half-turn about zero, i.e. multiplying by minus one). Reason: the old remake would have had to bend the lesson to the money/gauge scenes; per G6 the visual is designed for the idea first. tests/generators.test.mjs renders generators to SVG (esbuild + react-dom/server) and checks the 26 px text floor.
+
+## G8 final render failure (run 50293854039)
+final-gate.mjs requires lessons/<slug>/STATE.json approvals (draftRun, lessonSha256, flags, notes); benchmark-3 had none. Added it from the real rev3 review. Gate worked as designed.
