@@ -82,6 +82,57 @@ test('KineticText hides words before their aligned word timestamp', () => {
   assert.doesNotMatch(htmlEarly, /Gamma/);
 });
 
+test('KineticText proportional spacing keeps emphasized and symbol words separated', () => {
+  const estW = (t, fs, emph) => {
+    let u = 0;
+    for (const ch of t) {
+      if ("ilI!.,:;·|'".includes(ch)) u += 0.28;
+      else if ('fjrt1/()-'.includes(ch)) u += 0.40;
+      else if ('mwMWGOQ@%→←↔÷×+='.includes(ch)) u += 0.78;
+      else if (ch >= 'A' && ch <= 'Z') u += 0.68;
+      else u += 0.56;
+    }
+    return u * fs * (emph ? 1.08 : 1.0);
+  };
+  const cases = [
+    { text: '3 ÷ 1/2 gets BIGGER?', emphasis: ['BIGGER'], w: 1766, h: 367 },
+    { text: 'Tiny fraction → MORE copies', emphasis: ['MORE'], w: 1690, h: 324 },
+    { text: 'How many fit inside?', emphasis: ['fit', 'inside'], w: 950, h: 499 },
+  ];
+  for (const c of cases) {
+    const html = renderToStaticMarkup(
+      React.createElement(
+        'svg',
+        null,
+        React.createElement(KineticText, {
+          a: { kind: 'kinetic', text: c.text, emphasis: c.emphasis, kineticStyle: 'beatPop' },
+          w: c.w,
+          h: c.h,
+          tScene: 5,
+          startSec: 0,
+        }),
+      ),
+    );
+    const emSet = new Set(c.emphasis.map((s) => s.toLowerCase()));
+    const words = [...html.matchAll(/<text[^>]*\sx="([^"]+)"[^>]*\sy="([^"]+)"[^>]*\sfont-size="([^"]+)"[^>]*>([^<]+)<\/text>/g)]
+      .map((m) => ({
+        x: Number(m[1]),
+        y: Number(m[2]),
+        fs: Number(m[3]),
+        t: m[4],
+        emph: emSet.has(m[4].toLowerCase().replace(/[^a-z0-9]/g, '')),
+      }));
+    for (let i = 1; i < words.length; i++) {
+      if (Math.abs(words[i].y - words[i - 1].y) > 5) continue;
+      const a = words[i - 1];
+      const b = words[i];
+      const edgeGap = (b.x - estW(b.t, b.fs, b.emph) / 2) - (a.x + estW(a.t, a.fs, a.emph) / 2);
+      const minEdge = Math.min(a.fs, b.fs) * 0.25;
+      assert.ok(edgeGap >= minEdge, `"${a.t}" and "${b.t}" too close in "${c.text}": edgeGap=${edgeGap.toFixed(1)} < ${minEdge.toFixed(1)}`);
+    }
+  }
+});
+
 test('ambient drift provides parallax vectors and secondaryLag eases smoothly', () => {
   const a1 = ambient(0);
   const a2 = ambient(4.2);

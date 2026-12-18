@@ -1,6 +1,6 @@
 {
   "slug": "kinetic-demo",
-  "status": "draft_pending",
+  "status": "approved_for_final",
   "voice": "sarah",
   "purpose": "Verify K1 (sarah long + teaser), K2 (kinetic typography, matchCut, CarryBridge, 3-layer parallax, motion energy report), and K3 (docs_read hash gate).",
   "docs_read": {
@@ -27,6 +27,28 @@
     "docs/QUALITY_GATE.md": {
       "sha256": "a055f7328e573cba80a92915b3ca9e056a474c36d09a5b270d14524fd6461803",
       "takeaway": "Verified schema, voice, docs_read, freshness, immersion, legibility, and verbatim script gates before rendering."
+    }
+  },
+  "approvals": {
+    "long": {
+      "draftRun": "50388794495",
+      "lessonSha256": "4131911e1558dfc6303763879f5a4eb9ef018194d4f8c159ca76e3eae0875236",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Reviewed kinetic-demo-draft-3 contact sheet (long-contact.png) and review PNGs. Proportional kinetic spacing fixed (zero collision on BIGGER?, MORE copies, ribbon strips, SIX halves). FractionBar slices 3->6 halves and fills cobalt shades 2->4->6 on count. Tiles flip sequentially 3 ÷ 1/2 -> 3 × 1/2 -> 3 × 2/1. Pure fish:s3-pro-free:sarah across all 12/12 chunks (0 Gemini fallback, 0 errors), -14.06 LUFS, -1.92 dBTP, music -22.2 dB, SFX -21 dBFS, 19/19 sync ok, 16/16 blur crisp, 84s ratio 1.19."
+    },
+    "teaser": {
+      "draftRun": "50388794495",
+      "lessonSha256": "4131911e1558dfc6303763879f5a4eb9ef018194d4f8c159ca76e3eae0875236",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Reviewed kinetic-demo-draft-3 vertical contact sheet (teaser-contact.png) and review PNGs. Crisp spacing on 'How many fit inside?' and '3 ÷ 1/2 = SIX?!', smooth cobalt fractionbar fill 2->6, sequential tiles flip 3 ÷ 1/2 -> 3 × 1/2 -> 3 × 2 matching steady equation 3 × 2 = 6. Pure fish:s3-pro-free:sarah across all 7/7 chunks (0 Gemini fallback, 0 errors), 74s (133.3 WPM), -14.05 LUFS, -1.95 dBTP, music -22.25 dB, SFX -24 dBFS, 15/15 sync ok, 13/13 blur crisp."
     }
   }
 }
