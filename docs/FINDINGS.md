@@ -385,3 +385,22 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - Updated `docs/LIBRARY.md` `accentColor` note to document semantic tokens (`gold | teal | rose | ink`) and re-synced `docs_read` hashes in `lessons/kinetic-demo/STATE.json`. All 82/82 tests, 19/19 schema validations, `visual-review.mjs` (0 errors across 18 frames), and `docs-gate.mjs` (6/6) pass.
 - Triggered CI draft render `kinetic-demo` (`both`, request `43`, run `50385817960`).
 - **K4 live deploy verified (run `50385274435`):** `wrong=401 new=200 tpl=200 start=1 docs_read=1 storyboard=1 fish=1 kinetic=1 enacts=1 metaphor=1`. Direct `curl` confirmed live `https://saltylessons.pages.dev/` serves strictly the 4 form fields and `localStorage` key `saltylessons_github_pat`.
+
+
+## Fix Round 4 — Complete: Draft-1 Review, Critical Fixes, Draft-3 Approval & Final 1080p Release (`kinetic-demo`)
+- **Bugs caught reviewing `kinetic-demo-draft-1` contact sheets and `render-metrics.json`:**
+  1. **`scripts/voice.py` critical bug (`fishTags` list `TypeError`):** `format_fish_chunk` called `re.findall(..., custom_tags)` directly; JSON lessons pass `fishTags` as an array (e.g. `["[curious]"]`), causing a silent `TypeError` caught by `except Exception:` that fell back to Gemini male `Charon` on tagged beats (mixing voices inside the same video!). Fixed to normalize `list | tuple | str` and record unexpected Fish errors into `fish.stats.errors`.
+  2. **`engine/kinetic.jsx` word collision:** flat `charW = 0.53 * fontSize` underestimated wide/uppercase/emphasized glyphs (`getsBIGGER?`, `Howmany`, `→MOREcopies`). Replaced with proportional `measureWordWidth()` + emphasis pill padding + `spaceW = 0.34 * fontSize`, plus regression test in `tests/kinetic.test.mjs`.
+  3. **`engine/visuals.jsx` `FractionBar` shade bug:** read `s.shade` while `lesson.json` used `shaded`, leaving all 6 halves blank. Now accepts `s.shade ?? s.shaded ?? 0` and `kinetic-demo` uses canonical `shade`.
+  4. **`engine/visuals.jsx` `Tiles` multi-alt bug:** flipped the last tile (`1/2 → 2/1`) early before the middle tile (`÷ → ×`) when `alt: 1`. Updated to flip multiple `alt` tiles sequentially (`alt: 1`, `alt: 2`, ...) while preserving legacy single-alt compatibility.
+- **Draft-3 (`50388794495`, `9.35 min`) verified cleanly:** pure `fish:s3-pro-free:sarah` across `12/12` long and `7/7` teaser chunks (`0` Gemini calls, `0` errors), crisp contact sheets on both formats, `0` blur/sync/mix errors.
+- **Final 1080p release (`kinetic-demo`, run `50390965151`, `7.45 min`):**
+  - Long (`1920x1080`): `84 s`, `ratio 1.19`, `130.8 WPM`, `12/12` Fish cache hits, `-14.06 LUFS`, `-1.92 dBTP`, music `-22.2 dB`, SFX `-21 dBFS`, `16/16` blur crisp (`min_edge_p95 116.5`), `19/19` sync ok, `avgEnergyScore 41`, `27` kinetic words.
+  - Teaser (`1080x1920`): `74 s`, `133.3 WPM`, `7/7` Fish cache hits, `-14.05 LUFS`, `-1.95 dBTP`, music `-22.25 dB`, SFX `-24 dBFS`, `13/13` blur crisp (`min_edge_p95 122`), `15/15` sync ok, `avgEnergyScore 44`, `17` kinetic words.
+- **Direct download URLs:**
+  - `https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-long.mp4`
+  - `https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-teaser.mp4`
+  - Sample video: `https://github.com/motionssalt/saltylessons/releases/download/benchmark-3-v2/benchmark-3-v2-long.mp4`
+- **Live site:** `https://saltylessons.pages.dev`
+- **Render minutes (Round 4 completed runs):** `10.27` (draft-1) + `9.35` (draft-3) + `7.45` (final) = `27.07` min.
+- **Remaining weaknesses:** `longestStillnessSec` reaches `12.17 s` (long scene 0) / `13.6 s` (teaser scene 2) due to cue spacing and reading holds; `kinetic-demo` renders `sarah` only (`adrian` covered in audition & Round 3 finals); transition contact sheets briefly show the top terracotta progress rule sliding during `zoomThrough`/`matchCut`.

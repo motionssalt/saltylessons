@@ -429,22 +429,25 @@
   ]
  },
  "fix_round_4": {
-  "status": "in_progress",
+  "status": "complete",
   "started": "2026-12-18",
+  "completed_at": "2026-12-18T21:32:00Z",
   "queue": [
    {
     "id": "K1",
     "title": "Two signature voices",
-    "status": "in_progress",
+    "status": "complete",
     "started_at": "2026-12-18T20:16:06.850683Z",
-    "notes": "Updated from 11-voice catalogue to two signature voices per brief: adrian (male, 130 WPM, 0.98s pause) + sarah (female, 133 WPM, 0.92s pause). Created voices/VOICES.json, updated docs/VOICES.md, lesson.schema.json, voice-gate.mjs, voice.py, validate.mjs, tests, and voice-catalogue-test (now sarah). Next: verify long+teaser render on CI."
+    "completed_at": "2026-12-18T21:31:21Z",
+    "notes": "Two matched Fish Audio signature voices: adrian (male, 130 WPM, 0.98s pause) + sarah (female, 133 WPM, 0.92s pause). Caught & fixed critical voice.py bug where list fishTags threw TypeError and silently fell back to Gemini Charon. Verified pure fish:s3-pro-free:sarah across both long (12/12 chunks) and teaser (7/7 chunks) in kinetic-demo draft-3 and final (100% cache hit, 0 Gemini calls)."
    },
    {
     "id": "K2",
     "title": "Kinetic energy",
-    "status": "in_progress",
+    "status": "complete",
     "started_at": "2026-12-18T20:40:00Z",
-    "notes": "Engine kinetic typography (5 styles), 3-layer parallax, CarryBridge echo/arc, matchCut, secondaryLag float, and per-scene motion energy report built and passing 81/81 tests. Next: CI draft+final render of kinetic-demo lesson and contact-sheet review."
+    "completed_at": "2026-12-18T21:31:21Z",
+    "notes": "Engine kinetic typography (5 styles), 3-layer parallax, CarryBridge echo/arc, matchCut, secondaryLag float, and per-scene motion energy report. Visual review of draft-1 caught & fixed KineticText proportional spacing, FractionBar shade/shaded alias, and multi-tile sequential alt stepping. Approved draft-3 and released final 1080p kinetic-demo (long 84s + teaser 74s, 0 blur failures, 0 sync failures, 0 mix errors)."
    },
    {
     "id": "K3",
@@ -461,6 +464,24 @@
     "notes": "Deployed & live verified in run 50385274435: wrong=401 new=200 tpl=200 start=1 docs_read=1 storyboard=1 fish=1 kinetic=1 enacts=1 metaphor=1. Live HTML confirms strictly 4 fields (localStorage-only GitHub token, Content, Level dropdown, Teaser toggle off by default)."
    }
   ],
+  "releases": {
+   "audition": "https://github.com/motionssalt/saltylessons/releases/tag/fish-voice-audition-v2-50379980014",
+   "kinetic_demo_long": "https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-long.mp4",
+   "kinetic_demo_teaser": "https://github.com/motionssalt/saltylessons/releases/download/kinetic-demo/kinetic-demo-teaser.mp4",
+   "sample_long": "https://github.com/motionssalt/saltylessons/releases/download/benchmark-3-v2/benchmark-3-v2-long.mp4",
+   "site": "https://saltylessons.pages.dev"
+  },
+  "render_minutes": {
+   "kinetic_demo_draft_1": 10.27,
+   "kinetic_demo_draft_3": 9.35,
+   "kinetic_demo_final": 7.45,
+   "total_completed_render_minutes": 27.07
+  },
+  "weaknesses": [
+   "Longer scenes still have 12.17s (long scene 0) and 13.6s (teaser scene 2) stillness windows between narration cues and reading holds.",
+   "The kinetic-demo reel showcases sarah only; adrian is verified in the audition pre-release and Round 3 finals.",
+   "Mid-transition contact sheet frames briefly show the top terracotta progress rule sliding during zoomThrough/matchCut hand-offs."
+  ],
   "decisions": [
    "Updated brief supersedes catalogue K1 with exactly two signature Fish Audio voices: adrian (male, bf322df2096a46f18c579d0baa36f41d, 130 WPM, 0.98s pause) and sarah (female, 933563129e564b19a115bedd57b7406a, 133 WPM, 0.92s pause), selected from 11 auditioned voices in fish-voice-audition-v2-50379980014.",
    "Kept voices/CATALOG.json as historical audition record only; runtime, schema, and voice gate strictly allow only adrian and sarah.",
@@ -468,6 +489,6 @@
    "Rule precedence: Appendix A wins on sync/length/readability/theme; Round 4 kinetic bounce/energy wins over Appendix A calm style; working equations stay steady.",
    "Build a concise kinetic-demo lesson (long + teaser in sarah) to verify K1 (both formats same signature voice), K2 (kinetic typography + momentum + parallax + energy report), and K3 (docs_read gate) together without wasting Actions minutes."
   ],
-  "next_step": "Poll kinetic-demo draft render (run 50385817960), download & review contact sheets + motion/sync/mix reports, approve and run final 1080p release."
+  "next_step": "Fix Round 4 complete."
  }
 }
