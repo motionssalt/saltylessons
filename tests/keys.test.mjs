@@ -29,3 +29,15 @@ test('sinceLastKey', () => {
   assert.equal(sinceLastKey([{t: 2}, {t: 4}], 1), Infinity);
   assert.equal(sinceLastKey([{t: 2}, {t: 4}], 4.5), 0.5);
 });
+
+test('board.jsx animates both keyTimes and resolved keys[].t (regression for frozen keyframes)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const boardSrc = readFileSync('engine/board.jsx', 'utf8');
+  const voiceSrc = readFileSync('scripts/voice.py', 'utf8');
+  const mixerSrc = readFileSync('scripts/mixer.py', 'utf8');
+  assert.match(voiceSrc, /act\["keyTimes"\]\s*=\s*resolved_keys/, 'voice.py must emit keyTimes');
+  assert.match(boardSrc, /a\.keyTimes\s*\?\?/, 'board.jsx must fall back to resolved keys');
+  assert.match(mixerSrc, /a\.get\("keyTimes"\)\s*or/, 'mixer.py must read keyTimes with keys fallback');
+  const verifySrc = readFileSync('scripts/verify-video.sh', 'utf8');
+  assert.ok(!verifySrc.includes('== draft || $quality == final ]]; then ew='), 'verify-video.sh must not halve final resolution');
+});

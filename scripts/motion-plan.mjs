@@ -17,7 +17,13 @@ export function planMotion(scenes) {
   scenes.forEach((s, si) => {
     const speaking = (s.alignment?.words ?? []);
     const end = speaking.length ? speaking[speaking.length - 1].end + 0.3 : s.seconds;
-    const events = s.actions.map((a) => a.start ?? 0).filter((t) => t < end);
+    const events = [];
+    for (const a of s.actions) {
+      if ((a.start ?? 0) < end) events.push(a.start ?? 0);
+      const ks = a.keyTimes ?? (a.keys ?? []).filter((k) => k && k.t != null);
+      for (const k of ks) if (k.t < end) events.push(k.t);
+    }
+    events.sort((a, b) => a - b);
     s.pulses = planFocusPulses(events, Math.min(end, s.seconds));
     const all = [...events, ...s.pulses];
     for (const e of cadenceCheck(all, Math.min(end, s.seconds))) errors.push(`scene ${si} "${s.heading}": ${e}`);

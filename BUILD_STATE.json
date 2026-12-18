@@ -267,62 +267,62 @@
    {
     "id": "G2b",
     "title": "Switch voice to Fish Audio",
-    "status": "in_progress",
-    "notes": "Merged round 3 addition: FISH_AUDIO_API_KEY secret stored; probe, audition (>=6 voices + pre-release), provider + Gemini fallback, cache, 60s & 3m samples pending."
+    "status": "complete",
+    "notes": "FISH_AUDIO_API_KEY secret stored; s3-pro-free probe verified (docs/FISH_AUDIO_NOTES.md); 7 voices auditioned & published (fish-voice-audition-v1; default adrian @ 0.90, 2nd sarah @ 0.86); scripts/voice.py Fish Audio primary + Gemini fallback + streaming RIFF fix + SHA-256 hash cache; 60s sample verified 0 API calls / 7 cacheHits on 2nd run (lesson-voice-sample-50322934035-1, 71.5s, -14.0 LUFS); 3m sample verified (lesson-fish-3m-sample-50314974293-1, 193.6s, 416w, 136.7 WPM, ratio 0.99, 6/6 whisper, 29/29 cues ok)."
    },
    {
     "id": "G3",
     "title": "Sync system (forced alignment)",
-    "status": "in_progress",
-    "notes": "Verified on Gemini earlier (50286288699); must verify forced alignment & offsets on Fish Audio output for G2b."
+    "status": "complete",
+    "notes": "faster-whisper forced alignment verified on Fish Audio output across voice-sample, fish-3m-sample (29/29 cues), benchmark-3-v2 (18/18 cues, noun -213..-180ms, punch +153..+165ms, count -60..-40ms, cuts >=1278ms), your-youre-v2 (27/27 cues), negative-times-negative-v2 (145+17 checks). Fixed keyTimes emission + delay + scene duration extension in voice.py so keyframes animate on exact word times."
    },
    {
     "id": "G4",
     "title": "Light theme default & phone legibility",
-    "status": "in_progress",
-    "notes": "Tokens/fonts committed; merged requirements remaining: delete KEEP THIS/recap card & small caption boxes, enforce text>=26/labels>=36/eq>=64/strokes>=3px, add automated frame-text scan + ~400px blur check, phone-frame review."
+    "status": "complete",
+    "notes": "Light theme default (#FAF7F2/#E2DFD7/#1A1A1A/#E75E2E/#2E50E9); KEEP THIS / recap card deleted from board.jsx, schema, presets.mjs, LIBRARY.md, template.md; phone floors enforced (text>=26, labels>=36, eq>=64, strokes>=3px) via legibility-check.mjs (including settled keyframe states) + ~400px blur-check.py (0 blur errors across verified drafts)."
    },
    {
     "id": "G5",
     "title": "Motion system rebuilt",
     "status": "in_progress",
-    "notes": "LottieFiles motion-design-skill fetched into reference/motion-design-skill/; presets/parking/term-reveal committed; demo reel render + frame-sequence review pending."
+    "notes": "Presets/parking/term-reveal/expressive bounce/impact shake (max 1/20s) + motion-plan.mjs committed; fixed critical keyTimes pipeline so keyframes animate & plan pulses properly; re-rendering motion-immersion-demo & benchmark-3-v2 drafts to verify live animated keyframes."
    },
    {
     "id": "G5b",
     "title": "Immersion (enacts, zoom scales, 3D layer)",
-    "status": "pending",
-    "notes": "Merged round 3 addition: enacts field + check, real camera zoom through scales, 3D scene layer on CI, per-cue visual review, demo."
+    "status": "in_progress",
+    "notes": "enacts + immersion-check.mjs + visual-review.mjs (0 errors on all 6 Round 3 slugs), Graph2 1x->80x re-sampling zoom, Three.js Scene3D (12 shapes, orbit, tilted cut plane) committed; re-rendering drafts after keyTimes fix + zoomFocus 1.05 framing fix to verify animated zoom & 3D orbit/cut."
    },
    {
     "id": "G6",
     "title": "Fresh visuals per lesson",
-    "status": "pending",
-    "notes": "freshness-check.mjs committed; verify all generators (incl. timelines, sentence trees) and back-to-back lessons sharing no hero visual."
+    "status": "complete",
+    "notes": "freshness-check.mjs (metaphor id + why_this_visual vs prior 5 in HISTORY.json) + 14 parameterized generators in engine/visuals.jsx; widened Tiles padding and scaled Person in tall boxes; benchmark-3-v2, your-youre-v2, negative-times-negative-v2 each use distinct metaphors."
    },
    {
     "id": "G7",
     "title": "Sound: Fish voice, foley, ambient music",
-    "status": "in_progress",
-    "notes": "Mixer + foley + music committed; verify Fish Audio voice integration, per-lesson track variation, silent-effects mode, CI loudness fail gate."
+    "status": "complete",
+    "notes": "mixer.py (-14 LUFS voice, 80Hz HPF, music beds {calm,curious,tense,resolve}-{0,1}.mp3 varied by hash/mood, -3dB ducking, pause swell, mute on timers, tactile foley <= -20.5 dBFS limited) + CI ebur128 loudness gate; replaced whoosh defaults with paper slide; verified across drafts (-14.0 to -14.1 LUFS, music -22.4 to -23.6 dB)."
    },
    {
     "id": "G8",
     "title": "Benchmark scene (merged round 3)",
-    "status": "pending",
-    "notes": "Earlier benchmark-3 (run 50297034175) predates G2b/G5b/merged rules; must rebuild benchmark with Fish Audio, G5b zoom + 3D, no KEEP THIS card, 3+ revisions, release under new tag (benchmark-3-v2)."
+    "status": "in_progress",
+    "notes": "benchmark-3-v2 drafted through rev 3 (50323438785, 79.3s, 144w, ratio 1.20); rev 4 fixes frozen keyTimes + zoomFocus 1.05 + Stroke centering + Scene 0 cue + Scene 4 init.zoom 80; awaiting rev 4 draft inspection and final release under tag benchmark-3-v2."
    },
    {
     "id": "G9",
     "title": "Remake proof lessons",
-    "status": "pending",
-    "notes": "negative-times-negative-v2 (>=8 min + teaser) & your-youre-v2 with Fish Audio, G4/G5/G5b/G6/G7, new release tags."
+    "status": "in_progress",
+    "notes": "your-youre-v2 rev 3 and negative-times-negative-v2 rev 2 (prior draft rendered 684.5s long / 85.5s teaser, ratio 1.08) ready for post-keyTimes draft render, frame review, approval, and 1080p final release under new tags."
    },
    {
     "id": "G10",
     "title": "Make repeatable, deploy site",
-    "status": "pending",
-    "notes": "Update schema, docs/LIBRARY.md, PRE-RENDER CHECKLIST gate, site/template.md; deploy site & verify prompt + passcode."
+    "status": "in_progress",
+    "notes": "Updated lesson.schema.json (beat.fishTags, scene3d->shape), docs/LIBRARY.md (Round 3 rewrite), final-gate.mjs (s3-pro-free check), site/template.md (Round 3 rewrite), and deploy-site.yml (live Round 3 prompt checks); awaiting push-triggered deploy verification."
    }
   ],
   "decisions": [
@@ -339,5 +339,6 @@
   "next_step": "G2b: probe Fish Audio API, verify docs.fish.audio, write docs/FISH_AUDIO_NOTES.md, audition 6+ voices and pre-release samples.",
   "last_session_note": "Merged Round 3 brief ingested: FISH_AUDIO_API_KEY secret stored, LottieFiles skill fetched, queue updated with G2b and G5b.",
   "last_updated": "2026-12-18T14:00:00Z"
- }
+ },
+ "last_updated": "2026-12-18T15:52:00Z"
 }

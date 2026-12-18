@@ -121,10 +121,10 @@
     "transition": "zoomThrough",
     "camera": {
      "mode": "zoomFocus",
-     "focusX": 0.38,
-     "focusY": 0.52,
+     "focusX": 0.44,
+     "focusY": 0.5,
      "fromZoom": 1.0,
-     "toZoom": 1.28,
+     "toZoom": 1.05,
      "fromSec": 3.2,
      "toSec": 9.5
     },
@@ -139,7 +139,7 @@
       "pause": 0.25
      },
      {
-      "text": "Zoom in closer—ten times, fifty times—and the bending curve visibly flattens into a straight line right against its tangent.",
+      "text": "Zoom in closer\u2014ten times, fifty times\u2014and the bending curve visibly flattens into a straight line right against its tangent.",
       "delivery": "reveal",
       "prePause": 0.3,
       "actions": [
@@ -209,7 +209,7 @@
         },
         "dur": 1.8,
         "ease": "morph",
-        "sfx": "whoosh"
+        "sfx": "paper"
        },
        {
         "cue": {
@@ -321,7 +321,7 @@
         },
         "dur": 2.2,
         "ease": "morph",
-        "sfx": "whoosh"
+        "sfx": "paper"
        }
       ],
       "cue": {

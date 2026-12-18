@@ -5,7 +5,14 @@
   {
    "rev": 1,
    "date": "2026-12-18",
-   "summary": "Round 3 build via build.py: Fish Audio adrian (s3-pro-free), curious music bed, enacts on all actions, G6 chips/vehicle/clock/ladder/turn/tiles generators, zero KEEP THIS recap cards, added standalone 1080x1920 teaser.",
+   "summary": "Round 3 build via build.py: Fish Audio adrian (s3-pro-free), curious music bed, enacts on all actions, G6 chips/vehicle/clock/ladder/turn/tiles generators, zero KEEP THIS recap cards, added standalone 1080x1920 teaser. Render job 50320703729 succeeded (long 684.5s / 1349w / 127.6 WPM / ratio 1.08 / -14.1 LUFS / 145 sync checks ok; teaser 85.5s / 156w / 125.7 WPM / -14.1 LUFS / 17 sync checks ok; 46.28 render min), then release job hit HTTP 403; also rendered before the keyTimes animation fix.",
+   "status": "needs_revision",
+   "runId": "50320703729"
+  },
+  {
+   "rev": 2,
+   "date": "2026-12-18",
+   "summary": "Re-rendering after engine keyTimes fix (so ladder, turn, chips, vehicle, clock, and tiles keyframes animate + fire SFX), pulse box cleanup, Tiles padding fix, verify-video.sh final resolution fix, and higher pure-SVG render concurrency (up to 4).",
    "status": "ready_for_draft"
   }
  ],

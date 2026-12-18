@@ -944,24 +944,45 @@ def generate(data: list, folder: Path, voice: str = FISH_DEFAULT_VOICE, model: s
                         anchor_off = resolve_anchor_offset(scene["narration"], act["at"], length, islands)
                         act["start"] = round(max(0.0, 0.18 + anchor_off + float(act.get("delay", 0.0))), 3)
 
-            for act in scene["actions"]:
-                for k in act.get("keys") or []:
-                    kc = k["cue"]
-                    bn = kc.get("beat")
-                    if bn is None:
-                        bn = next(bi for bi, bt in enumerate(beats) if scene["actions"].index(act) in bt.get("actions", []))
-                    ki = find_word_index(beat_w[bn], kc["word"], int(kc.get("nth", 1)))
-                    if ki < 0:
-                        raise SystemExit(f"Key cue word not found in beat {bn}: {kc['word']!r}")
-                    tw = beat_t[bn] + beat_w[bn][ki]["start"]
-                    kt = max(0.0, tw + LEAD.get(kc.get("rule", "count"), LEAD["count"]))
-                    k["t"] = round(round(kt * FPS) / FPS, 3)
-                    cues.append({"scene": i, "action": scene["actions"].index(act), "key": k, "word": kc["word"], "rule": kc.get("rule", "count"), "tWord": round(tw, 3), "start": k["t"]})
+            for act_idx, act in enumerate(scene["actions"]):
+                raw_keys = act.get("keys") or []
+                resolved_keys = []
+                for k in raw_keys:
+                    kc = k.get("cue")
+                    delay_k = float(k.get("delay", 0.0))
+                    if kc:
+                        bn = kc.get("beat")
+                        if bn is None:
+                            bn = next((bi for bi, bt in enumerate(beats) if act_idx in bt.get("actions", [])), 0)
+                        ki = find_word_index(beat_w[bn], kc["word"], int(kc.get("nth", 1)))
+                        if ki < 0:
+                            raise SystemExit(f"Key cue word not found in beat {bn}: {kc['word']!r}")
+                        tw = beat_t[bn] + beat_w[bn][ki]["start"]
+                        kt = max(0.0, tw + LEAD.get(kc.get("rule", "count"), LEAD["count"]) + delay_k)
+                        k["t"] = round(round(kt * FPS) / FPS, 3)
+                        cues.append({"scene": i, "action": act_idx, "key": dict(k), "word": kc["word"], "rule": kc.get("rule", "count"), "tWord": round(tw, 3), "start": k["t"]})
+                    elif k.get("t") is not None:
+                        k["t"] = round(round(max(0.0, float(k["t"]) + delay_k) * FPS) / FPS, 3)
+                    else:
+                        continue
+                    resolved_keys.append({
+                        "t": k["t"],
+                        "set": k.get("set") or {},
+                        **({"dur": k["dur"]} if "dur" in k else {}),
+                        **({"ease": k["ease"]} if "ease" in k else {}),
+                        **({"sfx": k["sfx"]} if "sfx" in k else {}),
+                    })
+                if resolved_keys:
+                    act["keyTimes"] = resolved_keys
 
             scene["seconds"] = max(
                 scene.get("seconds", 0),
                 t + 0.40,
                 max((a["start"] + a.get("seconds", 1.6) + 0.20 for a in scene["actions"]), default=0),
+                max(
+                    (float(kt["t"]) + float(kt.get("dur", 0.55)) + 0.25 for a in scene["actions"] for kt in (a.get("keyTimes") or [])),
+                    default=0,
+                ),
             )
             scene["seconds"] = math.ceil(scene["seconds"] * 30.0) / 30.0
             target = folder / f"{i}.wav"

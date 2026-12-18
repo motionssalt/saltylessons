@@ -21,7 +21,15 @@
   {
    "rev": 3,
    "date": "2026-12-18",
-   "summary": "Moved Graph2 zoom badge to top-left (padL+6, padT-16) clear of upward-right curve exits, and moved Scene 4 f'(x_0)=local slope cue earlier to word calculus so the identity settles alongside the pull-back.",
+   "summary": "Moved Graph2 zoom badge to top-left (padL+6, padT-16) clear of upward-right curve exits, and moved Scene 4 f'(x_0)=local slope cue earlier to word calculus so the identity settles alongside the pull-back. Frame inspection of rev 3 (79.3s, 144w, -14.1 LUFS, 18/18 cues ok) uncovered a critical engine bug: voice.py wrote keys[].t without emitting keyTimes, so board.jsx & mixer.py froze all keyframes at init (no 3D orbit/cut, no curve draw, no 80x zoom, no keyframe SFX). Also caught Scene 0 blank start until 'mountain', Scene 2 Stroke vertically uncentered in pulse box, Scene 3 zoomFocus (1.24) crowding right edge, and Scene 4 init.zoom 60 instead of 80.",
+   "status": "needs_revision",
+   "runId": "50323438785",
+   "release": "lesson-benchmark-3-v2-50323438785-1"
+  },
+  {
+   "rev": 4,
+   "date": "2026-12-18",
+   "summary": "Fixed voice.py/board.jsx/mixer.py/motion-plan.mjs keyTimes pipeline (plus delay & scene duration extension, SFX limiter at -20.5 dBFS, verify-video.sh final resolution bug). Centered Stroke text, suppressed pulse box on scene3d/visual/active key tweens, cued Scene 0 3D hill on 'Look', eased Scene 3 zoomFocus to 1.05 (focusX 0.44, focusY 0.48), set Scene 4 init.zoom to 80, replaced whoosh with soft paper slide in storyboard.",
    "status": "ready_for_draft"
   }
  ],

@@ -201,6 +201,31 @@ export async function checkLessonLegibility(lesson, { format = 'long' } = {}) {
       const errs = auditSvgMarkup(html, `${format}/scene-${si} ("${scene.heading}") @f${f}`);
       allErrors.push(...errs);
     }
+    const hasUnresolvedKeys = (scene.actions ?? []).some((a) => !a.keyTimes && (a.keys ?? []).some((k) => k && k.t == null));
+    if (hasUnresolvedKeys) {
+      const settledScene = {
+        ...scene,
+        actions: (scene.actions ?? []).map((a) => {
+          if (!(a.keys ?? []).length) return a;
+          const merged = { ...(a.init ?? {}) };
+          for (const k of a.keys) Object.assign(merged, k.set ?? {});
+          return { ...a, init: merged, keyTimes: [] };
+        }),
+      };
+      const fEnd = Math.max(12, durationInFrames - 15);
+      __setMockRemotion(fEnd, { fps, width, height, durationInFrames });
+      const htmlEnd = renderToStaticMarkup(
+        React.createElement(LessonBoard, {
+          scene: settledScene,
+          vertical,
+          index: si,
+          total: scenes.length,
+          themeName: lesson.theme ?? 'light',
+        }),
+      );
+      framesScanned++;
+      allErrors.push(...auditSvgMarkup(htmlEnd, `${format}/scene-${si} ("${scene.heading}") @settled`));
+    }
   }
   return { errors: [...new Set(allErrors)], framesScanned };
 }

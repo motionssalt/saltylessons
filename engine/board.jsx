@@ -338,14 +338,20 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
   const { w, h, slot = h / 0.84 } = bounds;
   let p = p0;
   const tScene = frame / fps;
-  const st = a.keyTimes || a.init ? stateAt(a.init, a.keyTimes, tScene) : null;
+  const resolvedKeys = a.keyTimes ?? (Array.isArray(a.keys) ? a.keys.filter((k) => k && k.t != null) : undefined);
+  const st = (resolvedKeys && resolvedKeys.length) || a.init ? stateAt(a.init, resolvedKeys ?? [], tScene) : null;
   if (a.kind === 'visual') return <Visual a={a} s={st ?? {}} w={w} h={h} t={tScene} />;
   if (a.kind === 'scene3d') return <Scene3D a={{ ...(a.props ?? {}), ...a }} s={st ?? {}} w={w} h={h} />;
   if (st && st.reveal != null) p = clamp(st.reveal);
   const carry = a.kind === 'equation' && a.carry && p < 1;
 
   if (a.kind === 'write') {
-    return <Stroke text={a.text} p={p} w={w} h={Math.min(h, verticalHeightClamp(h, scene))} color={color} />;
+    const sh = Math.min(h, verticalHeightClamp(h, scene));
+    return (
+      <g transform={`translate(0 ${(h - sh) / 2})`}>
+        <Stroke text={a.text} p={p} w={w} h={sh} color={color} />
+      </g>
+    );
   }
   if (isText) {
     return (
@@ -619,13 +625,20 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
           })}
           {/* Ambient layer: focus pulses planned by scripts/motion-plan.mjs so the picture never sits still */}
           {(scene.pulses ?? []).map((pt, k) => {
-            const u = (f / fps - pt) / 0.6;
-            if (u < 0 || u > 1 || !activeAction || ['underline', 'circle', 'highlight', 'arrow', 'pointer'].includes(activeAction.kind)) return null;
+            const tNow = f / fps;
+            const u = (tNow - pt) / 0.6;
+            if (u < 0 || u > 1 || !activeAction || ['underline', 'circle', 'highlight', 'arrow', 'pointer', 'scene3d'].includes(activeAction.kind)) return null;
+            const keyTweenActive = (scene.actions ?? []).some((act) => {
+              const ks = act.keyTimes ?? (Array.isArray(act.keys) ? act.keys.filter((kk) => kk && kk.t != null) : []);
+              return ks.some((kk) => tNow >= kk.t - 0.05 && tNow <= kk.t + (kk.dur ?? 0.55) + 0.05);
+            });
+            if (keyTweenActive) return null;
             const e = EASE_EDITORIAL(u);
             const bx = activeBounds.x, by = activeBounds.y, bw = activeBounds.w, bh = activeBounds.h;
+            const showBox = activeAction.kind !== 'visual';
             return (
               <g key={`pulse-${k}`} pointerEvents="none" opacity={1 - u}>
-                <rect x={bx - 14 - 10 * e} y={by - 10 - 8 * e} width={bw + 28 + 20 * e} height={bh + 20 + 16 * e} rx={22} fill="none" stroke={theme.gold} strokeWidth={3} />
+                {showBox && <rect x={bx - 14 - 10 * e} y={by - 10 - 8 * e} width={bw + 28 + 20 * e} height={bh + 20 + 16 * e} rx={22} fill="none" stroke={theme.gold} strokeWidth={3} />}
                 <line x1={bx} y1={by + bh + 10} x2={bx + bw * e} y2={by + bh + 10} stroke={theme.gold} strokeWidth={3.5} strokeLinecap="round" />
               </g>
             );

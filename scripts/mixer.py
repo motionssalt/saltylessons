@@ -247,7 +247,8 @@ def place_sfx(total_samples, scenes, offs, mode, fps):
             hits = []
             if a.get("audio"):
                 hits.append((a["audio"], off + float(a.get("start", 0)), float(a.get("seconds", 1.0))))
-            for kt in a.get("keyTimes", []) or []:
+            klist = a.get("keyTimes") or [k for k in (a.get("keys") or []) if isinstance(k, dict) and k.get("t") is not None]
+            for kt in klist:
                 if kt.get("sfx") and kt["sfx"] != "none":
                     hits.append((f"sfx/{kt['sfx']}.wav", off + float(kt["t"]), 0.5))
             for path, t, sec in hits:
@@ -344,6 +345,8 @@ def mix(plan, want_stems=False):
         music *= gain
     # ---- foley
     sfx, events = place_sfx(N, scenes, offs, plan.get("sfx", "foley"), fps)
+    if np.any(sfx):
+        sfx = limit(sfx, -20.5)
     # ---- sum, final limiter
     stereo = np.stack([voice, voice]) + music + np.stack([sfx, sfx])
     stereo = limit(stereo, -2.0)

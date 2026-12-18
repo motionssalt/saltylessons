@@ -5,7 +5,7 @@ quality=$2
 lesson=$3
 read -r width height < <(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$file" | tr , ' ')
 if [[ "$file" == *-teaser.mp4 ]]; then ew=1080; eh=1920; else ew=1920; eh=1080; fi
-if [[ $quality == draft || $quality == final ]]; then ew=$((ew/2)); eh=$((eh/2)); fi
+if [[ $quality == draft ]]; then ew=$((ew/2)); eh=$((eh/2)); fi
 [[ $width == "$ew" && $height == "$eh" ]]
 if [[ $lesson == smoke ]]; then
   test "$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$file")" = 10.000000

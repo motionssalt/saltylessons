@@ -129,7 +129,8 @@ function Meter({ s, a, w, h, t }) {
 function Tiles({ s, a, w, h, t }) {
   const list = a.tiles ?? a.words ?? [];
   const gap = s.gap ?? 18;
-  const maxTw = list.some((it) => String(typeof it === 'object' ? it.t : it).length > 3) ? 260 : 120;
+  const maxLen = Math.max(1, ...list.map((it) => Math.max(String(typeof it === 'object' && it !== null ? it.t : it).length, String(typeof it === 'object' && it !== null && it.alt ? it.alt : '').length)));
+  const maxTw = maxLen <= 2 ? 150 : maxLen <= 3 ? 220 : 260;
   const tw = Math.min(maxTw, (w - 40 - gap * Math.max(0, list.length - 1)) / Math.max(1, list.length)), th = 108;
   const order = a.swap && (s.swap ?? 0) > 0.5 ? a.swap : list.map((_, i) => i);
   const tot = list.length * tw + Math.max(0, list.length - 1) * gap;
@@ -150,7 +151,7 @@ function Tiles({ s, a, w, h, t }) {
         const border = isHl ? theme.gold : mark === 'ok' ? theme.teal : mark === 'bad' ? theme.rose : theme.ink;
         const fill = isHl ? theme.goldFill : mark === 'bad' ? theme.roseFill : theme.surface;
         const chars = Math.max(1, txt.length);
-        const fs = Math.max(32, Math.min(54, tw * 0.56, (tw * 0.85) / (chars * 0.55)));
+        const fs = Math.max(32, Math.min(54, tw * 0.56, (tw * 0.76) / (chars * 0.58)));
         return (
           <g key={i} transform={`translate(${x} ${y0 + lift}) scale(${popIn(clamp((s.show ?? list.length) - i))})`}>
             <rect
@@ -659,7 +660,8 @@ function Vehicle({ s, a, w, h, t }) {
 
 // ---------- person: keyframeable articulated figure on stage (G6) ----------
 function Person({ s, a, w, h, t }) {
-  const cx = clamp(s.x ?? 0.5, 0.15, 0.85) * w, gy = h * 0.78;
+  const sc = h > 300 ? Math.min(1.45, Math.max(1.0, (h * 0.56) / 150)) : 1;
+  const cx = clamp(s.x ?? 0.5, 0.15, 0.85) * w, gy = sc > 1.1 ? h * 0.84 : h * 0.78;
   const pose = s.pose ?? a.pose ?? 'stand';
   const dir = (s.dir ?? 1) >= 0 ? 1 : -1;
   const arm = pose === 'aha' ? -130 : pose === 'think' ? -105 : 22 * Math.sin(t * 5);
@@ -667,7 +669,7 @@ function Person({ s, a, w, h, t }) {
   return (
     <g>
       <line x1={60} y1={gy} x2={w - 60} y2={gy} stroke={theme.line} strokeWidth={SW} strokeLinecap="round" />
-      <g transform={`translate(${cx} ${gy - 74}) scale(${dir} 1)`}>
+      <g transform={`translate(${cx} ${gy - 74 * sc}) scale(${dir * sc} ${sc})`}>
         <line x1={-10} y1={20} x2={-16} y2={74} stroke={theme.ink} strokeWidth={8} strokeLinecap="round" />
         <line x1={10} y1={20} x2={16} y2={74} stroke={theme.ink} strokeWidth={8} strokeLinecap="round" />
         <rect x={-18} y={-28} width={36} height={52} rx={14} fill={c} stroke={theme.ink} strokeWidth={SW} />

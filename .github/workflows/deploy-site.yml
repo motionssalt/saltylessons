@@ -45,6 +45,11 @@ jobs:
           bad=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"passcode":"definitely-wrong-passcode"}')
           cookie=$(mktemp)
           good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -c "$cookie" -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d @-)
-          has_storyboard=$(curl -s -b "$cookie" -X POST https://saltylessons.pages.dev/api/prompt -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"topic":"Test lesson","breakdown":"Hook, visual story, worked example, recap","audience":"Teens","format":"long","length":"60 s"}' | grep -c 'STORYBOARD.md')
-          echo "::notice::wrong=$bad new=$good storyboard=$has_storyboard"
-          test "$bad" = 401 && test "$good" = 200 && test "$has_storyboard" -ge 1
+          prompt_json=$(curl -s -b "$cookie" -X POST https://saltylessons.pages.dev/api/prompt -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"topic":"Test lesson","breakdown":"Hook, visual story, worked example, recap","audience":"Teens","format":"long","length":"60 s"}')
+          has_storyboard=$(printf '%s' "$prompt_json" | grep -c 'STORYBOARD.md')
+          has_fish=$(printf '%s' "$prompt_json" | grep -c 's3-pro-free')
+          has_script=$(printf '%s' "$prompt_json" | grep -c 'SCRIPT.md')
+          has_enacts=$(printf '%s' "$prompt_json" | grep -c 'enacts')
+          has_metaphor=$(printf '%s' "$prompt_json" | grep -c 'metaphor')
+          echo "::notice::wrong=$bad new=$good storyboard=$has_storyboard fish=$has_fish script=$has_script enacts=$has_enacts metaphor=$has_metaphor"
+          test "$bad" = 401 && test "$good" = 200 && test "$has_storyboard" -ge 1 && test "$has_fish" -ge 1 && test "$has_script" -ge 1 && test "$has_enacts" -ge 1 && test "$has_metaphor" -ge 1

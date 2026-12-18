@@ -42,6 +42,9 @@ export async function finalGate(slug, formats, baseDir = 'lessons') {
     if (lesson.syncVersion < 3) {
       throw Error(`Final prohibited: ${slug} must use syncVersion: 3 (word-bound cues)`);
     }
+    if (!lesson.ttsModel || lesson.ttsModel !== 's3-pro-free') {
+      throw Error(`Final prohibited: ${slug} must set ttsModel: "s3-pro-free" (got ${JSON.stringify(lesson.ttsModel)})`);
+    }
     const vr = await runVisualReview(lesson, { requireEnacts: true });
     if (vr.errors.length) {
       throw Error(`Final prohibited (visual review failed):\n- ${vr.errors.join('\n- ')}`);

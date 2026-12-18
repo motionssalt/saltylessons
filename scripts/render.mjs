@@ -76,7 +76,7 @@ for(const format of requested.formats){
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
     for(const scene of tracks[format]) for(const a of scene.actions){
       const impactSound = a.impact==="mistake"||a.color==="rose" ? "wrong" : (a.impact==="reveal"||a.impact===true||a.pop) ? "hit" : null;
-      const defaultSound = impactSound ?? ({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",swap:"whoosh",pointer:"whoosh",arrow:"whoosh"}[a.kind]);
+      const defaultSound = impactSound ?? ({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",swap:"paper",pointer:"paper",arrow:"paper"}[a.kind]);
       const sound = a.sfx === "none" ? null : (a.sfx ?? defaultSound);
       if(sound) a.audio = `sfx/${sound}.wav`;
     }
@@ -92,7 +92,11 @@ for(const format of requested.formats){
   const composition=await selectComposition({serveUrl,id:'Board',inputProps,...browser});
   const name=`${requested.slug}-${format}.mp4`;
   const silent=`out/silent-${name}`;
-  if(!process.env.SALTY_SKIP_VIDEO)await renderMedia({serveUrl,composition,codec:'h264',inputProps,...browser,outputLocation:ready?silent:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:Math.min(2,(await import('node:os')).availableParallelism())});
+  const has3d=(ready??[]).some(s=>(s.actions??[]).some(a=>a.kind==='scene3d'));
+  const cores=(await import('node:os')).availableParallelism();
+  const conc=Math.max(1,Number(process.env.SALTY_CONCURRENCY)||Math.min(has3d?2:4,cores));
+  const renderBrowser=has3d?browser:(process.env.CHROME_BIN?{browserExecutable:process.env.CHROME_BIN}:{});
+  if(!process.env.SALTY_SKIP_VIDEO)await renderMedia({serveUrl,composition,codec:'h264',inputProps,...renderBrowser,outputLocation:ready?silent:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:conc});
   outputs.push(name);
   if(ready){ // G7: the soundtrack is built and measured outside Remotion, then muxed (the picture render carries no audio)
     const plan={slug:requested.slug,format,fps:30,sfx:lesson.sfx??'foley',music:lesson.music??{},scenes:ready.map(({math,...r})=>r)};

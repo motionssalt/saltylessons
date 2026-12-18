@@ -74,7 +74,7 @@ export function entrance(kind, t) {
 // which entrance a given action kind uses (working content steady; tactile/answers expressive)
 export function entranceKindFor(a) {
   if (a.impact === 'reveal' || a.impact === 'mistake' || a.pop || a.preset === 'pop' || a.preset === 'stretch' || a.preset === 'drop') return 'expressive';
-  if (a.kind === 'story' || a.kind === 'recap' || a.kind === 'swap' || a.kind === 'countdown') return 'expressive';
+  if (a.kind === 'story' || a.kind === 'swap' || a.kind === 'countdown') return 'expressive';
   if (a.kind === 'pointer' || a.kind === 'arrow' || a.kind === 'circle') return 'tactile';
   return 'editorial';
 }

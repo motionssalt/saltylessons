@@ -74,7 +74,7 @@
        }
       ],
       "cue": {
-       "word": "mountain",
+       "word": "Look",
        "rule": "noun"
       },
       "pos": {
@@ -274,10 +274,10 @@
     "transition": "zoomThrough",
     "camera": {
      "mode": "zoomFocus",
-     "focusX": 0.36,
-     "focusY": 0.45,
+     "focusX": 0.44,
+     "focusY": 0.48,
      "fromZoom": 1.0,
-     "toZoom": 1.24,
+     "toZoom": 1.05,
      "fromSec": 1.5,
      "toSec": 7.5
     },
@@ -438,7 +438,7 @@
        "draw": 1,
        "x": 0.2,
        "tangent": 1,
-       "zoom": 60
+       "zoom": 80
       },
       "keys": [
        {
@@ -464,7 +464,7 @@
        "w": 0.5,
        "h": 0.86
       },
-      "enacts": "Pulls zoom back out from 60x to 1x restoring full curve view"
+      "enacts": "Pulls zoom back out from 80x to 1x restoring full curve view"
      },
      {
       "kind": "equation",

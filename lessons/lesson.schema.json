@@ -202,6 +202,16 @@
         "type": "number",
         "minimum": 0,
         "maximum": 5
+       },
+       "fishTags": {
+        "type": "array",
+        "maxItems": 4,
+        "items": {
+         "type": "string",
+         "minLength": 2,
+         "maxLength": 32
+        },
+        "description": "Optional Fish Audio s3-pro-free inline emotion/delivery tags (e.g. [curious], [calm], [confident], [satisfied])"
        }
       }
      }
@@ -937,6 +947,20 @@
      "then": {
       "required": [
        "gen"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "kind": {
+        "const": "scene3d"
+       }
+      }
+     },
+     "then": {
+      "required": [
+       "shape"
       ]
      }
     }
