@@ -73,3 +73,9 @@
 - **Selection:** newest Short, topic-diverse.
 - **Metadata observed:** title `The Chessboard Puzzle That Only Works on 64 Squares`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/S83YyhNMdM8.md`.
+
+## VNTJTqLmb8k — short sample item
+
+- **Selection:** newest Short, calculus topic.
+- **Metadata observed:** title `Why This Integral Needs the Complex Plane`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/VNTJTqLmb8k.md`.
