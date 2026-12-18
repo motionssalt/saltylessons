@@ -43,3 +43,9 @@
 - **Selection:** weak public performer and applied-probability topic.
 - **Metadata observed:** title `What's the Probability You Meet Someone Wandering Randomly in a City?`; displayed duration `4:09`; public view count `1100`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/wFwHCFewv5I.md`.
+
+## 0zQcqine8U4 — long sample item
+
+- **Selection:** shortest clearly long-form regular upload and cross-domain topic.
+- **Metadata observed:** title `Can Quantum Computers Break 256-Bit AES? Grover's Algorithm Explained`; displayed duration `3:01`; public view count `1800`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/0zQcqine8U4.md`.
