@@ -79,3 +79,9 @@
 - **Selection:** newest Short, calculus topic.
 - **Metadata observed:** title `Why This Integral Needs the Complex Plane`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/VNTJTqLmb8k.md`.
+
+## _oUosCRXFoU — short sample item
+
+- **Selection:** newest Short, coding topic.
+- **Metadata observed:** title `Why a QR Code Survives a Hole but Not a Few Dots`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/_oUosCRXFoU.md`.
