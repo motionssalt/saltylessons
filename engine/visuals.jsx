@@ -941,6 +941,7 @@ function ComparisonBridge({ s, a, w, h, t }) {
   const spotAlpha = EASE_EDITORIAL(fuse);
   const spotW = boxW * 1.62;
   const spotTopW = boxW * 0.36;
+  const spotTopY = caption ? Math.max(92, h * 0.16) : Math.max(24, h * 0.08);
 
   return (
     <g>
@@ -950,12 +951,12 @@ function ComparisonBridge({ s, a, w, h, t }) {
       {spotAlpha > 0.03 && (
         <g opacity={spotAlpha}>
           <polygon
-            points={`${w / 2 - spotTopW},${Math.max(24, h * 0.08)} ${w / 2 + spotTopW},${Math.max(24, h * 0.08)} ${w / 2 + spotW},${cy + boxH * 0.68} ${w / 2 - spotW},${cy + boxH * 0.68}`}
+            points={`${w / 2 - spotTopW},${spotTopY} ${w / 2 + spotTopW},${spotTopY} ${w / 2 + spotW},${cy + boxH * 0.68} ${w / 2 - spotW},${cy + boxH * 0.68}`}
             fill={theme.gold}
             opacity={0.14 + 0.03 * Math.sin(t * 2.8)}
           />
           <ellipse cx={w / 2} cy={cy + boxH * 0.64} rx={spotW * 0.92} ry={22} fill={theme.gold} opacity={0.16} />
-          <line x1={w / 2 - spotTopW * 1.05} y1={Math.max(24, h * 0.08)} x2={w / 2 + spotTopW * 1.05} y2={Math.max(24, h * 0.08)} stroke={theme.gold} strokeWidth={8} strokeLinecap="round" />
+          <line x1={w / 2 - spotTopW * 1.05} y1={spotTopY} x2={w / 2 + spotTopW * 1.05} y2={spotTopY} stroke={theme.gold} strokeWidth={8} strokeLinecap="round" />
         </g>
       )}
 
