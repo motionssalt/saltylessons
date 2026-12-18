@@ -1,11 +1,36 @@
 {
   "slug": "differential-equations",
-  "status": "draft-rendering",
+  "status": "draft-rendering-r2",
   "provider": "Gemini TTS Charon via Actions",
-  "lessonSha256": "ec8eb43d502fecd92900c58562afb41ec8b19c3ed464286eff2314f5d66e8bdb",
-  "items": ["storyboard", "lesson.json", "claim review", "draft render", "frame review", "final render"],
-  "revisions": [{"n": 1, "note": "Initial lesson: 9 long scenes, 5 teaser scenes; validated; math verified with sympy."}],
+  "lessonSha256": "fa7f74355e1a94f5dcc9bb801e9fd389a93948f291dad727da36366793bbc4fd",
+  "items": [
+    "storyboard",
+    "lesson.json",
+    "claim review",
+    "draft render",
+    "frame review",
+    "final render"
+  ],
+  "revisions": [
+    {
+      "n": 1,
+      "note": "Initial lesson: 9 long scenes, 5 teaser scenes; validated; math verified with sympy."
+    },
+    {
+      "n": 2,
+      "note": "R1 frame review: equations small with empty board; teaser 39.6s under 60s. Enlarged equation boxes, added order-of-equation scene (Module 2), added teaser scenes (slope=2y, why it matters), lengthened hook/bridge."
+    }
+  ],
   "blockers": [],
-  "ciRuns": [],
+  "ciRuns": [
+    {
+      "run": "50259033319",
+      "kind": "draft r1",
+      "result": "success",
+      "long_s": 140.4,
+      "teaser_s": 39.6,
+      "release": "lesson-differential-equations-50259033319-1"
+    }
+  ],
   "approvals": {}
 }

@@ -5,3 +5,7 @@
 - Source brief text is truncated mid-Module 5 ("ST"). Decision: teach Modules 1-5 as supplied; bridge to second-order equations at the close rather than inventing unsupplied content.
 - Decision: `length` empty and format `long`: built both long and standalone teaser, as the brief requires a teaser.
 - Authoring sandbox can reach github.com; Gemini and rendering happen only in Actions.
+
+## Revision 2 (draft run 50259033319 review)
+- Draft r1: long 140.4 s, teaser 39.6 s (below required 60-120 s). Gemini Charon succeeded on all 39 lines, no backup, no robotic fallback.
+- Frames: layout clean, but equations rendered small with empty board space. Fix: taller equation boxes; added Module 2 order scene; teaser extended with a slope=2y example and a 5%-growth application (dM/dt=0.05M gives M=M0 e^{0.05t}, verified).
