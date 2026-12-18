@@ -1,4 +1,4 @@
-import template from '../template.md';
+import template from '../template.generated.mjs';
 const encoder=new TextEncoder(), lifetime=8*3600;
 const csp="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'";
 const common={'Cache-Control':'no-store','Content-Security-Policy':csp,'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Robots-Tag':'noindex, nofollow'};
