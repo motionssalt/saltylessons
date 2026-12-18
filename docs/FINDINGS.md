@@ -103,3 +103,9 @@
 - **Selection:** newest Short, complex-numbers topic.
 - **Metadata observed:** title `The Number That Broke Arithmetic`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/a_7NLkiwq5s.md`.
+
+## XT_9Sf6bFso — short sample item
+
+- **Selection:** newest Short, cryptography topic.
+- **Metadata observed:** title `Did AI Break Bitcoin's Math?`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/XT_9Sf6bFso.md`.
