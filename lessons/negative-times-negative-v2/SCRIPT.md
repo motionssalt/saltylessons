@@ -46,8 +46,6 @@ Write down three times three, three times two, three times one, and three times 
 
 Look at what happens as the second number drops by one each time. The answer drops by three each time. That is no accident. It is exactly what multiplication does.
 
-### Step: Keep the pattern going
-
 So what comes next? If the pattern holds, three times minus one has to be minus three, and three times minus two has to be minus six. Notice that we did not decide this. The pattern decided it.
 
 ### Step: Start again at minus three

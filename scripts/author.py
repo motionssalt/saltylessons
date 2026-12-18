@@ -64,8 +64,8 @@ class A:
 
 
 class Lesson:
-    def __init__(self, slug, title, voice='Charon', tts='gemini-3.8-flash-tts', theme=None, root='lessons'):
-        self.slug, self.title, self.voice, self.tts, self.theme, self.root = slug, title, voice, tts, theme, root
+    def __init__(self, slug, title, voice='adrian', tts='s3-pro-free', theme=None, music=None, sfx='foley', root='lessons'):
+        self.slug, self.title, self.voice, self.tts, self.theme, self.music, self.sfx, self.root = slug, title, voice, tts, theme, music, sfx, root
         self.scenes = []      # per format
         self.script = []      # script.md lines per format
         self.fmt = 'long'
@@ -131,6 +131,10 @@ class Lesson:
                'formats': {k: v for k, v in self.data.items() if v}}
         if self.theme:
             out['theme'] = self.theme
+        if self.music:
+            out['music'] = self.music
+        if self.sfx:
+            out['sfx'] = self.sfx
         d = Path(self.root) / self.slug
         d.mkdir(parents=True, exist_ok=True)
         (d / 'lesson.json').write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n')

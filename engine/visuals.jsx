@@ -127,31 +127,41 @@ function Meter({ s, a, w, h, t }) {
 
 // ---------- tiles: letter/word/fraction blocks that assemble, slide apart or swap ----------
 function Tiles({ s, a, w, h, t }) {
-  const list = a.tiles ?? [];
+  const list = a.tiles ?? a.words ?? [];
   const gap = s.gap ?? 18;
-  const tw = Math.min(120, (w - 40 - gap * Math.max(0, list.length - 1)) / Math.max(1, list.length)), th = 108;
+  const maxTw = list.some((it) => String(typeof it === 'object' ? it.t : it).length > 3) ? 260 : 120;
+  const tw = Math.min(maxTw, (w - 40 - gap * Math.max(0, list.length - 1)) / Math.max(1, list.length)), th = 108;
   const order = a.swap && (s.swap ?? 0) > 0.5 ? a.swap : list.map((_, i) => i);
   const tot = list.length * tw + Math.max(0, list.length - 1) * gap;
   const x0 = (w - tot) / 2, y0 = h * 0.5 - th / 2;
   const hl = Math.round(s.hl ?? -1);
+  const altStep = s.alt ?? 0;
+  const mark = s.mark ?? '';
   return (
     <g>
-      {list.map((txt, i) => {
+      {list.map((item, i) => {
+        const txt = typeof item === 'object' && item !== null
+          ? (item.alt && (altStep > i || (altStep >= 0.5 && i === list.length - 1)) ? item.alt : item.t)
+          : String(item);
         const slot = order.indexOf(i);
         const x = lerp(x0 + i * (tw + gap), x0 + slot * (tw + gap), clamp(s.swap ?? 0));
         const lift = slot !== i ? -Math.sin(Math.PI * clamp(s.swap ?? 0)) * 52 : 0;
         const isHl = i === hl;
+        const border = isHl ? theme.gold : mark === 'ok' ? theme.teal : mark === 'bad' ? theme.rose : theme.ink;
+        const fill = isHl ? theme.goldFill : mark === 'bad' ? theme.roseFill : theme.surface;
+        const chars = Math.max(1, txt.length);
+        const fs = Math.max(32, Math.min(54, tw * 0.56, (tw * 0.85) / (chars * 0.55)));
         return (
           <g key={i} transform={`translate(${x} ${y0 + lift}) scale(${popIn(clamp((s.show ?? list.length) - i))})`}>
             <rect
               width={tw}
               height={th}
               rx={16}
-              fill={isHl ? theme.goldFill : theme.surface}
-              stroke={isHl ? theme.gold : theme.ink}
-              strokeWidth={isHl ? SW + 1 : SW}
+              fill={fill}
+              stroke={border}
+              strokeWidth={isHl || mark ? SW + 1 : SW}
             />
-            <T x={tw / 2} y={th * 0.64} size={Math.max(40, Math.min(54, tw * 0.56))} weight={700} font={FONTS.display}>
+            <T x={tw / 2} y={th * 0.64} size={fs} weight={700} font={FONTS.display}>
               {txt}
             </T>
           </g>
