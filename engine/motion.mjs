@@ -1,3 +1,5 @@
+import { entrance as presetEntrance } from './presets.mjs';
+
 export const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
 
 export const easeOutCubic = (t) => 1 - Math.pow(1 - clamp(t), 3);
@@ -52,19 +54,10 @@ export function entranceTransform({
 
   const mode = entrance || preset;
 
-  // Steady working steps: crisp, authoritative settle with zero wobble
+  // Working text, equations and diagrams: editorial ease-out, 12 px rise, 0.42 s, zero bounce (Appendix A)
   if (steady || mode === 'settle') {
-    const s = solveSpring(local, fps, 'settle');
-    const op = clamp(local / Math.max(1, fps * 0.16));
-    return {
-      visible: true,
-      opacity: op,
-      tx: 0,
-      ty: (1 - s) * 22,
-      scaleX: 0.97 + 0.03 * s,
-      scaleY: 0.97 + 0.03 * s,
-      rotate: 0,
-    };
+    const e = presetEntrance('editorial', local / fps);
+    return { visible: true, opacity: e.opacity, tx: 0, ty: e.ty, scaleX: e.scale, scaleY: e.scale, rotate: 0 };
   }
 
   if (mode === 'pop') {

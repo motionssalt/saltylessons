@@ -426,6 +426,11 @@ def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = 
                     beat_actions = beat.get("actions", [])
                     for j, index in enumerate(beat_actions):
                         act = scene["actions"][index]
+                        if act.get("park"):
+                            pi = find_word_index(words, act["park"]["word"], int(act["park"].get("nth", 1)))
+                            if pi < 0:
+                                raise SystemExit(f"Park word not found in beat: {act['park']['word']!r}")
+                            act["parkAt"] = round(t + words[pi]["start"], 3)
                         spec = cue_spec(act)
                         if spec:
                             wi = find_word_index(words, spec[0], spec[1])

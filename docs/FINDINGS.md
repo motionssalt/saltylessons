@@ -232,3 +232,6 @@
 
 ## G3 code done
 - align.py maps faster-whisper word times onto the known script words (difflib), falls back to flagged 'estimate' if the library is missing; estimates fail final renders. Cues bind with cue:{word,nth,rule}; leads noun -200ms, count -50ms, punch +150ms, quantised to 1/30 s. sync-check.mjs enforces windows (noun [-350,0], count +-100, punch [0,300]) and >=400 ms silence at every cut; render.mjs writes out/<slug>-<fmt>-alignment.json and sync-report.json and fails on violations. Whisper weights are on HuggingFace (blocked in sandbox network) so real alignment is verified on CI only.
+
+## G5 code (in progress)
+- engine/presets.mjs: EASE_EDITORIAL/MORPH, springs (tactile <=3%, expressive ~9%), entrances, termReveal, park, cameraPush, ambient, shake (4-8px, 200-300ms), limitImpacts (1 per 20s), cadence planner. scripts/motion-plan.mjs applies impact limiter, focus pulses (ambient layer drawn in board.jsx), cadence and <=6 group checks after TTS. motion.mjs settle now = editorial 0.42s. Decision: default entrance for non-working content is expressive only for story/recap/swap/reveal/mistake; text/equations/diagrams stay editorial.

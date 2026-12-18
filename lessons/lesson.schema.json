@@ -601,6 +601,29 @@
        "description": "noun: starts 200 ms before the word; count: on the word; punch: 150 ms after"
       }
      }
+    },
+    "park": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "word"
+     ],
+     "properties": {
+      "word": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 60
+      },
+      "nth": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 9
+      }
+     },
+     "description": "Parking: shrink this solved step to the top-left and dim it when this word is spoken"
+    },
+    "noShake": {
+     "type": "boolean"
     }
    },
    "allOf": [

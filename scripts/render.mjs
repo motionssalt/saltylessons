@@ -8,6 +8,7 @@ import {validateLesson} from './validate.mjs';
 import {finalGate} from './final-gate.mjs';
 import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
 import {checkSync,buildAlignment} from './sync-check.mjs';
+import {planMotion} from './motion-plan.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -55,6 +56,12 @@ for(const format of requested.formats){
       await writeFile(`out/${requested.slug}-${format}-sync-report.json`,JSON.stringify(sync.report,null,1));
       if(sync.errors.length)throw Error(`Sync check failed for ${format}:\n- ${sync.errors.join('\n- ')}`);
       console.log('sync ok',format,sync.report.length,'checks');
+    }
+    if(gated||requested.slug!=='smoke'){
+      const mp=planMotion(tracks[format]);
+      await writeFile(`out/${requested.slug}-${format}-motion-report.json`,JSON.stringify(mp.report,null,1));
+      if(mp.errors.length&&!lesson.gateExempt)throw Error(`Motion plan failed for ${format}:\n- ${mp.errors.join('\n- ')}`);
+      console.log('motion plan',format,mp.report.impactsKept,'impacts,',mp.report.pulses,'pulses');
     }
     if(parsed.voiceStats)voiceStats[format]=parsed.voiceStats;
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];

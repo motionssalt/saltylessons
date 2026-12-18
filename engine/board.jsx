@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { FLOORS, FONTS, FONT_FILES, applyTheme, theme } from './theme.mjs';
+import { EASE_EDITORIAL, EASE_MORPH, ambient, entranceKindFor, park } from './presets.mjs';
 import { glyphs, strokeTipAt } from './strokes.mjs';
 import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
@@ -420,6 +421,9 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
     sceneOpacity = clamp(f / 3) * (1 - exitU * 0.85);
   }
 
+  const amb = ambient(f / fps, index * 1.7);
+  sceneScale *= amb.drift;
+
   // Determine currently active action for focus & camera framing
   const startedIndices = scene.actions
     .map((a, i) => ({ i, start: Math.max(0, Math.round(a.start * fps)) }))
@@ -450,7 +454,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
   for (let i = 0; i < scene.actions.length; i++) {
     const a = scene.actions[i];
     const start = Math.max(0, Math.round(a.start * fps));
-    const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose');
+    const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose') && !a.noShake;
     if (hasImpact) {
       const impactKind = a.impact === 'mistake' || a.color === 'rose' ? 'mistake' : 'reveal';
       const imp = computeImpact(f, start, fps, impactKind);
@@ -527,7 +531,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
             const bounds = computeActionBounds(scene, a, i, width, height, vertical);
             const isWorking = a.steady ?? (['math', 'equation'].includes(a.kind) && !a.pop && !a.preset && !a.impact);
-            const preset = a.preset ?? (a.pop ? 'pop' : isWorking ? 'settle' : 'pop');
+            const preset = a.preset ?? (a.pop ? 'pop' : isWorking || entranceKindFor(a) === 'editorial' ? 'settle' : 'pop');
 
             const ent = isCarriedIn
               ? { visible: true, opacity: 1, tx: 0, ty: 0, scaleX: 1, scaleY: 1, rotate: 0 }
@@ -565,15 +569,20 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
             const cx = bounds.w / 2;
             const cy = bounds.h / 2;
-            const totalOpacity = ent.opacity * ext.opacity * focusOpacity;
-            const sx = ent.scaleX * ext.scaleX * focusScale;
-            const sy = ent.scaleY * ext.scaleY * focusScale;
+            // Parking: a solved step shrinks toward the top-left of the working area and dims to 30 %
+            const pk = a.parkAt != null && f / fps >= a.parkAt ? park(f / fps - a.parkAt) : null;
+            const parkU = pk ? (1 - pk.scale) / 0.72 : 0;
+            const parkDx = pk ? (pad + 40 - bounds.x - cx) * parkU : 0;
+            const parkDy = pk ? ((vertical ? 372 : 292) - bounds.y - cy) * parkU : 0;
+            const totalOpacity = ent.opacity * ext.opacity * focusOpacity * (pk ? pk.opacity : 1);
+            const sx = ent.scaleX * ext.scaleX * focusScale * (pk ? pk.scale : 1);
+            const sy = ent.scaleY * ext.scaleY * focusScale * (pk ? pk.scale : 1);
 
             return (
               <g
                 key={i}
                 opacity={totalOpacity}
-                transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX} ${bounds.y + ent.ty + ext.ty + impact.shakeY}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
+                transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + ent.ty + ext.ty + impact.shakeY + parkDy}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
               >
                 {/* Soft active spotlight accent bar for multi-step scenes */}
                 {isActive && scene.actions.length > 1 && scene.focusMode !== 'all' && !['underline', 'circle', 'highlight', 'arrow', 'pointer'].includes(a.kind) && (
@@ -614,6 +623,19 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
                     ))}
                   </g>
                 )}
+              </g>
+            );
+          })}
+          {/* Ambient layer: focus pulses planned by scripts/motion-plan.mjs so the picture never sits still */}
+          {(scene.pulses ?? []).map((pt, k) => {
+            const u = (f / fps - pt) / 0.6;
+            if (u < 0 || u > 1 || !activeAction || ['underline', 'circle', 'highlight', 'arrow', 'pointer'].includes(activeAction.kind)) return null;
+            const e = EASE_EDITORIAL(u);
+            const bx = activeBounds.x, by = activeBounds.y, bw = activeBounds.w, bh = activeBounds.h;
+            return (
+              <g key={`pulse-${k}`} pointerEvents="none" opacity={1 - u}>
+                <rect x={bx - 14 - 10 * e} y={by - 10 - 8 * e} width={bw + 28 + 20 * e} height={bh + 20 + 16 * e} rx={22} fill="none" stroke={theme.gold} strokeWidth={3} />
+                <line x1={bx} y1={by + bh + 10} x2={bx + bw * e} y2={by + bh + 10} stroke={theme.gold} strokeWidth={3.5} strokeLinecap="round" />
               </g>
             );
           })}
