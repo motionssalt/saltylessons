@@ -175,14 +175,14 @@
       {
         "id": "F3",
         "title": "Natural voice with Gemini TTS",
-        "status": "in_progress",
-        "notes": "Testing Gemini TTS models (gemini-3.8-flash-tts / gemini-3.8-flash-lite-tts) with key rotation and local alignment."
+        "status": "complete",
+        "notes": "Gemini TTS (gemini-3.8-flash-tts, Charon) with delivery presets, key rotation 1..6 + backup, SHA-256 cache, and speech-island alignment. Released 30s sample as lesson-voice-sample-50209095464-1 (renderMinutes=1.1)."
       },
       {
         "id": "F4",
         "title": "Motion system",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Rebuilding motion system: spring presets, entrances/exits, camera pan/zoom, impacts, spotlight dimming, object carry-over, natural stroke writing + nib."
       },
       {
         "id": "F5",
@@ -215,7 +215,13 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "F3: Implement Gemini TTS in scripts/voice.py with style direction, key rotation 1..6 + backup, hash cache, and local word/line alignment; produce and verify 30s sample.",
-    "last_updated": "2026-12-18T02:10:00Z"
+    "next_step": "F4: Build modular motion system (engine/motion.mjs, engine/camera.jsx, upgraded engine/board.jsx & strokes), update demo lesson, render & inspect frames.",
+    "last_updated": "2026-12-18T02:27:00Z",
+    "releases": {
+      "voice-sample": "lesson-voice-sample-50209095464-1"
+    },
+    "render_minutes": {
+      "voice-sample-final": 1.1
+    }
   }
 }

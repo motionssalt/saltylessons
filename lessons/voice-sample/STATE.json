@@ -1,6 +1,6 @@
 {
   "slug": "voice-sample",
-  "status": "final_queued",
+  "status": "released",
   "lessonSha256": "1d59966bbd9e4a5634514e4acb74abb7d4bbce0497effab9cbbbc1b8b55a7570",
   "notes": "Draft run 50208651245 passed CI (Gemini TTS Charon, synced captions, audio levels). Queued final release.",
   "approvals": {
@@ -13,5 +13,34 @@
       "audio": true,
       "sync": true
     }
+  },
+  "releaseTag": "lesson-voice-sample-50209095464-1",
+  "metrics": {
+    "slug": "voice-sample",
+    "formats": [
+      "long"
+    ],
+    "quality": "final",
+    "outputs": [
+      "voice-sample-long.mp4",
+      "voice-sample-long.srt",
+      "voice-sample-long.mp3"
+    ],
+    "providers": {
+      "long": [
+        "gemini:gemini-3.8-flash-tts:Charon"
+      ]
+    },
+    "voiceStats": {
+      "long": {
+        "cacheHits": 6,
+        "apiCalls": 0,
+        "keyRotations": 0,
+        "usedBackup": false,
+        "keysSucceeded": [],
+        "errors": []
+      }
+    },
+    "renderMinutes": 1.1
   }
 }
