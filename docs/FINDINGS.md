@@ -91,3 +91,9 @@
 - **Selection:** newest Short, number-theory topic.
 - **Metadata observed:** title `Fermat's Last Theorem: From a Margin Note to a Machine Proof`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/J-g3zkSxkWY.md`.
+
+## xIwwJnhmp0w — short sample item
+
+- **Selection:** newest Short, algebra topic.
+- **Metadata observed:** title `The Eisenstein Integers`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/xIwwJnhmp0w.md`.
