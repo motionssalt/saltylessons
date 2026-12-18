@@ -31,3 +31,9 @@
 - **Selection:** newest long-form upload and strong performer.
 - **Metadata observed:** title `Why 3n Planes Can't Be Beaten | IMO 2007 Problem 6 in 3D`; displayed duration `4:45`; public view count `3900`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/tUJyD8-0n0A.md`.
+
+## MaAmjGJTWQU — long sample item
+
+- **Selection:** strongest long-form by public views.
+- **Metadata observed:** title `How Feynman Solved "Impossible" Integrals`; displayed duration `4:21`; public view count `9500`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/MaAmjGJTWQU.md`.
