@@ -297,8 +297,8 @@
    {
     "id": "G8",
     "title": "Benchmark scene (benchmark-3)",
-    "status": "pending",
-    "notes": ""
+    "status": "in_progress",
+    "notes": "rev1-rev3 done and logged in docs/FINDINGS.md (draft runs 50290608388, 50291778870, 50292832934: gates pass, 11 cue offsets in window, -14.2 LUFS). Final render tagged benchmark-3 requested (request 26)."
    },
    {
     "id": "G9",
@@ -322,7 +322,7 @@
   "known_issues": [
    "Sandbox cannot download Actions artifacts/logs; use releases for every CI render."
   ],
-  "next_step": "G4 frame review at full size; then G5 demo reel; G6 freshness checks and generators; G8 benchmark-3; G9 remakes with full SCRIPT.md; G10 template and site deploy.",
-  "last_session_note": "Session 4: fixed release step, verified sync on CI."
+  "next_step": "Confirm release benchmark-3 exists; then G9 remakes (negative-times-negative >=8 min full SCRIPT.md, teaser, your-youre), G10 site prompt + deploy + passcode check, finish G4/G5/G7 TODOs.",
+  "last_session_note": "Session 5: G8 rev3 done, final tagged render started."
  }
 }
