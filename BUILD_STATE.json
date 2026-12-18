@@ -297,8 +297,8 @@
    {
     "id": "G8",
     "title": "Benchmark scene (benchmark-3)",
-    "status": "in_progress",
-    "notes": "rev1-rev3 done and logged in docs/FINDINGS.md (draft runs 50290608388, 50291778870, 50292832934: gates pass, 11 cue offsets in window, -14.2 LUFS). Final render tagged benchmark-3 requested (request 26)."
+    "status": "complete",
+    "notes": "Released as benchmark-3 (run 50297034175, 9.99 render min): REAL whisper alignment (source=whisper), cue offsets in window (nouns -180..-213 ms, punch +150 ms), -14.2 LUFS, true peak -1.5 dBFS, 68.4 s for 164 words (ratio 0.89 of T_expected). rev1-rev3 logged in docs/FINDINGS.md."
    },
    {
     "id": "G9",
@@ -322,7 +322,7 @@
   "known_issues": [
    "Sandbox cannot download Actions artifacts/logs; use releases for every CI render."
   ],
-  "next_step": "Review v2 draft frames; fix; storyboard+approvals; final release; teaser; your-youre-v2; G10. Confirm release benchmark-3.",
-  "last_session_note": "Session 5: G8 rev3 done, final tagged render started."
+  "next_step": "G9: review negative-times-negative-v2 draft frames, fix, STATE.json approvals, final release, teaser, your-youre-v2; then G10 (schema/LIBRARY/site prompt, deploy, passcode check); finish G4/G5 reels.",
+  "last_session_note": "Session 7: benchmark-3 final verified (real alignment)."
  }
 }

@@ -279,3 +279,6 @@ Final render of benchmark-3 failed: "alignment source is estimate". Root cause: 
 faster-whisper 1.1.1 imports `requests`, which the current runner image no longer ships, so the import failed and align.py silently fell back to estimated word times. Fix: `requests` added to the pip install in render.yml; align.py now logs ALIGN-FALLBACK with the reason. Lesson: a silent fallback hid a broken sync system; any non-whisper source must stay visible (final renders already refuse it).
 - Next failure (run 50296610595): PyAV in the unpinned install rejected metadata_errors; pinned av==14.4.0 in render.yml.
 - av==14.4.0 has no x86 wheel (install failed, run 50296837335); pinned av==14.2.0.
+
+## G8 final: benchmark-3 released (run 50297034175)
+av==14.2.0 pin fixed the alignment install. Release benchmark-3: alignment source whisper (real), all cue offsets inside windows (nouns -180..-213 ms, punchline +150 ms), -14.2 LUFS, true peak -1.5 dBFS, 68.4 s vs T_expected 76.9 s (ratio 0.89), 9.99 render minutes. Earlier draft sync numbers were on estimated times; this run supersedes them.
