@@ -112,6 +112,7 @@ Once `BLUEPRINT.md` and `blueprint.json` are committed and pushed:
    - Budget: **at most 10% of beats** may be substituted. Exceeding 10% fails `scripts/blueprint-gate.mjs`.
 4. **Track status honestly** in `blueprint.json`: `planned` → `built` → `verified` (or `substituted` with `deviationRef`). Never run the final 1080p render while any beat is still `planned`.
 5. **Trace beats into `lesson.json`.** Tag scenes with `beatIds: ["B001", ...]` and actions with `beatId: "B001"` so the coverage gate verifies every planned camera move, 3D object, and SFX cue exists in the actual scene graph.
+6. **Align `SCRIPT.md` markers with `lesson.json`.** `scripts/script-gate.mjs` checks that the count of **unique** `scene.concept` IDs matches `## Concept:` headers and `scene.step: true` matches `### Step:` headers (even if `blueprint.json` tags worked-step beats with a sub-concept name for per-concept signature checks).
 
 ---
 

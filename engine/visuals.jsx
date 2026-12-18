@@ -702,12 +702,12 @@ function MatrixWarp({ s, a, w, h, t }) {
   const ruler = clamp(s.ruler ?? 0, 0, 1);
   const caption = s.label ?? a.label;
 
-  const spanX = a.range ?? 3.6;
-  const padTop = caption ? 78 : 34;
-  const padBot = 36;
+  const spanX = a.range ?? 3.2;
+  const padTop = caption ? 64 : 18;
+  const padBot = 18;
   const cx = w / 2;
   const cy = padTop + (h - padTop - padBot) / 2;
-  const unit = Math.min((w - 130) / (spanX * 2.15), (h - padTop - padBot - 64) / (spanX * 2.05));
+  const unit = Math.min((w - 110) / (spanX * 2.02), (h - padTop - padBot - 16) / (spanX * 1.92));
 
   const mapPt = (x, y, u = warp) => {
     const a00 = lerp(1, m00, u);
@@ -753,7 +753,7 @@ function MatrixWarp({ s, a, w, h, t }) {
     const len = Math.hypot(dx, dy);
     if (len < 6) return null;
     const ang = Math.atan2(dy, dx);
-    const hl = Math.min(26, Math.max(15, len * 0.22));
+    const hl = Math.min(30, Math.max(18, len * 0.24));
     const p1 = `${(x1 - hl * Math.cos(ang + 0.45)).toFixed(1)},${(y1 - hl * Math.sin(ang + 0.45)).toFixed(1)}`;
     const p2 = `${(x1 - hl * Math.cos(ang - 0.45)).toFixed(1)},${(y1 - hl * Math.sin(ang - 0.45)).toFixed(1)}`;
     return (
@@ -789,7 +789,7 @@ function MatrixWarp({ s, a, w, h, t }) {
   const clipId = `mw-clip-${Math.round(w)}x${Math.round(h)}`;
   return (
     <g>
-      <clipPath id={clipId}><rect x={16} y={Math.max(4, padTop - 20)} width={Math.max(20, w - 32)} height={Math.max(20, h - padTop - padBot + 28)} rx={12} /></clipPath>
+      <clipPath id={clipId}><rect x={-16} y={-16} width={w + 32} height={h + 32} rx={12} /></clipPath>
       <g clipPath={`url(#${clipId})`}>
         {gridLines}
         {/* Invariant rail guide tracks */}
@@ -844,7 +844,7 @@ function MatrixWarp({ s, a, w, h, t }) {
           const x1 = lerp(cx, tx, grow);
           const y1 = lerp(cy, ty, grow);
           const stroke = col(v.color ?? (isEigen ? 'gold' : 'teal'));
-          const sw = isEigen ? lerp(5, 8.5, Math.max(focusEigen, railsOnly)) : 4.2;
+          const sw = isEigen ? lerp(6, 10, Math.max(focusEigen, railsOnly)) : 5;
           const op = isEigen ? 1 : (1 - focusEigen * 0.72) * (1 - railsOnly);
           return drawArrow(cx, cy, x1, y1, stroke, sw, op, `vec-${i}`);
         })}
@@ -863,7 +863,7 @@ function MatrixWarp({ s, a, w, h, t }) {
               <g key={`rk-${k}`} opacity={ruler}>
                 <circle cx={rx} cy={ry} r={k === 3 ? 9 : 6} fill={theme.gold} stroke={theme.surface} strokeWidth={3} />
                 {showLabel && (
-                  <T x={rx + (k === 3 ? 42 : 42)} y={ry + (k === 3 ? 16 : 36)} size={40} weight={800} fill={theme.goldText} font={FONTS.display} halo>
+                  <T x={rx + (k === 3 ? 46 : 44)} y={ry + (k === 3 ? 16 : 38)} size={44} weight={800} fill={theme.goldText} font={FONTS.display} halo>
                     {k}x
                   </T>
                 )}
@@ -878,7 +878,7 @@ function MatrixWarp({ s, a, w, h, t }) {
           if (!ev2?.label) return null;
           const [lx, ly] = mapPt(ev2.x, ev2.y, warp);
           return (
-            <T x={lx - 42} y={ly - 22 + idle(t, 2, 2)} size={40} weight={800} fill={theme.teal} font={FONTS.display} halo>
+            <T x={lx - 46} y={ly - 24 + idle(t, 2, 2)} size={44} weight={800} fill={theme.teal} font={FONTS.display} halo>
               {ev2.label}
             </T>
           );

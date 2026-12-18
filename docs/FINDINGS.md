@@ -441,3 +441,14 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - **Root cause:** `actions/checkout@v4` in `.github/workflows/render.yml` defaulted to `fetch-depth: 1` (shallow clone), so `git log --diff-filter=A` only saw the single latest commit.
 - **Fix:** Added `fetch-depth: 0` to `actions/checkout@v4` in `.github/workflows/render.yml` and added an explicit shallow-clone diagnostic in `scripts/blueprint-gate.mjs` (`checkBlueprintCommitOrder`).
 - **Note:** `npm test`, `validate.mjs`, `validate_research.py`, and `test_mixer.py` all passed in CI on `bf465b1`. Re-triggering draft render as `request: 48`.
+
+## 2026-12-18 — Fix Round 5: `eigen-directions-draft-1` rendered green + cold beat-frame review fixes
+- **Draft-1 (`50401152577`, `8.81` render min):** Pure `fish:s3-pro-free:adrian` (12/12 chunks, 0 retries/errors), `whisper` forced alignment (`46/46` cues passed), `-14.01 LUFS` final / `-1.94 dBTP` / `sfx_peak -21.0 dBFS` / `music -22.83 dB`, `24/24` blur frames crisp (min edge p95 `81.58`), `avgEnergyScore: 48`, `33` beat frames captured (`beats-eigen-directions-long.zip`).
+- **Weaker beats caught by cold review of beat frames (fixed before final):**
+  1. `MatrixWarp` scale was ~2× too small inside wide boxes; tightened padding/unit formula, enlarged clipPath margin, thickened arrows (`6→10 px` eigen, `5 px` ordinary), bumped `3x`/`1x` labels to `44 px`, enlarged boxes in B001/B002/B003/B010/B011.
+  2. `scripts/beat-frames.sh` grabbed `end` frames at `s1 - 0.12 s` (inside the 9-frame / `0.375 s` exit transition fade), causing blank `end` frames; shifted to `s1 - 0.50 s`.
+  3. Empty opening pauses: B003 cued on `Freeze` (`1.4 s`), B004 cued on `three-dimensional` (`2.7 s`), B010 cued on `numbers` (`3.0 s`), B011 cued on `axes` (`2.3 s`); shifted to opening words (`Wait`, `Move`, `step`, `know`).
+  4. Late algebra reveals: `Av = λv` (`equals@12.9s`), `(2-λ)^2 - 1 = 0` (`squared@8.5s`), and `λ1=3, λ2=1` (`12.0s` / `13.7s`) had too little settle time; shifted `Av = λv` to `arrows` (`8.5s`), polynomial to `gives` (`6.4s`), and raised pauses (`1.3 s`, `1.3 s`, `2.2 s`).
+  5. Scene 3 3D camera trig balanced (`axisLen: 1.9`, `to2: [1.65,1.65,0]`, `camDist: 5.0 → 4.55`) and Scene 4 kinetic trio aligned on a single `y: 0.55` baseline beneath the spinning blue torus.
+- **Process/doc fix:** Documented `script-gate.mjs` unique `scene.concept` / `step: true` matching rule in `docs/BLUEPRINT_GUIDE.md`.
+- Keeping all spoken `beats[].text` identical for 100% Fish Audio TTS cache hits; triggering `eigen-directions-draft-2` (`request: 49`).

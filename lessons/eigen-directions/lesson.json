@@ -54,12 +54,12 @@
             "gen": "matrixwarp",
             "carryId": "eigen-grid",
             "cue": { "word": "sheet", "rule": "noun" },
-            "pos": { "x": 0.14, "y": 0.27, "w": 0.72, "h": 0.52 },
+            "pos": { "x": 0.12, "y": 0.25, "w": 0.76, "h": 0.56 },
             "sfx": "tick",
             "props": {
               "matrix": [[2, 1], [1, 2]],
               "showGrid": true,
-              "range": 3.4
+              "range": 3.1
             },
             "init": { "bloom": 0.15, "warp": 0, "ghosts": 0, "arcs": 0, "focusEigen": 0, "railsOnly": 0, "ruler": 0 },
             "keys": [
@@ -96,12 +96,12 @@
             "gen": "matrixwarp",
             "carryId": "eigen-grid",
             "cue": { "word": "Multiply", "rule": "noun" },
-            "pos": { "x": 0.08, "y": 0.20, "w": 0.56, "h": 0.59 },
+            "pos": { "x": 0.06, "y": 0.17, "w": 0.60, "h": 0.65 },
             "sfx": "stroke",
             "props": {
               "matrix": [[2, 1], [1, 2]],
               "showGrid": true,
-              "range": 3.5
+              "range": 3.2
             },
             "init": { "bloom": 1, "warp": 0, "ghosts": 1, "arcs": 0, "focusEigen": 0, "railsOnly": 0, "ruler": 0 },
             "keys": [
@@ -147,7 +147,7 @@
             "actions": [1],
             "delivery": "reveal",
             "prePause": 0.1,
-            "pause": 0.7,
+            "pause": 1.4,
             "fishTags": ["[confident]"],
             "beatIds": ["B003"]
           }
@@ -158,13 +158,13 @@
             "beatId": "B003",
             "gen": "matrixwarp",
             "carryId": "eigen-grid",
-            "cue": { "word": "Freeze", "rule": "punch" },
-            "pos": { "x": 0.10, "y": 0.26, "w": 0.80, "h": 0.53 },
+            "cue": { "word": "Wait", "rule": "noun" },
+            "pos": { "x": 0.08, "y": 0.24, "w": 0.84, "h": 0.58 },
             "sfx": "hit",
             "props": {
               "matrix": [[2, 1], [1, 2]],
               "showGrid": true,
-              "range": 3.5
+              "range": 3.2
             },
             "init": { "bloom": 1, "warp": 1, "ghosts": 1, "arcs": 0.8, "focusEigen": 0.15, "railsOnly": 0, "ruler": 0 },
             "keys": [
@@ -227,27 +227,27 @@
             "kind": "scene3d",
             "beatId": "B004",
             "shape": "vectors",
-            "cue": { "word": "three-dimensional", "rule": "noun" },
-            "pos": { "x": 0.12, "y": 0.23, "w": 0.76, "h": 0.56 },
+            "cue": { "word": "Move", "rule": "noun" },
+            "pos": { "x": 0.10, "y": 0.22, "w": 0.80, "h": 0.59 },
             "sfx": "stroke",
             "props": {
               "showAxes": true,
-              "axisLen": 2.15,
+              "axisLen": 1.9,
               "label": "3D Vector Space",
               "vectors": [
-                { "to": [0.95, 0.95, 0.0], "to2": [1.85, 1.85, 0.0], "color": "gold", "eigen": true },
-                { "to": [-0.95, 0.95, 0.0], "to2": [-1.05, 1.05, 0.0], "color": "teal", "eigen": true },
-                { "to": [1.3, 0.2, 0.9], "to2": [0.65, 1.25, 1.35], "color": "muted" },
-                { "to": [0.25, 1.35, -0.8], "to2": [1.45, 0.65, -0.15], "color": "muted" },
-                { "to": [-1.2, -0.25, 0.9], "to2": [-0.55, -1.25, 0.3], "color": "muted" },
-                { "to": [0.3, -1.15, -1.0], "to2": [-0.9, -0.45, -1.35], "color": "muted" }
+                { "to": [0.85, 0.85, 0.0], "to2": [1.65, 1.65, 0.0], "color": "gold", "eigen": true },
+                { "to": [-0.85, 0.85, 0.0], "to2": [-0.95, 0.95, 0.0], "color": "teal", "eigen": true },
+                { "to": [1.15, 0.2, 0.8], "to2": [0.55, 1.15, 1.2], "color": "muted" },
+                { "to": [0.22, 1.2, -0.7], "to2": [1.3, 0.55, -0.15], "color": "muted" },
+                { "to": [-1.05, -0.22, 0.8], "to2": [-0.5, -1.15, 0.28], "color": "muted" },
+                { "to": [0.28, -1.05, -0.9], "to2": [-0.8, -0.4, -1.2], "color": "muted" }
               ]
             },
-            "init": { "orbitDeg": -35, "elevDeg": 18, "camDist": 5.4, "vectorScale": 0.4, "matrixT": 0 },
+            "init": { "orbitDeg": -35, "elevDeg": 18, "camDist": 5.0, "vectorScale": 0.45, "matrixT": 0 },
             "keys": [
-              { "cue": { "word": "anchored", "rule": "noun" }, "set": { "vectorScale": 1, "orbitDeg": 18, "elevDeg": 28 }, "dur": 1.3, "ease": "editorial", "sfx": "pop" },
-              { "cue": { "word": "pulls", "rule": "count", "beat": 1 }, "set": { "matrixT": 0.6, "orbitDeg": 48, "camDist": 5.0 }, "dur": 1.2, "ease": "morph", "sfx": "stroke" },
-              { "cue": { "word": "twist", "rule": "punch", "beat": 1 }, "set": { "matrixT": 1.0, "orbitDeg": 72, "elevDeg": 32, "camDist": 4.7 }, "dur": 1.1, "ease": "spring", "sfx": "chime" }
+              { "cue": { "word": "anchored", "rule": "noun" }, "set": { "vectorScale": 1, "orbitDeg": 18, "elevDeg": 28, "camDist": 4.75 }, "dur": 1.3, "ease": "editorial", "sfx": "pop" },
+              { "cue": { "word": "pulls", "rule": "count", "beat": 1 }, "set": { "matrixT": 0.6, "orbitDeg": 48, "camDist": 4.65 }, "dur": 1.2, "ease": "morph", "sfx": "stroke" },
+              { "cue": { "word": "twist", "rule": "punch", "beat": 1 }, "set": { "matrixT": 1.0, "orbitDeg": 72, "elevDeg": 32, "camDist": 4.55 }, "dur": 1.1, "ease": "spring", "sfx": "chime" }
             ],
             "enacts": "Orbits around six origin-anchored 3D arrows while ordinary arrows twist out of plane off ghost rays and eigenvector rails stretch strictly collinear."
           },
@@ -318,7 +318,7 @@
             "accentColor": "teal",
             "align": "center",
             "cue": { "word": "rotating", "rule": "noun" },
-            "pos": { "x": 0.08, "y": 0.54, "w": 0.26, "h": 0.20 },
+            "pos": { "x": 0.08, "y": 0.55, "w": 0.26, "h": 0.20 },
             "sfx": "pop",
             "enacts": "Pops the first real-world domain callout Rotating bodies underneath the spinning wheel."
           },
@@ -331,7 +331,7 @@
             "accentColor": "gold",
             "align": "center",
             "cue": { "word": "vibrating", "rule": "noun" },
-            "pos": { "x": 0.37, "y": 0.42, "w": 0.26, "h": 0.22 },
+            "pos": { "x": 0.37, "y": 0.55, "w": 0.26, "h": 0.20 },
             "sfx": "pop",
             "enacts": "Pops the second domain callout Vibrating bridges in rhythmic stagger."
           },
@@ -344,7 +344,7 @@
             "accentColor": "teal",
             "align": "center",
             "cue": { "word": "principal", "rule": "noun" },
-            "pos": { "x": 0.66, "y": 0.42, "w": 0.26, "h": 0.22 },
+            "pos": { "x": 0.66, "y": 0.55, "w": 0.26, "h": 0.20 },
             "sfx": "pop",
             "enacts": "Pops the third domain callout Principal axes completing the trio."
           }
@@ -369,7 +369,7 @@
             "actions": [0, 1, 2],
             "delivery": "hard_step",
             "prePause": 0.3,
-            "pause": 0.55,
+            "pause": 1.3,
             "fishTags": ["[calm]"],
             "beatIds": ["B007"]
           }
@@ -391,7 +391,7 @@
             "beatId": "B007",
             "tex": "A\\mathbf{v} = \\lambda\\mathbf{v}",
             "steady": true,
-            "cue": { "word": "equals", "rule": "count" },
+            "cue": { "word": "arrows", "rule": "noun" },
             "pos": { "x": 0.48, "y": 0.27, "w": 0.40, "h": 0.22 },
             "sfx": "stroke",
             "enacts": "Writes the defining eigenvalue equation steadily beside matrix A."
@@ -400,7 +400,7 @@
             "kind": "underline",
             "beatId": "B007",
             "color": "gold",
-            "cue": { "word": "lambda", "rule": "noun" },
+            "cue": { "word": "equals", "rule": "count" },
             "pos": { "x": 0.67, "y": 0.44, "w": 0.16, "h": 0.06 },
             "sfx": "paper",
             "enacts": "Draws a crisp terracotta underline directly beneath the eigenvalue symbol."
@@ -421,7 +421,7 @@
             "actions": [0, 1, 2],
             "delivery": "hard_step",
             "prePause": 0.2,
-            "pause": 0.55,
+            "pause": 1.3,
             "fishTags": ["[calm]"],
             "beatIds": ["B008"]
           }
@@ -452,7 +452,7 @@
             "beatId": "B008",
             "tex": "(2-\\lambda)^2 - 1 = 0",
             "steady": true,
-            "cue": { "word": "squared", "rule": "count" },
+            "cue": { "word": "gives", "rule": "count" },
             "pos": { "x": 0.18, "y": 0.53, "w": 0.64, "h": 0.20 },
             "sfx": "stroke",
             "enacts": "Writes the simplified characteristic polynomial steadily below the determinant."
@@ -473,7 +473,7 @@
             "actions": [0, 1, 2],
             "delivery": "reveal",
             "prePause": 0.2,
-            "pause": 0.7,
+            "pause": 2.2,
             "fishTags": ["[confident]"],
             "beatIds": ["B009"]
           }
@@ -543,13 +543,13 @@
             "beatId": "B010",
             "gen": "matrixwarp",
             "carryId": "eigen-cross",
-            "cue": { "word": "numbers", "rule": "noun" },
-            "pos": { "x": 0.14, "y": 0.24, "w": 0.72, "h": 0.55 },
+            "cue": { "word": "step", "rule": "noun" },
+            "pos": { "x": 0.10, "y": 0.23, "w": 0.80, "h": 0.59 },
             "sfx": "paper",
             "props": {
               "matrix": [[2, 1], [1, 2]],
               "showGrid": true,
-              "range": 3.5
+              "range": 3.2
             },
             "init": { "bloom": 1, "warp": 0, "ghosts": 1, "arcs": 0, "focusEigen": 1, "railsOnly": 1, "ruler": 0 },
             "keys": [
@@ -599,13 +599,13 @@
             "beatId": "B011",
             "gen": "matrixwarp",
             "carryId": "eigen-cross",
-            "cue": { "word": "axes", "rule": "noun" },
-            "pos": { "x": 0.08, "y": 0.24, "w": 0.44, "h": 0.54 },
+            "cue": { "word": "know", "rule": "noun" },
+            "pos": { "x": 0.06, "y": 0.20, "w": 0.48, "h": 0.62 },
             "sfx": "none",
             "props": {
               "matrix": [[2, 1], [1, 2]],
               "showGrid": false,
-              "range": 3.5
+              "range": 3.2
             },
             "init": { "bloom": 1, "warp": 1, "ghosts": 0.8, "arcs": 0, "focusEigen": 1, "railsOnly": 1, "ruler": 1 },
             "keys": [],

@@ -39,8 +39,8 @@ for si in sorted(by_scene.keys()):
     span = max(0.3, s1 - s0)
     slice_len = span / max(1, len(group))
     for k, b in enumerate(group):
-        bs = s0 + k * slice_len + 0.05
-        be = max(bs + 0.15, s0 + (k + 1) * slice_len - 0.12)
+        bs = s0 + k * slice_len + 0.08
+        be = max(bs + 0.15, s0 + (k + 1) * slice_len - 0.50)
         bm = (bs + be) / 2.0
         print(b['id'], f"{bs:.3f}", f"{bm:.3f}", f"{be:.3f}")
 PY
