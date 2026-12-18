@@ -58,14 +58,22 @@ m1['keys'] = [
 L.scene('The derivative', metaphor=('derivative-as-number', 'One number read off the touching line says how fast things change at that instant.'),
         camera='static', transition='wipe', seconds=8)
 L.beat('pre_reveal', 'So the derivative is just a number that tells you how fast things change, right at that moment.', [
-    A.equation(r"f'(x)=\text{slope at } x", 'So', (0.1, 0.18, 0.8, 0.22), color='ink', steady=True),
-], pre=0.3)
+    A.equation(r"f'(x)=\text{slope at } x", 'So', (0.44, 0.08, 0.52, 0.22), color='ink', steady=True),
+    A.visual('graph2', 'derivative', (0.03, 0.3, 0.4, 0.66), props=GRAPH, init={'draw': 1, 'x': 0.9, 'tangent': 1}),
+], pre=0.3, pause=0.3)
 L.beat('reveal', 'At the top, it reads zero, because for one instant nothing is changing.', [
-    A.equation(r"f'(x)=0", ('zero', 'punch'), (0.3, 0.42, 0.4, 0.22), color='teal', impact='reveal'),
-    A.underline(('nothing', 'punch'), (0.3, 0.55, 0.4, 0.2), color='gold'),
-])
+    A.equation(r"f'(x)=0", ('zero', 'punch'), (0.5, 0.4, 0.44, 0.22), color='teal', impact='reveal'),
+    A.underline(('nothing', 'punch'), (0.5, 0.58, 0.44, 0.1), color='gold'),
+], pause=0.3)
+gm = L.data['long'][-1]['actions']
+L.data['long'][-1]['actions'][0]  # keep reference for clarity
 L.beat('recap', 'Slope is the story of change.', [
-    A.recap('Slope tells the story of change', 'story', (0.1, 0.72, 0.8, 0.2)),
+    A.recap('Slope tells the story of change', 'story', (0.1, 0.76, 0.8, 0.18)),
 ], pre=0.3)
+# the parked mini-graph (scene 3, first beat action index 1) slides its point to the top on "top"
+mini = L.data['long'][-1]['beats'][0]['actions'][1]
+L.data['long'][-1]['actions'][mini]['keys'] = [
+    {'cue': {'word': 'top', 'rule': 'noun', 'beat': 1}, 'set': {'x': 1.5708}, 'dur': 1.0, 'ease': 'morph'},
+]
 out = L.write()
 print('words', L.words())

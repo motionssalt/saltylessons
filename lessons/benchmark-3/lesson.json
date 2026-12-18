@@ -395,23 +395,26 @@
       "text": "So the derivative is just a number that tells you how fast things change, right at that moment.",
       "delivery": "pre_reveal",
       "actions": [
-       0
+       0,
+       1
       ],
-      "prePause": 0.3
+      "prePause": 0.3,
+      "pause": 0.3
      },
      {
       "text": "At the top, it reads zero, because for one instant nothing is changing.",
       "delivery": "reveal",
       "actions": [
-       1,
-       2
-      ]
+       2,
+       3
+      ],
+      "pause": 0.3
      },
      {
       "text": "Slope is the story of change.",
       "delivery": "recap",
       "actions": [
-       3
+       4
       ],
       "prePause": 0.3
      }
@@ -424,14 +427,59 @@
        "rule": "noun"
       },
       "pos": {
-       "x": 0.1,
-       "y": 0.18,
-       "w": 0.8,
+       "x": 0.44,
+       "y": 0.08,
+       "w": 0.52,
        "h": 0.22
       },
       "tex": "f'(x)=\\text{slope at } x",
       "color": "ink",
       "steady": true
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "derivative",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.3,
+       "w": 0.4,
+       "h": 0.66
+      },
+      "gen": "graph2",
+      "props": {
+       "fn": "1.6+1.2*sin(x)",
+       "xr": [
+        -0.3,
+        6.6
+       ],
+       "yr": [
+        -0.3,
+        3.4
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 1,
+       "x": 0.9,
+       "tangent": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "top",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "x": 1.5708
+        },
+        "dur": 1.0,
+        "ease": "morph"
+       }
+      ]
      },
      {
       "kind": "equation",
@@ -440,9 +488,9 @@
        "rule": "punch"
       },
       "pos": {
-       "x": 0.3,
-       "y": 0.42,
-       "w": 0.4,
+       "x": 0.5,
+       "y": 0.4,
+       "w": 0.44,
        "h": 0.22
       },
       "tex": "f'(x)=0",
@@ -456,10 +504,10 @@
        "rule": "punch"
       },
       "pos": {
-       "x": 0.3,
-       "y": 0.55,
-       "w": 0.4,
-       "h": 0.2
+       "x": 0.5,
+       "y": 0.58,
+       "w": 0.44,
+       "h": 0.1
       },
       "color": "gold"
      },
@@ -471,9 +519,9 @@
       },
       "pos": {
        "x": 0.1,
-       "y": 0.72,
+       "y": 0.76,
        "w": 0.8,
-       "h": 0.2
+       "h": 0.18
       },
       "text": "Slope tells the story of change"
      }

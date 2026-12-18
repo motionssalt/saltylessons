@@ -259,3 +259,6 @@ Faults seen in the draft frames: (1) `\text{...}` letters spread apart and overl
 
 ## G8 revision 2
 Frame review of run 50290608388: scenes 2 and 3 opened on a blank canvas for ~5 s (first cue word late in the beat) = static hold > 4.5 s; tangent ran off the left edge; slope label sat on the curve; faint arrows unreadable. Fixes: first visual of each scene cues on its first word, tangent half-length 1.1, label raised, arrows replaced by written labels.
+
+## G8 revision 3 (frame review of run 50291778870)
+Findings: gates and sync all pass (11 cue offsets inside windows, -14.2 LUFS, true peak -1.3 dBTP, 68.3 s for 164 words, ratio 0.89 of T_expected). Remaining weakness: scene 3 was a lone equation on a blank canvas (static, not engaging) and the speech pace was 157 wpm (upper end). Fix: scene 3 now carries the hill back as a small parked graph whose point slides to the peak on "top" while f'(x)=0 reveals beside it, and short breaths (0.3 s) added between beats to bring pace down. Decision: keep benchmark at 164 words (brief said ~150), because the gate's concept minimum (30 s) forced the extra gauge beat.
