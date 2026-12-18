@@ -536,10 +536,11 @@ function Turn({ s, a, w, h, t }) {
   const px = (x) => lerp(60, w - 60, (x - min) / (max - min)), y0 = h * 0.66;
   const ang = Math.max(0, Math.min(2, s.angle ?? 0)) * Math.PI;
   const L = px(v) - px(0);
-  const tipX = px(0) + L * Math.cos(ang), tipY = y0 - L * Math.sin(ang) * 0.82;
+  const ry = Math.max(56, Math.min(Math.abs(L) * 0.82, y0 - (a.label ? Math.max(40, h * 0.14) + 38 : 40)));
+  const tipX = px(0) + L * Math.cos(ang), tipY = y0 - ry * Math.sin(ang);
   const val = Math.round(v * Math.cos(ang) * 10) / 10;
   const arcN = 40, arc = [];
-  for (let i = 0; i <= arcN; i++) { const th = (ang * i) / arcN; arc.push(`${i ? 'L' : 'M'}${(px(0) + L * Math.cos(th)).toFixed(1)} ${(y0 - L * Math.sin(th) * 0.82).toFixed(1)}`); }
+  for (let i = 0; i <= arcN; i++) { const th = (ang * i) / arcN; arc.push(`${i ? 'L' : 'M'}${(px(0) + L * Math.cos(th)).toFixed(1)} ${(y0 - ry * Math.sin(th)).toFixed(1)}`); }
   const ticks = []; for (let k = Math.ceil(min); k <= max; k++) ticks.push(k);
   const head = Math.atan2(y0 - tipY, tipX - px(0));
   const hx = (d) => tipX - 28 * Math.cos(head + d), hy = (d) => tipY + 28 * Math.sin(head + d);

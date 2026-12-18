@@ -13,7 +13,9 @@
    "rev": 2,
    "date": "2026-12-18",
    "summary": "Re-rendering after engine keyTimes fix (so ladder, turn, chips, vehicle, clock, and tiles keyframes animate + fire SFX), pulse box cleanup, Tiles padding fix, verify-video.sh final resolution fix, and higher pure-SVG render concurrency (up to 4).",
-   "status": "ready_for_draft"
+   "status": "approved_for_final",
+   "runId": "50331276130",
+   "release": "lesson-negative-times-negative-v2-50331276130-1"
   }
  ],
  "approvals": {
@@ -26,6 +28,22 @@
    "audio": true,
    "sync": true,
    "notes": "Inspected all 5 vertical 400px review PNGs from draft 50331267594 (85.5s, 156w, 126 WPM, adrian s3-pro-free, within 60-120s teaser window). Verified crisp [-3][x][-2][=][+6] tiles, number-line vector swinging 180 deg to -3 and full circle to +6, descending ladder pattern with +3 arrows, zero clipping or overlap. 17/17 sync checks ok (noun -213..-187ms, punch +133..+160ms), 14/14 blur frames ok, -14.01 LUFS, music -22.54 dB (curious-1), SFX peak -21.0 dBFS (4 events)."
+  },
+  "long": {
+   "draftRun": "50331276130",
+   "lessonSha256": "4229490b0dd557ad13d1324b3b6d7aeb1c6b965a987e208fffcef9de5eca2ba2",
+   "math": true,
+   "facts": true,
+   "visual": true,
+   "audio": true,
+   "sync": true,
+   "notes": "Inspected all 5 400px review PNGs and 9 cue frames (s0a0 tiles, s7a0 ladder before/after, s13a0/s15a0 sweeping half-turn vector, s10a2 forced pattern, s18a1 counters setup, s22a0 distributive tiles, s24a0 reversing car, s26a0 three-negatives tiles) from rev 2 draft 50331276130 (683.2s / 11m23s vs T_expected 635.6s, ratio 1.07, 1349w, 127.9 WPM, adrian s3-pro-free, 49/49 chunks, 0 retries). Confirmed keyTimes animates live across 19 keyed actions (ladder -3 arrows, mid-rotation vector, reversing car). 145/145 sync checks ok (count -67..-38ms, noun -213..-180ms, punch +133..+160ms), 24/24 blur frames crisp (min_edge_p95 83.55, min_contrast 108.0), -14.03 LUFS, true peak -1.83 dBFS, music -22.67 dB (curious-1, ducked -40 dB on countdown timers), SFX peak -21.0 dBFS (47 events). Fixed Turn arc vertical radius clamp so dashed circle stays cleanly below top label, and removed transient pulse box (in cc631dd) before final."
+  }
+ },
+ "finalReleases": {
+  "teaser": {
+   "tag": "negative-times-negative-v2-teaser",
+   "runId": "50334738194"
   }
  }
 }

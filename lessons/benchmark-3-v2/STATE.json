@@ -46,5 +46,7 @@
    "sync": true,
    "notes": "Inspected all 5 400px review PNGs and cue frames from rev 4 draft 50331242926 (79.3s, T_expected 66s, ratio 1.20, 144w, 124 WPM, adrian s3-pro-free, 6/6 cache hits). Verified 3D hill orbits 22->112 deg, glass plane slices with glowing arch, parabola draws and tangent kisses at slope 0.8, 80x zoom flattens curve into straight line with crisp ticks (0.18..0.22 / 2.26..2.3) and zero right-edge clipping, Scene 4 pulls back 80x->1x. 22/22 sync checks ok (count -53..-40ms, noun -213..-180ms, punch +140..+160ms), 18/18 blur frames ok, -14.04 LUFS, music -23.2 dB (curious-0/resolve-0), SFX peak -21.0 dBFS (9 events). Removed transient write focus-pulse box before final."
   }
- }
+ },
+ "finalRelease": "benchmark-3-v2",
+ "finalRunId": "50334722463"
 }

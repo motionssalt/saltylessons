@@ -41,5 +41,7 @@
       "sync": true,
       "notes": "Inspected all 5 400px review PNGs plus syntax-tree cue frames (s4a1 forgetting/Map) from rev 3 draft 50331259349 (170.4s, T_expected 159.7s, ratio 1.07, 339w, 133.3 WPM, sarah s3-pro-free). Verified YOU/ARE tiles have spacious padding, Person scaled cleanly under ownership heading, Balance scale tilts cleanly (umbrella vs YOU ARE?), syntax tree branches render crisply, Scenes 5-6 clean with no blank canvas. 32/32 sync checks ok (count -65ms, noun -210..-185ms, punch +142..+157ms), 24/24 blur frames ok, -14.01 LUFS, music -22.02 dB (calm-0/resolve-0, ducked -40 dB on countdown timer), SFX peak -21.0 dBFS (17 events). Added +18px top breathing offset in Tree, shifted Balance label y 0.14->0.20, and removed transient pulse box before final."
     }
-  }
+  },
+  "finalRelease": "your-youre-v2",
+  "finalRunId": "50334709862"
 }
