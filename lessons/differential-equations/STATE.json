@@ -1,8 +1,8 @@
 {
   "slug": "differential-equations",
-  "status": "draft-rendering-r2",
+  "status": "draft-rendering-r3",
   "provider": "Gemini TTS Charon via Actions",
-  "lessonSha256": "fa7f74355e1a94f5dcc9bb801e9fd389a93948f291dad727da36366793bbc4fd",
+  "lessonSha256": "7b97ce0deb47e23cbbc5160957013604b63f4fdd1a8f8807e683e99454a63b7d",
   "items": [
     "storyboard",
     "lesson.json",
@@ -19,6 +19,10 @@
     {
       "n": 2,
       "note": "R1 frame review: equations small with empty board; teaser 39.6s under 60s. Enlarged equation boxes, added order-of-equation scene (Module 2), added teaser scenes (slope=2y, why it matters), lengthened hook/bridge."
+    },
+    {
+      "n": 3,
+      "note": "R2 frames: bottom writes collided with progress bar; order scene dimmed. Clamped all content to y+h<=0.9, reflowed order scene to focusMode all. No overlaps by geometry check."
     }
   ],
   "blockers": [],
@@ -30,6 +34,16 @@
       "long_s": 140.4,
       "teaser_s": 39.6,
       "release": "lesson-differential-equations-50259033319-1"
+    },
+    {
+      "run": "50260075601",
+      "kind": "draft r2",
+      "result": "success",
+      "long_s": 155.1,
+      "teaser_s": 68.2,
+      "loudnessLUFS": -18.6,
+      "peakDbfs": -4.8,
+      "release": "lesson-differential-equations-50260075601-1"
     }
   ],
   "approvals": {}
