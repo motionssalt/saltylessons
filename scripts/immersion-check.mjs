@@ -6,7 +6,8 @@ import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const ZOOM_RE = /\b(zoom(?:s|ed|ing)?|magnif(?:y|ies|ying)|microscop\w*|flatten(?:s|ed|ing)?|straight line|straighten(?:s|ed|ing)?)\b/i;
-const THREED_RE = /\b(3d|three[- ]dimensional|cross[- ]?section(?:s)?|slice(?:s|d|ing)?|orbit(?:s|ed|ing)?|paraboloid|saddle|torus|prism)\b/i;
+const THREED_RE = /\b(3d|three[- ]dimensional|cross[- ]?section(?:s)?|orbit(?:s|ed|ing)?|paraboloid|saddle|torus|prism|cone|cylinder|sphere|cube)\b/i;
+const SLICE_RE = /\bslice(?:s|d|ing)?\b/i;
 const ROTATE_RE = /\b(rotat(?:e|es|ed|ing)|spin(?:s|ning)?|turn(?:s|ed|ing)? around|swing(?:s|ing)?)\b/i;
 const DYNAMIC_RE = /\b(tilt(?:s|ed|ing)?|balanc(?:e|es|ed|ing)|weigh(?:s|ed|ing)?|walk(?:s|ed|ing)?|driv(?:e|es|ing)|rewind(?:s|ed|ing)?|tick(?:s|ed|ing)?|slide(?:s|ing)?|swap(?:s|ped|ping)?|divid(?:e|es|ing)|split(?:s|ting)?|shad(?:e|es|ed|ing)|grow(?:s|ing)?|shrink(?:s|ing)?|stretch(?:es|ed|ing)?)\b/i;
 
@@ -64,6 +65,9 @@ export function checkImmersion(lesson, { requireEnacts = false } = {}) {
         }
         if (THREED_RE.test(txt) && !allScene.some(actionIs3D)) {
           errors.push(`${tag} beat ${bi}: narration claims 3D/cross-section ("${txt.match(THREED_RE)[0]}") without a kind="scene3d" action`);
+        }
+        if (SLICE_RE.test(txt) && !allScene.some((a) => actionIs3D(a) || (a.kind === 'visual' && a.gen === 'fractionbar'))) {
+          errors.push(`${tag} beat ${bi}: narration claims slicing ("${txt.match(SLICE_RE)[0]}") without scene3d slice or animated fractionbar`);
         }
         if (ROTATE_RE.test(txt)) {
           const okRot = allScene.some((a) =>

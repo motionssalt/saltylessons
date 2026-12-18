@@ -1,137 +1,137 @@
 {
-  "title": "Gemini Voice Sample \u2014 Negative Times Negative",
-  "voice": "Charon",
-  "ttsModel": "gemini-3.8-flash-tts",
-  "formats": {
-    "long": [
-      {
-        "heading": "Wait a second...",
-        "seconds": 7,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-2)(-3) = \\,?",
-            "color": "gold",
-            "seconds": 1.1
-          },
-          {
-            "kind": "write",
-            "start": 0,
-            "text": "Why does it flip positive?",
-            "color": "teal",
-            "at": "why",
-            "seconds": 1.3
-          }
-        ],
-        "beats": [
-          {
-            "text": "Hold on! Multiply two negative numbers together... why does the answer turn positive?",
-            "delivery": "hook",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.4
-          }
-        ]
-      },
-      {
-        "heading": "Watch the balance trick",
-        "seconds": 12,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "2 + (-2) = 0",
-            "color": "ink",
-            "seconds": 1.2
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(2 + (-2))(-3) = 0",
-            "color": "gold",
-            "at": "Multiply",
-            "seconds": 1.5
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "2(-3) + (-2)(-3) = 0",
-            "color": "ink",
-            "seconds": 1.8
-          }
-        ],
-        "beats": [
-          {
-            "text": "Watch carefully. Start with two plus negative two, which equals zero.",
-            "delivery": "hard_step",
-            "actions": [
-              0
-            ],
-            "pause": 0.25
-          },
-          {
-            "text": "Multiply that whole sum by negative three, and it still equals zero.",
-            "delivery": "hard_step",
-            "actions": [
-              1
-            ],
-            "pause": 0.25
-          },
-          {
-            "text": "Now distribute negative three across both parts.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.3
-          }
-        ]
-      },
-      {
-        "heading": "The only number that fits",
-        "seconds": 9,
-        "actions": [
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "-6 + (-2)(-3) = 0",
-            "color": "ink",
-            "seconds": 1.3
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "(-2)(-3) = +6",
-            "color": "teal",
-            "pop": true,
-            "sfx": "correct",
-            "seconds": 1.1
-          }
-        ],
-        "beats": [
-          {
-            "text": "The first term is negative six.",
-            "delivery": "pre_reveal",
-            "actions": [
-              0
-            ],
-            "pause": 0.2
-          },
-          {
-            "text": "So to cancel it back to zero, the missing product must be positive six!",
-            "delivery": "reveal",
-            "prePause": 0.55,
-            "actions": [
-              1
-            ],
-            "pause": 0.5
-          }
-        ]
-      }
+ "title": "Fish Audio Voice Sample — Negative Times Negative",
+ "voice": "adrian",
+ "ttsModel": "s3-pro-free",
+ "formats": {
+  "long": [
+   {
+    "heading": "Wait a second...",
+    "seconds": 7,
+    "actions": [
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "(-2)(-3) = \\,?",
+      "color": "gold",
+      "seconds": 1.1
+     },
+     {
+      "kind": "write",
+      "start": 0,
+      "text": "Why does it flip positive?",
+      "color": "teal",
+      "at": "why",
+      "seconds": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "text": "Hold on! Multiply two negative numbers together... why does the answer turn positive?",
+      "delivery": "hook",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.4
+     }
     ]
-  },
-  "gateExempt": true
+   },
+   {
+    "heading": "Watch the balance trick",
+    "seconds": 12,
+    "actions": [
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "2 + (-2) = 0",
+      "color": "ink",
+      "seconds": 1.2
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "(2 + (-2))(-3) = 0",
+      "color": "gold",
+      "at": "Multiply",
+      "seconds": 1.5
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "2(-3) + (-2)(-3) = 0",
+      "color": "ink",
+      "seconds": 1.8
+     }
+    ],
+    "beats": [
+     {
+      "text": "Watch carefully. Start with two plus negative two, which equals zero.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Multiply that whole sum by negative three, and it still equals zero.",
+      "delivery": "hard_step",
+      "actions": [
+       1
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Now distribute negative three across both parts.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.3
+     }
+    ]
+   },
+   {
+    "heading": "The only number that fits",
+    "seconds": 9,
+    "actions": [
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "-6 + (-2)(-3) = 0",
+      "color": "ink",
+      "seconds": 1.3
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "(-2)(-3) = +6",
+      "color": "teal",
+      "pop": true,
+      "sfx": "correct",
+      "seconds": 1.1
+     }
+    ],
+    "beats": [
+     {
+      "text": "The first term is negative six.",
+      "delivery": "pre_reveal",
+      "actions": [
+       0
+      ],
+      "pause": 0.2
+     },
+     {
+      "text": "So to cancel it back to zero, the missing product must be positive six!",
+      "delivery": "reveal",
+      "prePause": 0.55,
+      "actions": [
+       1
+      ],
+      "pause": 0.5
+     }
+    ]
+   }
+  ]
+ },
+ "gateExempt": true
 }

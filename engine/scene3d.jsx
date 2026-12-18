@@ -373,7 +373,7 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
     { key: 'Z', p0: projectVec(new THREE.Vector3(0, 0, -axisLen), cam, w, h), p1: projectVec(new THREE.Vector3(0, 0, axisLen), cam, w, h) },
   ];
 
-  const labelFs = Math.max(FLOORS.minLabel, 38);
+  const labelFs = Math.max(FLOORS.minLabel, 44);
 
   return (
     <g data-scene3d={a.shape ?? 'cube'}>
@@ -399,7 +399,7 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
               x2={ax.p1.x}
               y2={ax.p1.y}
               stroke={theme.muted}
-              strokeWidth={3}
+              strokeWidth={4}
               opacity={0.55}
             />
           ))}
@@ -411,7 +411,7 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
               x2={p1.x}
               y2={p1.y}
               stroke={objColor}
-              strokeWidth={3.5}
+              strokeWidth={4}
               strokeLinecap="round"
               opacity={0.82}
             />

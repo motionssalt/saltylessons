@@ -1,0 +1,828 @@
+{
+ "title": "Ratios, Percents, and Structure (3m Fish Sample)",
+ "voice": "sarah",
+ "ttsModel": "s3-pro-free",
+ "syncVersion": 3,
+ "music": {
+  "enabled": true,
+  "mood": "calm",
+  "variant": 1
+ },
+ "sfx": "foley",
+ "formats": {
+  "long": [
+   {
+    "heading": "Ratios grow together",
+    "concept": "Ratios as living proportions",
+    "seconds": 18,
+    "transition": "slideLeft",
+    "camera": "followActive",
+    "focusMode": "all",
+    "metaphor": {
+     "id": "trail-mix-chips-ratio",
+     "why_this_visual": "Color-coded chips count handfuls of almonds and raisins side by side as the batch scales up."
+    },
+    "beats": [
+     {
+      "text": "Why do two recipes taste completely different when you add just one extra spoonful of salt?",
+      "delivery": "hook",
+      "actions": [
+       0
+      ],
+      "pause": 0.3
+     },
+     {
+      "text": "The secret is never the single number alone. It is the comparison between two amounts growing together. Whenever one ingredient rises, its partner has to scale by the exact same factor so the flavor never drifts.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "chips",
+      "color": "teal",
+      "props": {
+       "count": 6,
+       "cols": 3,
+       "caption": "1 spoon : 5 cups"
+      },
+      "init": {
+       "show": 2,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "extra",
+         "rule": "noun"
+        },
+        "set": {
+         "show": 6,
+         "hl": 5
+        },
+        "dur": 0.9,
+        "ease": "spring",
+        "sfx": "pop"
+       }
+      ],
+      "cue": {
+       "word": "recipes",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.5,
+       "h": 0.86
+      },
+      "enacts": "Reveals spoonful counters and highlights an extra counter added to the batch"
+     },
+     {
+      "kind": "math",
+      "tex": "2 : 3",
+      "color": "gold",
+      "preset": "pop",
+      "cue": {
+       "word": "comparison",
+       "rule": "noun",
+       "nth": 1
+      },
+      "pos": {
+       "x": 0.58,
+       "y": 0.28,
+       "w": 0.38,
+       "h": 0.4
+      },
+      "enacts": "Pops colon ratio expression beside the counters"
+     }
+    ]
+   },
+   {
+    "heading": "Scaling a trail mix",
+    "concept": "Ratios as living proportions",
+    "step": true,
+    "seconds": 24,
+    "transition": "wipe",
+    "camera": "followActive",
+    "focusMode": "active",
+    "beats": [
+     {
+      "text": "Imagine mixing two handfuls of almonds with three handfuls of raisins in a big bowl.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "If four friends arrive and you double the recipe, you pour four handfuls of almonds and six handfuls of raisins.",
+      "delivery": "hard_step",
+      "actions": [
+       1
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "The bowl gets bigger, yet the taste per bite stays identical because the ratio locks both amounts in step. Triple the batch for a whole busload of hikers, and you multiply both two and three by three together.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "tiles",
+      "color": "teal",
+      "props": {
+       "tiles": [
+        "2",
+        "3"
+       ],
+       "label": "almonds : raisins"
+      },
+      "init": {
+       "show": 2,
+       "gap": 18,
+       "hl": 0
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "raisins",
+         "rule": "noun"
+        },
+        "set": {
+         "hl": 1
+        },
+        "dur": 0.5
+       }
+      ],
+      "cue": {
+       "word": "almonds",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.08,
+       "w": 0.46,
+       "h": 0.42
+      },
+      "enacts": "Presents 2 and 3 ratio tiles for almonds and raisins"
+     },
+     {
+      "kind": "equation",
+      "tex": "2:3 = 4:6",
+      "color": "ink",
+      "steady": true,
+      "cue": {
+       "word": "double",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.54,
+       "y": 0.14,
+       "w": 0.44,
+       "h": 0.34
+      },
+      "enacts": "Writes doubled equivalent ratio 2:3 = 4:6"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\times 2 \\quad \\text{both sides}",
+      "color": "gold",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "identical",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.16,
+       "y": 0.56,
+       "w": 0.68,
+       "h": 0.34
+      },
+      "enacts": "Reveals doubling rule locking both ratio terms together"
+     }
+    ]
+   },
+   {
+    "heading": "Finding the unit price",
+    "concept": "Ratios as living proportions",
+    "step": true,
+    "seconds": 30,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "active",
+    "beats": [
+     {
+      "text": "At the corner market, one bag holds three avocados for six dollars, while a second basket holds five avocados for nine dollars.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "You cannot compare six against nine directly, because the bags hold different counts.",
+      "delivery": "obstacle",
+      "actions": [
+       1
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Divide each total cost by its count to pull both deals down to one avocado each.",
+      "delivery": "hard_step",
+      "actions": [
+       2
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Now the comparison jumps right off the page: two dollars per avocado versus one dollar eighty. Even though nine dollars sounded pricier at first, buying the larger basket actually saves twenty cents on every single avocado.",
+      "delivery": "reveal",
+      "prePause": 0.35,
+      "actions": [
+       3
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "meter",
+      "color": "gold",
+      "props": {
+       "min": 0,
+       "max": 10,
+       "unit": "$",
+       "label": "Bag prices"
+      },
+      "init": {
+       "value": 6
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "nine",
+         "rule": "count"
+        },
+        "set": {
+         "value": 9
+        },
+        "dur": 0.9,
+        "ease": "morph"
+       }
+      ],
+      "cue": {
+       "word": "six",
+       "rule": "count"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.46,
+       "h": 0.42
+      },
+      "enacts": "Slides price gauge from 6 dollars to 9 dollars to show raw totals"
+     },
+     {
+      "kind": "math",
+      "tex": "6 \\neq 9 \\quad \\text{(unfair)}",
+      "color": "rose",
+      "preset": "pop",
+      "impact": "mistake",
+      "cue": {
+       "word": "directly",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.54,
+       "y": 0.08,
+       "w": 0.44,
+       "h": 0.32
+      },
+      "enacts": "Marks direct price comparison invalid in rose with mistake shake"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{6}{3} = 2 \\qquad \\frac{9}{5} = 1.80",
+      "color": "ink",
+      "steady": true,
+      "cue": {
+       "word": "Divide",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.06,
+       "y": 0.5,
+       "w": 0.88,
+       "h": 0.22
+      },
+      "enacts": "Divides both totals by avocado count to isolate unit prices"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\$1.80 < \\$2.00",
+      "color": "teal",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "eighty",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.74,
+       "w": 0.6,
+       "h": 0.22
+      },
+      "enacts": "Reveals cheaper unit price winning comparison"
+     }
+    ]
+   },
+   {
+    "heading": "Percent on one shared ruler",
+    "concept": "Percentages on a number line",
+    "seconds": 24,
+    "transition": "wipe",
+    "camera": "pan",
+    "focusMode": "all",
+    "metaphor": {
+     "id": "percent-milestone-timeline",
+     "why_this_visual": "A sweeping timeline ruler anchors 0%, 50%, 75%, and 100% cleanly on one scale."
+    },
+    "beats": [
+     {
+      "text": "Percent literally means per hundred, turning messy fractions into steps along one shared ruler.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Look at zero percent on the left, one hundred percent on the right, and fifty percent sitting squarely in the middle.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "When a jacket marked eighty dollars goes twenty five percent off, you step a quarter of the way back toward zero.",
+      "delivery": "story",
+      "actions": [
+       2
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "timeline",
+      "color": "teal",
+      "props": {
+       "events": [
+        {
+         "at": 0.0,
+         "label": "0%",
+         "sub": "$0"
+        },
+        {
+         "at": 0.5,
+         "label": "50%",
+         "sub": "$40"
+        },
+        {
+         "at": 0.75,
+         "label": "75%",
+         "sub": "$60"
+        },
+        {
+         "at": 1.0,
+         "label": "100%",
+         "sub": "$80"
+        }
+       ]
+      },
+      "init": {
+       "progress": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "zero",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "progress": 1,
+         "hl": 1
+        },
+        "dur": 1.8,
+        "ease": "editorial"
+       },
+       {
+        "cue": {
+         "word": "quarter",
+         "rule": "noun",
+         "beat": 2
+        },
+        "set": {
+         "hl": 2
+        },
+        "dur": 0.7,
+        "ease": "spring",
+        "sfx": "pop"
+       }
+      ],
+      "cue": {
+       "word": "ruler",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.04,
+       "w": 0.96,
+       "h": 0.48
+      },
+      "enacts": "Draws percent timeline ruler from 0% to 100% and highlights 50% and 75% stops"
+     },
+     {
+      "kind": "math",
+      "tex": "100\\% = \\text{whole}",
+      "color": "ink",
+      "steady": true,
+      "cue": {
+       "word": "hundred",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.56,
+       "w": 0.46,
+       "h": 0.36
+      },
+      "enacts": "Labels 100% as the full starting price"
+     },
+     {
+      "kind": "math",
+      "tex": "100\\% - 25\\% = 75\\%",
+      "color": "gold",
+      "preset": "pop",
+      "cue": {
+       "word": "twenty",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.5,
+       "y": 0.56,
+       "w": 0.48,
+       "h": 0.36
+      },
+      "enacts": "Shows subtracting 25% steps down to 75% remaining price"
+     }
+    ]
+   },
+   {
+    "heading": "Quartering cleanly",
+    "concept": "Percentages on a number line",
+    "step": true,
+    "seconds": 24,
+    "transition": "slideLeft",
+    "camera": "followActive",
+    "focusMode": "active",
+    "beats": [
+     {
+      "text": "First slice eighty dollars right in half to land at forty dollars, which marks fifty percent.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Slice that half in half again to find twenty dollars, giving your twenty five percent discount.",
+      "delivery": "hard_step",
+      "actions": [
+       1
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Subtract twenty from eighty, and the register rings up sixty dollars cleanly. Check your math in reverse too: sixty plus twenty recovers the original eighty dollar price tag.",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       2
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "fractionbar",
+      "color": "teal",
+      "props": {
+       "mode": "bar",
+       "label": "$80 split cleanly"
+      },
+      "init": {
+       "cuts": 2,
+       "shade": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "again",
+         "rule": "count",
+         "beat": 1
+        },
+        "set": {
+         "cuts": 4,
+         "shade": 3
+        },
+        "dur": 1.1,
+        "ease": "spring",
+        "sfx": "pop"
+       }
+      ],
+      "cue": {
+       "word": "slice",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.92,
+       "h": 0.44
+      },
+      "enacts": "Slices whole bar into halves and then quarters, shading 3/4 remaining"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\$80 \\div 4 = \\$20",
+      "color": "gold",
+      "steady": true,
+      "cue": {
+       "word": "twenty",
+       "rule": "count"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.54,
+       "w": 0.44,
+       "h": 0.36
+      },
+      "enacts": "Computes quarter slice of 80 as 20 dollars"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\$80 - \\$20 = \\$60",
+      "color": "teal",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "sixty",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.52,
+       "y": 0.54,
+       "w": 0.44,
+       "h": 0.36
+      },
+      "enacts": "Subtracts 20 from 80 to reveal final price 60 dollars"
+     }
+    ]
+   },
+   {
+    "heading": "Sentence syntax tree",
+    "concept": "Sentence trees keep subjects clear",
+    "seconds": 32,
+    "transition": "wipe",
+    "camera": "pullBack",
+    "focusMode": "all",
+    "mood": "resolve",
+    "metaphor": {
+     "id": "sentence-clause-tree",
+     "why_this_visual": "A hierarchical sentence tree splits noun phrase and verb phrase visually."
+    },
+    "beats": [
+     {
+      "text": "Even in English grammar, relationships beat guesswork every single time.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Take a simple sentence like \"Young runners chase the bus\" and trace how the pieces hang together.",
+      "delivery": "story",
+      "actions": [
+       1
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "The noun phrase sits on the left branch, naming who performs the action.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "The verb phrase sits on the right branch, carrying the action and the object it hits.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Once you map the tree cleanly, subject-verb agreement becomes obvious at a glance. Even when extra words appear between subject and verb, the tree shows right away which noun drives the action.",
+      "delivery": "recap",
+      "actions": [
+       4
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "tree",
+      "color": "teal",
+      "props": {
+       "nodes": [
+        {
+         "x": 0.5,
+         "y": 0.16,
+         "label": "Sentence"
+        },
+        {
+         "x": 0.24,
+         "y": 0.52,
+         "label": "Young runners",
+         "color": "teal"
+        },
+        {
+         "x": 0.76,
+         "y": 0.52,
+         "label": "chase the bus",
+         "color": "gold"
+        }
+       ],
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      "init": {
+       "draw": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "trace",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "draw": 1
+        },
+        "dur": 1.5,
+        "ease": "editorial"
+       },
+       {
+        "cue": {
+         "word": "noun",
+         "rule": "noun",
+         "beat": 2
+        },
+        "set": {
+         "hl": 1
+        },
+        "dur": 0.6,
+        "sfx": "pop"
+       },
+       {
+        "cue": {
+         "word": "verb",
+         "rule": "noun",
+         "beat": 3
+        },
+        "set": {
+         "hl": 2
+        },
+        "dur": 0.6,
+        "sfx": "pop"
+       }
+      ],
+      "cue": {
+       "word": "relationships",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.02,
+       "w": 0.92,
+       "h": 0.42
+      },
+      "enacts": "Draws sentence syntax tree and highlights noun phrase and verb phrase branches"
+     },
+     {
+      "kind": "write",
+      "text": "Young runners chase",
+      "color": "ink",
+      "preset": "settle",
+      "cue": {
+       "word": "Young",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.46,
+       "w": 0.44,
+       "h": 0.22
+      },
+      "enacts": "Writes sample clause with pen tip"
+     },
+     {
+      "kind": "arrow",
+      "color": "teal",
+      "preset": "stretch",
+      "cue": {
+       "word": "left",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.47,
+       "y": 0.48,
+       "w": 0.12,
+       "h": 0.18
+      },
+      "enacts": "Draws directional arrow linking subject to verb"
+     },
+     {
+      "kind": "math",
+      "tex": "\\text{Plural} \\to \\text{chase}",
+      "color": "gold",
+      "preset": "pop",
+      "cue": {
+       "word": "carrying",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.6,
+       "y": 0.46,
+       "w": 0.38,
+       "h": 0.22
+      },
+      "enacts": "Highlights plural subject matching plural verb form"
+     },
+     {
+      "kind": "write",
+      "text": "Map the tree: subject fits",
+      "color": "teal",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "obvious",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.72,
+       "w": 0.76,
+       "h": 0.24
+      },
+      "enacts": "Writes final sentence structure takeaway cleanly across full lower stage"
+     }
+    ]
+   }
+  ]
+ }
+}

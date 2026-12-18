@@ -92,7 +92,7 @@ function Chips({ s, a, w, h, t }) {
           </g>
         );
       })}
-      {a.caption && <T x={w / 2} y={h - 14} size={39} weight={600} fill={theme.muted}>{a.caption}</T>}
+      {a.caption && <T x={w / 2} y={h - 14} size={42} weight={600} fill={theme.muted}>{a.caption}</T>}
     </g>
   );
 }
@@ -112,14 +112,14 @@ function Meter({ s, a, w, h, t }) {
         return (
           <g key={i}>
             <line x1={mx} y1={y0 - 16} x2={mx} y2={y0 + bh + 16} stroke={theme.ink} strokeWidth={SW} />
-            <T x={mx} y={y0 + bh + 54} size={39} fill={theme.muted}>{m.label}</T>
+            <T x={mx} y={y0 + bh + 54} size={42} fill={theme.muted}>{m.label}</T>
           </g>
         );
       })}
-      <T x={lerp(x0 + 30, x0 + bw - 30, f)} y={y0 - 26} size={40} weight={700} fill={c} font={FONTS.display}>
+      <T x={lerp(x0 + 30, x0 + bw - 30, f)} y={y0 - 26} size={44} weight={700} fill={c} font={FONTS.display}>
         {`${Math.round(val)}${a.unit ?? ''}`}
       </T>
-      {a.label && <T x={w / 2} y={y0 - 82} size={39} fill={theme.muted}>{a.label}</T>}
+      {a.label && <T x={w / 2} y={y0 - 82} size={42} fill={theme.muted}>{a.label}</T>}
     </g>
   );
 }
@@ -156,7 +156,7 @@ function Tiles({ s, a, w, h, t }) {
           </g>
         );
       })}
-      {a.label && <T x={w / 2} y={y0 - 34} size={39} weight={600} fill={theme.muted}>{a.label}</T>}
+      {a.label && <T x={w / 2} y={y0 - 34} size={42} weight={600} fill={theme.muted}>{a.label}</T>}
     </g>
   );
 }
@@ -235,7 +235,7 @@ function Timeline({ s, a, w, h, t }) {
           <g key={i} transform={`translate(${x} ${y}) scale(${u})`}>
             <line x1={0} y1={0} x2={0} y2={up ? -68 : 68} stroke={hl ? theme.gold : theme.ink} strokeWidth={SW} />
             <circle r={hl ? 16 : 12} fill={hl ? theme.gold : theme.surface} stroke={hl ? theme.gold : theme.ink} strokeWidth={SW} />
-            <T x={0} y={up ? -90 : 112} size={39} weight={700} font={FONTS.display} fill={hl ? theme.goldText : theme.ink}>{e.label}</T>
+            <T x={0} y={up ? -90 : 112} size={42} weight={700} font={FONTS.display} fill={hl ? theme.goldText : theme.ink}>{e.label}</T>
             {e.sub && <T x={0} y={up ? -134 : 154} size={28} weight={600} fill={theme.muted} role="sub">{e.sub}</T>}
           </g>
         );
@@ -316,10 +316,10 @@ function Graph2({ s, a, w, h, t }) {
 
       <g clipPath={`url(#${clipId})`}>
         {gx.map((k, idx) => (
-          <line key={`gx${idx}`} x1={px(k)} y1={padT} x2={px(k)} y2={h - padB} stroke={theme.dot} strokeWidth={3} />
+          <line key={`gx${idx}`} x1={px(k)} y1={padT} x2={px(k)} y2={h - padB} stroke={theme.dot} strokeWidth={SW} />
         ))}
         {gy.map((k, idx) => (
-          <line key={`gy${idx}`} x1={padL} y1={py(k)} x2={w - padR} y2={py(k)} stroke={theme.dot} strokeWidth={3} />
+          <line key={`gy${idx}`} x1={padL} y1={py(k)} x2={w - padR} y2={py(k)} stroke={theme.dot} strokeWidth={SW} />
         ))}
         {showZeroY && <line x1={padL} y1={py(0)} x2={w - padR} y2={py(0)} stroke={theme.ink} strokeWidth={SW} />}
         {showZeroX && <line x1={px(0)} y1={padT} x2={px(0)} y2={h - padB} stroke={theme.ink} strokeWidth={SW} />}
@@ -350,13 +350,13 @@ function Graph2({ s, a, w, h, t }) {
         {hasPt && (
           <g transform={`translate(${px(X)} ${py(Y)})`}>
             <circle r={22} fill={theme.gold} opacity={0.22} />
-            <circle r={11} fill={theme.gold} stroke={theme.surface} strokeWidth={3} />
+            <circle r={11} fill={theme.gold} stroke={theme.surface} strokeWidth={SW} />
           </g>
         )}
       </g>
 
       {/* Crisp frame border & axis readouts outside clip */}
-      <rect x={padL} y={padT} width={w - padL - padR} height={h - padT - padB} fill="none" stroke={theme.line} strokeWidth={3} rx={8} />
+      <rect x={padL} y={padT} width={w - padL - padR} height={h - padT - padB} fill="none" stroke={theme.line} strokeWidth={SW} rx={8} />
       {gx.filter((_, i) => i % Math.max(1, Math.ceil(gx.length / 4)) === 0).map((k, idx) => (
         <T key={`tx${idx}`} x={px(k)} y={h - 10} size={32} weight={600} fill={theme.muted} role="sub">
           {fmtNum(k, stepX)}
@@ -369,7 +369,7 @@ function Graph2({ s, a, w, h, t }) {
       ))}
 
       {zoom > 1.05 && (
-        <T x={w - padR - 14} y={padT + 42} size={38} anchor="end" weight={700} fill={theme.teal} font={FONTS.mono}>
+        <T x={w - padR - 14} y={padT + 42} size={42} anchor="end" weight={700} fill={theme.teal} font={FONTS.mono}>
           {`${Math.round(zoom)}x`}
         </T>
       )}
@@ -377,7 +377,7 @@ function Graph2({ s, a, w, h, t }) {
         <T
           x={clamp(px(X) + 32, padL + 120, w - padR - 120)}
           y={Math.max(padT + 44, py(Y) - 42)}
-          size={39}
+          size={42}
           weight={700}
           fill={theme.goldText}
           font={FONTS.display}
@@ -421,7 +421,7 @@ function Shape({ s, a, w, h, t }) {
         return (
           <g key={`v${i}`} transform={`translate(${x} ${y}) scale(${u})`}>
             <circle r={10} fill={theme.ink} />
-            {a.labels?.[i] && <T x={ox} y={oy} size={38} font={FONTS.display} italic>{a.labels[i]}</T>}
+            {a.labels?.[i] && <T x={ox} y={oy} size={42} font={FONTS.display} italic>{a.labels[i]}</T>}
           </g>
         );
       })}
@@ -463,7 +463,7 @@ function FractionBar({ s, a, w, h, t }) {
         return <rect key={i} x={x0 + (i * bw) / cuts} y={y0} width={bw / cuts} height={bh} fill={theme.tealFill} fillOpacity={sh} stroke={theme.ink} strokeWidth={SW} />;
       })}
       <rect x={x0} y={y0} width={bw} height={bh} fill="none" stroke={theme.ink} strokeWidth={SW + 1} rx={4} />
-      {a.label && <T x={w / 2} y={y0 - 28} size={39} weight={600} fill={theme.muted}>{a.label}</T>}
+      {a.label && <T x={w / 2} y={y0 - 28} size={42} weight={600} fill={theme.muted}>{a.label}</T>}
     </g>
   );
 }
@@ -509,7 +509,7 @@ function Ladder({ s, a, w, h, t }) {
           <g key={`d${i}`} opacity={u}>
             <path d={`M${x} ${y1} C ${x + 52} ${y1}, ${x + 52} ${y2}, ${x + 8} ${y2}`} fill="none" stroke={theme.gold} strokeWidth={SW + 0.5} strokeLinecap="round" />
             <path d={`M${x + 22} ${y2 - 12} L${x + 6} ${y2} L${x + 24} ${y2 + 10}`} fill="none" stroke={theme.gold} strokeWidth={SW + 0.5} strokeLinecap="round" strokeLinejoin="round" />
-            <T x={x + 74} y={(y1 + y2) / 2 + 12} size={39} anchor="start" weight={700} fill={theme.goldText} font={FONTS.display}>{a.delta}</T>
+            <T x={x + 74} y={(y1 + y2) / 2 + 12} size={42} anchor="start" weight={700} fill={theme.goldText} font={FONTS.display}>{a.delta}</T>
           </g>
         );
       })}
@@ -539,7 +539,7 @@ function Turn({ s, a, w, h, t }) {
         return (
           <g key={k}>
             <line x1={px(k)} y1={y0 - 14} x2={px(k)} y2={y0 + 14} stroke={k === 0 ? theme.ink : theme.muted} strokeWidth={k === 0 ? 4.5 : 3.5} />
-            {major && <T x={px(k)} y={y0 + 58} size={39} weight={k === 0 ? 700 : 600} fill={k === 0 ? theme.ink : theme.muted}>{lab(k)}</T>}
+            {major && <T x={px(k)} y={y0 + 58} size={42} weight={k === 0 ? 700 : 600} fill={k === 0 ? theme.ink : theme.muted}>{lab(k)}</T>}
           </g>
         );
       })}
@@ -549,7 +549,7 @@ function Turn({ s, a, w, h, t }) {
       <path d={`M${hx(0.5)} ${hy(0.5)} L${tipX} ${tipY} L${hx(-0.5)} ${hy(-0.5)}`} fill="none" stroke={val < -0.05 ? theme.goldText : theme.teal} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />
       <circle cx={px(0)} cy={y0} r={12} fill={theme.ink} />
       <T x={tipX} y={Math.min(tipY, y0 - 34) - 28 + idle(t, 2, 2)} size={46} weight={700} fill={val < -0.05 ? theme.goldText : theme.teal} font={FONTS.display}>{lab(val)}</T>
-      {a.label && <T x={w / 2} y={h * 0.14} size={38} weight={700} fill={theme.muted} spacing={2}>{a.label}</T>}
+      {a.label && <T x={w / 2} y={h * 0.14} size={42} weight={700} fill={theme.muted} spacing={2}>{a.label}</T>}
     </g>
   );
 }
@@ -572,16 +572,16 @@ function Balance({ s, a, w, h, t }) {
           <line x1={0} y1={0} x2={-panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
           <line x1={0} y1={0} x2={panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
           <path d={`M${-panR} 115 Q0 148 ${panR} 115 Z`} fill={theme.surface} stroke={c} strokeWidth={SW} />
-          <T x={0} y={96} size={40} weight={700} font={FONTS.display} fill={theme.ink}>{s.leftLabel ?? a.leftLabel ?? '2x'}</T>
+          <T x={0} y={96} size={44} weight={700} font={FONTS.display} fill={theme.ink}>{s.leftLabel ?? a.leftLabel ?? '2x'}</T>
         </g>
         <g transform={`translate(${arm} 0) rotate(${-tilt})`}>
           <line x1={0} y1={0} x2={-panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
           <line x1={0} y1={0} x2={panR * 0.55} y2={115} stroke={theme.ink} strokeWidth={SW} />
           <path d={`M${-panR} 115 Q0 148 ${panR} 115 Z`} fill={theme.surface} stroke={c} strokeWidth={SW} />
-          <T x={0} y={96} size={40} weight={700} font={FONTS.display} fill={theme.ink}>{s.rightLabel ?? a.rightLabel ?? '6'}</T>
+          <T x={0} y={96} size={44} weight={700} font={FONTS.display} fill={theme.ink}>{s.rightLabel ?? a.rightLabel ?? '6'}</T>
         </g>
       </g>
-      {a.label && <T x={cx} y={h * 0.14} size={38} weight={700} fill={bal ? theme.teal : theme.muted}>{a.label}</T>}
+      {a.label && <T x={cx} y={h * 0.14} size={42} weight={700} fill={bal ? theme.teal : theme.muted}>{a.label}</T>}
     </g>
   );
 }
@@ -597,14 +597,14 @@ function Clock({ s, a, w, h, t }) {
       <circle cx={cx} cy={cy} r={r} fill={theme.surface} stroke={theme.ink} strokeWidth={SW + 1} />
       {[0, 3, 6, 9].map((hr) => {
         const ang = (hr / 12) * Math.PI * 2 - Math.PI / 2;
-        return <T key={hr} x={cx + Math.cos(ang) * (r * 0.76)} y={cy + Math.sin(ang) * (r * 0.76) + 12} size={39} weight={700} fill={theme.muted}>{hr || 12}</T>;
+        return <T key={hr} x={cx + Math.cos(ang) * (r * 0.76)} y={cy + Math.sin(ang) * (r * 0.76) + 12} size={42} weight={700} fill={theme.muted}>{hr || 12}</T>;
       })}
       <g transform={`translate(${cx} ${cy})`}>
         <line x1={0} y1={10} x2={0} y2={-r * 0.5} stroke={theme.gold} strokeWidth={7} strokeLinecap="round" transform={`rotate(${hrDeg})`} />
         <line x1={0} y1={12} x2={0} y2={-r * 0.74} stroke={theme.ink} strokeWidth={5} strokeLinecap="round" transform={`rotate(${minDeg})`} />
         <circle r={9} fill={c} />
       </g>
-      {(s.label ?? a.label) && <T x={cx} y={h - 14} size={38} weight={700} fill={c}>{s.label ?? a.label}</T>}
+      {(s.label ?? a.label) && <T x={cx} y={h - 14} size={42} weight={700} fill={c}>{s.label ?? a.label}</T>}
     </g>
   );
 }
@@ -624,7 +624,7 @@ function Vehicle({ s, a, w, h, t }) {
         return (
           <g key={m}>
             <line x1={mx} y1={yRoad - 12} x2={mx} y2={yRoad + 12} stroke={theme.muted} strokeWidth={SW} />
-            <T x={mx} y={yRoad + 56} size={39} weight={600} fill={theme.muted}>{m}</T>
+            <T x={mx} y={yRoad + 56} size={42} weight={600} fill={theme.muted}>{m}</T>
           </g>
         );
       })}
@@ -640,7 +640,7 @@ function Vehicle({ s, a, w, h, t }) {
           <line x1={-12} y1={0} x2={12} y2={0} stroke={theme.surface} strokeWidth={4} />
         </g>
       </g>
-      {(s.label ?? a.label) && <T x={w / 2} y={h * 0.16} size={38} weight={700} fill={c}>{s.label ?? a.label}</T>}
+      {(s.label ?? a.label) && <T x={w / 2} y={h * 0.16} size={42} weight={700} fill={c}>{s.label ?? a.label}</T>}
     </g>
   );
 }
@@ -658,14 +658,14 @@ function Person({ s, a, w, h, t }) {
       <g transform={`translate(${cx} ${gy - 74}) scale(${dir} 1)`}>
         <line x1={-10} y1={20} x2={-16} y2={74} stroke={theme.ink} strokeWidth={8} strokeLinecap="round" />
         <line x1={10} y1={20} x2={16} y2={74} stroke={theme.ink} strokeWidth={8} strokeLinecap="round" />
-        <rect x={-18} y={-28} width={36} height={52} rx={14} fill={c} stroke={theme.ink} strokeWidth={3} />
+        <rect x={-18} y={-28} width={36} height={52} rx={14} fill={c} stroke={theme.ink} strokeWidth={SW} />
         <line x1={-18} y1={-16} x2={-38} y2={16} stroke={theme.ink} strokeWidth={7} strokeLinecap="round" transform={`rotate(${arm} -18 -16)`} />
         <line x1={18} y1={-16} x2={38} y2={16} stroke={theme.ink} strokeWidth={7} strokeLinecap="round" transform={`rotate(${-arm} 18 -16)`} />
         <circle cx={0} cy={-54} r={22} fill={theme.ink} />
         <circle cx={7} cy={-56} r={3.5} fill={theme.surface} />
         <circle cx={-5} cy={-56} r={3.5} fill={theme.surface} />
       </g>
-      {(s.thought ?? a.label) && <T x={cx} y={h * 0.16} size={40} weight={700} fill={c}>{s.thought ?? a.label}</T>}
+      {(s.thought ?? a.label) && <T x={cx} y={h * 0.16} size={44} weight={700} fill={c}>{s.thought ?? a.label}</T>}
     </g>
   );
 }

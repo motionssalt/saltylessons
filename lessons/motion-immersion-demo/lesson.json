@@ -1,0 +1,501 @@
+{
+ "title": "Motion & Immersion Engine Demo (Round 3)",
+ "voice": "adrian",
+ "ttsModel": "s3-pro-free",
+ "syncVersion": 3,
+ "gateExempt": true,
+ "music": {
+  "enabled": true,
+  "mood": "curious",
+  "variant": 0
+ },
+ "sfx": "foley",
+ "formats": {
+  "long": [
+   {
+    "heading": "Three motion personalities",
+    "seconds": 14,
+    "transition": "slideLeft",
+    "camera": "followActive",
+    "focusMode": "active",
+    "beats": [
+     {
+      "text": "Every piece arrives with intention. Working math enters cleanly with editorial calm.",
+      "delivery": "hook",
+      "actions": [
+       0
+      ],
+      "pause": 0.3
+     },
+     {
+      "text": "Tactile labels pop with crisp overshoot, while answers drop and shake on impact!",
+      "delivery": "reveal",
+      "prePause": 0.25,
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.5
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "f(x) = x^2",
+      "color": "ink",
+      "steady": true,
+      "preset": "settle",
+      "cue": {
+       "word": "Working",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.08,
+       "w": 0.44,
+       "h": 0.32
+      },
+      "enacts": "Working equation glides smoothly onto canvas with editorial settle"
+     },
+     {
+      "kind": "visual",
+      "gen": "balance",
+      "props": {
+       "leftLabel": "x^2",
+       "rightLabel": "1"
+      },
+      "init": {
+       "tilt": -14
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "overshoot",
+         "rule": "count"
+        },
+        "set": {
+         "tilt": 0
+        },
+        "dur": 0.7,
+        "ease": "spring",
+        "sfx": "pop"
+       }
+      ],
+      "color": "teal",
+      "preset": "pop",
+      "cue": {
+       "word": "Tactile",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.52,
+       "y": 0.08,
+       "w": 0.44,
+       "h": 0.78
+      },
+      "enacts": "Balance scale springs into frame and levels out cleanly on cue"
+     },
+     {
+      "kind": "equation",
+      "tex": "f'(1) = 2",
+      "color": "teal",
+      "preset": "drop",
+      "impact": "reveal",
+      "cue": {
+       "word": "shake",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.52,
+       "w": 0.44,
+       "h": 0.32
+      },
+      "enacts": "Confirmed answer drops with squash and decaying 270ms impact shake"
+     }
+    ]
+   },
+   {
+    "heading": "Zoom through scales",
+    "seconds": 18,
+    "transition": "zoomThrough",
+    "camera": {
+     "mode": "zoomFocus",
+     "focusX": 0.38,
+     "focusY": 0.52,
+     "fromZoom": 1.0,
+     "toZoom": 1.28,
+     "fromSec": 3.2,
+     "toSec": 9.5
+    },
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now watch the curve of x squared near x equals one.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Zoom in closer—ten times, fifty times—and the bending curve visibly flattens into a straight line right against its tangent.",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       1
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "graph2",
+      "props": {
+       "fn": "x^2",
+       "xr": [
+        -2.5,
+        3.5
+       ],
+       "yr": [
+        -1,
+        6
+       ],
+       "focus": [
+        1,
+        1
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 0,
+       "x": 1,
+       "tangent": 0,
+       "zoom": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "curve",
+         "rule": "noun"
+        },
+        "set": {
+         "draw": 1
+        },
+        "dur": 1.4,
+        "ease": "editorial"
+       },
+       {
+        "cue": {
+         "word": "equals",
+         "rule": "noun"
+        },
+        "set": {
+         "tangent": 1
+        },
+        "dur": 0.8,
+        "ease": "editorial",
+        "sfx": "stroke"
+       },
+       {
+        "cue": {
+         "word": "ten",
+         "rule": "count",
+         "beat": 1
+        },
+        "set": {
+         "zoom": 12
+        },
+        "dur": 1.8,
+        "ease": "morph",
+        "sfx": "whoosh"
+       },
+       {
+        "cue": {
+         "word": "flattens",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "zoom": 75
+        },
+        "dur": 2.6,
+        "ease": "morph"
+       }
+      ],
+      "cue": {
+       "word": "curve",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.04,
+       "w": 0.62,
+       "h": 0.9
+      },
+      "enacts": "Draws parabola y=x^2, reveals tangent at x=1, and re-samples curve from 1x to 75x until straight"
+     },
+     {
+      "kind": "math",
+      "tex": "\\text{slope } = 2",
+      "color": "gold",
+      "preset": "pop",
+      "cue": {
+       "word": "tangent",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.67,
+       "y": 0.3,
+       "w": 0.3,
+       "h": 0.36
+      },
+      "enacts": "Displays tangent slope equation beside the zoomed-in straight line"
+     }
+    ]
+   },
+   {
+    "heading": "Real 3D cross-section",
+    "seconds": 18,
+    "transition": "wipe",
+    "camera": "static",
+    "mood": "resolve",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Some ideas live in depth, not flat lines. Rotate this three-dimensional cone smoothly in space.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "Slice through it at an angle, and the cross-section opens cleanly into a sharp ellipse.",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       1
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "scene3d",
+      "shape": "cone",
+      "props": {
+       "sliceTiltDeg": 28,
+       "sliceColor": "gold",
+       "label": "Conic slice: ellipse"
+      },
+      "color": "teal",
+      "init": {
+       "orbitDeg": 25,
+       "elevDeg": 24,
+       "camDist": 4.8,
+       "reveal": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "Rotate",
+         "rule": "noun"
+        },
+        "set": {
+         "orbitDeg": 115
+        },
+        "dur": 2.6,
+        "ease": "morph"
+       },
+       {
+        "cue": {
+         "word": "Slice",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "cut": 0.48,
+         "camDist": 4.1
+        },
+        "dur": 2.2,
+        "ease": "morph",
+        "sfx": "whoosh"
+       }
+      ],
+      "cue": {
+       "word": "depth",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.04,
+       "w": 0.6,
+       "h": 0.9
+      },
+      "enacts": "Renders Three.js 3D cone, orbits camera to 115 deg, and applies tilted clipping plane revealing ellipse"
+     },
+     {
+      "kind": "math",
+      "tex": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1",
+      "color": "gold",
+      "preset": "pop",
+      "impact": "reveal",
+      "cue": {
+       "word": "ellipse",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.64,
+       "y": 0.28,
+       "w": 0.34,
+       "h": 0.38
+      },
+      "enacts": "Pops ellipse formula synchronized with the glowing 3D cut contour"
+     }
+    ]
+   },
+   {
+    "heading": "3D surface and vehicles",
+    "seconds": 15,
+    "transition": "slideLeft",
+    "camera": "pullBack",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "From a curved 3D bowl surface rotating around us,",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.25
+     },
+     {
+      "text": "to concrete motion on a road and a turning clock, every visual earns its frame.",
+      "delivery": "recap",
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.55
+     }
+    ],
+    "actions": [
+     {
+      "kind": "scene3d",
+      "shape": "paraboloid",
+      "props": {
+       "label": "z = x^2 + y^2"
+      },
+      "color": "teal",
+      "init": {
+       "orbitDeg": 20,
+       "elevDeg": 28,
+       "camDist": 5.0,
+       "xProbe": 0.8,
+       "yProbe": 0.4
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "rotating",
+         "rule": "noun"
+        },
+        "set": {
+         "orbitDeg": 100,
+         "xProbe": -0.5,
+         "yProbe": 0.7
+        },
+        "dur": 2.5,
+        "ease": "morph"
+       }
+      ],
+      "cue": {
+       "word": "surface",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.06,
+       "w": 0.46,
+       "h": 0.84
+      },
+      "enacts": "Orbits a 3D paraboloid surface with moving probe sphere"
+     },
+     {
+      "kind": "visual",
+      "gen": "vehicle",
+      "props": {
+       "label": "velocity = +2"
+      },
+      "init": {
+       "x": 0.2,
+       "dir": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "road",
+         "rule": "noun"
+        },
+        "set": {
+         "x": 0.82
+        },
+        "dur": 1.8,
+        "ease": "editorial"
+       }
+      ],
+      "color": "teal",
+      "cue": {
+       "word": "motion",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.51,
+       "y": 0.06,
+       "w": 0.46,
+       "h": 0.4
+      },
+      "enacts": "Drives car across numbered road track"
+     },
+     {
+      "kind": "visual",
+      "gen": "clock",
+      "props": {
+       "label": "+60 min"
+      },
+      "init": {
+       "minutes": 0
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "clock",
+         "rule": "noun"
+        },
+        "set": {
+         "minutes": 60
+        },
+        "dur": 1.4,
+        "ease": "morph"
+       }
+      ],
+      "color": "gold",
+      "cue": {
+       "word": "turning",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.51,
+       "y": 0.5,
+       "w": 0.46,
+       "h": 0.4
+      },
+      "enacts": "Sweeps clock hands forward by one full hour"
+     }
+    ]
+   }
+  ]
+ }
+}
