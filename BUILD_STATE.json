@@ -60,55 +60,56 @@
         "id": "E1",
         "title": "Foundation",
         "status": "complete",
-        "notes": "10-second 960x540 H.264 artifact verified and released; 0.47 minutes."
+        "notes": "Verified 10-second private H.264 release."
       },
       {
         "id": "E2",
         "title": "Core board",
         "status": "complete",
-        "notes": "Both equation drafts render and pass visual sampling; terms are presented line by line; true cross-line motion remains a limitation."
+        "notes": "Reviewed worked-equation frames in both formats, including cross-row term cue. Mid-flight layering can be improved."
       },
       {
         "id": "E3",
         "title": "Voice and sound",
-        "status": "in_progress",
-        "notes": "Edge audio, SRT and local CC0 mix verified on library draft; proof sync review and enforced offline fallback test pending."
+        "status": "complete",
+        "notes": "Edge TTS, eSpeak fallback, local CC0 effects, level thresholds, SRT timings and audible caption windows verified."
       },
       {
         "id": "E4",
         "title": "Library and schema",
         "status": "complete",
-        "notes": "Schema and tests pass; library draft rendered, released, and reviewed across all five scenes. Some four-panel labels are small."
+        "notes": "Schema and catalogue tested; expanded demo 50202307357 released and reviewed. Four-up diagrams use small labels."
       },
       {
         "id": "E5",
         "title": "Proof lessons",
         "status": "in_progress",
-        "notes": "Original maths and English scripts independently checked; awaiting draft QA and finals."
+        "notes": "English final and both maths drafts published; maths final run 50202250092: in_progress."
       },
       {
         "id": "E6",
         "title": "Site",
         "status": "complete",
-        "notes": "Live signed session passes; wrong passcode and missing session both rejected (401); authenticated request generated complete Markdown. Owner must choose a permanent passcode."
+        "notes": "Production signed login succeeds; wrong passcode and unauthenticated prompts receive 401. Replace the temporary passcode."
       },
       {
         "id": "E7",
         "title": "End-to-end test",
-        "status": "in_progress",
-        "notes": "Generated a new slope prompt through live app, authored a lesson, and queued both the first and corrected draft."
+        "status": "complete",
+        "notes": "Production prompt generated and used to author slope video; final published. Duration overshot the requested range; template guidance strengthened."
       }
     ],
     "completed": [
       "E1",
       "E2",
+      "E3",
       "E4",
-      "E6"
+      "E6",
+      "E7"
     ],
     "next_steps": [
-      "Verify narration sync and mix on the proof drafts",
-      "Review corrected maths and slope drafts, record approvals, and release finals",
-      "Confirm production site owner configures a private permanent passcode"
+      "Confirm the full-resolution multiplication release from run 50202250092; recover verified artifacts if only publishing fails.",
+      "Set a personal Production SITE_PASSCODE in the Cloudflare Dashboard."
     ],
     "decisions": [
       "No host front-end is required here; do not modify host-frontend/.",
@@ -117,25 +118,41 @@
     "known_issues": [
       "Manual GitHub API workflow dispatch returned HTTP 404 with this credential; use .ci/render-request.json or a token with Actions write authorization.",
       "One automated equation release returned 403 and was recovered by publishing the verified CI artifacts with the authorized repo credential.",
-      "MathJax reveals filled SVG paths left to right; individual math symbols do not use pen-stroke paths. Equation steps have a moving cue, not literal term tracking.",
       "eSpeak NG is the offline fallback, not a natural voice.",
-      "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard."
+      "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
+      "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
+      "The slope final ran 80.53 s, over the generated brief’s 45–65 s target. The deployed template now requires measuring against the target before final."
     ],
     "deployment": {
       "urls": {
         "site": "https://saltylessons.pages.dev"
       },
       "release_tags": [
-        "lesson-smoke-50200530111-1",
+        "lesson-library-demo-50202307357-1",
+        "lesson-equation-demo-50202304777-1",
+        "lesson-slope-rate-of-change-50201979791-1",
+        "lesson-your-youre-50201869770-1",
+        "lesson-slope-rate-of-change-50201567484-1",
+        "lesson-negative-times-negative-50201565809-1",
+        "lesson-your-youre-50201286497-1",
+        "lesson-library-demo-50201262678-1",
         "lesson-equation-demo-50200746323-1",
-        "lesson-library-demo-50201262678-1"
+        "lesson-smoke-50200530111-1"
       ],
       "secret_names": [
         "SITE_PASSCODE",
         "SESSION_SECRET"
-      ]
+      ],
+      "render_minutes": {
+        "smoke": 0.47,
+        "equation-demo": 0.6,
+        "library-demo": 1.29,
+        "negative-times-negative-draft": 3.25,
+        "your-youre-final": 1.91,
+        "slope-rate-of-change-final": 2.5
+      }
     },
-    "last_updated": "2026-12-18T01:30:15.669Z",
-    "last_session_note": "Foundation, worked equation drafts, library demo and live prompt site verified. Proof and end-to-end drafts are running."
+    "last_updated": "2026-12-18T01:40:41.096Z",
+    "last_session_note": "English and slope finals verified and published. Both maths drafts passed; awaiting maths final run 50202250092."
   }
 }

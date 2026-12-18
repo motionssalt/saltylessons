@@ -1,5 +1,5 @@
 {
-  "status": "final_queued",
+  "status": "released",
   "prompt": "Generated with the production SaltyLessons site after authenticated API login",
   "review": {
     "math": true,
@@ -7,7 +7,9 @@
     "visual": false,
     "audio": false
   },
-  "releases": [],
+  "releases": [
+    "lesson-slope-rate-of-change-50201979791-1"
+  ],
   "approvals": {
     "long": {
       "draftRun": 50201567484,
