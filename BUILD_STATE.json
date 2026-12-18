@@ -2,46 +2,28 @@
   "project": "saltylessons",
   "repo": "motionssalt/saltylessons",
   "goal": "Content and delivery study of @calculusphile",
-  "status": "in_progress",
+  "status": "complete",
   "queue": [
-    {
-      "id": "R1",
-      "title": "Collect video list and pick sample",
-      "status": "pending",
-      "notes": ""
-    },
-    {
-      "id": "R2",
-      "title": "Analyse long videos",
-      "status": "pending",
-      "notes": ""
-    },
-    {
-      "id": "R3",
-      "title": "Analyse Shorts",
-      "status": "pending",
-      "notes": ""
-    },
-    {
-      "id": "R4",
-      "title": "Write REPORT.md",
-      "status": "pending",
-      "notes": ""
-    },
-    {
-      "id": "R5",
-      "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims",
-      "status": "pending",
-      "notes": ""
-    }
+    {"id": "R1", "title": "Collect video list and pick sample", "status": "complete", "notes": "Collected 9 regular uploads and selected 12 Shorts across newest, public-view, weak-view, and topic-diverse criteria."},
+    {"id": "R2", "title": "Analyse long videos", "status": "complete", "notes": "Processed all 9 regular uploads audiovisually; 7 are clearly long-form and 2 are short visual uploads."},
+    {"id": "R3", "title": "Analyse Shorts", "status": "complete", "notes": "Processed 11 of 12 Shorts audiovisually; one analyzer call failed with a 403 permission error and is explicitly marked inferred."},
+    {"id": "R4", "title": "Write REPORT.md", "status": "complete", "notes": "Report answers hook, structure, explanation, voice, attention, memory, packaging, performance, and weaknesses separately for regular uploads and Shorts."},
+    {"id": "R5", "title": "Write PLAYBOOK.md and SALTYLESSONS_RESEARCH.md, verify claims", "status": "complete", "notes": "Playbook and self-contained package written; local unit tests and GitHub Actions workflow added."}
   ],
-  "next_steps": [
-    "Finish selected video processing and synthesize the four research deliverables."
-  ],
+  "next_steps": [],
   "decisions": [
-    "Use only public, permitted sources; label each video claim watched, transcript only, or inferred."
+    "Use only public, permitted sources; label each video claim watched, transcript only, or inferred.",
+    "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
+    "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
+    "Treat public views as a packaging signal only; do not claim private retention causes.",
+    "Use the channel page’s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
   ],
-  "known_issues": [],
-  "last_updated": "2026-12-18T00:53:04.849973+00:00",
-  "last_session_note": "Processed DNSaITopkmE through audiovisual analyzer; committed immediately."
+  "known_issues": [
+    "YouTube transcript requests were blocked by IP restriction.",
+    "Direct video-page navigation returned an unusual-traffic page.",
+    "The analyzer failed for Short oVKv0ggFxEc with a 403 permission error; its entry contains no content claims.",
+    "Exact words-per-minute measurements and private retention data were unavailable."
+  ],
+  "last_updated": "2026-12-18T01:55:00+01:00",
+  "last_session_note": "All research deliverables written; validation tests and GitHub Actions workflow added. Run tests, commit, push, and verify the GitHub raw link."
 }

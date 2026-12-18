@@ -133,3 +133,13 @@
 - **Selection:** newest Short, physics topic.
 - **Metadata observed:** title `Nature Tries Every Path (Feynman's Sum Over Histories)`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/DNSaITopkmE.md`.
+
+## 2026-12-18 — synthesis and validation
+
+- All 21 selected items were processed sequentially through the built-in audiovisual analyzer and pushed one commit at a time.
+- Twenty items returned audiovisual analyses and are labelled `watched`. `oVKv0ggFxEc` returned a 403 permission error from the analyzer and is labelled `inferred`; its raw file contains the exact error and no content analysis.
+- YouTube transcript requests failed with the exact library result `IpBlocked`; direct video navigation later returned YouTube’s unusual-traffic page. The analyzer route was used because it could process the public URLs without inventing transcript text.
+- Exact words-per-minute values were not reported because no reliable transcript word count was available. Pace is described qualitatively and labelled as watched where the audiovisual analyzer observed it.
+- `research/REPORT.md`, `research/PLAYBOOK.md`, `research/SALTYLESSONS_RESEARCH.md`, and `research/videos.md` are complete.
+- Added `tests/validate_research.py` and `.github/workflows/research-validate.yml`. The tests check required files, 21 video URLs, evidence labels, report/playbook sections, and a complete queue.
+- The self-contained package uses relative links so it remains useful when downloaded from GitHub.
