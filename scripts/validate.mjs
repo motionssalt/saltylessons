@@ -6,6 +6,7 @@ import {mathSvg} from './math.mjs';
 const schema=JSON.parse(readFileSync('lessons/lesson.schema.json','utf8'));
 const validate=new Ajv({allErrors:true,strictRequired:false}).compile(schema);
 export function validateLesson(lesson){
+ if(lesson.ttsModel&&!/^gemini-/.test(lesson.ttsModel))throw Error(`Gemini TTS model required, got: ${lesson.ttsModel}`);
  if(!validate(lesson))throw Error(JSON.stringify(validate.errors));
  for (const [fmt,scenes] of Object.entries(lesson.formats))for(const scene of scenes){
   const refs=scene.beats?.flatMap(b=>b.actions??[]);

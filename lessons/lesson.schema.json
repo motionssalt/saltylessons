@@ -31,10 +31,13 @@
       "maxLength": 40
     },
     "ttsModel": {
-      "enum": [
-        "gemini-3.8-flash-tts",
-        "gemini-3.8-flash-lite-tts"
-      ]
+      "type": "string",
+      "pattern": "^gemini-",
+      "description": "Gemini TTS model (e.g. gemini-3.8-flash-tts)"
+    },
+    "storyboard": {
+      "type": "string",
+      "description": "Reference or summary linking to lessons/<slug>/STORYBOARD.md"
     }
   },
   "definitions": {

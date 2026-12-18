@@ -31,3 +31,10 @@ Reference reels: `lessons/motion-demo/lesson.json` (F4 motion presets/camera/imp
 - **Voice:** Gemini TTS (`gemini-3.8-flash-tts`, warm `Charon` voice) in `scripts/voice.py` with key rotation across `GEMINI_API_KEY_1..6` and `GEMINI_API_KEY_BACKUP` fallback only when all 6 fail. No robotic fallback: total failure aborts the render. Audio lines are cached by SHA-256 of `(model, voice, style, text)` in `.cache/voice/`.
 - **SFX:** Bundled CC0 sounds in `public/sfx/` (`write`, `stroke`, `pop`, `whoosh`, `hit`, `correct`, `wrong`). Impact actions pair automatically with `hit`/`correct`/`wrong`; pass `sfx: "none"` to silence an action.
 - **Final gate:** Before `quality=final`, record `approvals.<format>` in `lessons/<slug>/STATE.json` with `draftRun`, `lessonSha256`, and `math`, `facts`, `visual`, `audio`, `sync` set to `true` only after reviewing the draft MP4 frames and audio.
+
+## Mandatory Storyboard & Frame-Revision Workflow
+
+1. **Storyboard before JSON:** Create `lessons/<slug>/STORYBOARD.md` planning each scene's spoken line, `delivery` style, visual move, reason for the move, camera/transition, and sound. `scripts/final-gate.mjs` blocks `quality=final` if `STORYBOARD.md` is missing or empty.
+2. **Expressive motion & stories:** Avoid dumping actions at `start: 0` on static rows. Use spring presets (`pop`, `settle`, `drop`, `stretch`), camera moves (`pushIn`, `pan`, `pullBack`, `followActive`), `impact` bursts on mistakes/reveals, `carryId` cross-scene bridges, steady worked steps (`steady: true`), and layered story scenes (`car`, `person` reactions, `money`, `clock`, `scales`, `numberLine`).
+3. **Gemini TTS only:** Set `"voice": "Charon"` and `"ttsModel": "gemini-3.8-flash-tts"`, with `delivery` presets (`hook`, `obstacle`, `story`, `explain`, `hard_step`, `pre_reveal`, `reveal`, `practice`, `recap`), `prePause` before reveals, and `at` word anchors.
+4. **Inspect & revise before final:** Render `quality=draft`, extract and inspect frames across every scene for pacing, margins, clipping, overlaps, and sync. Revise until genuinely engaging, log frame-review `notes` and `revisions` in `STATE.json`, then run `quality=final`.

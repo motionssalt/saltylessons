@@ -1,12 +1,18 @@
 name: Deploy site and set passcode
+
 on:
+  push:
+    branches: [main]
+    paths: [site/**]
   workflow_dispatch:
     inputs:
       rotate_passcode:
         type: boolean
         default: true
+
 permissions:
   contents: read
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -23,7 +29,7 @@ jobs:
         with:
           node-version: '22'
       - name: Set passcode and fresh session secret
-        if: inputs.rotate_passcode
+        if: github.event_name == 'workflow_dispatch' && inputs.rotate_passcode
         run: |
           printf '%s' "$NEW_SITE_PASSCODE" | npx --yes wrangler@4.176.0 pages secret put SITE_PASSCODE --project-name saltylessons >/dev/null
           openssl rand -hex 32 | tr -d '\n' | npx --yes wrangler@4.176.0 pages secret put SESSION_SECRET --project-name saltylessons >/dev/null
@@ -33,10 +39,12 @@ jobs:
         run: |
           node build.mjs
           npx --yes wrangler@4.176.0 pages deploy public --project-name saltylessons --branch main
-      - name: Verify live passcode
+      - name: Verify live passcode and prompt template
         run: |
-          sleep 20
+          sleep 15
           bad=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"passcode":"definitely-wrong-passcode"}')
-          good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d @-)
-          echo "::notice::wrong=$bad new=$good"
-          test "$bad" = 401 && test "$good" = 200
+          cookie=$(mktemp)
+          good=$(jq -n --arg p "$NEW_SITE_PASSCODE" '{passcode:$p}' | curl -s -c "$cookie" -o /dev/null -w '%{http_code}' -X POST https://saltylessons.pages.dev/api/login -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d @-)
+          has_storyboard=$(curl -s -b "$cookie" -X POST https://saltylessons.pages.dev/api/prompt -H 'Origin: https://saltylessons.pages.dev' -H 'content-type: application/json' -d '{"title":"Test","subject":"Maths","length":"60 s","audience":"Teens","ideas":["Show first"]}' | grep -c 'STORYBOARD.md')
+          echo "::notice::wrong=$bad new=$good storyboard=$has_storyboard"
+          test "$bad" = 401 && test "$good" = 200 && test "$has_storyboard" -ge 1
