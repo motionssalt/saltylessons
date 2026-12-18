@@ -265,64 +265,79 @@
     "notes": "scripts/script-gate.mjs, tests/script-gate.test.mjs (7 tests incl. synthetic 1550-word lesson ~13 min; forced 2 min and 1.5x speed fail); wired into scripts/render.mjs before TTS (verbatim) and after TTS (duration/wpm/concept/step); schema caps relaxed; demo reels marked gateExempt"
    },
    {
+    "id": "G2b",
+    "title": "Switch voice to Fish Audio",
+    "status": "in_progress",
+    "notes": "Merged round 3 addition: FISH_AUDIO_API_KEY secret stored; probe, audition (>=6 voices + pre-release), provider + Gemini fallback, cache, 60s & 3m samples pending."
+   },
+   {
     "id": "G3",
     "title": "Sync system (forced alignment)",
-    "status": "complete",
-    "notes": "Verified on CI run 50286288699 (release lesson-sync-test-50286288699-1): real faster-whisper alignment, all 10 cue offsets inside windows (noun -190..-211ms, count -38..-66ms, punch +134..+158ms), cut silence 1503ms. Release step bug (dirs in gh release create) fixed."
+    "status": "in_progress",
+    "notes": "Verified on Gemini earlier (50286288699); must verify forced alignment & offsets on Fish Audio output for G2b."
    },
    {
     "id": "G4",
-    "title": "Light theme default",
+    "title": "Light theme default & phone legibility",
     "status": "in_progress",
-    "notes": "Tokens/fonts/background/phone floors committed (b7fa2ab, tests/theme.test.mjs). TODO: full-size frame review on phone-sized frame, retire dark board as default check, option for dark."
+    "notes": "Tokens/fonts committed; merged requirements remaining: delete KEEP THIS/recap card & small caption boxes, enforce text>=26/labels>=36/eq>=64/strokes>=3px, add automated frame-text scan + ~400px blur check, phone-frame review."
    },
    {
     "id": "G5",
     "title": "Motion system rebuilt",
     "status": "in_progress",
-    "notes": "engine/presets.mjs, motion-plan.mjs, parking, term reveal, shake limiter committed with tests. TODO: demo reel render of every preset + frame-sequence review."
+    "notes": "LottieFiles motion-design-skill fetched into reference/motion-design-skill/; presets/parking/term-reveal committed; demo reel render + frame-sequence review pending."
+   },
+   {
+    "id": "G5b",
+    "title": "Immersion (enacts, zoom scales, 3D layer)",
+    "status": "pending",
+    "notes": "Merged round 3 addition: enacts field + check, real camera zoom through scales, 3D scene layer on CI, per-cue visual review, demo."
    },
    {
     "id": "G6",
     "title": "Fresh visuals per lesson",
     "status": "pending",
-    "notes": ""
+    "notes": "freshness-check.mjs committed; verify all generators (incl. timelines, sentence trees) and back-to-back lessons sharing no hero visual."
    },
    {
     "id": "G7",
-    "title": "Sound: voice, foley, ambient music",
+    "title": "Sound: Fish voice, foley, ambient music",
     "status": "in_progress",
-    "notes": "Mixer + code-generated foley/music + loudness verified on CI (voice -14.0 LUFS, music -24.9 dB under voice, sfx -19 dB peak, audio stream present). TODO: per-lesson track variation check, silent-effects mode, CI loudness fail gate review."
+    "notes": "Mixer + foley + music committed; verify Fish Audio voice integration, per-lesson track variation, silent-effects mode, CI loudness fail gate."
    },
    {
     "id": "G8",
-    "title": "Benchmark scene (benchmark-3)",
-    "status": "complete",
-    "notes": "Released as benchmark-3 (run 50297034175, 9.99 render min): REAL whisper alignment (source=whisper), cue offsets in window (nouns -180..-213 ms, punch +150 ms), -14.2 LUFS, true peak -1.5 dBFS, 68.4 s for 164 words (ratio 0.89 of T_expected). rev1-rev3 logged in docs/FINDINGS.md."
+    "title": "Benchmark scene (merged round 3)",
+    "status": "pending",
+    "notes": "Earlier benchmark-3 (run 50297034175) predates G2b/G5b/merged rules; must rebuild benchmark with Fish Audio, G5b zoom + 3D, no KEEP THIS card, 3+ revisions, release under new tag (benchmark-3-v2)."
    },
    {
     "id": "G9",
     "title": "Remake proof lessons",
-    "status": "in_progress",
-    "notes": "lessons/negative-times-negative-v2 (1349-word script, 9 concepts, new ladder/turn generators) validates; draft render requested. TODO: review frames, storyboard, STATE approvals, final tagged release, teaser, your-youre-v2."
+    "status": "pending",
+    "notes": "negative-times-negative-v2 (>=8 min + teaser) & your-youre-v2 with Fish Audio, G4/G5/G5b/G6/G7, new release tags."
    },
    {
     "id": "G10",
     "title": "Make repeatable, deploy site",
     "status": "pending",
-    "notes": ""
+    "notes": "Update schema, docs/LIBRARY.md, PRE-RENDER CHECKLIST gate, site/template.md; deploy site & verify prompt + passcode."
    }
   ],
   "decisions": [
    "Margin editorial easing default for working text/equations/diagrams; spring (8-12% overshoot), squash/stretch and 4-8px impact shake (200-300ms, max once/20s) only for tactile objects, labels, answers, reveals, mistakes (Victor's explicit wants beat Margin).",
    "Where LottieFiles ms timings conflict with Appendix A, Appendix A wins.",
    "Credentials used only via env var + git credential helper; never written to files.",
-   "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected."
+   "Gate applies to every non-smoke lesson unless lesson.gateExempt (engine demo reels only). Lessons need lessons/<slug>/SCRIPT.md (verbatim input; \"## Concept:\" and \"### Step:\" markers); teaser uses SCRIPT.teaser.md and a 60-120 s rule instead of T_expected.",
+   "FISH_AUDIO_API_KEY stored as GitHub Actions secret; Fish Audio s3-pro-free is primary TTS with Gemini rotation as fallback.",
+   "Merged Round 3 benchmark will release under a new tag (benchmark-3-v2) rather than overwriting existing benchmark-3 release."
   ],
   "known_issues": [
    "Sandbox cannot download Actions artifacts/logs; use releases for every CI render."
   ],
-  "next_step": "Run 50299037685 failed on TTS 429; fix pushed (retry rounds + cache save on failure), request 35 re-run. Then review v2 draft frames; STATE.json approvals; final release; teaser; your-youre-v2; G10.",
-  "last_session_note": "Session 7: benchmark-3 verified; v2 draft TTS rate-limit fix."
+  "next_step": "G2b: probe Fish Audio API, verify docs.fish.audio, write docs/FISH_AUDIO_NOTES.md, audition 6+ voices and pre-release samples.",
+  "last_session_note": "Merged Round 3 brief ingested: FISH_AUDIO_API_KEY secret stored, LottieFiles skill fetched, queue updated with G2b and G5b.",
+  "last_updated": "2026-12-18T14:00:00Z"
  }
 }
