@@ -245,7 +245,7 @@ class GeminiTTSClient:
                     self.stats["keyRotations"] += 1
                     last_err = err_msg
                     if e.code in (429, 500, 502, 503, 504):
-                        time.sleep(min(4.0, 0.8 * (attempt + 1)))
+                        time.sleep(0.35)
                 except Exception as e:
                     err_msg = f"{label}: {type(e).__name__}"
                     print(f"[voice] {err_msg}; rotating key", file=sys.stderr)
@@ -272,8 +272,8 @@ class GeminiTTSClient:
 
         if last_err and "429" in last_err and model == DEFAULT_MODEL:
             alt_model = "gemini-3.8-flash-lite-tts"
-            print(f"[voice] Cooling down 12s after 429 burst and retrying with {alt_model}", file=sys.stderr)
-            time.sleep(12.0)
+            print(f"[voice] Cooling down 1.5s after 429 burst and retrying with {alt_model}", file=sys.stderr)
+            time.sleep(1.5)
             for label, key in self.primaries:
                 try:
                     self.stats["apiCalls"] += 1
