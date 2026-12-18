@@ -1,24 +1,17 @@
 {
-  "status": "released",
-  "review": {
-    "math": false,
-    "facts": false,
-    "visual": false,
-    "audio": false
-  },
-  "releases": [
-    "lesson-your-youre-50201286497-1",
-    "lesson-your-youre-50201869770-1"
-  ],
+  "slug": "your-youre",
+  "status": "approved",
+  "lessonSha256": "f9baa5687994e9b2d25921e1b1ba153859b1332f0b8258bf5d97e15af4f11fce",
   "approvals": {
     "long": {
-      "draftRun": 50201286497,
-      "lessonSha256": "97bf70e9263c4dc5af873086dcd76e894d7d612a386e2d68cca6e200ffce3572",
+      "draftRun": "50215983156",
+      "lessonSha256": "f9baa5687994e9b2d25921e1b1ba153859b1332f0b8258bf5d97e15af4f11fce",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
-      "sync": true
+      "sync": true,
+      "notes": "Visually verified all 6 scenes (rev2 + Actions draft 50215983156): rose cross over Your late, swap YOU ARE LATE right-side-up, YOUR bus StoryCar, visible gold underline under You're, 3s countdown clean exit, swap test recap + Solved character."
     }
   }
 }
