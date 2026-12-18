@@ -329,3 +329,6 @@ Alignment now passes; the ~45-beat lesson keeps hitting Gemini 429s across all k
 - Decisions: numerals spelled out in narration (two, two x) so Fish TTS and whisper alignment agree; the missing function in the source is shown on screen as y = x^2 on the word "function"; "Pause the video..." is narrated with an 8 s countdown.
 - Draft 1 (run 50368833372): 165.9 s vs T_expected 133 s (ratio 1.25), 44/44 sync ok, 24/24 blur crisp, -14.04 LUFS. Frame review found the speedometer label overlapping the car track tick "0". Draft 2 (run 50371182403) fixed it with 23/23 TTS cache hits.
 - Known weaknesses: vehicle generator always draws a -2..2 track, which has no meaning for a car on a road; fraction equations render smaller than single-line ones because they are height-limited; Hershey "write" has no exclamation mark, so "Correct" appears without "!".
+
+## Differentiation final release
+Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.25), 44/44 sync ok, -14.1 LUFS, TP -1.8 dBFS, 23/23 cache hits, 7.96 render min. Remaining weakness: pacing runs long relative to script timestamps; no teaser (input format was long).

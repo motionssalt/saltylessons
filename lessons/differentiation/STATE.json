@@ -58,5 +58,15 @@
    "sync": true,
    "notes": "Inspected end-of-scene frames of all 8 scenes plus cue frames from draft runs 50368833372 and 50371182403: car drives slow then fast while speedometer fills 20 to 60 km/h; distance curve draws and tangent glides to slope 2.5 at t=4.2 (0.6 t = 2.52); y=x^2 parabola, power rule formula, 2x1=2, 2-1=1, dy/dx=2x, practice y=x^3 with 8 s ring, dy/dx=3x^2 all correct. Scene 1 label overlap fixed in rev 2. 44/44 sync ok, 24/24 blur crisp, 100% whisper alignment, -14.04 LUFS, music -23.29 dB, SFX -21.0 dBFS, 279 words 165.9 s vs T_expected 133 s (ratio 1.25)."
   }
+ },
+ "release": {
+  "tag": "differentiation",
+  "url": "https://github.com/motionssalt/saltylessons/releases/tag/differentiation",
+  "mp4": "https://github.com/motionssalt/saltylessons/releases/download/differentiation/differentiation-long.mp4",
+  "runId": "50373244507",
+  "durationSec": 165.9,
+  "T_expected": 133,
+  "renderMinutes": 7.96,
+  "syncChecks": "44/44 ok"
  }
 }

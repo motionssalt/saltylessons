@@ -384,7 +384,7 @@
  },
  "last_updated": "2026-12-18T19:36:56.908235Z",
  "differentiation_lesson": {
-  "status": "final_render_requested",
+  "status": "complete",
   "slug": "differentiation",
   "queue": [
    {
@@ -411,7 +411,8 @@
    {
     "id": "L5",
     "title": "Approvals + HISTORY + final 1080p render",
-    "status": "in_progress"
+    "status": "complete",
+    "notes": "Final render run 50373244507 succeeded; release tag differentiation; 165.9s, 1920x1080, -14.1 LUFS, TP -1.8, 23/23 TTS cache hits, 7.96 render min."
    }
   ],
   "decisions": [
@@ -420,6 +421,11 @@
    "'Pause the video...' treated as narration with 8 s countdown.",
    "No teaser (input format long), no scene3d (not needed, faster CI).",
    "host-frontend/index.html already exists and was left untouched; site/ untouched."
+  ],
+  "release": "https://github.com/motionssalt/saltylessons/releases/tag/differentiation",
+  "known_issues": [
+   "Duration 165.9s is ratio 1.25 of T_expected 133s (inside 0.85-1.35 gate) because narration pacing and an 8s practice countdown run longer than the script timestamps.",
+   "Source script omitted the function after \"Suppose we have the function:\"; y=x^2 was added on screen."
   ]
  }
 }
