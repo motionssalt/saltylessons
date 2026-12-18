@@ -490,5 +490,49 @@
    "Build a concise kinetic-demo lesson (long + teaser in sarah) to verify K1 (both formats same signature voice), K2 (kinetic typography + momentum + parallax + energy report), and K3 (docs_read gate) together without wasting Actions minutes."
   ],
   "next_step": "Fix Round 4 complete."
+ },
+ "fix_round_5": {
+  "status": "in_progress",
+  "started": "2026-12-18",
+  "queue": [
+   {
+    "id": "B1",
+    "title": "The Expressive Blueprint stage",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "B2",
+    "title": "The no-excuses build stage",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "B3",
+    "title": "Blueprint-versus-video verification gate",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "B4",
+    "title": "Docs, docs_read gate, and live site prompt",
+    "status": "pending",
+    "notes": ""
+   },
+   {
+    "id": "B5",
+    "title": "Two proof lessons end to end",
+    "status": "pending",
+    "notes": ""
+   }
+  ],
+  "decisions": [
+   "Credentials used only via env vars/GIT_ASKPASS; redacted in docs/FIX_ROUND_5_PROMPT.md.",
+   "host-frontend/index.html already exists and is copied verbatim to the applet /index.html per HARD RULE.",
+   "docs/DECISIONS.md does not exist in repo; decisions are recorded in BUILD_STATE.json and docs/FINDINGS.md.",
+   "Two proof lessons will cover distinct subjects and levels: college-level maths (with adrian) and primary-level English (with sarah), both using fresh metaphors distinct from HISTORY.json."
+  ],
+  "known_issues": [],
+  "next_step": "B1: Design Expressive Blueprint schema, validator, and checks."
  }
 }

@@ -404,3 +404,11 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - **Live site:** `https://saltylessons.pages.dev`
 - **Render minutes (Round 4 completed runs):** `10.27` (draft-1) + `9.35` (draft-3) + `7.45` (final) = `27.07` min.
 - **Remaining weaknesses:** `longestStillnessSec` reaches `12.17 s` (long scene 0) / `13.6 s` (teaser scene 2) due to cue spacing and reading holds; `kinetic-demo` renders `sarah` only (`adrian` covered in audition & Round 3 finals); transition contact sheets briefly show the top terracotta progress rule sliding during `zoomThrough`/`matchCut`.
+
+## 2026-12-18 — Fix Round 5 started (Expressive Blueprint stage)
+- Cloned `motionssalt/saltylessons` via `git` over HTTPS with `GIT_ASKPASS` reading `$GH_TOKEN` (HTTP 200 on `GET /repos/motionssalt/saltylessons`; admin/push/pull permissions true). Credentials never stored in repo, remote URL, or logs.
+- Read `BUILD_STATE.json`, `docs/BUILD_PROMPT.md`, `docs/FINDINGS.md` (in full), `docs/START_HERE.md`, `docs/QUALITY_GATE.md`, `docs/LIBRARY.md`, `docs/VIDEO_CRAFT_GUIDE.md`, `site/template.md`, `scripts/render.mjs`, `scripts/final-gate.mjs`, `scripts/docs-gate.mjs`, `scripts/validate.mjs`, `.github/workflows/render.yml`, `.github/workflows/deploy-site.yml`.
+- Note: `docs/DECISIONS.md` does not exist; decisions are tracked in `BUILD_STATE.json` and `docs/FINDINGS.md`.
+- `host-frontend/index.html` exists and was copied verbatim to the applet `/index.html` per HARD RULE.
+- Installed npm dependencies (`npm ci`, 213 packages). Tools available: Node `v22.24.0`, npm `10.9.9`, Python `3.11.2`, `ffmpeg`, `git`, `curl`. No Chromium binary present in sandbox yet (CI runs full 1080p renders).
+- Saved redacted prompt copy to `docs/FIX_ROUND_5_PROMPT.md` and added `fix_round_5` queue (`B1..B5`) to `BUILD_STATE.json`.
