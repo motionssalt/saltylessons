@@ -285,3 +285,6 @@ av==14.2.0 pin fixed the alignment install. Release benchmark-3: alignment sourc
 
 ## G9 v2 draft failure (run 50299037685): Gemini TTS 429 on every key
 A ~60-beat lesson exhausted all six keys plus backup within one pass; synthesize() failed after a single key round and the job-level cache was not saved on failure, so no progress carried over. Fixes: voice.py synthesize() now retries whole key rounds with growing cool-downs (8..60 s, 9 rounds); render.yml splits the voice cache into restore + save (save runs with if: always()) so each retry run keeps the clips already generated. Decision: no robotic fallback (kept).
+
+## G9 v2 draft failure 2 (run 50301519171): alignment matched only 75%
+TTS retry rounds worked (clips generated), but the sign-rule script is full of numbers. faster-whisper writes numerals ("-3", "+6", "30") while the verbatim script spells them ("minus three", "thirty"), so the word match fell under the 0.8 floor. Fix: align.expand_asr() turns numerals into spoken words (minus/plus prefix, 0..999999) and splits the time evenly, before mapping; tests in tests/test_align.py. The 0.8 floor stays: a low match still fails the render instead of falling back to an estimate.

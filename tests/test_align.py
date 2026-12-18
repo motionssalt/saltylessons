@@ -33,3 +33,17 @@ class AlignTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestNumeralExpansion(unittest.TestCase):
+    def test_expand_digits_and_signs(self):
+        import align
+        out = align.expand_asr([("-3", 0.0, 1.0), ("times", 1.0, 1.5), ("30", 1.5, 2.5), ("11.", 2.5, 3.0), ("+6", 3.0, 4.0)])
+        self.assertEqual([w for w, _, _ in out], ["minus", "three", "times", "thirty", "eleven", "plus", "six"])
+        self.assertAlmostEqual(out[0][2], 0.5)
+
+    def test_numeral_beat_now_matches(self):
+        import align
+        words = align.script_words("Minus three times minus two is plus six.")
+        asr = align.expand_asr([("Minus", 0, .4), ("3", .4, .8), ("times", .8, 1.1), ("-2", 1.1, 1.8), ("is", 1.8, 2.0), ("+6.", 2.0, 2.8)])
+        self.assertEqual(align.match_ratio(align.map_asr_to_script(words, asr, 3.0)), 1.0)

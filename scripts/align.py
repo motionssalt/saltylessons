@@ -14,6 +14,40 @@ def script_words(text: str):
 def _key(w: str) -> str:
     return re.sub(r"[^a-z0-9]", "", w.lower())
 
+
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+def number_words(n: int):
+    """0..999999 as a list of spoken words (no hyphens, no 'and')."""
+    if n < 20:
+        return [_ONES[n]]
+    if n < 100:
+        return [_TENS[n // 10]] + ([] if n % 10 == 0 else [_ONES[n % 10]])
+    if n < 1000:
+        return [_ONES[n // 100], "hundred"] + ([] if n % 100 == 0 else number_words(n % 100))
+    return number_words(n // 1000) + ["thousand"] + ([] if n % 1000 == 0 else number_words(n % 1000))
+
+_NUM = re.compile(r"^([+\-\u2212\u2013])?(\d{1,6})(?:[.,]\d+)?$")
+
+def expand_asr(asr):
+    """Whisper writes numerals ('-3', '30'); the script spells them ('minus three', 'thirty').
+    Expand numerals to spoken words, splitting the word's time evenly (run 50301519171: 75% match on sign-rule beats)."""
+    out = []
+    for w, st, en in asr:
+        raw = w.strip().strip(".,;:!?\"'()")
+        m = _NUM.match(raw)
+        if not m:
+            out.append((w, st, en)); continue
+        words = []
+        if m.group(1):
+            words.append("plus" if m.group(1) == "+" else "minus")
+        words += number_words(int(m.group(2)))
+        step = (en - st) / len(words)
+        for k, x in enumerate(words):
+            out.append((x, st + k * step, st + (k + 1) * step))
+    return out
+
 def map_asr_to_script(words, asr, duration):
     """words: script tokens. asr: [(word, start, end)]. Returns [{w,start,end,matched}] for every script word.
     Unmatched script words are spread between matched neighbours proportionally to character length."""
@@ -68,7 +102,7 @@ def align_beat(wav: Path, text: str, duration: float):
             return d["words"], d["source"]
         # a cached "estimate" is never trusted: retry real alignment (the model may simply not have been installed that time)
     try:
-        asr = _transcribe(wav)
+        asr = expand_asr(_transcribe(wav))
         mapped = map_asr_to_script(words, asr, duration)
         if match_ratio(mapped) < 0.8:
             raise RuntimeError(f"alignment matched only {match_ratio(mapped):.0%} of script words")
