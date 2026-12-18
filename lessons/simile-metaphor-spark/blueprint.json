@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "slug": "simile-metaphor-spark",
+  "format": "long",
+  "aspect": "1920x1080",
+  "title": "Similes & Metaphors: Painting Pictures With Words",
+  "level": "Primary school",
+  "voice": "sarah",
+  "imaginationRuleAcknowledged": true,
+  "summary": "Primary-level English lesson introducing similes as glowing LIKE/AS comparison bridges and metaphors as 3D-converged spotlight fusions, plus a 2-second worked test sentence.",
+  "beats": [
+    {
+      "id": "B001",
+      "sceneHeading": "Plain To Vivid",
+      "sceneIndex": 0,
+      "concept": "plain_vs_simile",
+      "narration": "A plain sentence simply tells you what happened. Watch it suddenly come alive when we paint with a vivid comparison.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Open cream paper presents a plain sentence that brightens with warm terracotta accents beneath a kinetic headline.",
+        "drawOrder": ["kinetic headline sweeps top", "plain sentence writes steady", "terracotta highlight pops on alive"],
+        "palette": "cream #FAF7F2, charcoal ink #1A1A1A, muted #7A7873, terracotta #E75E2E",
+        "sizes": "kinetic headline >= 52px, sentence >= 48px"
+      },
+      "camera": {
+        "moves": ["push"],
+        "when": "as the sentence wakes up",
+        "why": "Draws young readers gently into the storytelling moment."
+      },
+      "motion": {
+        "techniques": ["kineticType", "drawLive", "stagger", "parallax"],
+        "feel": "Opening a freshly inked picture book page."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "fadePaper", "motivation": "Opens on a crisp fresh storybook page." },
+        "out": { "type": "matchCut", "motivation": "Carries the words straight into the comparison bridge." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "paper", "word": "plain", "moment": "Story page opens softly" },
+          { "cue": "chime", "word": "alive", "moment": "Bright shimmer when comparison wakes" }
+        ],
+        "music": "Playful curious bed enters softly at -24 dB."
+      },
+      "sync": [
+        { "word": "plain", "rule": "noun", "visual": "Plain sentence appears" },
+        { "word": "alive", "rule": "punch", "visual": "Warm highlight sparks around headline" }
+      ],
+      "wowFactor": "A quiet grey sentence lighting up with warmth the instant comparison arrives.",
+      "complexity": "medium",
+      "status": "planned"
+    },
+    {
+      "id": "B002",
+      "sceneHeading": "The Simile Bridge",
+      "sceneIndex": 1,
+      "concept": "plain_vs_simile",
+      "narration": "Say the runner moved like lightning. Notice that magic bridge word, like. A simile builds a glowing arch between two very different things using like or as, so your brain sees both pictures side by side without confusing them.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Two medallions RUNNER (cobalt) and LIGHTNING (terracotta) connect across a live-drawn suspension arch bridge stamped with a glowing LIKE keystone badge.",
+        "drawOrder": ["RUNNER medallion pops left", "LIGHTNING medallion pops right", "golden bridge arch draws across", "LIKE keystone badge snaps at peak", "SIMILE headline stamps above"],
+        "palette": "cream #FAF7F2, cobalt #2E50E9 runner, terracotta #E75E2E lightning and arch, ink #1A1A1A",
+        "sizes": "medallion labels >= 40px, keystone badge >= 44px, headline >= 52px"
+      },
+      "camera": {
+        "moves": ["follow", "pull"],
+        "when": "as the glowing bridge spans left to right",
+        "why": "Follows the arch connection then steps back to reveal both picture worlds side by side."
+      },
+      "motion": {
+        "techniques": ["morph", "drawLive", "bounce", "secondaryMotion"],
+        "feel": "Playful wooden suspension bridge arcing cleanly between two islands."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "matchCut", "motivation": "Extends directly from the opening sentence." },
+        "out": { "type": "slideLeft", "motivation": "Carries the bridge visual cleanly to the next simile." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "stroke", "word": "bridge", "moment": "Bridge arch draws across the gap" },
+          { "cue": "pop", "word": "like", "moment": "LIKE keystone snaps into place" },
+          { "cue": "chime", "word": "simile", "moment": "SIMILE headline locks" }
+        ],
+        "music": "Lifts playfully on bridge completion."
+      },
+      "sync": [
+        { "word": "lightning", "rule": "noun", "visual": "Right medallion illuminates" },
+        { "word": "bridge", "rule": "noun", "visual": "Arch spans smoothly across" },
+        { "word": "simile", "rule": "punch", "visual": "Kinetic SIMILE stamp pops above arch" }
+      ],
+      "wowFactor": "Watching the word LIKE physically become a suspension bridge keystone joining two separate pictures.",
+      "complexity": "extreme",
+      "status": "planned"
+    },
+    {
+      "id": "B003",
+      "sceneHeading": "Another Simile Bridge",
+      "sceneIndex": 2,
+      "concept": "plain_vs_simile",
+      "narration": "Her laugh sparkled as bright as morning water. Two vivid images linked across a friendly bridge.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "ComparisonBridge swaps cleanly to LAUGH (cobalt) and WATER (terracotta) joined by an AS keystone arch.",
+        "drawOrder": ["LAUGH and WATER medallions settle", "AS keystone arch sweeps overhead", "gentle wave caption AS pops"],
+        "palette": "cream #FAF7F2, cobalt #2E50E9 laugh, terracotta #E75E2E water, ink #1A1A1A",
+        "sizes": "medallion labels >= 40px, keystone badge >= 44px"
+      },
+      "camera": {
+        "moves": ["pan"],
+        "when": "left to right across the arch",
+        "why": "Guides young eyes smoothly from laugh across AS into morning water."
+      },
+      "motion": {
+        "techniques": ["arcCarry", "drawLive", "kineticType"],
+        "feel": "Sunlight skipping softly over quiet morning ripples."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "slideLeft", "motivation": "Continues the simile family seamlessly." },
+        "out": { "type": "zoomThrough", "motivation": "Pushes straight into the keystone to break it into 3D space." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "paper", "word": "laugh", "moment": "New bridge labels appear" },
+          { "cue": "chime", "word": "water", "moment": "Sparkling water lock" }
+        ],
+        "music": "Calm bright underscore at -24 dB."
+      },
+      "sync": [
+        { "word": "laugh", "rule": "noun", "visual": "Left medallion settles" },
+        { "word": "bright", "rule": "punch", "visual": "AS keystone lights up" }
+      ],
+      "wowFactor": "Showing in one glance that AS plays the exact same friendly bridge role as LIKE.",
+      "complexity": "medium",
+      "status": "planned"
+    },
+    {
+      "id": "B004",
+      "sceneHeading": "Fuse In 3D Space",
+      "sceneIndex": 3,
+      "concept": "metaphor_fuse",
+      "narration": "Now dare to snap away the bridge. Watch what happens in three-dimensional space when we pull the words straight together with no like and no as. The runner is a bolt of lightning.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Inside a sunlit Three.js 3D stage, two separate angled vectors (cobalt and terracotta) pull smoothly together until they fuse collinearly into one unified radiant bolt ray under kinetic slam RUNNER = LIGHTNING.",
+        "drawOrder": ["3D stage opens with two separate angled rays", "camera orbits around gap", "rays swing smoothly together into one unified bolt", "kinetic RUNNER = LIGHTNING slams above"],
+        "palette": "cream #FAF7F2, cobalt #2E50E9 ray, terracotta #E75E2E bolt ray, muted axes",
+        "sizes": "projected axis labels >= 44px, kinetic slam >= 48px"
+      },
+      "camera": {
+        "moves": ["orbit", "push"],
+        "when": "as the two 3D idea rays converge",
+        "why": "True orbital depth proves the separate rays merge into a single shared axis from every angle."
+      },
+      "motion": {
+        "techniques": ["morph", "snap", "kineticType", "impactShake"],
+        "feel": "Two stage spotlights sweeping through dark air until they lock onto one blazing beam."
+      },
+      "threeD": {
+        "object": "Two distinct 3D idea vectors (runner and lightning) converging collinearly into one bolt axis",
+        "material": "Matte studio cobalt and terracotta 3D arrows with clean directional lighting",
+        "action": "Orbits from -32 deg to +45 deg while matrixT interpolates both angled vectors into one unified bolt",
+        "angle": "Azimuth -32 to +45 deg, elevation 20 to 30 deg, distance 5.0 to 4.35",
+        "why3dBeats2d": "3D depth makes two separate angled ideas physically swinging together into one single beam unforgettable for young learners."
+      },
+      "transitions": {
+        "in": { "type": "zoomThrough", "motivation": "Snaps directly out of the 2D bridge into open volume." },
+        "out": { "type": "matchCut", "motivation": "Settles the fused beam cleanly back onto cream paper." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "hit", "word": "snap", "moment": "Crisp bridge snap" },
+          { "cue": "stroke", "word": "together", "moment": "Smooth 3D convergence glide" },
+          { "cue": "correct", "word": "bolt", "moment": "Bright fusion lock chime" }
+        ],
+        "music": "Swells +2.5 dB on fusion peak."
+      },
+      "sync": [
+        { "word": "snap", "rule": "punch", "visual": "Impact beat marks broken bridge" },
+        { "word": "three-dimensional", "rule": "noun", "visual": "3D stage orbits open" },
+        { "word": "together", "rule": "count", "visual": "Separate rays pull collinearly together" },
+        { "word": "bolt", "rule": "punch", "visual": "Kinetic slam locks unified metaphor" }
+      ],
+      "wowFactor": "Two separate 3D rays swinging through space and fusing into one blazing lightning bolt.",
+      "complexity": "extreme",
+      "status": "planned"
+    },
+    {
+      "id": "B005",
+      "sceneHeading": "One Spotlight Beam",
+      "sceneIndex": 4,
+      "concept": "metaphor_fuse",
+      "narration": "That bold leap is a metaphor. Instead of keeping two pictures side by side, a metaphor fuses them together into one unforgettable beam of light, turning an ordinary everyday moment directly into something vivid, surprising, and extraordinary.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "ComparisonBridge switches into spotlight fusion mode: the bridge disappears and RUNNER and LIGHTNING slide seamlessly together beneath a warm glowing spotlight cone and kinetic title METAPHOR.",
+        "drawOrder": ["METAPHOR kinetic title reveals above", "medallions glide inward to overlap", "warm terracotta spotlight cone shines down"],
+        "palette": "cream #FAF7F2, terracotta #E75E2E spotlight cone, cobalt #2E50E9 fused edge, ink #1A1A1A",
+        "sizes": "kinetic headline >= 52px, fused labels >= 40px"
+      },
+      "camera": {
+        "moves": ["pull"],
+        "when": "as the fused spotlight settles",
+        "why": "Gives the dramatic metaphor definition clean breathing room."
+      },
+      "motion": {
+        "techniques": ["morph", "kineticType", "overshoot", "secondaryMotion"],
+        "feel": "Theater spotlight clicking crisply onto center stage."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "matchCut", "motivation": "Carries the 3D fusion into clean editorial 2D form." },
+        "out": { "type": "wipe", "motivation": "Opens fresh paper for the two-second test step." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "chime", "word": "metaphor", "moment": "METAPHOR reveal chime" },
+          { "cue": "paper", "word": "fuses", "moment": "Smooth inward slide" }
+        ],
+        "music": "Warm uplifting resolve chord."
+      },
+      "sync": [
+        { "word": "metaphor", "rule": "punch", "visual": "METAPHOR kinetic title locks" },
+        { "word": "fuses", "rule": "count", "visual": "Medallions merge under spotlight cone" }
+      ],
+      "wowFactor": "The very same bridge widget losing its arch and shining as one bold theater spotlight.",
+      "complexity": "high",
+      "status": "planned"
+    },
+    {
+      "id": "B006",
+      "sceneHeading": "Two-Second Test",
+      "sceneIndex": 5,
+      "concept": "test_sentence",
+      "narration": "Let us test a new sentence: the classroom was a buzzing beehive. Scan carefully for like or as. Neither word is hiding inside. Because the bridge is completely gone, this sentence fuses classroom and beehive directly, making it a pure metaphor.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Steady test sentence sits at top; rose crosses mark missing LIKE and AS badges; below it ComparisonBridge fuses CLASSROOM and BEEHIVE directly under one spotlight with kinetic verdict PURE METAPHOR.",
+        "drawOrder": ["test sentence writes steady", "missing LIKE/AS checks cross out rose", "ComparisonBridge fuses CLASSROOM and BEEHIVE", "PURE METAPHOR stamps bright"],
+        "palette": "cream #FAF7F2, charcoal ink #1A1A1A, rose #C62845 crosses, terracotta #E75E2E spotlight",
+        "sizes": "sentence >= 48px, verdict >= 46px, fused labels >= 40px"
+      },
+      "camera": {
+        "moves": ["follow"],
+        "when": "drops smoothly from sentence check to fused verdict",
+        "why": "Walks young readers step by step through the detective scan."
+      },
+      "motion": {
+        "techniques": ["editorial", "drawLive", "snap", "morph", "bounce"],
+        "feel": "Detective magnifying stamp revealing the clear answer."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "wipe", "motivation": "Clean testing board." },
+        "out": { "type": "slideLeft", "motivation": "Moves straight into final side-by-side comparison." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "pencil", "word": "Scan", "moment": "Scanning line sweeps across" },
+          { "cue": "wrong", "word": "Neither", "moment": "Confirms no bridge word found" },
+          { "cue": "correct", "word": "metaphor", "moment": "Verdict chime locks" }
+        ],
+        "music": "Focused curious rhythm lifts into resolve."
+      },
+      "sync": [
+        { "word": "beehive", "rule": "noun", "visual": "Full test sentence completes" },
+        { "word": "Neither", "rule": "count", "visual": "Rose crosses cancel LIKE and AS" },
+        { "word": "metaphor", "rule": "punch", "visual": "PURE METAPHOR spotlight verdict locks" }
+      ],
+      "wowFactor": "Live detective elimination snapping straight into a glowing fused beehive verdict.",
+      "complexity": "high",
+      "status": "planned"
+    },
+    {
+      "id": "B007",
+      "sceneHeading": "Pick Your Spark",
+      "sceneIndex": 6,
+      "concept": "choose_your_spark",
+      "narration": "Whenever you write, pick the tool that fits your mood. Use a simile with like or as when you want a gentle, playful hint. Use a bold metaphor when you want one picture to leap straight into another.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Balanced split showcase pairing the arched SIMILE bridge (left, cobalt) alongside the fused METAPHOR spotlight (right, terracotta).",
+        "drawOrder": ["left SIMILE bridge pops", "right METAPHOR spotlight illuminates"],
+        "palette": "cream #FAF7F2, cobalt #2E50E9 simile bridge, terracotta #E75E2E metaphor spotlight",
+        "sizes": "labels >= 42px, generous 8% margins"
+      },
+      "camera": {
+        "moves": ["pan", "pull"],
+        "when": "left for simile, right for metaphor, centered to finish",
+        "why": "Highlights each tool individually then frames both choices together."
+      },
+      "motion": {
+        "techniques": ["stagger", "secondaryMotion", "kineticType"],
+        "feel": "Writer choosing smoothly between a soft brush and a bold sparkler."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "slideLeft", "motivation": "Smooth editorial summary layout." },
+        "out": { "type": "matchCut", "motivation": "Holds calm warmth into the final sentence." }
+      },
+      "sound": {
+        "sfx": [
+          { "cue": "pop", "word": "simile", "moment": "Left bridge highlights" },
+          { "cue": "chime", "word": "metaphor", "moment": "Right spotlight shines" }
+        ],
+        "music": "Cheerful warm resolve."
+      },
+      "sync": [
+        { "word": "simile", "rule": "noun", "visual": "Left arched bridge highlights" },
+        { "word": "metaphor", "rule": "noun", "visual": "Right fused spotlight shines" }
+      ],
+      "wowFactor": "Both original visual metaphors shining side by side in crisp editorial symmetry.",
+      "complexity": "high",
+      "status": "planned"
+    },
+    {
+      "id": "B008",
+      "sceneHeading": "Bright Pictures",
+      "sceneIndex": 7,
+      "concept": "choose_your_spark",
+      "narration": "Both tools turn quiet, flat grey sentences into bright moving pictures that your readers can truly feel and remember long after the last line fades gently away from the page.",
+      "emotion": "reflective",
+      "energy": "low",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Wide open cream canvas holding warm kinetic typography Bright moving pictures with calm margins.",
+        "drawOrder": ["kinetic phrase reveals calmly", "subtle terracotta accent bar settles"],
+        "palette": "cream #FAF7F2, charcoal ink #1A1A1A, terracotta #E75E2E, cobalt #2E50E9",
+        "sizes": "kinetic headline >= 54px, bottom 18% completely clear"
+      },
+      "camera": {
+        "moves": ["pull"],
+        "when": "across the closing line",
+        "why": "Soft storybook exhale letting the takeaway settle."
+      },
+      "motion": {
+        "techniques": ["kineticType", "editorial", "parallax"],
+        "feel": "Closing the back cover of a favorite picture book."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": { "type": "matchCut", "motivation": "Calm visual resolve." },
+        "out": { "type": "fadePaper", "motivation": "Gentle fade to silence." }
+      },
+      "sound": {
+        "sfx": [],
+        "music": "Music resolves warmly and fades gently to silence."
+      },
+      "sync": [
+        { "word": "bright", "rule": "punch", "visual": "Closing phrase illuminates warmly" }
+      ],
+      "wowFactor": "Quiet open paper leaving young writers excited to paint their own pictures.",
+      "complexity": "low",
+      "status": "planned"
+    }
+  ]
+}
