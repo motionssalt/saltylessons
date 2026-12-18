@@ -2,7 +2,7 @@
 
 ## STEP 0 — access
 
-GitHub repository: `motionssalt/saltylessons` (private).
+GitHub repository: `motionssalt/saltylessons` (public).
 `GITHUB_PAT = <PASTE_GITHUB_PAT>` is a placeholder. Prefer an existing GitHub login. If a token is needed, supply a repo-scoped token through a secure runtime secret, never paste real credentials into this prompt or put them in files, URLs, logs, commits, or client code.
 
 ## HARD RULE: NO APPLET WORK. USE THE PREBUILT HOST FRONT-END FROM THE REPO
@@ -51,4 +51,4 @@ Write `lessons/<slug>/lesson.json`:
 2. Render a `draft` via Actions (`Render lesson` or `.ci/render-request.json` with `lesson`, `format`, `quality: "draft"`, `request`). Watch with `gh run list -w render.yml`.
 3. Download or extract frames and contact sheets across **every scene** of the draft MP4. Check visual hierarchy, readable margins on a phone, zero collisions/clipping, impact timing, camera framing, audio levels, and caption sync. Revise the storyboard/lesson and re-render drafts (log changes per revision in `STATE.json` and `FINDINGS.md`) until quality meets the benchmark bar (`lessons/benchmark/`). Measure draft duration against `length`; tighten script if needed rather than speeding playback.
 4. Record `approvals.<format>` in `lessons/<slug>/STATE.json` with `draftRun`, current `lesson.json` SHA-256, all 5 boolean checks (`math`, `facts`, `visual`, `audio`, `sync`), and descriptive frame-review `notes`. `scripts/final-gate.mjs` prohibits `quality=final` without both `STORYBOARD.md` and current frame-review approval.
-5. Repeat with `quality=final`. Outputs (MP4, MP3, SRT, metrics) appear in a **new** private GitHub Release tagged `lesson-<slug>-<run id>-<attempt>`. Do not overwrite earlier releases. Reply with direct release MP4 links and honest remaining weaknesses.
+5. Repeat with `quality=final`. Outputs (MP4, MP3, SRT, metrics) appear in a **new** GitHub Release tagged `lesson-<slug>-<run id>-<attempt>`. Do not overwrite earlier releases. Reply with direct release MP4 links and honest remaining weaknesses.

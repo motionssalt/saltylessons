@@ -215,3 +215,6 @@
 - **Repeatable quality pipeline (`F8`):**
   - Enforced `STORYBOARD.md` + non-empty frame-review `notes` in `scripts/final-gate.mjs` and Gemini `ttsModel` check in `lessons/lesson.schema.json` + `scripts/validate.mjs`; added `tests/quality-gate.test.mjs` (13/13 tests pass).
   - Updated `docs/LIBRARY.md` and `site/template.md` and pushed `deploy-site.yml` (run `50217961961` succeeded; live `/api/login` wrong=401 new=200 and live `/api/prompt` confirmed returning the updated storyboard + motion + Gemini TTS brief).
+
+## 2026-12-18 — Repo made public
+- Scanned full git history across all commits (`0` credential hits), then switched `motionssalt/saltylessons` visibility to `public` (`private: false`). Verified unauthenticated GitHub web (`200`) and release asset downloads (`302`), and updated `site/template.md`.
