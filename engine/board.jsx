@@ -51,6 +51,6 @@ export function LessonBoard({scene,vertical,index,total}){
   <text x={pad} y={height-(vertical?117:38)} fontSize={vertical?26:21} fill={theme.muted} letterSpacing="3">{String(index+1).padStart(2,'0')} / {String(total).padStart(2,'0')}</text>
  </svg>
  {scene.audio&&<Audio src={staticFile(scene.audio)}/>}
- {scene.actions.map((a,i)=>a.audio&&<Sequence key={i} from={Math.round(a.start*fps)} durationInFrames={Math.max(1,Math.round((a.seconds??1)*fps))}><Audio loop={a.kind==='write'} volume={a.kind==='write'?.11:.17} src={staticFile(a.audio)}/></Sequence>)}
+ {scene.actions.map((a,i)=>a.audio&&<Sequence key={i} from={Math.round(a.start*fps)} durationInFrames={Math.max(1,Math.round((a.seconds??Math.min(1.6,Math.max(.35,scene.seconds-a.start-.15)))*fps))}><Audio loop={['write','math','equation'].includes(a.kind)} volume={['write','math','equation'].includes(a.kind)?.09:.14} src={staticFile(a.audio)}/></Sequence>)}
  </AbsoluteFill>;
 }

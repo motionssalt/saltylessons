@@ -3,14 +3,38 @@ import {selectComposition,renderMedia} from '@remotion/renderer';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {inputs} from './inputs.mjs';
 import {mathSvg} from './math.mjs';
+import {captions} from './captions.mjs';
+import {execFileSync} from 'node:child_process';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {mkdtemp,rm} from 'node:fs/promises';
 const requested=inputs(...process.argv.slice(2));
 const lesson=JSON.parse(await readFile(`lessons/${requested.slug}/lesson.json`,'utf8'));
 const started=Date.now();
-const serveUrl=await bundle({entryPoint:'engine/index.jsx'});
 await mkdir('out',{recursive:true});
 const outputs=[];
+const tracks={};
+const providers={};
 for(const format of requested.formats){
   const scenes=lesson.formats?.[format];
+  if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
+  if(!scenes)continue;
+  const temp=await mkdtemp(join(tmpdir(),"salty-"));
+  try {
+    const src=join(temp,"src.json"),dest=join(temp,"ready.json");
+    await writeFile(src,JSON.stringify(scenes));
+    execFileSync("python3",["scripts/voice.py",src,dest,requested.slug,format],{stdio:"inherit",timeout:360000});
+    tracks[format]=JSON.parse(await readFile(dest,"utf8"));
+    providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
+    for(const scene of tracks[format]) for(const a of scene.actions){
+      const sound=a.sfx??({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",recap:"correct"}[a.kind]);
+      if(sound)a.audio=`sfx/${sound}.wav`;
+    }
+  } finally {await rm(temp,{force:true,recursive:true});}
+}
+const serveUrl=await bundle({entryPoint:"engine/index.jsx"});
+for(const format of requested.formats){
+  const scenes=tracks[format];
   if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
   const ready=scenes?.map(scene=>({...scene,actions:scene.actions.map(a=>({...a,...(a.tex?{math:mathSvg(a.tex)}:{})}))}));
   const inputProps={lesson:ready?{title:lesson.title,scenes:ready}:lesson,format,durationInFrames:ready?.reduce((sum,s)=>sum+Math.round(s.seconds*30),0)};
@@ -18,7 +42,8 @@ for(const format of requested.formats){
   const name=`${requested.slug}-${format}.mp4`;
   await renderMedia({serveUrl,composition,codec:'h264',inputProps,outputLocation:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:2});
   outputs.push(name);
+  if(ready){const srt=`${requested.slug}-${format}.srt`;await writeFile(`out/${srt}`,captions(ready));outputs.push(srt);}
 }
-const metrics={...requested,outputs,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
+const metrics={...requested,outputs,providers,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
 await writeFile('out/render-metrics.json',JSON.stringify(metrics,null,2)+'\n');
 console.log(metrics);
