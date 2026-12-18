@@ -275,12 +275,16 @@ def chunk_text(text: str, max_chars: int = 500) -> list[str]:
     return chunks
 
 
-def format_fish_chunk(chunk: str, delivery: str | None = None, custom_tags: str | None = None, add_break: bool = False) -> str:
+def format_fish_chunk(chunk: str, delivery: str | None = None, custom_tags: str | list | tuple | None = None, add_break: bool = False) -> str:
     tags = []
     if delivery and delivery in DELIVERY_FISH_TAGS:
         tags.append(DELIVERY_FISH_TAGS[delivery])
     if custom_tags:
-        for t in re.findall(r"\[[a-zA-Z0-9\s_-]{1,32}\]", custom_tags):
+        if isinstance(custom_tags, (list, tuple)):
+            raw_tags = " ".join(str(x) for x in custom_tags if x is not None)
+        else:
+            raw_tags = str(custom_tags)
+        for t in re.findall(r"\[[a-zA-Z0-9\s_-]{1,32}\]", raw_tags):
             if t not in tags:
                 tags.append(t)
     prefix = (" ".join(tags) + " ") if tags else ""
@@ -754,7 +758,9 @@ class VoiceProvider:
                 alias, _, _ = resolve_fish_voice(voice)
                 return wav_path, dur, islands, f"fish:{fish_model}:{alias}"
             except Exception as e:
-                fish_err = str(e)
+                fish_err = f"{type(e).__name__}: {e}"
+                if fish_err not in self.fish.stats["errors"]:
+                    self.fish.stats["errors"].append(fish_err)
                 print(f"[voice] Fish Audio failed ({fish_err}); falling back to Gemini TTS", file=sys.stderr)
         elif not want_gemini and not self.fish.api_key:
             fish_err = "FISH_AUDIO_API_KEY missing"
