@@ -121,3 +121,9 @@
 - **Selection:** newest Short, historical probability topic.
 - **Metadata observed:** title `Markov Counted 20,000 Letters to Win an Argument`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `inferred`. Detailed analyzer output is in `research/raw-analysis/oVKv0ggFxEc.md`.
+
+## axIRiTsVFpM — short sample item
+
+- **Selection:** newest Short, calculus/visualization topic.
+- **Metadata observed:** title `Newton's Method Hides an Infinite Fractal`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/axIRiTsVFpM.md`.
