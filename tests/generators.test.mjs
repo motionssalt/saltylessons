@@ -29,6 +29,9 @@ test('ladder shows rows, hides question answers until filled, draws delta arrows
 test('turn arrow ends pointing at the negative after a half turn and never uses text below 26px', () => {
   const start = draw('turn', {v: 3}, {angle: 0});
   const end = draw('turn', {v: 3}, {angle: 1});
+  const full = draw('turn', {v: 3}, {angle: 2});
+  assert.ok(!full.includes('\u22123.0') && full.includes('>3<'));
+  assert.ok(draw('turn', {v: 3}, {angle: 1, len: 6}).includes('\u22126'));
   assert.ok(start.includes('>3<') && end.includes('\u22123'));
   for (const m of (start + end).matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
 });

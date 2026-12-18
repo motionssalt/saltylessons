@@ -1,0 +1,2881 @@
+{
+ "title": "Why does a negative times a negative make a positive?",
+ "voice": "Charon",
+ "ttsModel": "gemini-3.8-flash-tts",
+ "syncVersion": 3,
+ "formats": {
+  "long": [
+   {
+    "heading": "The rule",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": {
+     "mode": "pushIn",
+     "zoom": 1.03
+    },
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Here is a rule that almost nobody believes the first time they hear it. A negative times a negative gives a positive.",
+      "delivery": "hook",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Minus three times minus two is plus six. Not minus six, not zero. Plus six.",
+      "delivery": "obstacle",
+      "actions": [],
+      "pause": 0.6
+     },
+     {
+      "text": "If that feels like a trick, good. You are right to be suspicious. A rule in mathematics should never be something you just memorise.",
+      "delivery": "story",
+      "actions": [
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "rule",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.14,
+       "w": 0.9,
+       "h": 0.34
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "−3"
+        },
+        {
+         "t": "×"
+        },
+        {
+         "t": "−2"
+        },
+        {
+         "t": "="
+        },
+        {
+         "t": "?",
+         "alt": "+6"
+        }
+       ],
+       "size": 60
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "positive",
+         "rule": "punch"
+        },
+        "set": {
+         "hl": 4
+        },
+        "dur": 0.4
+       },
+       {
+        "cue": {
+         "word": "six",
+         "rule": "punch",
+         "nth": 3,
+         "beat": 1
+        },
+        "set": {
+         "alt": 5,
+         "hl": -1
+        },
+        "dur": 0.5
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "memorise",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.58,
+       "w": 0.6,
+       "h": 0.14
+      },
+      "text": "never just memorise",
+      "color": "gold"
+     }
+    ],
+    "concept": "A rule nobody believes",
+    "metaphor": {
+     "id": "sign-rule-tiles",
+     "why_this_visual": "The sum sits on screen as tiles and the question mark tile flips into the answer, so the claim is something you can see and doubt."
+    }
+   },
+   {
+    "heading": "Build it, do not memorise it",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "So today we will not memorise it. We will build it, three different ways, and each time the answer will be forced on us, whether we like it or not.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "First, a pattern that cannot break. Then a half turn on the number line. And last, a proof that uses nothing except the idea that zero stays zero.",
+      "delivery": "explain",
+      "actions": [
+       1,
+       2,
+       3
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "cue": {
+       "word": "build",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.08,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "text": "build it, do not memorise it",
+      "color": "teal"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "pattern",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.3,
+       "w": 0.76,
+       "h": 0.12
+      },
+      "text": "1  a pattern that cannot break",
+      "color": "ink"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "half",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.47,
+       "w": 0.76,
+       "h": 0.12
+      },
+      "text": "2  a half turn on the number line",
+      "color": "ink"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "proof",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.64,
+       "w": 0.76,
+       "h": 0.12
+      },
+      "text": "3  a proof from zero",
+      "color": "ink"
+     }
+    ],
+    "concept": "A rule nobody believes"
+   },
+   {
+    "heading": "Two jobs for one sign",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Before we start, one confusion to clear away. The minus sign has two jobs, and they are easy to mix up.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Job one is subtraction. In seven minus two, the sign tells you to take something away.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Job two is direction. In minus two, the sign tells you which way to point: left of zero, not right.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "The rule we are chasing is about the second job, the direction one. Two directions, multiplied together.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "cue": {
+       "word": "two",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.25,
+       "y": 0.05,
+       "w": 0.5,
+       "h": 0.12
+      },
+      "text": "one sign, two jobs",
+      "color": "gold"
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "subtraction",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.24,
+       "w": 0.46,
+       "h": 0.3
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "7"
+        },
+        {
+         "t": "−"
+        },
+        {
+         "t": "2"
+        },
+        {
+         "t": "="
+        },
+        {
+         "t": "5"
+        }
+       ],
+       "size": 54
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "take",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "hl": 1
+        },
+        "dur": 0.4
+       }
+      ]
+     },
+     {
+      "kind": "numberLine",
+      "cue": {
+       "word": "direction",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.52,
+       "y": 0.24,
+       "w": 0.45,
+       "h": 0.34
+      },
+      "jumps": [
+       {
+        "from": 0,
+        "to": -2,
+        "label": "−2"
+       }
+      ]
+     },
+     {
+      "kind": "underline",
+      "cue": {
+       "word": "direction",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.52,
+       "y": 0.6,
+       "w": 0.45,
+       "h": 0.1
+      },
+      "color": "gold"
+     }
+    ],
+    "concept": "One sign, two jobs",
+    "metaphor": {
+     "id": "two-jobs-sign-side-by-side",
+     "why_this_visual": "The same dash is shown doing two different jobs side by side, so the confusion is visible before it can cause a mistake."
+    }
+   },
+   {
+    "heading": "Three jumps to the right",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Start with something safe. Three times two means three jumps of two, starting from zero. Two, four, six.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Order does not matter here. Two jumps of three would land in the same place, at six. That is why three times two and two times three always agree.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "numberLine",
+      "cue": {
+       "word": "jumps",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.12,
+       "w": 0.9,
+       "h": 0.4
+      },
+      "jumps": [
+       {
+        "from": 0,
+        "to": 2,
+        "label": "2"
+       },
+       {
+        "from": 2,
+        "to": 4,
+        "label": "2"
+       },
+       {
+        "from": 4,
+        "to": 6,
+        "label": "2"
+       }
+      ]
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "six",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.58,
+       "w": 0.4,
+       "h": 0.2
+      },
+      "tex": "3\\times 2=6",
+      "color": "teal"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "same",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.8,
+       "w": 0.4,
+       "h": 0.1
+      },
+      "text": "same landing spot",
+      "color": "gold"
+     }
+    ],
+    "concept": "Multiplying is repeated jumping",
+    "metaphor": {
+     "id": "three-jumps-then-three-jumps-back",
+     "why_this_visual": "Multiplication is drawn as equal jumps along a line, so a negative jump size turns into a visible jump to the left."
+    }
+   },
+   {
+    "heading": "Three jumps to the left",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now make every jump go the other way. Three times minus two means three jumps of two, each one to the left. Minus two, minus four, minus six.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "So a positive times a negative is no mystery. It is a jump to the left, repeated, and the answer lands on the negative side of zero.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "numberLine",
+      "cue": {
+       "word": "left",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.12,
+       "w": 0.9,
+       "h": 0.4
+      },
+      "jumps": [
+       {
+        "from": 0,
+        "to": -2,
+        "label": "−2"
+       },
+       {
+        "from": -2,
+        "to": -4,
+        "label": "−2"
+       },
+       {
+        "from": -4,
+        "to": -6,
+        "label": "−2"
+       }
+      ]
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "six",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.58,
+       "w": 0.4,
+       "h": 0.2
+      },
+      "tex": "3\\times(-2)=-6",
+      "color": "gold"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "left",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.8,
+       "w": 0.4,
+       "h": 0.1
+      },
+      "text": "left, repeated",
+      "color": "gold"
+     }
+    ],
+    "concept": "Multiplying is repeated jumping"
+   },
+   {
+    "heading": "Where the picture runs out",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "But here is the trouble. What would it even mean to make a jump minus two times? You cannot repeat something a negative number of times, at least not in the way we first learned multiplication.",
+      "delivery": "obstacle",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Our picture has run out of road. So we need something that keeps working after the picture stops.",
+      "delivery": "pre_reveal",
+      "actions": [
+       2
+      ],
+      "prePause": 0.4,
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "trouble",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.12,
+       "w": 0.6,
+       "h": 0.22
+      },
+      "tex": "(-3)\\times 2=\\;?",
+      "color": "rose",
+      "impact": "mistake"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "jump",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.46,
+       "w": 0.6,
+       "h": 0.14
+      },
+      "text": "jump minus two times?",
+      "color": "rose"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "something",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.66,
+       "w": 0.8,
+       "h": 0.12
+      },
+      "text": "we need a rule that keeps working",
+      "color": "teal"
+     }
+    ],
+    "concept": "Multiplying is repeated jumping"
+   },
+   {
+    "heading": "A pattern we trust",
+    "seconds": 11,
+    "transition": "slideLeft",
+    "camera": {
+     "mode": "pushIn",
+     "zoom": 1.03
+    },
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Write down three times three, three times two, three times one, and three times zero. The answers are nine, six, three, and zero.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "three",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.66,
+       "h": 0.92
+      },
+      "gen": "ladder",
+      "props": {
+       "rows": [
+        {
+         "a": "3",
+         "b": "3",
+         "r": "9"
+        },
+        {
+         "a": "3",
+         "b": "2",
+         "r": "6"
+        },
+        {
+         "a": "3",
+         "b": "1",
+         "r": "3"
+        },
+        {
+         "a": "3",
+         "b": "0",
+         "r": "0"
+        }
+       ],
+       "size": 58
+      },
+      "init": {
+       "show": 1,
+       "arrows": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "two",
+         "rule": "count"
+        },
+        "set": {
+         "show": 2
+        },
+        "dur": 0.45
+       },
+       {
+        "cue": {
+         "word": "one",
+         "rule": "count"
+        },
+        "set": {
+         "show": 3
+        },
+        "dur": 0.45
+       },
+       {
+        "cue": {
+         "word": "zero",
+         "rule": "count"
+        },
+        "set": {
+         "show": 4
+        },
+        "dur": 0.45
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "answers",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.7,
+       "y": 0.4,
+       "w": 0.28,
+       "h": 0.12
+      },
+      "text": "answers: 9, 6, 3, 0",
+      "color": "teal"
+     }
+    ],
+    "concept": "The pattern that cannot break",
+    "step": true,
+    "metaphor": {
+     "id": "descending-product-ladder",
+     "why_this_visual": "Rows of products step down one at a time, so the habit of the answers is visible before anything negative appears."
+    }
+   },
+   {
+    "heading": "The answers drop by three",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Look at what happens as the second number drops by one each time. The answer drops by three each time. That is no accident. It is exactly what multiplication does.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Look",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.66,
+       "h": 0.92
+      },
+      "gen": "ladder",
+      "props": {
+       "rows": [
+        {
+         "a": "3",
+         "b": "3",
+         "r": "9"
+        },
+        {
+         "a": "3",
+         "b": "2",
+         "r": "6"
+        },
+        {
+         "a": "3",
+         "b": "1",
+         "r": "3"
+        },
+        {
+         "a": "3",
+         "b": "0",
+         "r": "0"
+        }
+       ],
+       "size": 58,
+       "delta": "−3"
+      },
+      "init": {
+       "show": 4,
+       "arrows": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "answer",
+         "rule": "noun"
+        },
+        "set": {
+         "arrows": 1
+        },
+        "dur": 1.0
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "accident",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.7,
+       "y": 0.4,
+       "w": 0.28,
+       "h": 0.12
+      },
+      "text": "each step down: −3",
+      "color": "gold"
+     }
+    ],
+    "concept": "The pattern that cannot break",
+    "step": true
+   },
+   {
+    "heading": "Keep the pattern going",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "So what comes next? If the pattern holds, three times minus one has to be minus three, and three times minus two has to be minus six. Notice that we did not decide this. The pattern decided it.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "next",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.66,
+       "h": 0.92
+      },
+      "gen": "ladder",
+      "props": {
+       "rows": [
+        {
+         "a": "3",
+         "b": "3",
+         "r": "9"
+        },
+        {
+         "a": "3",
+         "b": "2",
+         "r": "6"
+        },
+        {
+         "a": "3",
+         "b": "1",
+         "r": "3"
+        },
+        {
+         "a": "3",
+         "b": "0",
+         "r": "0"
+        },
+        {
+         "a": "3",
+         "b": "-1",
+         "r": "-3",
+         "q": true
+        },
+        {
+         "a": "3",
+         "b": "-2",
+         "r": "-6",
+         "q": true
+        }
+       ],
+       "size": 58,
+       "delta": "−3"
+      },
+      "init": {
+       "show": 4,
+       "arrows": 1,
+       "fill": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "next",
+         "rule": "noun"
+        },
+        "set": {
+         "show": 6
+        },
+        "dur": 0.9
+       },
+       {
+        "cue": {
+         "word": "three",
+         "rule": "count",
+         "nth": 2
+        },
+        "set": {
+         "fill": 1,
+         "hl": 4
+        },
+        "dur": 0.5
+       },
+       {
+        "cue": {
+         "word": "six",
+         "rule": "count"
+        },
+        "set": {
+         "fill": 2,
+         "hl": 5
+        },
+        "dur": 0.5
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "decided",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.7,
+       "y": 0.4,
+       "w": 0.28,
+       "h": 0.12
+      },
+      "text": "the pattern decided",
+      "color": "gold"
+     }
+    ],
+    "concept": "The pattern that cannot break",
+    "step": true
+   },
+   {
+    "heading": "Start again at minus three",
+    "seconds": 11,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now start again, with minus three. Minus three times three is minus nine. Times two, minus six. Times one, minus three. Times zero, zero.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "again",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.66,
+       "h": 0.92
+      },
+      "gen": "ladder",
+      "props": {
+       "rows": [
+        {
+         "a": "-3",
+         "b": "3",
+         "r": "-9"
+        },
+        {
+         "a": "-3",
+         "b": "2",
+         "r": "-6"
+        },
+        {
+         "a": "-3",
+         "b": "1",
+         "r": "-3"
+        },
+        {
+         "a": "-3",
+         "b": "0",
+         "r": "0"
+        }
+       ],
+       "size": 58
+      },
+      "init": {
+       "show": 1,
+       "arrows": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "two",
+         "rule": "count"
+        },
+        "set": {
+         "show": 2
+        },
+        "dur": 0.45
+       },
+       {
+        "cue": {
+         "word": "one",
+         "rule": "count"
+        },
+        "set": {
+         "show": 3
+        },
+        "dur": 0.45
+       },
+       {
+        "cue": {
+         "word": "zero",
+         "rule": "count"
+        },
+        "set": {
+         "show": 4
+        },
+        "dur": 0.45
+       }
+      ]
+     }
+    ],
+    "concept": "The pattern that cannot break",
+    "step": true
+   },
+   {
+    "heading": "The answers now climb",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "This time, as the second number drops by one, the answer goes up by three. Minus nine, minus six, minus three, zero. The next one up has to be three, and then six.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "This",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.66,
+       "h": 0.92
+      },
+      "gen": "ladder",
+      "props": {
+       "rows": [
+        {
+         "a": "-3",
+         "b": "3",
+         "r": "-9"
+        },
+        {
+         "a": "-3",
+         "b": "2",
+         "r": "-6"
+        },
+        {
+         "a": "-3",
+         "b": "1",
+         "r": "-3"
+        },
+        {
+         "a": "-3",
+         "b": "0",
+         "r": "0"
+        },
+        {
+         "a": "-3",
+         "b": "-1",
+         "r": "3",
+         "q": true
+        },
+        {
+         "a": "-3",
+         "b": "-2",
+         "r": "6",
+         "q": true
+        }
+       ],
+       "size": 58,
+       "delta": "+3"
+      },
+      "init": {
+       "show": 4,
+       "arrows": 0,
+       "fill": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "up",
+         "rule": "noun"
+        },
+        "set": {
+         "arrows": 1
+        },
+        "dur": 0.9
+       },
+       {
+        "cue": {
+         "word": "next",
+         "rule": "noun"
+        },
+        "set": {
+         "show": 6
+        },
+        "dur": 0.9
+       },
+       {
+        "cue": {
+         "word": "three",
+         "rule": "count",
+         "nth": 3
+        },
+        "set": {
+         "fill": 1,
+         "hl": 4
+        },
+        "dur": 0.5
+       },
+       {
+        "cue": {
+         "word": "six",
+         "rule": "count",
+         "nth": 2
+        },
+        "set": {
+         "fill": 2,
+         "hl": 5
+        },
+        "dur": 0.5
+       }
+      ]
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "goes",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.7,
+       "y": 0.4,
+       "w": 0.28,
+       "h": 0.12
+      },
+      "text": "each step down: +3",
+      "color": "teal"
+     }
+    ],
+    "concept": "The pattern that cannot break",
+    "step": true
+   },
+   {
+    "heading": "The pattern forced it",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Minus three times minus one is three. Minus three times minus two is six. A negative times a negative is a positive, and the pattern forced it.",
+      "delivery": "reveal",
+      "actions": [
+       0,
+       1,
+       2
+      ],
+      "prePause": 0.3,
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "three",
+       "rule": "count",
+       "nth": 2
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.1,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "tex": "(-3)\\times(-1)=3",
+      "color": "teal"
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "six",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.36,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "tex": "(-3)\\times(-2)=6",
+      "color": "teal",
+      "impact": "reveal"
+     },
+     {
+      "kind": "recap",
+      "cue": {
+       "word": "forced",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.66,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "text": "negative × negative = positive"
+     }
+    ],
+    "concept": "The pattern that cannot break"
+   },
+   {
+    "heading": "One more, to be sure",
+    "seconds": 11,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "One more, to be sure. Minus four times two is minus eight. Times one, minus four. Times zero, zero. Each step down adds four, so minus four times minus one is four, and minus four times minus two is eight.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "One",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.66,
+       "h": 0.92
+      },
+      "gen": "ladder",
+      "props": {
+       "rows": [
+        {
+         "a": "-4",
+         "b": "2",
+         "r": "-8"
+        },
+        {
+         "a": "-4",
+         "b": "1",
+         "r": "-4"
+        },
+        {
+         "a": "-4",
+         "b": "0",
+         "r": "0"
+        },
+        {
+         "a": "-4",
+         "b": "-1",
+         "r": "4",
+         "q": true
+        },
+        {
+         "a": "-4",
+         "b": "-2",
+         "r": "8",
+         "q": true
+        }
+       ],
+       "size": 58,
+       "delta": "+4"
+      },
+      "init": {
+       "show": 1,
+       "arrows": 0,
+       "fill": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "one",
+         "rule": "count"
+        },
+        "set": {
+         "show": 2
+        },
+        "dur": 0.45
+       },
+       {
+        "cue": {
+         "word": "zero",
+         "rule": "count"
+        },
+        "set": {
+         "show": 3,
+         "arrows": 1
+        },
+        "dur": 0.45
+       },
+       {
+        "cue": {
+         "word": "adds",
+         "rule": "noun"
+        },
+        "set": {
+         "show": 5
+        },
+        "dur": 0.8
+       },
+       {
+        "cue": {
+         "word": "four",
+         "rule": "count",
+         "nth": 4
+        },
+        "set": {
+         "fill": 1,
+         "hl": 3
+        },
+        "dur": 0.5
+       },
+       {
+        "cue": {
+         "word": "eight",
+         "rule": "count",
+         "nth": 2
+        },
+        "set": {
+         "fill": 2,
+         "hl": 4
+        },
+        "dur": 0.5
+       }
+      ]
+     }
+    ],
+    "concept": "The pattern that cannot break",
+    "step": true
+   },
+   {
+    "heading": "An arrow for a number",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": {
+     "mode": "pushIn",
+     "zoom": 1.03
+    },
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Here is the same idea as a picture. Take the number three. It is an arrow that starts at zero and points to three.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Its length is the size of the number, and its direction is the sign. Right means positive. Left means negative.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "arrow",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.04,
+       "w": 0.9,
+       "h": 0.72
+      },
+      "gen": "turn",
+      "props": {
+       "v": 3,
+       "min": -7,
+       "max": 7,
+       "label": "THE NUMBER THREE"
+      },
+      "init": {
+       "angle": 0,
+       "ghost": 0
+      },
+      "keys": []
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "direction",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.15,
+       "y": 0.78,
+       "w": 0.7,
+       "h": 0.1
+      },
+      "text": "length = size, direction = sign",
+      "color": "gold"
+     }
+    ],
+    "concept": "Multiplying by minus one is a half turn",
+    "metaphor": {
+     "id": "half-turn-arrow",
+     "why_this_visual": "A number is an arrow from zero, so multiplying by minus one becomes something you can watch: the arrow swings around."
+    }
+   },
+   {
+    "heading": "Multiply by minus one",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now multiply by minus one. The arrow does not shrink and does not grow. It swings around zero, a half turn, and points at minus three.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Now",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.12,
+       "w": 0.9,
+       "h": 0.7
+      },
+      "gen": "turn",
+      "props": {
+       "v": 3,
+       "min": -7,
+       "max": 7,
+       "label": "3 × (−1)"
+      },
+      "init": {
+       "angle": 0,
+       "ghost": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "swings",
+         "rule": "noun"
+        },
+        "set": {
+         "angle": 1
+        },
+        "dur": 1.6,
+        "ease": "morph"
+       }
+      ]
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "three",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.8,
+       "w": 0.4,
+       "h": 0.16
+      },
+      "tex": "3\\times(-1)=-3",
+      "color": "gold"
+     }
+    ],
+    "concept": "Multiplying by minus one is a half turn",
+    "step": true
+   },
+   {
+    "heading": "Do it again",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Do it again. Multiply minus three by minus one, and the arrow swings another half turn, back to three. Two half turns make a full turn, and a full turn leaves everything where it started.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "again",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.12,
+       "w": 0.9,
+       "h": 0.7
+      },
+      "gen": "turn",
+      "props": {
+       "v": 3,
+       "min": -7,
+       "max": 7,
+       "label": "(−3) × (−1)"
+      },
+      "init": {
+       "angle": 1,
+       "ghost": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "swings",
+         "rule": "noun"
+        },
+        "set": {
+         "angle": 2
+        },
+        "dur": 1.8,
+        "ease": "morph"
+       }
+      ]
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "back",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.8,
+       "w": 0.4,
+       "h": 0.16
+      },
+      "tex": "(-3)\\times(-1)=3",
+      "color": "teal"
+     }
+    ],
+    "concept": "Multiplying by minus one is a half turn",
+    "step": true
+   },
+   {
+    "heading": "A minus sign is an instruction",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "So a negative sign is not something you add. It is an instruction to turn around. And turning around twice is the same as not turning at all.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "cue": {
+       "word": "instruction",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.1,
+       "w": 0.8,
+       "h": 0.16
+      },
+      "text": "minus means: turn around",
+      "color": "gold"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "twice",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.4,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "text": "twice = back where you began",
+      "color": "teal"
+     }
+    ],
+    "concept": "Multiplying by minus one is a half turn"
+   },
+   {
+    "heading": "Minus three times minus two",
+    "seconds": 11,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now try minus three times minus two. Start with the arrow for minus three, pointing left. The two stretches it to length six. The minus turns it around, so it points right, at plus six.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Now",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.1,
+       "w": 0.9,
+       "h": 0.72
+      },
+      "gen": "turn",
+      "props": {
+       "v": 3,
+       "min": -7,
+       "max": 7,
+       "label": "(−3) × (−2)"
+      },
+      "init": {
+       "angle": 1,
+       "len": 3,
+       "ghost": 0
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "stretches",
+         "rule": "noun"
+        },
+        "set": {
+         "len": 6
+        },
+        "dur": 1.1,
+        "ease": "morph"
+       },
+       {
+        "cue": {
+         "word": "turns",
+         "rule": "noun"
+        },
+        "set": {
+         "angle": 2
+        },
+        "dur": 1.8,
+        "ease": "morph"
+       }
+      ]
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "six",
+       "rule": "punch",
+       "nth": 2
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.82,
+       "w": 0.4,
+       "h": 0.15
+      },
+      "tex": "(-3)\\times(-2)=6",
+      "color": "teal",
+      "impact": "reveal"
+     }
+    ],
+    "concept": "Multiplying by minus one is a half turn",
+    "step": true
+   },
+   {
+    "heading": "Why a half turn",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Why a half turn and not some other turn? Because turning twice must bring you back, and the only turn that does that, other than doing nothing, is the half turn.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "cue": {
+       "word": "twice",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.16,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "text": "two turns must cancel",
+      "color": "ink"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "half",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.46,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "text": "so one turn = half a circle",
+      "color": "teal"
+     }
+    ],
+    "concept": "Multiplying by minus one is a half turn"
+   },
+   {
+    "heading": "Counters that cancel",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now a proof, for anyone who wants certainty and not just a pattern. It rests on one fact: anything times zero is zero.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Think of two positive counters and two negative counters. Together they cancel. Their total is zero, and nothing you multiply by can change that.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "cue": {
+       "word": "zero",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.25,
+       "y": 0.06,
+       "w": 0.5,
+       "h": 0.14
+      },
+      "text": "anything × 0 = 0",
+      "color": "gold"
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "counters",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.3,
+       "w": 0.8,
+       "h": 0.4
+      },
+      "gen": "chips",
+      "props": {
+       "n": 4,
+       "cols": 4,
+       "sign": "-",
+       "unit": ""
+      },
+      "init": {
+       "show": 0,
+       "flip": 0,
+       "gone": 0
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "positive",
+         "rule": "noun",
+         "nth": 1
+        },
+        "set": {
+         "flip": 2,
+         "show": 4
+        },
+        "dur": 0.8
+       },
+       {
+        "cue": {
+         "word": "cancel",
+         "rule": "punch"
+        },
+        "set": {
+         "gone": 4
+        },
+        "dur": 1.2
+       }
+      ]
+     }
+    ],
+    "concept": "A proof from zero",
+    "metaphor": {
+     "id": "zero-pairs-counters",
+     "why_this_visual": "Positive and negative counters that cancel to nothing make \"anything times zero is zero\" something you can watch happen."
+    }
+   },
+   {
+    "heading": "Zero times anything",
+    "seconds": 11,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Take two plus minus two. That is zero. So minus three times the whole bracket, two plus minus two, must be minus three times zero, which is zero.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "zero",
+       "rule": "count"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.08,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "tex": "2+(-2)=0",
+      "color": "ink",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "bracket",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.4,
+       "w": 0.9,
+       "h": 0.24
+      },
+      "tex": "(-3)\\big(2+(-2)\\big)=(-3)\\times 0=0",
+      "color": "teal",
+      "steady": true
+     }
+    ],
+    "concept": "A proof from zero",
+    "step": true
+   },
+   {
+    "heading": "Share the minus three",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Now share the minus three across the bracket. Minus three times two is minus six. So we get minus six, plus minus three times minus two, and the total has to be zero.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "share",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.1,
+       "w": 0.9,
+       "h": 0.22
+      },
+      "tex": "(-3)(2)+(-3)(-2)=0",
+      "color": "ink",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "six",
+       "rule": "noun",
+       "nth": 2
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.42,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "tex": "-6+(-3)(-2)=0",
+      "color": "gold",
+      "steady": true
+     }
+    ],
+    "concept": "A proof from zero",
+    "step": true
+   },
+   {
+    "heading": "Only one number works",
+    "seconds": 11,
+    "transition": "carry",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "What number can you add to minus six to reach zero? Only one, plus six. So minus three times minus two must be plus six. We never guessed. Zero forced it.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1,
+       2
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "number",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.08,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "tex": "-6+\\boxed{?}=0",
+      "color": "ink",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "six",
+       "rule": "punch",
+       "nth": 3
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.38,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "tex": "(-3)\\times(-2)=6",
+      "color": "teal",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "forced",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.25,
+       "y": 0.68,
+       "w": 0.5,
+       "h": 0.12
+      },
+      "text": "zero forced it",
+      "color": "gold"
+     }
+    ],
+    "concept": "A proof from zero",
+    "step": true
+   },
+   {
+    "heading": "Why the sharing rule matters",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Notice what this proof needs. It needs the sharing rule, the one that lets multiplication pass through a bracket. If minus times minus were negative, that rule would break, and arithmetic would fall apart.",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "rule",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.14,
+       "w": 0.9,
+       "h": 0.3
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "a(b + c)"
+        },
+        {
+         "t": "="
+        },
+        {
+         "t": "ab + ac"
+        }
+       ],
+       "size": 60
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1,
+       "mark": "ok"
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "break",
+         "rule": "punch"
+        },
+        "set": {
+         "mark": "bad"
+        },
+        "dur": 0.3
+       }
+      ]
+     }
+    ],
+    "concept": "A proof from zero"
+   },
+   {
+    "heading": "The same proof with letters",
+    "seconds": 11,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "The proof works with any numbers, not only three and two. Use a for one number and b for another. Minus a times b, plus minus a times minus b, equals minus a times zero, which is zero. So minus a times minus b must equal a times b.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "equals",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.14,
+       "w": 0.94,
+       "h": 0.24
+      },
+      "tex": "(-a)(b)+(-a)(-b)=(-a)(0)=0",
+      "color": "ink",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "must",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.52,
+       "w": 0.6,
+       "h": 0.24
+      },
+      "tex": "(-a)(-b)=ab",
+      "color": "teal",
+      "impact": "reveal"
+     }
+    ],
+    "concept": "A proof from zero",
+    "step": true
+   },
+   {
+    "heading": "A car in reverse",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "One more way to see it, with a film. Picture a car reversing down a lane at three metres every second. Its velocity is minus three.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Now play the film backwards. Everything undoes itself, and the car drives forwards. Minus three metres per second, times minus one second of time, gives three metres forward.",
+      "delivery": "story",
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Reversing the velocity makes one negative. Reversing time makes another negative. Two reversals cancel out, and the car ends up ahead of where it began. That is the plus sign.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Notice that this is the half turn again, wearing a costume. Reverse the direction, reverse the time, and you face the original way once more.",
+      "delivery": "explain",
+      "actions": [
+       4
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "story",
+      "cue": {
+       "word": "car",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.12,
+       "w": 0.9,
+       "h": 0.5
+      },
+      "prop": "car",
+      "facing": "west",
+      "reverse": true,
+      "labels": [
+       "−6",
+       "0"
+      ],
+      "label": "−3 m per second",
+      "seconds": 4.2
+     },
+     {
+      "kind": "story",
+      "cue": {
+       "word": "film",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.6,
+       "w": 0.3,
+       "h": 0.34
+      },
+      "prop": "clock",
+      "reverse": true,
+      "label": "time −1",
+      "seconds": 3
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "forward",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.4,
+       "y": 0.68,
+       "w": 0.5,
+       "h": 0.2
+      },
+      "tex": "(-3)\\times(-1)=+3",
+      "color": "teal",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "cancel",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.24,
+       "w": 0.6,
+       "h": 0.12
+      },
+      "text": "two reversals cancel",
+      "color": "gold"
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "costume",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.4,
+       "w": 0.6,
+       "h": 0.12
+      },
+      "text": "same idea, new costume",
+      "color": "teal"
+     }
+    ],
+    "concept": "A film played backwards",
+    "metaphor": {
+     "id": "rewound-film-car-and-clock",
+     "why_this_visual": "Time itself is reversed on a film, so the two minus signs become two separate things you can point at: backwards speed and backwards time."
+    }
+   },
+   {
+    "heading": "Adding versus multiplying",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Before we finish, three mistakes that catch almost everyone. Mistake one: mixing up subtracting and multiplying.",
+      "delivery": "obstacle",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Minus three minus two is minus five, because both are moves to the left. But minus three times minus two is plus six. Same numbers, different operation, different answer.",
+      "delivery": "explain",
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "cue": {
+       "word": "one",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.35,
+       "y": 0.03,
+       "w": 0.3,
+       "h": 0.1
+      },
+      "text": "mistake 1",
+      "color": "rose"
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Minus",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.16,
+       "w": 0.9,
+       "h": 0.26
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "−3"
+        },
+        {
+         "t": "−"
+        },
+        {
+         "t": "−2"
+        },
+        {
+         "t": "="
+        },
+        {
+         "t": "−5"
+        }
+       ],
+       "size": 52
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1,
+       "mark": ""
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "five",
+         "rule": "punch"
+        },
+        "set": {
+         "mark": "ok"
+        },
+        "dur": 0.3
+       }
+      ]
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "But",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.48,
+       "w": 0.9,
+       "h": 0.26
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "−3"
+        },
+        {
+         "t": "×"
+        },
+        {
+         "t": "−2"
+        },
+        {
+         "t": "="
+        },
+        {
+         "t": "+6"
+        }
+       ],
+       "size": 52
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1,
+       "mark": ""
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "six",
+         "rule": "punch"
+        },
+        "set": {
+         "mark": "ok"
+        },
+        "dur": 0.3
+       }
+      ]
+     }
+    ],
+    "concept": "Three classic mistakes",
+    "metaphor": {
+     "id": "same-numbers-two-operations-tiles",
+     "why_this_visual": "The same two numbers sit in two rows, one subtracted and one multiplied, so you can see the operation changes the answer."
+    }
+   },
+   {
+    "heading": "Three negatives",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Mistake two: thinking the rule says negatives always give positives. It does not. It says two negatives multiplied give a positive. Three negatives multiplied give a negative again, because each extra minus sign is another half turn.",
+      "delivery": "obstacle",
+      "actions": [
+       0
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Mistake",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.02,
+       "y": 0.2,
+       "w": 0.96,
+       "h": 0.3
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "(−1)"
+        },
+        {
+         "t": "×"
+        },
+        {
+         "t": "(−1)"
+        },
+        {
+         "t": "×"
+        },
+        {
+         "t": "(−1)"
+        },
+        {
+         "t": "="
+        },
+        {
+         "t": "?",
+         "alt": "−1"
+        }
+       ],
+       "size": 48
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "Three",
+         "rule": "noun"
+        },
+        "set": {
+         "hl": 4
+        },
+        "dur": 0.4
+       },
+       {
+        "cue": {
+         "word": "negative",
+         "rule": "punch"
+        },
+        "set": {
+         "alt": 7
+        },
+        "dur": 0.5
+       }
+      ]
+     }
+    ],
+    "concept": "Three classic mistakes"
+   },
+   {
+    "heading": "A sign hidden in a power",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Mistake three: losing a sign inside a power. Minus two squared can mean minus four or plus four, depending on the brackets. With brackets, minus two, squared, is minus two times minus two, which is plus four.",
+      "delivery": "obstacle",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "minus",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.1,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "tex": "-2^2=-4",
+      "color": "rose"
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "brackets",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.4,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "tex": "(-2)^2=(-2)(-2)=4",
+      "color": "teal",
+      "steady": true
+     }
+    ],
+    "concept": "Three classic mistakes"
+   },
+   {
+    "heading": "Your turn",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Try these two. Minus five times minus six, and minus five minus six. Take eight seconds.",
+      "delivery": "practice",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 8.0
+     },
+     {
+      "text": "Minus five times minus six is plus thirty. Minus five minus six is minus eleven. Same numbers, and the operation decides.",
+      "delivery": "reveal",
+      "actions": [
+       2,
+       3
+      ],
+      "prePause": 0.3,
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "Try",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.1,
+       "w": 0.9,
+       "h": 0.22
+      },
+      "tex": "(-5)\\times(-6)\\quad\\text{and}\\quad -5-6",
+      "color": "ink"
+     },
+     {
+      "kind": "countdown",
+      "cue": {
+       "word": "seconds",
+       "rule": "count"
+      },
+      "pos": {
+       "x": 0.4,
+       "y": 0.4,
+       "w": 0.2,
+       "h": 0.34
+      },
+      "seconds": 8,
+      "color": "gold"
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "thirty",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.38,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "tex": "(-5)\\times(-6)=30",
+      "color": "teal",
+      "impact": "reveal"
+     },
+     {
+      "kind": "equation",
+      "cue": {
+       "word": "eleven",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.62,
+       "w": 0.8,
+       "h": 0.2
+      },
+      "tex": "-5-6=-11",
+      "color": "gold"
+     }
+    ],
+    "concept": "Three classic mistakes"
+   },
+   {
+    "heading": "The sign rule",
+    "seconds": 8,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "Let us gather it up. Same signs give plus. Different signs give minus. Plus times plus is plus. Minus times minus is plus. Plus times minus is minus. And minus times plus is minus.",
+      "delivery": "recap",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "You now have four reasons to trust it. The pattern forced it. The half turn explained it. The proof demanded it. And the film played backwards agreed with it.",
+      "delivery": "recap",
+      "actions": [
+       2
+      ],
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Same",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.12,
+       "w": 0.94,
+       "h": 0.26
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "same signs"
+        },
+        {
+         "t": "→"
+        },
+        {
+         "t": "plus",
+         "alt": "plus"
+        }
+       ],
+       "size": 52
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1
+      },
+      "keys": []
+     },
+     {
+      "kind": "visual",
+      "cue": {
+       "word": "Different",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.44,
+       "w": 0.94,
+       "h": 0.26
+      },
+      "gen": "tiles",
+      "props": {
+       "words": [
+        {
+         "t": "different signs"
+        },
+        {
+         "t": "→"
+        },
+        {
+         "t": "minus"
+        }
+       ],
+       "size": 52
+      },
+      "init": {
+       "alt": 0,
+       "hl": -1
+      },
+      "keys": []
+     },
+     {
+      "kind": "write",
+      "cue": {
+       "word": "reasons",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.76,
+       "w": 0.9,
+       "h": 0.12
+      },
+      "text": "pattern, half turn, proof, film",
+      "color": "gold"
+     }
+    ],
+    "concept": "What to keep",
+    "metaphor": {
+     "id": "four-reasons-and-sign-card",
+     "why_this_visual": "Two cards say the rule in one line each, then four spoken reasons stack up beside them so the rule stands on evidence, not memory."
+    }
+   },
+   {
+    "heading": "Take it with you",
+    "seconds": 8,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "beats": [
+     {
+      "text": "So the next time someone says a negative times a negative is a positive, you will not need to take it on trust. A minus sign means turn around, and turning around twice brings you home.",
+      "delivery": "reveal",
+      "actions": [
+       0
+      ],
+      "prePause": 0.3,
+      "pause": 0.45
+     }
+    ],
+    "actions": [
+     {
+      "kind": "recap",
+      "cue": {
+       "word": "turn",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.08,
+       "y": 0.24,
+       "w": 0.84,
+       "h": 0.3
+      },
+      "text": "Minus = turn around. Twice = home."
+     }
+    ],
+    "concept": "What to keep"
+   }
+  ]
+ }
+}

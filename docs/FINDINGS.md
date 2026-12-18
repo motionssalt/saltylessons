@@ -268,3 +268,6 @@ Findings: gates and sync all pass (11 cue offsets inside windows, -14.2 LUFS, tr
 
 ## G8 final render failure (run 50293854039)
 final-gate.mjs requires lessons/<slug>/STATE.json approvals (draftRun, lessonSha256, flags, notes); benchmark-3 had none. Added it from the real rev3 review. Gate worked as designed.
+
+## G9 session 6
+negative-times-negative-v2 authored via lessons/negative-times-negative-v2/build.py (spoken text only there; SCRIPT.md and lesson.json generated). Stroke font is ASCII only (− and × are mapped); recap text max 42 chars; cue words are validated against beat text. `turn` generator now takes angle 0..2 half-turns and a `len` state.

@@ -303,8 +303,8 @@
    {
     "id": "G9",
     "title": "Remake proof lessons",
-    "status": "pending",
-    "notes": ""
+    "status": "in_progress",
+    "notes": "lessons/negative-times-negative-v2 (1349-word script, 9 concepts, new ladder/turn generators) validates; draft render requested. TODO: review frames, storyboard, STATE approvals, final tagged release, teaser, your-youre-v2."
    },
    {
     "id": "G10",
@@ -322,7 +322,7 @@
   "known_issues": [
    "Sandbox cannot download Actions artifacts/logs; use releases for every CI render."
   ],
-  "next_step": "Confirm release benchmark-3 exists; then G9 remakes (negative-times-negative >=8 min full SCRIPT.md, teaser, your-youre), G10 site prompt + deploy + passcode check, finish G4/G5/G7 TODOs.",
+  "next_step": "Review v2 draft frames; fix; storyboard+approvals; final release; teaser; your-youre-v2; G10. Confirm release benchmark-3.",
   "last_session_note": "Session 5: G8 rev3 done, final tagged render started."
  }
 }

@@ -381,11 +381,11 @@ function Ladder({ s, a, w, h, t }) {
 }
 
 // ---------- turn: a number line with an arrow that swings through a half-turn about zero (multiplying by minus one) ----------
-// props: v (arrow length in units), min, max, label. state: angle 0..1 (0 = pointing at +v, 1 = pointing at -v), ghost 0..1 (faint copy of the start)
+// props: v (arrow length in units), min, max, label. state: angle in half-turns 0..2 (0 = pointing at +len, 1 = at -len, 2 = back at +len), len (defaults to v; tween it to stretch), ghost 0..1 (faint copy of the start)
 function Turn({ s, a, w, h, t }) {
-  const v = a.v ?? 3, min = a.min ?? -5, max = a.max ?? 5;
+  const v = s.len ?? a.v ?? 3, min = a.min ?? -7, max = a.max ?? 7;
   const px = (x) => lerp(50, w - 50, (x - min) / (max - min)), y0 = h * 0.66;
-  const ang = EASE_EDITORIAL(clamp(s.angle ?? 0)) * Math.PI;
+  const ang = Math.max(0, Math.min(2, s.angle ?? 0)) * Math.PI;
   const L = px(v) - px(0);
   const tipX = px(0) + L * Math.cos(ang), tipY = y0 - L * Math.sin(ang) * 0.82;
   const val = Math.round(v * Math.cos(ang) * 10) / 10;

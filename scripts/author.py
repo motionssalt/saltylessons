@@ -22,6 +22,19 @@ def cue(word, rule='noun', nth=None):
     return c
 
 
+def K(word, set, dur=None, ease=None, rule='noun', nth=None, beat=None):
+    """A word-bound keyframe for a visual: K('nine', {'show': 1}, 0.5, rule='count', beat=0)."""
+    c = cue(word, rule, nth)
+    if beat is not None:
+        c['beat'] = beat
+    k = {'cue': c, 'set': set}
+    if dur is not None:
+        k['dur'] = dur
+    if ease:
+        k['ease'] = ease
+    return k
+
+
 class A:
     """Action builders. cue=(word, rule[, nth]) or just word (rule defaults to noun)."""
 
@@ -48,7 +61,7 @@ class A:
     cross = staticmethod(lambda c, pos=None, **kw: A.make('cross', c, pos, **kw))
     arrow = staticmethod(lambda c, pos=None, **kw: A.make('arrow', c, pos, **kw))
     story = staticmethod(lambda prop, c, pos=None, **kw: A.make('story', c, pos, prop=prop, **kw))
-    visual = staticmethod(lambda gen, c, pos=None, props=None, init=None, keys=None, **kw: A.make('visual', c, pos, gen=gen, props=props or {}, init=init or {}, keys=[{'cue': A._c(k[0]), 'set': k[1], **({'dur': k[2]} if len(k) > 2 else {}), **({'ease': k[3]} if len(k) > 3 else {})} for k in (keys or [])], **kw))
+    visual = staticmethod(lambda gen, c, pos=None, props=None, init=None, keys=None, **kw: A.make('visual', c, pos, gen=gen, props=props or {}, init=init or {}, keys=[k if isinstance(k, dict) else {'cue': A._c(k[0]), 'set': k[1], **({'dur': k[2]} if len(k) > 2 else {}), **({'ease': k[3]} if len(k) > 3 else {})} for k in (keys or [])], **kw))
 
 
 class Lesson:
