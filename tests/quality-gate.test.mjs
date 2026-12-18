@@ -12,7 +12,7 @@ test('finalGate requires STORYBOARD.md, SHA match, and frame-review notes', asyn
   try {
     const dir = join(root, 'demo');
     mkdirSync(dir, { recursive: true });
-    const lessonTxt = JSON.stringify({ title: 'Demo', formats: { long: [] } });
+    const lessonTxt = JSON.stringify({ title: 'Demo', gateExempt: true, formats: { long: [] } });
     const sha = createHash('sha256').update(lessonTxt).digest('hex');
     writeFileSync(join(dir, 'lesson.json'), lessonTxt);
     writeFileSync(
@@ -30,17 +30,14 @@ test('finalGate requires STORYBOARD.md, SHA match, and frame-review notes', asyn
             notes: 'Checked contact sheet frames and audio sync cleanly.',
           },
         },
-      })
+      }),
     );
-
     await assert.rejects(() => finalGate('demo', ['long'], root), /STORYBOARD\.md/);
-
     writeFileSync(
       join(dir, 'STORYBOARD.md'),
-      '# Storyboard\n| Scene | Line | Motion | Camera | Sound |\n| 1 | Hook | Pop + oops | pushIn | hit |\n'
+      '# Storyboard\n| Scene | Line | Motion | Camera | Sound |\n| 1 | Hook | Pop + oops | pushIn | hit |\n',
     );
     await finalGate('demo', ['long'], root);
-
     writeFileSync(
       join(dir, 'STATE.json'),
       JSON.stringify({
@@ -56,7 +53,7 @@ test('finalGate requires STORYBOARD.md, SHA match, and frame-review notes', asyn
             notes: 'ok',
           },
         },
-      })
+      }),
     );
     await assert.rejects(() => finalGate('demo', ['long'], root), /frame-review notes/);
   } finally {
@@ -64,7 +61,7 @@ test('finalGate requires STORYBOARD.md, SHA match, and frame-review notes', asyn
   }
 });
 
-test('validateLesson rejects non-approved or paid ttsModel', () => {
+test('validateLesson rejects non-approved or paid ttsModel and recap KEEP THIS card', () => {
   assert.throws(
     () =>
       validateLesson({
@@ -74,6 +71,17 @@ test('validateLesson rejects non-approved or paid ttsModel', () => {
           long: [{ heading: 'Hi', seconds: 3, beats: [{ text: 'Hello.', actions: [0] }], actions: [{ kind: 'write', text: 'Hi', start: 0 }] }],
         },
       }),
-    /Allowed TTS model/
+    /Allowed TTS model/,
+  );
+  assert.throws(
+    () =>
+      validateLesson({
+        title: 'Recap Card',
+        ttsModel: 's3-pro-free',
+        formats: {
+          long: [{ heading: 'Hi', seconds: 3, beats: [{ text: 'Hello.', actions: [0] }], actions: [{ kind: 'recap', text: 'Keep this', start: 0 }] }],
+        },
+      }),
+    /recap|allowedValues/,
   );
 });

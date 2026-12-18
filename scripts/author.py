@@ -55,7 +55,6 @@ class A:
     equation = staticmethod(lambda tex, c, pos=None, **kw: A.make('equation', c, pos, tex=tex, **kw))
     math = staticmethod(lambda tex, c, pos=None, **kw: A.make('math', c, pos, tex=tex, **kw))
     write = staticmethod(lambda text, c, pos=None, **kw: A.make('write', c, pos, text=text, **kw))
-    recap = staticmethod(lambda text, c, pos=None, **kw: A.make('recap', c, pos, text=text, **kw))
     underline = staticmethod(lambda c, pos=None, **kw: A.make('underline', c, pos, **kw))
     circle = staticmethod(lambda c, pos=None, **kw: A.make('circle', c, pos, **kw))
     cross = staticmethod(lambda c, pos=None, **kw: A.make('cross', c, pos, **kw))

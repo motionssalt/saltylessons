@@ -52,7 +52,8 @@
        "w": 0.6,
        "h": 0.3
       },
-      "steady": true
+      "steady": true,
+      "enacts": "Shows \\frac{1}{2}\\overset{?}{=}\\frac{2}{4} synced to narration cue quarters"
      },
      {
       "kind": "equation",
@@ -68,7 +69,8 @@
        "w": 0.4,
        "h": 0.3
       },
-      "preset": "pop"
+      "preset": "pop",
+      "enacts": "Shows \\frac{1}{2} synced to narration cue one"
      },
      {
       "kind": "circle",
@@ -82,7 +84,8 @@
        "y": 0.5,
        "w": 0.4,
        "h": 0.3
-      }
+      },
+      "enacts": "Shows circle synced to narration cue take"
      },
      {
       "kind": "equation",
@@ -98,7 +101,8 @@
        "w": 0.4,
        "h": 0.3
       },
-      "preset": "pop"
+      "preset": "pop",
+      "enacts": "Shows \\frac{2}{4} synced to narration cue four"
      },
      {
       "kind": "underline",
@@ -112,7 +116,8 @@
        "y": 0.5,
        "w": 0.4,
        "h": 0.3
-      }
+      },
+      "enacts": "Shows underline synced to narration cue two"
      }
     ],
     "metaphor": {
@@ -167,7 +172,8 @@
        "y": 0.12,
        "w": 0.4,
        "h": 0.3
-      }
+      },
+      "enacts": "Shows \\frac{1}{2} synced to narration cue amount"
      },
      {
       "kind": "equation",
@@ -183,7 +189,8 @@
        "w": 0.4,
        "h": 0.3
       },
-      "impact": "mistake"
+      "impact": "mistake",
+      "enacts": "Shows \\frac{2}{4} synced to narration cue change"
      },
      {
       "kind": "equation",
@@ -199,7 +206,8 @@
        "w": 0.6,
        "h": 0.3
       },
-      "impact": "reveal"
+      "impact": "reveal",
+      "enacts": "Shows \\frac{1}{2}=\\frac{2}{4} synced to narration cue equal"
      },
      {
       "kind": "underline",
@@ -213,11 +221,11 @@
        "y": 0.5,
        "w": 0.6,
        "h": 0.3
-      }
+      },
+      "enacts": "Shows underline synced to narration cue names"
      },
      {
-      "kind": "recap",
-      "text": "Same cuts, same amount",
+      "kind": "math",
       "cue": {
        "word": "Remember",
        "rule": "noun"
@@ -227,7 +235,10 @@
        "y": 0.78,
        "w": 0.8,
        "h": 0.2
-      }
+      },
+      "tex": "\\text{Same cuts, same amount}",
+      "steady": true,
+      "enacts": "Shows \\text{Same cuts, same amount} synced to narration cue Remember"
      }
     ]
    }

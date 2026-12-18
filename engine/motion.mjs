@@ -3,6 +3,7 @@ import { entrance as presetEntrance } from './presets.mjs';
 export const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
 
 export const easeOutCubic = (t) => 1 - Math.pow(1 - clamp(t), 3);
+
 export const easeInOutCubic = (t) => {
   const x = clamp(t);
   return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
@@ -14,7 +15,7 @@ export const easeNaturalStroke = (t) => {
   return clamp(x + 0.08 * Math.sin(Math.PI * 2 * x - Math.PI / 2) + 0.08);
 };
 
-// Analytical underdamped/critically-damped spring solver (matches Remotion spring physics)
+// Analytical underdamped/critically-damped spring solver (expressive 8-12% overshoot on pop/drop/stretch)
 export const SPRING_PRESETS = {
   pop: { stiffness: 230, damping: 12, mass: 0.75, overshoot: true },
   settle: { stiffness: 140, damping: 20, mass: 1.0, overshoot: false },
@@ -28,14 +29,11 @@ export function solveSpring(frame, fps = 30, presetName = 'pop') {
   const t = frame / fps;
   const w0 = Math.sqrt(cfg.stiffness / cfg.mass);
   const zeta = cfg.damping / (2 * Math.sqrt(cfg.stiffness * cfg.mass));
-
   if (zeta < 1) {
     const wd = w0 * Math.sqrt(1 - zeta * zeta);
-    const val = 1 - Math.exp(-zeta * w0 * t) * (Math.cos(wd * t) + (zeta * w0 / wd) * Math.sin(wd * t));
-    return val;
+    return 1 - Math.exp(-zeta * w0 * t) * (Math.cos(wd * t) + ((zeta * w0) / wd) * Math.sin(wd * t));
   }
-  const val = 1 - Math.exp(-w0 * t) * (1 + w0 * t);
-  return val;
+  return 1 - Math.exp(-w0 * t) * (1 + w0 * t);
 }
 
 // Squash & stretch + anticipation + follow-through for objects & labels
@@ -51,17 +49,14 @@ export function entranceTransform({
   if (local < 0) {
     return { visible: false, opacity: 0, tx: 0, ty: 0, scaleX: 0, scaleY: 0, rotate: 0 };
   }
-
   const mode = entrance || preset;
-
   // Working text, equations and diagrams: editorial ease-out, 12 px rise, 0.42 s, zero bounce (Appendix A)
   if (steady || mode === 'settle') {
     const e = presetEntrance('editorial', local / fps);
     return { visible: true, opacity: e.opacity, tx: 0, ty: e.ty, scaleX: e.scale, scaleY: e.scale, rotate: 0 };
   }
-
   if (mode === 'pop') {
-    // 2 frames of anticipation (subtle compress) then snappy pop overshoot
+    // 2 frames of anticipation (subtle compress) then snappy pop overshoot (~9%)
     if (local < 2) {
       const a = local / 2;
       return {
@@ -87,11 +82,9 @@ export function entranceTransform({
       rotate: clamp((1 - s) * 3.5, -5, 5),
     };
   }
-
   if (mode === 'drop') {
     const s = solveSpring(local, fps, 'drop');
     const y = (1 - s) * -78;
-    // Squash on impact near s ≈ 1
     const impactWindow = Math.exp(-Math.pow((local - fps * 0.18) / (fps * 0.08), 2));
     const squash = 0.16 * impactWindow;
     return {
@@ -104,7 +97,6 @@ export function entranceTransform({
       rotate: clamp((1 - s) * -2.5, -4, 4),
     };
   }
-
   if (mode === 'stretch') {
     if (local < 2) {
       return {
@@ -129,7 +121,6 @@ export function entranceTransform({
       rotate: clamp((1 - s) * 2.4, -4, 4),
     };
   }
-
   if (mode === 'slideLeft' || mode === 'slideRight') {
     const dir = mode === 'slideLeft' ? 1 : -1;
     const s = solveSpring(local, fps, 'pop');
@@ -143,8 +134,6 @@ export function entranceTransform({
       rotate: dir * (1 - s) * 2.2,
     };
   }
-
-  // Fallback purposeful zoom-settle
   const s = solveSpring(local, fps, 'settle');
   return {
     visible: true,
@@ -178,7 +167,6 @@ export function exitTransform({
   if (exit === 'dropOut') {
     return { opacity: 1 - e, tx: 0, ty: 65 * e, scaleX: 1 + 0.08 * e, scaleY: 1 - 0.14 * e, rotate: 0 };
   }
-  // Default shrinkPop
   return {
     opacity: 1 - e,
     tx: 0,
@@ -189,17 +177,21 @@ export function exitTransform({
   };
 }
 
+// Impact shake: 4-8 px amplitude, 200-300 ms with exponential decay (only on reveals/mistakes, max once per 20 s)
 export function computeImpact(frame, impactFrame, fps = 30, kind = 'reveal') {
   const local = frame - impactFrame;
-  if (local < 0 || local > Math.round(fps * 0.55)) {
+  const shakeFrames = Math.round(fps * 0.27); // 270 ms within 200-300 ms spec
+  const fxFrames = Math.round(fps * 0.45);
+  if (local < 0 || local > fxFrames) {
     return { active: false, shakeX: 0, shakeY: 0, flash: 0, particles: [] };
   }
-  const decay = Math.exp(-local / (fps * 0.11));
+  const inShake = local <= shakeFrames;
+  const decay = Math.exp(-local / (fps * 0.085));
   const amp = kind === 'mistake' ? 7 : 5;
-  const shakeX = Math.sin(local * 2.7) * amp * decay;
-  const shakeY = Math.cos(local * 3.1) * (amp * 0.45) * decay;
+  const shakeX = inShake ? Math.sin(local * 2.9) * amp * decay : 0;
+  const shakeY = inShake ? Math.cos(local * 3.3) * (amp * 0.48) * decay : 0;
   const flash = clamp(1 - local / (fps * 0.25)) * 0.55;
-  const pProgress = easeOutCubic(local / (fps * 0.45));
+  const pProgress = easeOutCubic(local / fxFrames);
   const count = kind === 'mistake' ? 8 : 10;
   const particles = Array.from({ length: count }, (_, idx) => {
     const angle = (idx / count) * Math.PI * 2 + (idx % 2 ? 0.18 : -0.1);
@@ -228,23 +220,36 @@ export function computeCamera({
   if (mode === 'static') {
     return { zoom: 1, panX: 0, panY: 0 };
   }
-
+  const sec = frame / fps;
+  const totalSec = durationInFrames / fps;
   const progress = clamp(frame / Math.max(1, durationInFrames - 1));
-  const targetX = focusX ?? width / 2;
-  const targetY = focusY ?? height / 2;
-
   const cfg = typeof camera === 'object' && camera !== null ? camera : {};
+  const targetX = cfg.focusX != null ? (cfg.focusX <= 1 ? cfg.focusX * width : cfg.focusX) : (focusX ?? width / 2);
+  const targetY = cfg.focusY != null ? (cfg.focusY <= 1 ? cfg.focusY * height : cfg.focusY) : (focusY ?? height / 2);
 
+  if (mode === 'zoomFocus') {
+    const fromSec = cfg.fromSec ?? 0.3;
+    const toSec = cfg.toSec ?? Math.max(fromSec + 1.2, totalSec * 0.78);
+    const t = easeInOutCubic(clamp((sec - fromSec) / Math.max(0.4, toSec - fromSec)));
+    const fromZoom = cfg.fromZoom ?? 1.0;
+    const toZoom = cfg.toZoom ?? 1.38;
+    const zoom = fromZoom + (toZoom - fromZoom) * t;
+    const pull = (zoom - 1) / zoom;
+    return {
+      zoom,
+      panX: (width / 2 - targetX) * pull,
+      panY: clamp((height / 2 - targetY) * pull * 0.65, -height * 0.14, height * 0.14),
+    };
+  }
   if (mode === 'pushIn') {
-    const maxZoom = cfg.zoom ?? 1.11;
+    const maxZoom = cfg.zoom ?? 1.12;
     const t = easeInOutCubic(clamp(progress / 0.72));
     const settleBack = progress > 0.88 ? easeInOutCubic((progress - 0.88) / 0.12) * 0.04 : 0;
     const zoom = 1 + (maxZoom - 1) * t - settleBack;
     const panX = clamp((width / 2 - targetX) * 0.32 * t, -width * 0.08, width * 0.08);
-    const panY = clamp((height / 2 - targetY) * 0.16 * t, -height * 0.016, height * 0.022);
+    const panY = clamp((height / 2 - targetY) * 0.16 * t, -height * 0.02, height * 0.025);
     return { zoom, panX, panY };
   }
-
   if (mode === 'pan') {
     const zoom = cfg.zoom ?? 1.10;
     const fromX = cfg.fromX ?? -0.06 * width;
@@ -256,15 +261,14 @@ export function computeCamera({
       panY: (height / 2 - targetY) * 0.25 * Math.sin(Math.PI * progress),
     };
   }
-
   if (mode === 'pullBack') {
-    const startZoom = cfg.fromZoom ?? 1.16;
+    const startZoom = cfg.fromZoom ?? 1.24;
     const t = easeInOutCubic(clamp(progress / 0.75));
     const zoom = startZoom - (startZoom - 1) * t;
-    const panY = (height / 2 - targetY) * 0.28 * (1 - t);
-    return { zoom, panX: 0, panY };
+    const panX = (width / 2 - targetX) * 0.25 * (1 - t);
+    const panY = (height / 2 - targetY) * 0.25 * (1 - t);
+    return { zoom, panX, panY };
   }
-
   // Default 'followActive': subtle push-in onto active row/step, gentle pull-back at end
   const push = easeInOutCubic(clamp(frame / Math.max(1, fps * 0.8)));
   const endPull = progress > 0.86 ? easeInOutCubic((progress - 0.86) / 0.14) : 0;

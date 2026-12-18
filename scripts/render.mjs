@@ -6,6 +6,7 @@ import {mathSvg} from './math.mjs';
 import {captions} from './captions.mjs';
 import {validateLesson} from './validate.mjs';
 import {finalGate} from './final-gate.mjs';
+import {runVisualReview} from './visual-review.mjs';
 import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
 import {checkSync,buildAlignment} from './sync-check.mjs';
 import {planMotion} from './motion-plan.mjs';
@@ -14,11 +15,18 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {mkdtemp,rm} from 'node:fs/promises';
 
-const browser=process.env.CHROME_BIN?{browserExecutable:process.env.CHROME_BIN,chromiumOptions:{gl:'swangle',disableWebSecurity:false}}:{};
+const browser=process.env.CHROME_BIN?{browserExecutable:process.env.CHROME_BIN,chromiumOptions:{gl:'swangle',disableWebSecurity:false}}:{chromiumOptions:{gl:'swangle'}};
 const requested=inputs(...process.argv.slice(2));
 if(requested.quality==="final"&&requested.slug!=="smoke")await finalGate(requested.slug,requested.formats);
 const lesson=JSON.parse(await readFile(`lessons/${requested.slug}/lesson.json`,'utf8'));
-if(requested.slug!=="smoke")validateLesson(lesson,requested.slug);
+if(lesson.archivedPreRound3)throw Error(`${requested.slug} is archived pre-round-3; rebuild before rendering`);
+if(requested.slug!=="smoke"){
+  validateLesson(lesson,requested.slug);
+  const vr=await runVisualReview(lesson,{requireEnacts:!lesson.gateExempt&&lesson.syncVersion>=3});
+  await mkdir("out",{recursive:true});
+  await writeFile(`out/${requested.slug}-visual-review.json`,JSON.stringify(vr,null,1));
+  if(vr.errors.length&&!lesson.gateExempt)throw Error(`Visual review failed before render:\n- ${vr.errors.join("\n- ")}`);
+}
 const started=Date.now();
 await mkdir('out',{recursive:true});
 const outputs=[];
@@ -68,7 +76,7 @@ for(const format of requested.formats){
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
     for(const scene of tracks[format]) for(const a of scene.actions){
       const impactSound = a.impact==="mistake"||a.color==="rose" ? "wrong" : (a.impact==="reveal"||a.impact===true||a.pop) ? "hit" : null;
-      const defaultSound = impactSound ?? ({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",recap:"correct",swap:"whoosh",pointer:"whoosh",arrow:"whoosh"}[a.kind]);
+      const defaultSound = impactSound ?? ({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",swap:"whoosh",pointer:"whoosh",arrow:"whoosh"}[a.kind]);
       const sound = a.sfx === "none" ? null : (a.sfx ?? defaultSound);
       if(sound) a.audio = `sfx/${sound}.wav`;
     }

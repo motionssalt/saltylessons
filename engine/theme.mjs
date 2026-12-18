@@ -1,5 +1,5 @@
-// G4: design tokens. Light (Margin-derived, default) and dark (legacy option). Key names are kept from the old
-// theme (navy=canvas, teal=solution accent, gold=focus accent, rose=error) so existing lessons keep working.
+// Light theme is the default (Appendix A section 4). Semantic tokens share the same keys across light and dark
+// (teal=solution accent, gold=focus accent, rose=error) so existing lessons keep working.
 export const TOKENS = {
   light: {
     name: 'light',
@@ -44,7 +44,19 @@ export function applyTheme(name = 'light') {
 }
 
 // phone legibility floors (1080p base) and layout zones
-export const FLOORS = {minText: 26, minStroke: 2.5, safeSide: 0.08, safeTop: 0.08, safeBottom: 0.18, maxGroups: 6, minWhitespace: 0.45};
+export const FLOORS = {
+  minText: 26,
+  minLabel: 36,
+  minEquation: 64,
+  minGraphStroke: 3,
+  minStroke: 3,
+  safeSide: 0.08,
+  safeTop: 0.08,
+  safeBottom: 0.18,
+  maxGroups: 6,
+  minWhitespace: 0.45,
+};
+
 export const FONTS = {display: "'Newsreader', Georgia, serif", sans: "'Inter', Arial, sans-serif", mono: "'IBM Plex Mono', monospace"};
 export const FONT_FILES = [
   ['Newsreader', 400, 'normal', 'newsreader-latin-400-normal'], ['Newsreader', 400, 'italic', 'newsreader-latin-400-italic'],

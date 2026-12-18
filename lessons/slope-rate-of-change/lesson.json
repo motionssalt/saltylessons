@@ -1,10 +1,199 @@
 {
-  "title":"Slope as a rate of change",
-  "formats":{"long":[
-    {"heading":"Which ramp is steeper?","seconds":9,"actions":[{"kind":"geometry","start":0,"color":"gold"},{"kind":"write","start":0,"text":"Compare height to distance"}],"beats":[{"text":"A ramp rises as you walk forward. Is the rise alone enough to tell you how steep it is?", "actions":[0]},{"text":"No. Compare its height change to the distance along the ground.","actions":[1]}]},
-    {"heading":"Read rise and run","seconds":11,"actions":[{"kind":"graph","start":0,"points":[[-2,-1],[0,0],[2,1]]},{"kind":"math","start":0,"tex":"(0,0)\\longrightarrow(4,2)"},{"kind":"math","start":0,"tex":"\\text{slope}=\\frac{2-0}{4-0}=\\frac12","color":"teal"}],"beats":[{"text":"Draw the ramp as a line on a grid. Count up for rise and across for run.","actions":[0]},{"text":"Move from zero, zero to four, two: over four and up two.","actions":[1]},{"text":"Slope is two divided by four, or one half. That is one unit up for every two across.","actions":[2]}]},
-    {"heading":"Positive, zero, undefined","seconds":15,"actions":[{"kind":"math","start":0,"tex":"\\frac{2}{4}=\\frac12>0"},{"kind":"math","start":0,"tex":"\\frac{0}{4}=0"},{"kind":"math","start":0,"tex":"\\frac{2}{0}\\;\\text{is undefined}","color":"rose"}],"beats":[{"text":"The ramp rises to the right, so its slope is positive.","actions":[0]},{"text":"A horizontal line has zero rise, so its slope is zero.","actions":[1]},{"text":"A vertical line has zero run. Two divided by zero is undefined, not zero.","actions":[2]}]},
-    {"heading":"Your turn","seconds":12,"actions":[{"kind":"math","start":0,"tex":"(1,1)\\longrightarrow(5,3)","color":"gold"},{"kind":"countdown","start":0,"seconds":4},{"kind":"math","start":0,"tex":"m=\\frac{3-1}{5-1}=\\frac12","color":"teal","sfx":"correct"}],"beats":[{"text":"New points: one, one and five, three. What is the slope?","actions":[0]},{"text":"Try it before I say the answer.","actions":[1],"pause":4.2},{"text":"The rise is still two for a run of four. Same slope: one half.","actions":[2]}]},
-    {"heading":"Remember the ratio","seconds":8,"actions":[{"kind":"recap","start":0,"text":"Rise divided by run."}],"beats":[{"text":"Slope is change in height divided by change across. Next, see what turns slope negative.","actions":[0]}]}
-  ]}
+ "title": "Slope as a rate of change",
+ "formats": {
+  "long": [
+   {
+    "heading": "Which ramp is steeper?",
+    "seconds": 9,
+    "actions": [
+     {
+      "kind": "geometry",
+      "start": 0,
+      "color": "gold"
+     },
+     {
+      "kind": "write",
+      "start": 0,
+      "text": "Compare height to distance"
+     }
+    ],
+    "beats": [
+     {
+      "text": "A ramp rises as you walk forward. Is the rise alone enough to tell you how steep it is?",
+      "actions": [
+       0
+      ]
+     },
+     {
+      "text": "No. Compare its height change to the distance along the ground.",
+      "actions": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Read rise and run",
+    "seconds": 11,
+    "actions": [
+     {
+      "kind": "graph",
+      "start": 0,
+      "points": [
+       [
+        -2,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ]
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "(0,0)\\longrightarrow(4,2)"
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "\\text{slope}=\\frac{2-0}{4-0}=\\frac12",
+      "color": "teal"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Draw the ramp as a line on a grid. Count up for rise and across for run.",
+      "actions": [
+       0
+      ]
+     },
+     {
+      "text": "Move from zero, zero to four, two: over four and up two.",
+      "actions": [
+       1
+      ]
+     },
+     {
+      "text": "Slope is two divided by four, or one half. That is one unit up for every two across.",
+      "actions": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Positive, zero, undefined",
+    "seconds": 15,
+    "actions": [
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "\\frac{2}{4}=\\frac12>0"
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "\\frac{0}{4}=0"
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "\\frac{2}{0}\\;\\text{is undefined}",
+      "color": "rose"
+     }
+    ],
+    "beats": [
+     {
+      "text": "The ramp rises to the right, so its slope is positive.",
+      "actions": [
+       0
+      ]
+     },
+     {
+      "text": "A horizontal line has zero rise, so its slope is zero.",
+      "actions": [
+       1
+      ]
+     },
+     {
+      "text": "A vertical line has zero run. Two divided by zero is undefined, not zero.",
+      "actions": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Your turn",
+    "seconds": 12,
+    "actions": [
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "(1,1)\\longrightarrow(5,3)",
+      "color": "gold"
+     },
+     {
+      "kind": "countdown",
+      "start": 0,
+      "seconds": 4
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "m=\\frac{3-1}{5-1}=\\frac12",
+      "color": "teal",
+      "sfx": "correct"
+     }
+    ],
+    "beats": [
+     {
+      "text": "New points: one, one and five, three. What is the slope?",
+      "actions": [
+       0
+      ]
+     },
+     {
+      "text": "Try it before I say the answer.",
+      "actions": [
+       1
+      ],
+      "pause": 4.2
+     },
+     {
+      "text": "The rise is still two for a run of four. Same slope: one half.",
+      "actions": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Remember the ratio",
+    "seconds": 8,
+    "actions": [
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "\\text{Rise divided by run.}",
+      "steady": true
+     }
+    ],
+    "beats": [
+     {
+      "text": "Slope is change in height divided by change across. Next, see what turns slope negative.",
+      "actions": [
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -1,377 +1,377 @@
 {
-  "title": "SaltyLessons Motion & Story Library",
-  "voice": "Charon",
-  "ttsModel": "gemini-3.8-flash-tts",
-  "formats": {
-    "long": [
-      {
-        "heading": "Words, notation, and marks",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "followActive",
-        "actions": [
-          {
-            "kind": "write",
-            "start": 0,
-            "text": "Show the move first",
-            "color": "ink",
-            "preset": "settle",
-            "pos": {
-              "x": 0.0,
-              "y": 0.05,
-              "w": 0.46,
-              "h": 0.35
-            }
-          },
-          {
-            "kind": "math",
-            "start": 0,
-            "tex": "x + 2 = 4",
-            "color": "gold",
-            "preset": "settle",
-            "steady": true,
-            "pos": {
-              "x": 0.54,
-              "y": 0.05,
-              "w": 0.46,
-              "h": 0.35
-            }
-          },
-          {
-            "kind": "equation",
-            "start": 0,
-            "tex": "x = 2",
-            "color": "teal",
-            "preset": "pop",
-            "impact": "reveal",
-            "pos": {
-              "x": 0.54,
-              "y": 0.48,
-              "w": 0.46,
-              "h": 0.35
-            }
-          },
-          {
-            "kind": "circle",
-            "start": 0,
-            "color": "teal",
-            "preset": "stretch",
-            "pos": {
-              "x": 0.0,
-              "y": 0.48,
-              "w": 0.46,
-              "h": 0.35
-            }
-          }
-        ],
-        "beats": [
-          {
-            "text": "Handwrite with a glowing pen tip, then solve step by step.",
-            "delivery": "explain",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.2
-          },
-          {
-            "text": "Pop the confirmed answer and circle what matters.",
-            "delivery": "reveal",
-            "actions": [
-              2,
-              3
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Car with wheels and suspension",
-        "seconds": 2,
-        "transition": "wipe",
-        "camera": "pan",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "car",
-            "start": 0,
-            "facing": "west",
-            "reverse": true,
-            "labels": [
-              "-6",
-              "0"
-            ],
-            "label": "3 units west / min",
-            "seconds": 3.4,
-            "pos": {
-              "x": 0.04,
-              "y": 0.08,
-              "w": 0.92,
-              "h": 0.72
-            }
-          }
-        ],
-        "beats": [
-          {
-            "text": "A layered car turns its wheels, bounces on its suspension, and drives straight west.",
-            "delivery": "story",
-            "actions": [
-              0
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "People with reactions",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "focusMode": "all",
-        "camera": "static",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "person",
-            "reaction": "think",
-            "label": "Wait... why?",
-            "start": 0,
-            "seconds": 2.0,
-            "pos": {
-              "x": 0.0,
-              "y": 0.12,
-              "w": 0.32,
-              "h": 0.72
-            }
-          },
-          {
-            "kind": "story",
-            "prop": "person",
-            "reaction": "oops",
-            "label": "Watch the trap!",
-            "start": 0,
-            "seconds": 2.0,
-            "pos": {
-              "x": 0.34,
-              "y": 0.12,
-              "w": 0.32,
-              "h": 0.72
-            }
-          },
-          {
-            "kind": "story",
-            "prop": "person",
-            "reaction": "aha",
-            "label": "Got it!",
-            "start": 0,
-            "seconds": 2.0,
-            "pos": {
-              "x": 0.68,
-              "y": 0.12,
-              "w": 0.32,
-              "h": 0.72
-            }
-          }
-        ],
-        "beats": [
-          {
-            "text": "Characters think through a puzzle,",
-            "delivery": "hook",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "recoil at a mistake,",
-            "delivery": "obstacle",
-            "actions": [
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "and light up on the aha moment.",
-            "delivery": "reveal",
-            "actions": [
-              2
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Money, clock, and scales",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "focusMode": "all",
-        "camera": "static",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "money",
-            "label": "+ $6 saved",
-            "start": 0,
-            "seconds": 2.4,
-            "pos": {
-              "x": 0.0,
-              "y": 0.1,
-              "w": 0.32,
-              "h": 0.74
-            }
-          },
-          {
-            "kind": "story",
-            "prop": "clock",
-            "reverse": true,
-            "label": "- 2 min",
-            "start": 0,
-            "seconds": 2.4,
-            "pos": {
-              "x": 0.34,
-              "y": 0.1,
-              "w": 0.32,
-              "h": 0.74
-            }
-          },
-          {
-            "kind": "story",
-            "prop": "scales",
-            "leftLabel": "2 + (-2)",
-            "rightLabel": "0",
-            "tiltFrom": -15,
-            "tiltTo": 0,
-            "start": 0,
-            "seconds": 2.4,
-            "pos": {
-              "x": 0.68,
-              "y": 0.1,
-              "w": 0.32,
-              "h": 0.74
-            }
-          }
-        ],
-        "beats": [
-          {
-            "text": "Track spinning coins and cash,",
-            "delivery": "story",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "wind a clock backward or forward,",
-            "delivery": "explain",
-            "actions": [
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "and balance an equation on real scales.",
-            "delivery": "reveal",
-            "actions": [
-              2
-            ],
-            "pause": 0.35
-          }
-        ]
-      },
-      {
-        "heading": "Number line, graph, swap, recap",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "pullBack",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "numberLine",
-            "jumps": [
-              {
-                "from": 0,
-                "to": -3,
-                "label": "-3"
-              },
-              {
-                "from": -3,
-                "to": -6,
-                "label": "-3"
-              }
-            ],
-            "start": 0,
-            "seconds": 2.4,
-            "pos": {
-              "x": 0.0,
-              "y": 0.04,
-              "w": 0.48,
-              "h": 0.44
-            }
-          },
-          {
-            "kind": "swap",
-            "words": [
-              "ARE",
-              "YOU",
-              "READY"
-            ],
-            "color": "teal",
-            "start": 0,
-            "seconds": 1.6,
-            "pos": {
-              "x": 0.52,
-              "y": 0.04,
-              "w": 0.48,
-              "h": 0.44
-            }
-          },
-          {
-            "kind": "graph",
-            "start": 0,
-            "seconds": 1.8,
-            "pos": {
-              "x": 0.0,
-              "y": 0.52,
-              "w": 0.48,
-              "h": 0.44
-            }
-          },
-          {
-            "kind": "recap",
-            "text": "Show the idea before symbols.",
-            "color": "teal",
-            "impact": "reveal",
-            "start": 0,
-            "seconds": 1.4,
-            "pos": {
-              "x": 0.52,
-              "y": 0.52,
-              "w": 0.48,
-              "h": 0.44
-            }
-          }
-        ],
-        "beats": [
-          {
-            "text": "Jump step by step on a number line and swap words cleanly.",
-            "delivery": "explain",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.2
-          },
-          {
-            "text": "Plot curves and pull back for a crisp takeaway.",
-            "delivery": "recap",
-            "actions": [
-              2,
-              3
-            ],
-            "pause": 0.4
-          }
-        ]
+ "title": "SaltyLessons Motion & Story Library",
+ "voice": "Charon",
+ "ttsModel": "gemini-3.8-flash-tts",
+ "formats": {
+  "long": [
+   {
+    "heading": "Words, notation, and marks",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "followActive",
+    "actions": [
+     {
+      "kind": "write",
+      "start": 0,
+      "text": "Show the move first",
+      "color": "ink",
+      "preset": "settle",
+      "pos": {
+       "x": 0.0,
+       "y": 0.05,
+       "w": 0.46,
+       "h": 0.35
       }
+     },
+     {
+      "kind": "math",
+      "start": 0,
+      "tex": "x + 2 = 4",
+      "color": "gold",
+      "preset": "settle",
+      "steady": true,
+      "pos": {
+       "x": 0.54,
+       "y": 0.05,
+       "w": 0.46,
+       "h": 0.35
+      }
+     },
+     {
+      "kind": "equation",
+      "start": 0,
+      "tex": "x = 2",
+      "color": "teal",
+      "preset": "pop",
+      "impact": "reveal",
+      "pos": {
+       "x": 0.54,
+       "y": 0.48,
+       "w": 0.46,
+       "h": 0.35
+      }
+     },
+     {
+      "kind": "circle",
+      "start": 0,
+      "color": "teal",
+      "preset": "stretch",
+      "pos": {
+       "x": 0.0,
+       "y": 0.48,
+       "w": 0.46,
+       "h": 0.35
+      }
+     }
+    ],
+    "beats": [
+     {
+      "text": "Handwrite with a glowing pen tip, then solve step by step.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.2
+     },
+     {
+      "text": "Pop the confirmed answer and circle what matters.",
+      "delivery": "reveal",
+      "actions": [
+       2,
+       3
+      ],
+      "pause": 0.35
+     }
     ]
-  },
-  "gateExempt": true
+   },
+   {
+    "heading": "Car with wheels and suspension",
+    "seconds": 2,
+    "transition": "wipe",
+    "camera": "pan",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "car",
+      "start": 0,
+      "facing": "west",
+      "reverse": true,
+      "labels": [
+       "-6",
+       "0"
+      ],
+      "label": "3 units west / min",
+      "seconds": 3.4,
+      "pos": {
+       "x": 0.04,
+       "y": 0.08,
+       "w": 0.92,
+       "h": 0.72
+      }
+     }
+    ],
+    "beats": [
+     {
+      "text": "A layered car turns its wheels, bounces on its suspension, and drives straight west.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.35
+     }
+    ]
+   },
+   {
+    "heading": "People with reactions",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "focusMode": "all",
+    "camera": "static",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "person",
+      "reaction": "think",
+      "label": "Wait... why?",
+      "start": 0,
+      "seconds": 2.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.12,
+       "w": 0.32,
+       "h": 0.72
+      }
+     },
+     {
+      "kind": "story",
+      "prop": "person",
+      "reaction": "oops",
+      "label": "Watch the trap!",
+      "start": 0,
+      "seconds": 2.0,
+      "pos": {
+       "x": 0.34,
+       "y": 0.12,
+       "w": 0.32,
+       "h": 0.72
+      }
+     },
+     {
+      "kind": "story",
+      "prop": "person",
+      "reaction": "aha",
+      "label": "Got it!",
+      "start": 0,
+      "seconds": 2.0,
+      "pos": {
+       "x": 0.68,
+       "y": 0.12,
+       "w": 0.32,
+       "h": 0.72
+      }
+     }
+    ],
+    "beats": [
+     {
+      "text": "Characters think through a puzzle,",
+      "delivery": "hook",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "recoil at a mistake,",
+      "delivery": "obstacle",
+      "actions": [
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "and light up on the aha moment.",
+      "delivery": "reveal",
+      "actions": [
+       2
+      ],
+      "pause": 0.35
+     }
+    ]
+   },
+   {
+    "heading": "Money, clock, and scales",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "focusMode": "all",
+    "camera": "static",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "money",
+      "label": "+ $6 saved",
+      "start": 0,
+      "seconds": 2.4,
+      "pos": {
+       "x": 0.0,
+       "y": 0.1,
+       "w": 0.32,
+       "h": 0.74
+      }
+     },
+     {
+      "kind": "story",
+      "prop": "clock",
+      "reverse": true,
+      "label": "- 2 min",
+      "start": 0,
+      "seconds": 2.4,
+      "pos": {
+       "x": 0.34,
+       "y": 0.1,
+       "w": 0.32,
+       "h": 0.74
+      }
+     },
+     {
+      "kind": "story",
+      "prop": "scales",
+      "leftLabel": "2 + (-2)",
+      "rightLabel": "0",
+      "tiltFrom": -15,
+      "tiltTo": 0,
+      "start": 0,
+      "seconds": 2.4,
+      "pos": {
+       "x": 0.68,
+       "y": 0.1,
+       "w": 0.32,
+       "h": 0.74
+      }
+     }
+    ],
+    "beats": [
+     {
+      "text": "Track spinning coins and cash,",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "wind a clock backward or forward,",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "and balance an equation on real scales.",
+      "delivery": "reveal",
+      "actions": [
+       2
+      ],
+      "pause": 0.35
+     }
+    ]
+   },
+   {
+    "heading": "Number line, graph, swap, recap",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "pullBack",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "numberLine",
+      "jumps": [
+       {
+        "from": 0,
+        "to": -3,
+        "label": "-3"
+       },
+       {
+        "from": -3,
+        "to": -6,
+        "label": "-3"
+       }
+      ],
+      "start": 0,
+      "seconds": 2.4,
+      "pos": {
+       "x": 0.0,
+       "y": 0.04,
+       "w": 0.48,
+       "h": 0.44
+      }
+     },
+     {
+      "kind": "swap",
+      "words": [
+       "ARE",
+       "YOU",
+       "READY"
+      ],
+      "color": "teal",
+      "start": 0,
+      "seconds": 1.6,
+      "pos": {
+       "x": 0.52,
+       "y": 0.04,
+       "w": 0.48,
+       "h": 0.44
+      }
+     },
+     {
+      "kind": "graph",
+      "start": 0,
+      "seconds": 1.8,
+      "pos": {
+       "x": 0.0,
+       "y": 0.52,
+       "w": 0.48,
+       "h": 0.44
+      }
+     },
+     {
+      "kind": "write",
+      "text": "Idea before symbols",
+      "color": "teal",
+      "impact": "reveal",
+      "start": 0,
+      "seconds": 1.4,
+      "pos": {
+       "x": 0.52,
+       "y": 0.54,
+       "w": 0.48,
+       "h": 0.4
+      }
+     }
+    ],
+    "beats": [
+     {
+      "text": "Jump step by step on a number line and swap words cleanly.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.2
+     },
+     {
+      "text": "Plot curves and pull back for a crisp takeaway.",
+      "delivery": "recap",
+      "actions": [
+       2,
+       3
+      ],
+      "pause": 0.4
+     }
+    ]
+   }
+  ]
+ },
+ "gateExempt": true
 }

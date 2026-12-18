@@ -1,1465 +1,1467 @@
 {
-  "title": "Differential equations from scratch",
-  "voice": "Charon",
-  "ttsModel": "gemini-3.8-flash-tts",
-  "formats": {
-    "long": [
-      {
-        "heading": "Value or change?",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "pushIn",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "person",
-            "start": 0,
-            "pos": {
-              "x": 0.02,
-              "y": 0.06,
-              "w": 0.34,
-              "h": 0.8
-            },
-            "preset": "pop",
-            "reaction": "think",
-            "label": "Where is y?"
-          },
-          {
-            "kind": "equation",
-            "tex": "y = 2x + 3",
-            "start": 0,
-            "pos": {
-              "x": 0.4,
-              "y": 0.08,
-              "w": 0.56,
-              "h": 0.38
-            },
-            "at": "value",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = 2x",
-            "start": 0,
-            "pos": {
-              "x": 0.4,
-              "y": 0.48,
-              "w": 0.56,
-              "h": 0.4
-            },
-            "color": "gold",
-            "at": "changing",
-            "steady": true,
-            "carryId": "de-q"
-          }
-        ],
-        "beats": [
-          {
-            "text": "An ordinary equation like y equals two x plus three hands you a value.",
-            "delivery": "hook",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "But d y by d x equals two x does not. It only tells you how fast y is changing.",
-            "delivery": "obstacle",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.1
-          }
-        ]
+ "title": "Differential equations from scratch",
+ "voice": "Charon",
+ "ttsModel": "gemini-3.8-flash-tts",
+ "formats": {
+  "long": [
+   {
+    "heading": "Value or change?",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "person",
+      "start": 0,
+      "pos": {
+       "x": 0.02,
+       "y": 0.06,
+       "w": 0.34,
+       "h": 0.8
       },
-      {
-        "heading": "The tempting mistake",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "followActive",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = 2x \\;\\Rightarrow\\; y = 2x",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.08,
-              "w": 0.92,
-              "h": 0.3
-            },
-            "color": "rose",
-            "at": "erase",
-            "impact": "mistake",
-            "preset": "drop"
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{d}{dx}(2x) = 2 \\neq 2x",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.4,
-              "w": 0.92,
-              "h": 0.28
-            },
-            "color": "rose",
-            "at": "two",
-            "steady": true
-          },
-          {
-            "kind": "write",
-            "text": "Undo the slope instead!",
-            "color": "gold",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.7,
-              "w": 0.8,
-              "h": 0.14
-            },
-            "at": "Undo"
-          }
-        ],
-        "beats": [
-          {
-            "text": "The tempting move is to erase the d and just say y equals two x.",
-            "delivery": "obstacle",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Check it. The slope of two x is only two, not two x.",
-            "delivery": "explain",
-            "actions": [
-              1
-            ],
-            "pause": 0.1
-          },
-          {
-            "text": "We have to undo the slope instead.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.1
-          }
-        ]
+      "preset": "pop",
+      "reaction": "think",
+      "label": "Where is y?"
+     },
+     {
+      "kind": "equation",
+      "tex": "y = 2x + 3",
+      "start": 0,
+      "pos": {
+       "x": 0.4,
+       "y": 0.08,
+       "w": 0.56,
+       "h": 0.38
       },
-      {
-        "heading": "Motion is a differential equation",
-        "seconds": 2,
-        "transition": "wipe",
-        "camera": "pan",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "car",
-            "start": 0,
-            "pos": {
-              "x": 0.0,
-              "y": 0.05,
-              "w": 0.64,
-              "h": 0.6
-            },
-            "preset": "slideRight",
-            "facing": "east",
-            "labels": [
-              "0",
-              "s"
-            ],
-            "label": "Position s",
-            "sfx": "whoosh",
-            "seconds": 5.5
-          },
-          {
-            "kind": "equation",
-            "tex": "v = \\frac{ds}{dt}",
-            "start": 0,
-            "pos": {
-              "x": 0.66,
-              "y": 0.06,
-              "w": 0.32,
-              "h": 0.34
-            },
-            "color": "teal",
-            "at": "speed",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "a = \\frac{d^2 s}{dt^2}",
-            "start": 0,
-            "pos": {
-              "x": 0.66,
-              "y": 0.42,
-              "w": 0.32,
-              "h": 0.3
-            },
-            "color": "gold",
-            "at": "acceleration",
-            "steady": true
-          },
-          {
-            "kind": "write",
-            "text": "Physics speaks in rates",
-            "color": "teal",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.72,
-              "w": 0.88,
-              "h": 0.14
-            },
-            "at": "physics"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Picture a car. Its speed is the rate of change of its position.",
-            "delivery": "story",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Its acceleration is the rate of change of that speed, so a is the second derivative.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "That is why physics speaks in differential equations.",
-            "delivery": "explain",
-            "actions": [
-              3
-            ],
-            "pause": 0.15
-          }
-        ]
+      "at": "value",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = 2x",
+      "start": 0,
+      "pos": {
+       "x": 0.4,
+       "y": 0.48,
+       "w": 0.56,
+       "h": 0.4
       },
-      {
-        "heading": "Order: highest derivative wins",
-        "seconds": 2,
-        "transition": "wipe",
-        "camera": "pushIn",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} + 4y = 8",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.03,
-              "w": 0.62,
-              "h": 0.21
-            },
-            "color": "gold",
-            "at": "one",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{d^2y}{dx^2} + 5\\frac{dy}{dx} + 6y = 0",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.26,
-              "w": 0.8,
-              "h": 0.22
-            },
-            "color": "teal",
-            "at": "two",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{d^3y}{dx^3} + 2\\frac{d^2y}{dx^2} + y = 0",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.5,
-              "w": 0.8,
-              "h": 0.24
-            },
-            "color": "rose",
-            "at": "three",
-            "steady": true
-          },
-          {
-            "kind": "write",
-            "text": "Order = highest derivative",
-            "color": "gold",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.76,
-              "w": 0.8,
-              "h": 0.13
-            },
-            "at": "Count"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Equations come in orders. Count the highest derivative.",
-            "delivery": "explain",
-            "actions": [
-              3
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Only a first derivative: order one.",
-            "delivery": "story",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "A second derivative appears: order two.",
-            "delivery": "story",
-            "actions": [
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "A third derivative: order three. Powers do not matter, only the highest derivative.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Separate the variables",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "pushIn",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = xy",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.06,
-              "w": 0.9,
-              "h": 0.3
-            },
-            "color": "gold",
-            "at": "Start",
-            "steady": true,
-            "keepBright": true,
-            "carryId": "sep-q"
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{y} = x\\,dx",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.38,
-              "w": 0.9,
-              "h": 0.22
-            },
-            "color": "teal",
-            "at": "Divide",
-            "steady": true
-          },
-          {
-            "kind": "story",
-            "prop": "scales",
-            "start": 0,
-            "pos": {
-              "x": 0.3,
-              "y": 0.62,
-              "w": 0.4,
-              "h": 0.28
-            },
-            "preset": "settle",
-            "leftLabel": "all y",
-            "rightLabel": "all x",
-            "tiltFrom": -12,
-            "tiltTo": 0,
-            "seconds": 2.4,
-            "at": "separated"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Start with d y by d x equals x times y.",
-            "delivery": "story",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Divide by y and multiply by d x. All the y stuff goes left, all the x stuff goes right.",
-            "delivery": "explain",
-            "actions": [
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Now the variables are separated.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.2
-          }
-        ]
-      },
-      {
-        "heading": "Integrate both sides",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "followActive",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\int \\frac{1}{y}\\,dy = \\int x\\,dx",
-            "start": 0,
-            "pos": {
-              "x": 0.03,
-              "y": 0.06,
-              "w": 0.94,
-              "h": 0.24
-            },
-            "at": "Integrate",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\ln|y| = \\frac{x^2}{2} + C",
-            "start": 0,
-            "pos": {
-              "x": 0.03,
-              "y": 0.32,
-              "w": 0.94,
-              "h": 0.28
-            },
-            "color": "teal",
-            "at": "logarithm",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = A\\,e^{x^2/2}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.62,
-              "w": 0.8,
-              "h": 0.28
-            },
-            "color": "teal",
-            "at": "constants",
-            "preset": "pop",
-            "impact": "reveal",
-            "carryId": "sep-ans"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Integrate both sides.",
-            "delivery": "hard_step",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "The left gives a natural logarithm, the right gives x squared over two, plus a constant.",
-            "delivery": "hard_step",
-            "actions": [
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Exponentiate and fold the constants into one letter A.",
-            "delivery": "pre_reveal",
-            "actions": [],
-            "pause": 0.05,
-            "prePause": 0.15
-          },
-          {
-            "text": "And the general solution appears: y equals A times e to the x squared over two!",
-            "delivery": "reveal",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.2
-          }
-        ]
-      },
-      {
-        "heading": "Same recipe, new equation",
-        "seconds": 2,
-        "transition": "wipe",
-        "camera": "pushIn",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = 3xy",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.06,
-              "w": 0.44,
-              "h": 0.336
-            },
-            "color": "gold",
-            "at": "three",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{y} = 3x\\,dx",
-            "start": 0,
-            "pos": {
-              "x": 0.52,
-              "y": 0.06,
-              "w": 0.44,
-              "h": 0.336
-            },
-            "at": "Separate",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\ln|y| = \\frac{3x^2}{2} + C",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.42,
-              "w": 0.6,
-              "h": 0.28
-            },
-            "at": "Integrate",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = A\\,e^{3x^2/2}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.72,
-              "w": 0.8,
-              "h": 0.18
-            },
-            "color": "teal",
-            "at": "same",
-            "impact": "reveal",
-            "preset": "pop"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Now try three x y.",
-            "delivery": "story",
-            "actions": [
-              0
-            ],
-            "pause": 0.1
-          },
-          {
-            "text": "Separate, then integrate.",
-            "delivery": "explain",
-            "actions": [
-              1,
-              2
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Same recipe, same shape of answer.",
-            "delivery": "reveal",
-            "actions": [
-              3
-            ],
-            "pause": 0.15,
-            "prePause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Linear: the integrating factor",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "pushIn",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} + 2y = 6",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.06,
-              "w": 0.55,
-              "h": 0.26
-            },
-            "color": "gold",
-            "at": "Here",
-            "steady": true,
-            "keepBright": true
-          },
-          {
-            "kind": "equation",
-            "tex": "IF = e^{\\int 2\\,dx} = e^{2x}",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.34,
-              "w": 0.7,
-              "h": 0.26
-            },
-            "at": "factor",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{d}{dx}\\left(y e^{2x}\\right) = 6e^{2x}",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.62,
-              "w": 0.92,
-              "h": 0.28
-            },
-            "color": "teal",
-            "at": "product",
-            "steady": true
-          },
-          {
-            "kind": "story",
-            "prop": "person",
-            "start": 0,
-            "pos": {
-              "x": 0.74,
-              "y": 0.06,
-              "w": 0.24,
-              "h": 0.5
-            },
-            "preset": "pop",
-            "reaction": "aha",
-            "label": "Product rule!",
-            "at": "trick"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Here the variables will not separate, so multiply by an integrating factor, e to the two x.",
-            "delivery": "hard_step",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "The left side becomes the derivative of y times e to the two x. That is the trick.",
-            "delivery": "explain",
-            "actions": [
-              2,
-              3
-            ],
-            "pause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Solve and check",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "followActive",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "y e^{2x} = 3e^{2x} + C",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.06,
-              "w": 0.92,
-              "h": 0.3
-            },
-            "at": "Integrate",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = 3 + Ce^{-2x}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.38,
-              "w": 0.8,
-              "h": 0.34
-            },
-            "color": "teal",
-            "at": "divide",
-            "preset": "pop",
-            "impact": "reveal"
-          },
-          {
-            "kind": "write",
-            "text": "Check: y' + 2y = 6",
-            "color": "gold",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.74,
-              "w": 0.8,
-              "h": 0.14
-            },
-            "at": "check"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Integrate, then divide by e to the two x.",
-            "delivery": "hard_step",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "y equals three plus C e to the minus two x!",
-            "delivery": "reveal",
-            "actions": [
-              1
-            ],
-            "pause": 0.15,
-            "prePause": 0.18
-          },
-          {
-            "text": "Always check by substituting back.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Pin down the constant",
-        "seconds": 2,
-        "transition": "wipe",
-        "camera": "pushIn",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = 2x,\\quad y(2) = 5",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.06,
-              "w": 0.92,
-              "h": 0.26
-            },
-            "color": "gold",
-            "at": "initial",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = x^2 + C",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.34,
-              "w": 0.5,
-              "h": 0.24
-            },
-            "at": "Integrate",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "5 = 4 + C \\Rightarrow C = 1",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.6,
-              "w": 0.7,
-              "h": 0.28
-            },
-            "at": "Substitute",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = x^2 + 1",
-            "start": 0,
-            "pos": {
-              "x": 0.58,
-              "y": 0.34,
-              "w": 0.4,
-              "h": 0.24
-            },
-            "color": "teal",
-            "at": "particular",
-            "impact": "reveal",
-            "preset": "pop"
-          }
-        ],
-        "beats": [
-          {
-            "text": "An initial condition pins down the constant. Say y is five when x is two.",
-            "delivery": "story",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Integrate to get x squared plus C.",
-            "delivery": "explain",
-            "actions": [
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Substitute: five equals four plus C, so C is one.",
-            "delivery": "hard_step",
-            "actions": [
-              2
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "One particular solution: y equals x squared plus one!",
-            "delivery": "reveal",
-            "actions": [
-              3
-            ],
-            "pause": 0.15,
-            "prePause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Your turn & one rule",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "pullBack",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} + 3y = 9",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.04,
-              "w": 0.56,
-              "h": 0.28
-            },
-            "color": "gold",
-            "steady": true
-          },
-          {
-            "kind": "countdown",
-            "seconds": 3,
-            "color": "gold",
-            "start": 0,
-            "pos": {
-              "x": 0.66,
-              "y": 0.02,
-              "w": 0.3,
-              "h": 0.34
-            }
-          },
-          {
-            "kind": "equation",
-            "tex": "y = 3 + Ce^{-3x}",
-            "start": 0,
-            "pos": {
-              "x": 0.04,
-              "y": 0.34,
-              "w": 0.56,
-              "h": 0.28
-            },
-            "color": "teal",
-            "at": "three",
-            "impact": "reveal",
-            "sfx": "correct",
-            "seconds": 0.8
-          },
-          {
-            "kind": "recap",
-            "text": "Differential equations: undo the rate.",
-            "color": "gold",
-            "preset": "stretch",
-            "start": 0,
-            "at": "undo",
-            "pos": {
-              "x": 0.06,
-              "y": 0.64,
-              "w": 0.88,
-              "h": 0.26
-            }
-          }
-        ],
-        "beats": [
-          {
-            "text": "Quick check: d y by d x plus three y equals nine. Integrating factor first!",
-            "delivery": "practice",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 3.1
-          },
-          {
-            "text": "y equals three plus C e to the minus three x. Differential equations tell you the rate, and you undo it. Next: second order.",
-            "delivery": "recap",
-            "actions": [
-              2,
-              3
-            ],
-            "pause": 0.6
-          }
-        ]
-      }
+      "color": "gold",
+      "at": "changing",
+      "steady": true,
+      "carryId": "de-q"
+     }
     ],
-    "teaser": [
-      {
-        "heading": "Slope = itself?",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "pushIn",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "person",
-            "start": 0,
-            "pos": {
-              "x": 0.14,
-              "y": 0.02,
-              "w": 0.72,
-              "h": 0.34
-            },
-            "preset": "pop",
-            "reaction": "think",
-            "label": "Slope equals y?"
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = y",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.42,
-              "w": 0.88,
-              "h": 0.26
-            },
-            "color": "gold",
-            "at": "itself",
-            "steady": true,
-            "carryId": "t-q"
-          },
-          {
-            "kind": "write",
-            "text": "Which curve?",
-            "color": "teal",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.7,
-              "w": 0.8,
-              "h": 0.18
-            },
-            "at": "curve"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Here is a puzzle. Find a curve whose slope at every single point equals its own height. Not a number, a whole curve.",
-            "delivery": "hook",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "Which curve is that?",
-            "delivery": "obstacle",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.1
-          }
-        ]
-      },
-      {
-        "heading": "Separate",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "pushIn",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = y",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.04,
-              "w": 0.88,
-              "h": 0.28
-            },
-            "color": "gold",
-            "steady": true,
-            "keepBright": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{y} = dx",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.34,
-              "w": 0.88,
-              "h": 0.24
-            },
-            "color": "teal",
-            "at": "Separate",
-            "steady": true
-          },
-          {
-            "kind": "story",
-            "prop": "scales",
-            "start": 0,
-            "pos": {
-              "x": 0.2,
-              "y": 0.6,
-              "w": 0.6,
-              "h": 0.3
-            },
-            "preset": "settle",
-            "leftLabel": "y",
-            "rightLabel": "x",
-            "tiltFrom": -12,
-            "tiltTo": 0,
-            "seconds": 2.4,
-            "at": "sides"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Separate: every y on one side, every x on the other.",
-            "delivery": "explain",
-            "actions": [
-              1,
-              2
-            ],
-            "pause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Integrate",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "followActive",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\ln|y| = x + C",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.06,
-              "w": 0.88,
-              "h": 0.3
-            },
-            "at": "Integrate",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = A\\,e^{x}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.38,
-              "w": 0.8,
-              "h": 0.34
-            },
-            "color": "teal",
-            "at": "exponential",
-            "preset": "pop",
-            "impact": "reveal"
-          },
-          {
-            "kind": "write",
-            "text": "Slope = height",
-            "color": "gold",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.74,
-              "w": 0.8,
-              "h": 0.14
-            },
-            "at": "proves"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Integrate both sides, then exponentiate.",
-            "delivery": "hard_step",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "The curve is A times e to the x, an exponential.",
-            "delivery": "reveal",
-            "actions": [
-              1
-            ],
-            "pause": 0.15,
-            "prePause": 0.15
-          },
-          {
-            "text": "Its slope really does equal its height.",
-            "delivery": "explain",
-            "actions": [
-              2
-            ],
-            "pause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Initial condition",
-        "seconds": 2,
-        "transition": "wipe",
-        "camera": "pushIn",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "y(0) = 2",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.04,
-              "w": 0.8,
-              "h": 0.24
-            },
-            "color": "gold",
-            "at": "starts",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "2 = A\\,e^{0}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.3,
-              "w": 0.8,
-              "h": 0.24
-            },
-            "at": "Substitute",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = 2e^{x}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.56,
-              "w": 0.8,
-              "h": 0.34
-            },
-            "color": "teal",
-            "at": "exactly",
-            "impact": "reveal",
-            "preset": "pop"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Say the curve starts at two. Substitute, and A is two.",
-            "delivery": "hard_step",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "That pins down exactly one curve.",
-            "delivery": "reveal",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.12
-          }
-        ]
-      },
-      {
-        "heading": "Faster: slope = 2y",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "pushIn",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} = 2y",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.04,
-              "w": 0.88,
-              "h": 0.24
-            },
-            "color": "gold",
-            "at": "double",
-            "steady": true,
-            "keepBright": true
-          },
-          {
-            "kind": "equation",
-            "tex": "\\ln|y| = 2x + C",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.3,
-              "w": 0.88,
-              "h": 0.26
-            },
-            "at": "same",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "y = A\\,e^{2x}",
-            "start": 0,
-            "pos": {
-              "x": 0.1,
-              "y": 0.58,
-              "w": 0.8,
-              "h": 0.32
-            },
-            "color": "teal",
-            "at": "steeper",
-            "impact": "reveal",
-            "preset": "pop"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Try a faster one: slope equals two y. Same recipe, same steps.",
-            "delivery": "story",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "The answer is the same shape, only steeper: A times e to the two x.",
-            "delivery": "reveal",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.15
-          }
-        ]
-      },
-      {
-        "heading": "Why this matters",
-        "seconds": 2,
-        "transition": "zoomThrough",
-        "camera": "pullBack",
-        "focusMode": "active",
-        "actions": [
-          {
-            "kind": "story",
-            "prop": "money",
-            "start": 0,
-            "pos": {
-              "x": 0.2,
-              "y": 0.04,
-              "w": 0.6,
-              "h": 0.34
-            },
-            "preset": "pop",
-            "label": "Grows 5% / year"
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dM}{dt} = 0.05\\,M",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.44,
-              "w": 0.88,
-              "h": 0.24
-            },
-            "color": "gold",
-            "at": "proportional",
-            "steady": true
-          },
-          {
-            "kind": "equation",
-            "tex": "M = M_0\\,e^{0.05t}",
-            "start": 0,
-            "pos": {
-              "x": 0.08,
-              "y": 0.7,
-              "w": 0.84,
-              "h": 0.2
-            },
-            "color": "teal",
-            "at": "exponential",
-            "impact": "reveal",
-            "preset": "pop"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Savings, populations and cooling coffee all follow this pattern: the rate is proportional to the amount.",
-            "delivery": "story",
-            "actions": [
-              0,
-              1
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "So they grow or decay exponentially.",
-            "delivery": "reveal",
-            "actions": [
-              2
-            ],
-            "pause": 0.15,
-            "prePause": 0.12
-          }
-        ]
-      },
-      {
-        "heading": "Full lesson on YouTube",
-        "seconds": 2,
-        "transition": "slideLeft",
-        "camera": "pullBack",
-        "focusMode": "all",
-        "actions": [
-          {
-            "kind": "recap",
-            "text": "Separate, integrate, pin the constant.",
-            "color": "gold",
-            "preset": "stretch",
-            "start": 0,
-            "at": "Separate",
-            "pos": {
-              "x": 0.04,
-              "y": 0.1,
-              "w": 0.92,
-              "h": 0.3
-            }
-          },
-          {
-            "kind": "equation",
-            "tex": "\\frac{dy}{dx} + 2y = 6",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.5,
-              "w": 0.88,
-              "h": 0.26
-            },
-            "at": "factors",
-            "steady": true
-          },
-          {
-            "kind": "write",
-            "text": "Full lesson on YouTube",
-            "color": "teal",
-            "preset": "settle",
-            "start": 0,
-            "pos": {
-              "x": 0.06,
-              "y": 0.76,
-              "w": 0.88,
-              "h": 0.14
-            },
-            "at": "YouTube"
-          }
-        ],
-        "beats": [
-          {
-            "text": "Separate, integrate, pin the constant.",
-            "delivery": "recap",
-            "actions": [
-              0
-            ],
-            "pause": 0.15
-          },
-          {
-            "text": "The full lesson adds integrating factors, initial conditions and real applications, step by step. Find it on YouTube.",
-            "delivery": "recap",
-            "actions": [
-              1,
-              2
-            ],
-            "pause": 0.4
-          }
-        ]
-      }
+    "beats": [
+     {
+      "text": "An ordinary equation like y equals two x plus three hands you a value.",
+      "delivery": "hook",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "But d y by d x equals two x does not. It only tells you how fast y is changing.",
+      "delivery": "obstacle",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.1
+     }
     ]
-  }
+   },
+   {
+    "heading": "The tempting mistake",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "followActive",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = 2x \\;\\Rightarrow\\; y = 2x",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.08,
+       "w": 0.92,
+       "h": 0.3
+      },
+      "color": "rose",
+      "at": "erase",
+      "impact": "mistake",
+      "preset": "drop"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{d}{dx}(2x) = 2 \\neq 2x",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.4,
+       "w": 0.92,
+       "h": 0.28
+      },
+      "color": "rose",
+      "at": "two",
+      "steady": true
+     },
+     {
+      "kind": "write",
+      "text": "Undo the slope instead!",
+      "color": "gold",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.7,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "at": "Undo"
+     }
+    ],
+    "beats": [
+     {
+      "text": "The tempting move is to erase the d and just say y equals two x.",
+      "delivery": "obstacle",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Check it. The slope of two x is only two, not two x.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.1
+     },
+     {
+      "text": "We have to undo the slope instead.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.1
+     }
+    ]
+   },
+   {
+    "heading": "Motion is a differential equation",
+    "seconds": 2,
+    "transition": "wipe",
+    "camera": "pan",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "car",
+      "start": 0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.05,
+       "w": 0.64,
+       "h": 0.6
+      },
+      "preset": "slideRight",
+      "facing": "east",
+      "labels": [
+       "0",
+       "s"
+      ],
+      "label": "Position s",
+      "sfx": "whoosh",
+      "seconds": 5.5
+     },
+     {
+      "kind": "equation",
+      "tex": "v = \\frac{ds}{dt}",
+      "start": 0,
+      "pos": {
+       "x": 0.66,
+       "y": 0.06,
+       "w": 0.32,
+       "h": 0.34
+      },
+      "color": "teal",
+      "at": "speed",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "a = \\frac{d^2 s}{dt^2}",
+      "start": 0,
+      "pos": {
+       "x": 0.66,
+       "y": 0.42,
+       "w": 0.32,
+       "h": 0.3
+      },
+      "color": "gold",
+      "at": "acceleration",
+      "steady": true
+     },
+     {
+      "kind": "write",
+      "text": "Physics speaks in rates",
+      "color": "teal",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.72,
+       "w": 0.88,
+       "h": 0.14
+      },
+      "at": "physics"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Picture a car. Its speed is the rate of change of its position.",
+      "delivery": "story",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Its acceleration is the rate of change of that speed, so a is the second derivative.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "That is why physics speaks in differential equations.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ],
+      "pause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Order: highest derivative wins",
+    "seconds": 2,
+    "transition": "wipe",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} + 4y = 8",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.03,
+       "w": 0.62,
+       "h": 0.21
+      },
+      "color": "gold",
+      "at": "one",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{d^2y}{dx^2} + 5\\frac{dy}{dx} + 6y = 0",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.26,
+       "w": 0.8,
+       "h": 0.22
+      },
+      "color": "teal",
+      "at": "two",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{d^3y}{dx^3} + 2\\frac{d^2y}{dx^2} + y = 0",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.5,
+       "w": 0.8,
+       "h": 0.24
+      },
+      "color": "rose",
+      "at": "three",
+      "steady": true
+     },
+     {
+      "kind": "write",
+      "text": "Order = highest derivative",
+      "color": "gold",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.76,
+       "w": 0.8,
+       "h": 0.13
+      },
+      "at": "Count"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Equations come in orders. Count the highest derivative.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Only a first derivative: order one.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "A second derivative appears: order two.",
+      "delivery": "story",
+      "actions": [
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "A third derivative: order three. Powers do not matter, only the highest derivative.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Separate the variables",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = xy",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.9,
+       "h": 0.3
+      },
+      "color": "gold",
+      "at": "Start",
+      "steady": true,
+      "keepBright": true,
+      "carryId": "sep-q"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{y} = x\\,dx",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.38,
+       "w": 0.9,
+       "h": 0.22
+      },
+      "color": "teal",
+      "at": "Divide",
+      "steady": true
+     },
+     {
+      "kind": "story",
+      "prop": "scales",
+      "start": 0,
+      "pos": {
+       "x": 0.3,
+       "y": 0.62,
+       "w": 0.4,
+       "h": 0.28
+      },
+      "preset": "settle",
+      "leftLabel": "all y",
+      "rightLabel": "all x",
+      "tiltFrom": -12,
+      "tiltTo": 0,
+      "seconds": 2.4,
+      "at": "separated"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Start with d y by d x equals x times y.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Divide by y and multiply by d x. All the y stuff goes left, all the x stuff goes right.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Now the variables are separated.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.2
+     }
+    ]
+   },
+   {
+    "heading": "Integrate both sides",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "followActive",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\int \\frac{1}{y}\\,dy = \\int x\\,dx",
+      "start": 0,
+      "pos": {
+       "x": 0.03,
+       "y": 0.06,
+       "w": 0.94,
+       "h": 0.24
+      },
+      "at": "Integrate",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\ln|y| = \\frac{x^2}{2} + C",
+      "start": 0,
+      "pos": {
+       "x": 0.03,
+       "y": 0.32,
+       "w": 0.94,
+       "h": 0.28
+      },
+      "color": "teal",
+      "at": "logarithm",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = A\\,e^{x^2/2}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.62,
+       "w": 0.8,
+       "h": 0.28
+      },
+      "color": "teal",
+      "at": "constants",
+      "preset": "pop",
+      "impact": "reveal",
+      "carryId": "sep-ans"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Integrate both sides.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "The left gives a natural logarithm, the right gives x squared over two, plus a constant.",
+      "delivery": "hard_step",
+      "actions": [
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Exponentiate and fold the constants into one letter A.",
+      "delivery": "pre_reveal",
+      "actions": [],
+      "pause": 0.05,
+      "prePause": 0.15
+     },
+     {
+      "text": "And the general solution appears: y equals A times e to the x squared over two!",
+      "delivery": "reveal",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.2
+     }
+    ]
+   },
+   {
+    "heading": "Same recipe, new equation",
+    "seconds": 2,
+    "transition": "wipe",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = 3xy",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.44,
+       "h": 0.336
+      },
+      "color": "gold",
+      "at": "three",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{y} = 3x\\,dx",
+      "start": 0,
+      "pos": {
+       "x": 0.52,
+       "y": 0.06,
+       "w": 0.44,
+       "h": 0.336
+      },
+      "at": "Separate",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\ln|y| = \\frac{3x^2}{2} + C",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.42,
+       "w": 0.6,
+       "h": 0.28
+      },
+      "at": "Integrate",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = A\\,e^{3x^2/2}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.72,
+       "w": 0.8,
+       "h": 0.18
+      },
+      "color": "teal",
+      "at": "same",
+      "impact": "reveal",
+      "preset": "pop"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Now try three x y.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.1
+     },
+     {
+      "text": "Separate, then integrate.",
+      "delivery": "explain",
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Same recipe, same shape of answer.",
+      "delivery": "reveal",
+      "actions": [
+       3
+      ],
+      "pause": 0.15,
+      "prePause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Linear: the integrating factor",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} + 2y = 6",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.55,
+       "h": 0.26
+      },
+      "color": "gold",
+      "at": "Here",
+      "steady": true,
+      "keepBright": true
+     },
+     {
+      "kind": "equation",
+      "tex": "IF = e^{\\int 2\\,dx} = e^{2x}",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.34,
+       "w": 0.7,
+       "h": 0.26
+      },
+      "at": "factor",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{d}{dx}\\left(y e^{2x}\\right) = 6e^{2x}",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.62,
+       "w": 0.92,
+       "h": 0.28
+      },
+      "color": "teal",
+      "at": "product",
+      "steady": true
+     },
+     {
+      "kind": "story",
+      "prop": "person",
+      "start": 0,
+      "pos": {
+       "x": 0.74,
+       "y": 0.06,
+       "w": 0.24,
+       "h": 0.5
+      },
+      "preset": "pop",
+      "reaction": "aha",
+      "label": "Product rule!",
+      "at": "trick"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Here the variables will not separate, so multiply by an integrating factor, e to the two x.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "The left side becomes the derivative of y times e to the two x. That is the trick.",
+      "delivery": "explain",
+      "actions": [
+       2,
+       3
+      ],
+      "pause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Solve and check",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "followActive",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "y e^{2x} = 3e^{2x} + C",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.92,
+       "h": 0.3
+      },
+      "at": "Integrate",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = 3 + Ce^{-2x}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.38,
+       "w": 0.8,
+       "h": 0.34
+      },
+      "color": "teal",
+      "at": "divide",
+      "preset": "pop",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "text": "Check: y' + 2y = 6",
+      "color": "gold",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.74,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "at": "check"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Integrate, then divide by e to the two x.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "y equals three plus C e to the minus two x!",
+      "delivery": "reveal",
+      "actions": [
+       1
+      ],
+      "pause": 0.15,
+      "prePause": 0.18
+     },
+     {
+      "text": "Always check by substituting back.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Pin down the constant",
+    "seconds": 2,
+    "transition": "wipe",
+    "camera": "pushIn",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = 2x,\\quad y(2) = 5",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.06,
+       "w": 0.92,
+       "h": 0.26
+      },
+      "color": "gold",
+      "at": "initial",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = x^2 + C",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.34,
+       "w": 0.5,
+       "h": 0.24
+      },
+      "at": "Integrate",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "5 = 4 + C \\Rightarrow C = 1",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.6,
+       "w": 0.7,
+       "h": 0.28
+      },
+      "at": "Substitute",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = x^2 + 1",
+      "start": 0,
+      "pos": {
+       "x": 0.58,
+       "y": 0.34,
+       "w": 0.4,
+       "h": 0.24
+      },
+      "color": "teal",
+      "at": "particular",
+      "impact": "reveal",
+      "preset": "pop"
+     }
+    ],
+    "beats": [
+     {
+      "text": "An initial condition pins down the constant. Say y is five when x is two.",
+      "delivery": "story",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Integrate to get x squared plus C.",
+      "delivery": "explain",
+      "actions": [
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Substitute: five equals four plus C, so C is one.",
+      "delivery": "hard_step",
+      "actions": [
+       2
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "One particular solution: y equals x squared plus one!",
+      "delivery": "reveal",
+      "actions": [
+       3
+      ],
+      "pause": 0.15,
+      "prePause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Your turn & one rule",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "pullBack",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} + 3y = 9",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.04,
+       "w": 0.56,
+       "h": 0.28
+      },
+      "color": "gold",
+      "steady": true
+     },
+     {
+      "kind": "countdown",
+      "seconds": 3,
+      "color": "gold",
+      "start": 0,
+      "pos": {
+       "x": 0.66,
+       "y": 0.02,
+       "w": 0.3,
+       "h": 0.34
+      }
+     },
+     {
+      "kind": "equation",
+      "tex": "y = 3 + Ce^{-3x}",
+      "start": 0,
+      "pos": {
+       "x": 0.04,
+       "y": 0.34,
+       "w": 0.56,
+       "h": 0.28
+      },
+      "color": "teal",
+      "at": "three",
+      "impact": "reveal",
+      "sfx": "correct",
+      "seconds": 0.8
+     },
+     {
+      "kind": "math",
+      "color": "gold",
+      "preset": "stretch",
+      "start": 0,
+      "at": "undo",
+      "pos": {
+       "x": 0.06,
+       "y": 0.64,
+       "w": 0.88,
+       "h": 0.26
+      },
+      "tex": "\\text{Differential equations: undo the rate.}",
+      "steady": true
+     }
+    ],
+    "beats": [
+     {
+      "text": "Quick check: d y by d x plus three y equals nine. Integrating factor first!",
+      "delivery": "practice",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 3.1
+     },
+     {
+      "text": "y equals three plus C e to the minus three x. Differential equations tell you the rate, and you undo it. Next: second order.",
+      "delivery": "recap",
+      "actions": [
+       2,
+       3
+      ],
+      "pause": 0.6
+     }
+    ]
+   }
+  ],
+  "teaser": [
+   {
+    "heading": "Slope = itself?",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "person",
+      "start": 0,
+      "pos": {
+       "x": 0.14,
+       "y": 0.02,
+       "w": 0.72,
+       "h": 0.34
+      },
+      "preset": "pop",
+      "reaction": "think",
+      "label": "Slope equals y?"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = y",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.42,
+       "w": 0.88,
+       "h": 0.26
+      },
+      "color": "gold",
+      "at": "itself",
+      "steady": true,
+      "carryId": "t-q"
+     },
+     {
+      "kind": "write",
+      "text": "Which curve?",
+      "color": "teal",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.7,
+       "w": 0.8,
+       "h": 0.18
+      },
+      "at": "curve"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Here is a puzzle. Find a curve whose slope at every single point equals its own height. Not a number, a whole curve.",
+      "delivery": "hook",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "Which curve is that?",
+      "delivery": "obstacle",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.1
+     }
+    ]
+   },
+   {
+    "heading": "Separate",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = y",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.04,
+       "w": 0.88,
+       "h": 0.28
+      },
+      "color": "gold",
+      "steady": true,
+      "keepBright": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{y} = dx",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.34,
+       "w": 0.88,
+       "h": 0.24
+      },
+      "color": "teal",
+      "at": "Separate",
+      "steady": true
+     },
+     {
+      "kind": "story",
+      "prop": "scales",
+      "start": 0,
+      "pos": {
+       "x": 0.2,
+       "y": 0.6,
+       "w": 0.6,
+       "h": 0.3
+      },
+      "preset": "settle",
+      "leftLabel": "y",
+      "rightLabel": "x",
+      "tiltFrom": -12,
+      "tiltTo": 0,
+      "seconds": 2.4,
+      "at": "sides"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Separate: every y on one side, every x on the other.",
+      "delivery": "explain",
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Integrate",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "followActive",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\ln|y| = x + C",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.06,
+       "w": 0.88,
+       "h": 0.3
+      },
+      "at": "Integrate",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = A\\,e^{x}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.38,
+       "w": 0.8,
+       "h": 0.34
+      },
+      "color": "teal",
+      "at": "exponential",
+      "preset": "pop",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "text": "Slope = height",
+      "color": "gold",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.74,
+       "w": 0.8,
+       "h": 0.14
+      },
+      "at": "proves"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Integrate both sides, then exponentiate.",
+      "delivery": "hard_step",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "The curve is A times e to the x, an exponential.",
+      "delivery": "reveal",
+      "actions": [
+       1
+      ],
+      "pause": 0.15,
+      "prePause": 0.15
+     },
+     {
+      "text": "Its slope really does equal its height.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Initial condition",
+    "seconds": 2,
+    "transition": "wipe",
+    "camera": "pushIn",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "y(0) = 2",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.04,
+       "w": 0.8,
+       "h": 0.24
+      },
+      "color": "gold",
+      "at": "starts",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "2 = A\\,e^{0}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.3,
+       "w": 0.8,
+       "h": 0.24
+      },
+      "at": "Substitute",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = 2e^{x}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.56,
+       "w": 0.8,
+       "h": 0.34
+      },
+      "color": "teal",
+      "at": "exactly",
+      "impact": "reveal",
+      "preset": "pop"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Say the curve starts at two. Substitute, and A is two.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "That pins down exactly one curve.",
+      "delivery": "reveal",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.12
+     }
+    ]
+   },
+   {
+    "heading": "Faster: slope = 2y",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} = 2y",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.04,
+       "w": 0.88,
+       "h": 0.24
+      },
+      "color": "gold",
+      "at": "double",
+      "steady": true,
+      "keepBright": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\ln|y| = 2x + C",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.3,
+       "w": 0.88,
+       "h": 0.26
+      },
+      "at": "same",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "y = A\\,e^{2x}",
+      "start": 0,
+      "pos": {
+       "x": 0.1,
+       "y": 0.58,
+       "w": 0.8,
+       "h": 0.32
+      },
+      "color": "teal",
+      "at": "steeper",
+      "impact": "reveal",
+      "preset": "pop"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Try a faster one: slope equals two y. Same recipe, same steps.",
+      "delivery": "story",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "The answer is the same shape, only steeper: A times e to the two x.",
+      "delivery": "reveal",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.15
+     }
+    ]
+   },
+   {
+    "heading": "Why this matters",
+    "seconds": 2,
+    "transition": "zoomThrough",
+    "camera": "pullBack",
+    "focusMode": "active",
+    "actions": [
+     {
+      "kind": "story",
+      "prop": "money",
+      "start": 0,
+      "pos": {
+       "x": 0.2,
+       "y": 0.04,
+       "w": 0.6,
+       "h": 0.34
+      },
+      "preset": "pop",
+      "label": "Grows 5% / year"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dM}{dt} = 0.05\\,M",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.44,
+       "w": 0.88,
+       "h": 0.24
+      },
+      "color": "gold",
+      "at": "proportional",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "M = M_0\\,e^{0.05t}",
+      "start": 0,
+      "pos": {
+       "x": 0.08,
+       "y": 0.7,
+       "w": 0.84,
+       "h": 0.2
+      },
+      "color": "teal",
+      "at": "exponential",
+      "impact": "reveal",
+      "preset": "pop"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Savings, populations and cooling coffee all follow this pattern: the rate is proportional to the amount.",
+      "delivery": "story",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "So they grow or decay exponentially.",
+      "delivery": "reveal",
+      "actions": [
+       2
+      ],
+      "pause": 0.15,
+      "prePause": 0.12
+     }
+    ]
+   },
+   {
+    "heading": "Full lesson on YouTube",
+    "seconds": 2,
+    "transition": "slideLeft",
+    "camera": "pullBack",
+    "focusMode": "all",
+    "actions": [
+     {
+      "kind": "math",
+      "color": "gold",
+      "preset": "stretch",
+      "start": 0,
+      "at": "Separate",
+      "pos": {
+       "x": 0.04,
+       "y": 0.1,
+       "w": 0.92,
+       "h": 0.3
+      },
+      "tex": "\\text{Separate, integrate, pin the constant.}",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx} + 2y = 6",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.5,
+       "w": 0.88,
+       "h": 0.26
+      },
+      "at": "factors",
+      "steady": true
+     },
+     {
+      "kind": "write",
+      "text": "Full lesson on YouTube",
+      "color": "teal",
+      "preset": "settle",
+      "start": 0,
+      "pos": {
+       "x": 0.06,
+       "y": 0.76,
+       "w": 0.88,
+       "h": 0.14
+      },
+      "at": "YouTube"
+     }
+    ],
+    "beats": [
+     {
+      "text": "Separate, integrate, pin the constant.",
+      "delivery": "recap",
+      "actions": [
+       0
+      ],
+      "pause": 0.15
+     },
+     {
+      "text": "The full lesson adds integrating factors, initial conditions and real applications, step by step. Find it on YouTube.",
+      "delivery": "recap",
+      "actions": [
+       1,
+       2
+      ],
+      "pause": 0.4
+     }
+    ]
+   }
+  ]
+ }
 }

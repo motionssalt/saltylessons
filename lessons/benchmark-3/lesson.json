@@ -512,7 +512,7 @@
       "color": "gold"
      },
      {
-      "kind": "recap",
+      "kind": "math",
       "cue": {
        "word": "story",
        "rule": "noun"
@@ -523,7 +523,8 @@
        "w": 0.8,
        "h": 0.18
       },
-      "text": "Slope tells the story of change"
+      "tex": "\\text{Slope tells the story of change}",
+      "steady": true
      }
     ],
     "concept": "Slope is a rate of change",
@@ -533,5 +534,6 @@
     }
    }
   ]
- }
+ },
+ "archivedPreRound3": true
 }

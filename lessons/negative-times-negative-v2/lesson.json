@@ -1256,7 +1256,7 @@
       "impact": "reveal"
      },
      {
-      "kind": "recap",
+      "kind": "math",
       "cue": {
        "word": "forced",
        "rule": "noun"
@@ -1267,7 +1267,8 @@
        "w": 0.8,
        "h": 0.2
       },
-      "text": "negative × negative = positive"
+      "tex": "\\text{negative \\times  negative = positive}",
+      "steady": true
      }
     ],
     "concept": "The pattern that cannot break"
@@ -2860,7 +2861,7 @@
     ],
     "actions": [
      {
-      "kind": "recap",
+      "kind": "math",
       "cue": {
        "word": "turn",
        "rule": "noun"
@@ -2871,11 +2872,13 @@
        "w": 0.84,
        "h": 0.3
       },
-      "text": "Minus = turn around. Twice = home."
+      "tex": "\\text{Minus = turn around. Twice = home.}",
+      "steady": true
      }
     ],
     "concept": "What to keep"
    }
   ]
- }
+ },
+ "archivedPreRound3": true
 }

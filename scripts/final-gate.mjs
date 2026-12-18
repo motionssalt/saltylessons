@@ -1,5 +1,8 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
+import { preRenderCheck } from './script-gate.mjs';
+import { freshnessCheck, loadPrevious } from './freshness-check.mjs';
+import { runVisualReview } from './visual-review.mjs';
 
 export async function finalGate(slug, formats, baseDir = 'lessons') {
   const root = `${baseDir}/${slug}`;
@@ -12,9 +15,14 @@ export async function finalGate(slug, formats, baseDir = 'lessons') {
   if (storyboard.trim().length < 40) {
     throw Error(`Final prohibited: ${root}/STORYBOARD.md is too brief to guide animation and sound`);
   }
+  const lessonBytes = await readFile(`${root}/lesson.json`);
+  const lesson = JSON.parse(lessonBytes.toString('utf8'));
+  if (lesson.archivedPreRound3) {
+    throw Error(`Final prohibited: ${slug} is archived pre-round-3; rebuild for round 3 under a new version`);
+  }
 
   const state = JSON.parse(await readFile(`${root}/STATE.json`, 'utf8'));
-  const sha = createHash('sha256').update(await readFile(`${root}/lesson.json`)).digest('hex');
+  const sha = createHash('sha256').update(lessonBytes).digest('hex');
   for (const fmt of formats) {
     const g = state.approvals?.[fmt];
     if (
@@ -25,8 +33,30 @@ export async function finalGate(slug, formats, baseDir = 'lessons') {
       String(g.notes || '').trim().length < 12
     ) {
       throw Error(
-        `Final prohibited: record draft checks, frame-review notes, and current lesson SHA-256 for ${slug}/${fmt}`
+        `Final prohibited: record draft checks, frame-review notes, and current lesson SHA-256 for ${slug}/${fmt}`,
       );
+    }
+  }
+
+  if (!lesson.gateExempt) {
+    if (lesson.syncVersion < 3) {
+      throw Error(`Final prohibited: ${slug} must use syncVersion: 3 (word-bound cues)`);
+    }
+    const vr = await runVisualReview(lesson, { requireEnacts: true });
+    if (vr.errors.length) {
+      throw Error(`Final prohibited (visual review failed):\n- ${vr.errors.join('\n- ')}`);
+    }
+    const fe = freshnessCheck({ lesson, previous: loadPrevious(slug, baseDir) });
+    if (fe.length) {
+      throw Error(`Final prohibited (freshness failed):\n- ${fe.join('\n- ')}`);
+    }
+    for (const fmt of formats) {
+      const scriptFile = `${root}/SCRIPT${fmt === 'teaser' ? '.teaser' : ''}.md`;
+      const md = await readFile(scriptFile, 'utf8');
+      const pre = preRenderCheck({ format: fmt, scriptMd: md, scenes: lesson.formats?.[fmt] ?? [] });
+      if (pre.errors.length) {
+        throw Error(`Final prohibited (script gate failed for ${fmt}):\n- ${pre.errors.join('\n- ')}`);
+      }
     }
   }
 }

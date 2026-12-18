@@ -4,6 +4,7 @@ import { FLOORS, FONTS, FONT_FILES, applyTheme, theme } from './theme.mjs';
 import { EASE_EDITORIAL, EASE_MORPH, ambient, entranceKindFor, park } from './presets.mjs';
 import { glyphs, strokeTipAt } from './strokes.mjs';
 import { Visual } from './visuals.jsx';
+import { Scene3D } from './scene3d.jsx';
 import { stateAt } from './keys.mjs';
 import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
@@ -32,7 +33,7 @@ function FontFaces() {
 
 function PenTip({ x, y, color, r = 5 }) {
   return (
-    <g pointerEvents="none">
+    <g pointerEvents="none" data-role="accent">
       <circle cx={x} cy={y} r={r * 2.8} fill={color} opacity={0.22} />
       <circle cx={x} cy={y} r={r * 1.5} fill={color} opacity={0.48} />
       <circle cx={x} cy={y} r={r} fill="#ffffff" stroke={color} strokeWidth={2} />
@@ -60,7 +61,7 @@ function Stroke({ text, p, w, h, color }) {
             d={st.d}
             fill="none"
             stroke={color}
-            strokeWidth={2.55}
+            strokeWidth={3.2}
             strokeLinecap="round"
             strokeLinejoin="round"
             pathLength={1}
@@ -76,7 +77,7 @@ function Stroke({ text, p, w, h, color }) {
 
 function Formula({ math, p, w, h, color, seed }) {
   const [vx, vy, mw, mh] = math.view;
-  const s = Math.min(w / mw, (h * 0.8) / mh);
+  const s = Math.min(w / mw, (h * 0.88) / mh);
   const ww = mw * s;
   const hh = mh * s;
   const glyphsList = math.glyphs;
@@ -91,6 +92,7 @@ function Formula({ math, p, w, h, color, seed }) {
         </defs>
         <g clipPath={`url(#${seed})`}>
           <svg
+            data-role="equation"
             x={(w - ww) / 2}
             y={(h - hh) / 2}
             width={ww}
@@ -112,6 +114,7 @@ function Formula({ math, p, w, h, color, seed }) {
   return (
     <g color={color}>
       <svg
+        data-role="equation"
         x={(w - ww) / 2}
         y={(h - hh) / 2}
         width={ww}
@@ -153,17 +156,18 @@ function Formula({ math, p, w, h, color, seed }) {
   );
 }
 
-function Diagram({ a, p, frame, fps }) {
+function Diagram({ a, p, frame, fps, scale = 1 }) {
   const c = theme[a.color] ?? theme.teal;
+  const swMin = Math.max(5, Math.ceil(3.6 / Math.max(0.18, scale)));
   const v = {
     fill: 'none',
     stroke: c,
-    strokeWidth: 4,
+    strokeWidth: swMin,
     strokeLinecap: 'round',
     strokeLinejoin: 'round',
   };
   const reveal = { pathLength: 1, strokeDasharray: '1 1', strokeDashoffset: 1 - easeInOutCubic(p) };
-  const label = { fill: theme.ink, fontSize: 25, textAnchor: 'middle' };
+  const label = { fill: theme.ink, fontFamily: FONTS.display, fontWeight: '700', fontSize: 36, textAnchor: 'middle' };
 
   switch (a.kind) {
     case 'cancel':
@@ -177,7 +181,7 @@ function Diagram({ a, p, frame, fps }) {
     case 'circle':
       return <ellipse {...v} {...reveal} cx="360" cy="110" rx="330" ry="104" />;
     case 'underline':
-      return <path {...v} strokeWidth={8} {...reveal} d="M90 155 Q360 146 630 151" />;
+      return <path {...v} strokeWidth={Math.max(9, Math.ceil(4.5 / Math.max(0.18, scale)))} {...reveal} d="M90 155 Q360 146 630 151" />;
     case 'highlight':
       return (
         <rect
@@ -218,9 +222,9 @@ function Diagram({ a, p, frame, fps }) {
       return (
         <g>
           {[1, 2, 3, 4, 5, 6, 7].map((i) => (
-            <path key={i} d={`M${120 + i * 60} 15 v180 M120 ${i * 25} h480`} stroke={theme.line} />
+            <path key={i} d={`M${120 + i * 60} 15 v180 M120 ${i * 25} h480`} stroke={theme.line} strokeWidth={Math.max(4, Math.ceil(3.4 / Math.max(0.18, scale)))} />
           ))}
-          <path d="M120 105 H610 M360 195 V12" stroke={theme.ink} strokeWidth="2" />
+          <path d="M120 105 H610 M360 195 V12" stroke={theme.ink} strokeWidth={Math.max(5, Math.ceil(3.8 / Math.max(0.18, scale)))} />
           <path
             d={pts.map(([x, y], i) => `${i ? 'L' : 'M'}${360 + x * 32} ${105 - y * 32}`).join(' ')}
             {...v}
@@ -233,7 +237,7 @@ function Diagram({ a, p, frame, fps }) {
       return (
         <g>
           <path d="M220 177 H500 L220 35 Z" {...v} {...reveal} />
-          <path d="M220 150 H246 V177" stroke={theme.ink} fill="none" />
+          <path d="M220 150 H246 V177" stroke={theme.ink} strokeWidth={Math.max(4, Math.ceil(3.4 / Math.max(0.18, scale)))} fill="none" />
           <text x="360" y="211" {...label}>
             base
           </text>
@@ -250,12 +254,12 @@ function Diagram({ a, p, frame, fps }) {
       return (
         <g>
           {words.slice(0, 3).map((w, i) => {
-            const tx = a.kind === 'swap' && i < 2 ? 20 + 220 * (i + (i === 0 ? ep : -ep)) : 20 + 220 * i;
+            const tx = a.kind === 'swap' && i < 2 ? 12 + 238 * (i + (i === 0 ? ep : -ep)) : 12 + 238 * i;
             const ty = a.kind === 'swap' && i < 2 ? 85 + (i === 0 ? lift : -lift * 0.72) : 85;
             return (
               <g key={i} transform={`translate(${tx} ${ty})`}>
-                <rect width="175" height="61" rx="16" fill={i === 1 ? theme.line : theme.navy} stroke={c} strokeWidth="2.5" />
-                <text x="87" y="39" {...label} style={{ fontSize: Math.min(24, Math.round(145 / Math.max(4, w.length * 0.62))) }}>
+                <rect width="198" height="74" rx="16" fill={i === 1 ? theme.surface : theme.navy} stroke={c} strokeWidth="3.5" />
+                <text x="99" y="48" {...label} style={{ fontSize: Math.max(30, Math.min(36, Math.round(168 / Math.max(4, w.length * 0.58)))) }}>
                   {w}
                 </text>
               </g>
@@ -278,7 +282,7 @@ function Diagram({ a, p, frame, fps }) {
       const secTick = (totalSecs * p) % 1;
       const tickPop = 1 + 0.14 * Math.exp(-secTick * 8);
       // Clean exit / completion burst instead of freezing on (0)
-      const doneFade = done ? clamp(1 - (frame - Math.round((a.start + totalSecs) * fps)) / 12) : 1;
+      const doneFade = done ? clamp(1 - (frame - Math.round(((a.start ?? 0) + totalSecs) * fps)) / 12) : 1;
       if (doneFade <= 0.01) return null;
       return (
         <g opacity={doneFade}>
@@ -289,20 +293,6 @@ function Diagram({ a, p, frame, fps }) {
               {done ? 'TIME' : rem}
             </text>
           </g>
-        </g>
-      );
-    }
-    case 'recap': {
-      const s = solveSpring(Math.round(p * 18), fps, 'stretch');
-      return (
-        <g transform={`translate(360 110) scale(${0.86 + 0.14 * s}) translate(-360 -110)`} opacity={clamp(p * 3)}>
-          <rect x="38" y="25" width="644" height="170" rx="28" fill={theme.line} stroke={c} strokeWidth="3" />
-          <text x="360" y="87" {...label} style={{ fill: c, fontWeight: 700, letterSpacing: 3 }}>
-            KEEP THIS
-          </text>
-          <text x="360" y="143" {...label} style={{ fontSize: 27 }}>
-            {a.text ?? 'Name the move.'}
-          </text>
         </g>
       );
     }
@@ -350,6 +340,7 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
   const tScene = frame / fps;
   const st = a.keyTimes || a.init ? stateAt(a.init, a.keyTimes, tScene) : null;
   if (a.kind === 'visual') return <Visual a={a} s={st ?? {}} w={w} h={h} t={tScene} />;
+  if (a.kind === 'scene3d') return <Scene3D a={{ ...(a.props ?? {}), ...a }} s={st ?? {}} w={w} h={h} />;
   if (st && st.reveal != null) p = clamp(st.reveal);
   const carry = a.kind === 'equation' && a.carry && p < 1;
 
@@ -359,12 +350,12 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
   if (isText) {
     return (
       <>
-        <Formula math={a.math} p={p} w={w} h={Math.min(h, 175)} color={color} seed={`formula-${index}-${i}`} />
+        <Formula math={a.math} p={p} w={w} h={Math.min(h * 0.95, 240)} color={color} seed={`formula-${index}-${i}`} />
         {carry ? (
           <text
             fill={theme.teal}
             textAnchor="middle"
-            fontSize={Math.min(64, h * 0.4)}
+            fontSize={Math.max(64, Math.min(80, h * 0.45))}
             x={w * (0.7 - 0.4 * p)}
             y={h * 0.48 + (a.sourceRow - i) * slot * (1 - p)}
             opacity={clamp(p * 8) * clamp((1 - p) * 8)}
@@ -387,13 +378,13 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
         : "0 0 720 220";
   return (
     <svg x="0" y="0" width={w} height={h} viewBox={vb} overflow="visible">
-      <Diagram a={a} p={p} frame={frame} fps={fps} />
+      <Diagram a={a} p={p} frame={frame} fps={fps} scale={Math.min(w / 720, h / 220)} />
     </svg>
   );
 }
 
 function verticalHeightClamp(h) {
-  return Math.min(h, 130);
+  return Math.min(h, 170);
 }
 
 export function LessonBoard({ scene, vertical, index, total, themeName = 'light', carryOutIds = new Set(), carryInIds = new Set() }) {
@@ -458,7 +449,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
   // Determine currently active action for focus & camera framing
   const startedIndices = scene.actions
-    .map((a, i) => ({ i, start: Math.max(0, Math.round(a.start * fps)) }))
+    .map((a, i) => ({ i, start: Math.max(0, Math.round((a.start ?? 0) * fps)) }))
     .filter((item) => f >= item.start);
   const activeIdx = startedIndices.length ? startedIndices[startedIndices.length - 1].i : 0;
   const activeAction = scene.actions[activeIdx];
@@ -467,7 +458,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
     : { x: width / 2, y: height / 2, w: 0, h: 0 };
 
   const cam = computeCamera({
-    camera: scene.camera ?? (activeAction?.kind === 'recap' ? 'pullBack' : 'followActive'),
+    camera: scene.camera ?? 'followActive',
     frame: f,
     fps,
     durationInFrames,
@@ -485,7 +476,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
   let camShakeY = 0;
   for (let i = 0; i < scene.actions.length; i++) {
     const a = scene.actions[i];
-    const start = Math.max(0, Math.round(a.start * fps));
+    const start = Math.max(0, Math.round((a.start ?? 0) * fps));
     const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose') && !a.noShake;
     if (hasImpact) {
       const impactKind = a.impact === 'mistake' || a.color === 'rose' ? 'mistake' : 'reveal';
@@ -531,8 +522,8 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
           {scene.actions.map((a, i) => {
             const isCarriedIn = Boolean(a.carryId && carryInIds.has(a.carryId));
-            const start = isCarriedIn ? 0 : Math.max(0, Math.round(a.start * fps));
-            const seconds = a.seconds ?? Math.min(1.6, Math.max(0.35, scene.seconds - a.start - 0.15));
+            const start = isCarriedIn ? 0 : Math.max(0, Math.round((a.start ?? 0) * fps));
+            const seconds = a.seconds ?? Math.min(1.6, Math.max(0.35, scene.seconds - (a.start ?? 0) - 0.15));
             const p = isCarriedIn ? 1 : clamp((f - start + 1) / (seconds * fps));
             if (!isCarriedIn && f < start) return null;
 
@@ -573,7 +564,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
             const focusScale = isActive && !isWorking && scene.actions.length > 1 ? 1.02 : isDimmed ? 0.98 : 1;
 
             // Impact moment (only on reveal / mistake)
-            const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose');
+            const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose') && !a.noShake;
             const impactKind = a.impact === 'mistake' || a.color === 'rose' ? 'mistake' : 'reveal';
             const impact = hasImpact ? computeImpact(f, start, fps, impactKind) : { active: false, shakeX: 0, shakeY: 0, flash: 0, particles: [] };
             const impactColor = impactKind === 'mistake' ? theme.rose : theme.teal;
@@ -626,7 +617,8 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
                       r={48 + (1 - impact.flash) * 90}
                       fill="none"
                       stroke={impactColor}
-                      strokeWidth={3}
+                      strokeWidth={4.5}
+                      data-role="accent"
                       opacity={impact.flash}
                     />
                     {impact.particles.map((pt, pk) => (
@@ -654,12 +646,12 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
         </g>
 
         {/* Persistent chrome: chapter tag (top-left) + progress rule. Heading lives here, never as a big centred title. */}
-        <text x={pad} y={vertical ? 120 : 84} fill={theme.muted} fontFamily={FONTS.sans} fontSize={FLOORS.minText + 2} fontWeight="600" letterSpacing="5">
+        <text x={pad} y={vertical ? 120 : 84} fill={theme.muted} fontFamily={FONTS.sans} fontSize={FLOORS.minText + 4} fontWeight="600" letterSpacing="5">
           {`N\u00B0 ${String(index + 1).padStart(2, '0')}  \u00B7  `}
           <tspan fill={theme.ink}>{heading.toUpperCase()}</tspan>
         </text>
-        <line x1={pad} y1={vertical ? 156 : 110} x2={width - pad} y2={vertical ? 156 : 110} stroke={theme.line} strokeWidth="3" strokeLinecap="round" />
-        <line x1={pad} y1={vertical ? 156 : 110} x2={pad + (w * (index + 1)) / total} y2={vertical ? 156 : 110} stroke={theme.gold} strokeWidth="4" strokeLinecap="round" />
+        <line x1={pad} y1={vertical ? 156 : 110} x2={width - pad} y2={vertical ? 156 : 110} stroke={theme.line} strokeWidth="3.5" strokeLinecap="round" />
+        <line x1={pad} y1={vertical ? 156 : 110} x2={pad + (w * (index + 1)) / total} y2={vertical ? 156 : 110} stroke={theme.gold} strokeWidth="4.5" strokeLinecap="round" />
       </svg>
 
     </AbsoluteFill>
