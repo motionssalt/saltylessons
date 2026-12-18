@@ -172,3 +172,4 @@
 - The new passcode is 14 characters; the site function rejected passcodes under 16 with 503. Lowered the minimum to 12 so the passcode works. Decision logged.
 - Added `.github/workflows/deploy-site.yml`: sets SITE_PASSCODE and a fresh random SESSION_SECRET (invalidates old sessions), redeploys, then checks wrong=401 and new=200 on the live site.
 - F1 complete: run 50205999493 verified wrong=401 new=200.
+- F2 partial: audit written from code; timestamps need frames. Sandbox cannot download release/artifact blobs (redirect host blocked).

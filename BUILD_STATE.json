@@ -170,7 +170,7 @@
         "id": "F2",
         "title": "Diagnose",
         "status": "in_progress",
-        "notes": ""
+        "notes": "docs/QUALITY_AUDIT.md written from code (10 root causes); frame timestamps pending audit-frames workflow."
       },
       {
         "id": "F3",
@@ -215,6 +215,6 @@
     "known_issues": [
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
-    "next_step": "F2: read engine/, scripts/voice.py, lesson JSON, list GitHub releases, download videos via Actions (release assets are private; blob host blocked from sandbox) and write docs/QUALITY_AUDIT.md"
+    "next_step": "F2: create audit-frames.yml workflow (gh release download, ffmpeg contact sheets committed to audit/frames/), add timestamps to QUALITY_AUDIT.md; then F3: scripts/voice.py rewrite for Gemini TTS run inside Actions (sandbox blocks generativelanguage.googleapis.com)."
   }
 }
