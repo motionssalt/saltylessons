@@ -249,7 +249,7 @@ class GeminiTTSClient:
             raise RuntimeError(f"Empty audio payload from {model}")
         return base64.b64decode(b64)
 
-    def synthesize(self, text: str, voice: str, style: str, model: str) -> tuple[Path, float, list]:
+    def _synthesize_once(self, text: str, voice: str, style: str, model: str) -> tuple[Path, float, list]:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         cache_key = hashlib.sha256(
             json.dumps(
@@ -348,6 +348,20 @@ class GeminiTTSClient:
             f"Gemini TTS failed across all primary keys and backup ({last_err}). "
             "No robotic fallback allowed; holding back render."
         )
+
+    def synthesize(self, *args, **kwargs):
+        """Retry whole key rounds with growing cool-downs: per-minute quotas
+        recover, so a long lesson waits instead of failing (run 50299037685)."""
+        delays = [8, 15, 25, 40, 60, 60, 60, 60]
+        for attempt in range(len(delays) + 1):
+            try:
+                return self._synthesize_once(*args, **kwargs)
+            except RuntimeError as e:
+                transient = ("429" in str(e)) or ("503" in str(e)) or ("500" in str(e))
+                if not transient or attempt == len(delays):
+                    raise
+                print(f"[voice] all keys busy; cooling down {delays[attempt]}s (round {attempt + 1})", file=sys.stderr)
+                time.sleep(delays[attempt])
 
     def _store(self, raw_bytes: bytes, wav_path: Path, meta_path: Path, model: str, voice: str, style: str):
         with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:

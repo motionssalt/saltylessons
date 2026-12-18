@@ -322,7 +322,7 @@
   "known_issues": [
    "Sandbox cannot download Actions artifacts/logs; use releases for every CI render."
   ],
-  "next_step": "G9: review negative-times-negative-v2 draft frames, fix, STATE.json approvals, final release, teaser, your-youre-v2; then G10 (schema/LIBRARY/site prompt, deploy, passcode check); finish G4/G5 reels.",
-  "last_session_note": "Session 7: benchmark-3 final verified (real alignment)."
+  "next_step": "Run 50299037685 failed on TTS 429; fix pushed (retry rounds + cache save on failure), request 35 re-run. Then review v2 draft frames; STATE.json approvals; final release; teaser; your-youre-v2; G10.",
+  "last_session_note": "Session 7: benchmark-3 verified; v2 draft TTS rate-limit fix."
  }
 }

@@ -62,14 +62,14 @@ jobs:
           FORMAT: ${{ inputs.format }}
           QUALITY: ${{ inputs.quality }}
         run: node scripts/ci-request.mjs
-      - name: Cache Gemini TTS audio
+      - name: Restore Gemini TTS audio cache
+        id: voicecache
         if: steps.request.outputs.lesson != 'smoke'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: .cache/voice
-          key: voice-${{ runner.os }}-${{ hashFiles('scripts/voice.py') }}-${{ github.run_id }}
+          key: voice-${{ runner.os }}-${{ github.run_id }}
           restore-keys: |
-            voice-${{ runner.os }}-${{ hashFiles('scripts/voice.py') }}-
             voice-${{ runner.os }}-
       - name: Render and verify
         env:
@@ -117,6 +117,13 @@ jobs:
         with:
           name: lesson-render
           path: out
+      - name: Save Gemini TTS audio cache (even if render failed)
+        if: always() && steps.request.outputs.lesson != 'smoke'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/voice
+          key: voice-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Publish unique release
         env:
           GH_TOKEN: ${{ github.token }}

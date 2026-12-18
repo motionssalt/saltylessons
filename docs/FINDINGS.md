@@ -282,3 +282,6 @@ faster-whisper 1.1.1 imports `requests`, which the current runner image no longe
 
 ## G8 final: benchmark-3 released (run 50297034175)
 av==14.2.0 pin fixed the alignment install. Release benchmark-3: alignment source whisper (real), all cue offsets inside windows (nouns -180..-213 ms, punchline +150 ms), -14.2 LUFS, true peak -1.5 dBFS, 68.4 s vs T_expected 76.9 s (ratio 0.89), 9.99 render minutes. Earlier draft sync numbers were on estimated times; this run supersedes them.
+
+## G9 v2 draft failure (run 50299037685): Gemini TTS 429 on every key
+A ~60-beat lesson exhausted all six keys plus backup within one pass; synthesize() failed after a single key round and the job-level cache was not saved on failure, so no progress carried over. Fixes: voice.py synthesize() now retries whole key rounds with growing cool-downs (8..60 s, 9 rounds); render.yml splits the voice cache into restore + save (save runs with if: always()) so each retry run keeps the clips already generated. Decision: no robotic fallback (kept).
