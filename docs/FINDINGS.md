@@ -25,3 +25,9 @@
 - **Selection:** second strongest long-form by public views.
 - **Metadata observed:** title `How Euler Pulled π Out of Thin Air (The Basel Problem)`; displayed duration `4:47`; public view count `6600`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/RZNbpMGUZps.md`.
+
+## tUJyD8-0n0A — long sample item
+
+- **Selection:** newest long-form upload and strong performer.
+- **Metadata observed:** title `Why 3n Planes Can't Be Beaten | IMO 2007 Problem 6 in 3D`; displayed duration `4:45`; public view count `3900`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/tUJyD8-0n0A.md`.
