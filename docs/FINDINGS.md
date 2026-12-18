@@ -13,3 +13,9 @@
 - **Selection:** newest long-form regular upload.
 - **Metadata observed:** title `This "Impossible" Integral Has a Secret Symmetry`; displayed duration `6:01`; public view count `1100`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/udMAOps1s80.md`.
+
+## X750RYbyEmw — long sample item
+
+- **Selection:** weakest long-form performer by public views.
+- **Metadata observed:** title `Can You Solve This JEE Advanced Derivative Problem? d¹⁰/dx¹⁰ (x²−1)¹⁰`; displayed duration `5:17`; public view count `1600`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/X750RYbyEmw.md`.
