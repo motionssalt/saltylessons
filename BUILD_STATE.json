@@ -59,64 +59,83 @@
       {
         "id": "E1",
         "title": "Foundation",
-        "status": "in_progress",
-        "notes": ""
+        "status": "complete",
+        "notes": "10-second 960x540 H.264 artifact verified and released; 0.47 minutes."
       },
       {
         "id": "E2",
         "title": "Core board",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "Both equation drafts render and pass visual sampling; terms are presented line by line; true cross-line motion remains a limitation."
       },
       {
         "id": "E3",
         "title": "Voice and sound",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Edge audio, SRT and local CC0 mix verified on library draft; proof sync review and enforced offline fallback test pending."
       },
       {
         "id": "E4",
         "title": "Library and schema",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "Schema and tests pass; library draft rendered, released, and reviewed across all five scenes. Some four-panel labels are small."
       },
       {
         "id": "E5",
         "title": "Proof lessons",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Original maths and English scripts independently checked; awaiting draft QA and finals."
       },
       {
         "id": "E6",
         "title": "Site",
-        "status": "pending",
-        "notes": ""
+        "status": "complete",
+        "notes": "Live signed session passes; wrong passcode and missing session both rejected (401); authenticated request generated complete Markdown. Owner must choose a permanent passcode."
       },
       {
         "id": "E7",
         "title": "End-to-end test",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Generated a new slope prompt through live app, authored a lesson, and queued both the first and corrected draft."
       }
     ],
-    "completed": [],
+    "completed": [
+      "E1",
+      "E2",
+      "E4",
+      "E6"
+    ],
     "next_steps": [
-      "Verify 10-second Actions release"
+      "Verify narration sync and mix on the proof drafts",
+      "Review corrected maths and slope drafts, record approvals, and release finals",
+      "Confirm production site owner configures a private permanent passcode"
     ],
     "decisions": [
       "No host front-end is required here; do not modify host-frontend/.",
       "Use pinned Remotion 4; individual creator is covered per https://www.remotion.dev/license."
     ],
-    "known_issues": [],
+    "known_issues": [
+      "Manual GitHub API workflow dispatch returned HTTP 404 with this credential; use .ci/render-request.json or a token with Actions write authorization.",
+      "One automated equation release returned 403 and was recovered by publishing the verified CI artifacts with the authorized repo credential.",
+      "MathJax reveals filled SVG paths left to right; individual math symbols do not use pen-stroke paths. Equation steps have a moving cue, not literal term tracking.",
+      "eSpeak NG is the offline fallback, not a natural voice.",
+      "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard."
+    ],
     "deployment": {
-      "urls": {},
-      "release_tags": [],
+      "urls": {
+        "site": "https://saltylessons.pages.dev"
+      },
+      "release_tags": [
+        "lesson-smoke-50200530111-1",
+        "lesson-equation-demo-50200746323-1",
+        "lesson-library-demo-50201262678-1"
+      ],
       "secret_names": [
         "SITE_PASSCODE",
         "SESSION_SECRET"
       ]
     },
-    "last_updated": "2026-12-18T01:20:11.256Z",
-    "last_session_note": "Preserved existing research state and initialized engine work."
+    "last_updated": "2026-12-18T01:30:15.669Z",
+    "last_session_note": "Foundation, worked equation drafts, library demo and live prompt site verified. Proof and end-to-end drafts are running."
   }
 }
