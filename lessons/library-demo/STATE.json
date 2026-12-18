@@ -1,10 +1,17 @@
 {
-  "status": "draft_pending",
-  "review": {
-    "math": false,
-    "facts": false,
-    "visual": false,
-    "audio": false
-  },
-  "releases": []
+  "slug": "library-demo",
+  "status": "approved",
+  "lessonSha256": "2e7d02a761e839d714a375db9c204e0ded2607c38970150cfc36d089245e9e49",
+  "approvals": {
+    "long": {
+      "draftRun": "50212755763",
+      "lessonSha256": "2e7d02a761e839d714a375db9c204e0ded2607c38970150cfc36d089245e9e49",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Verified F5 layered stories (car, person walk/think/aha/oops, money, clock, scales, multi-jump numberLine), fixed StoryPerson caption pill spacing, and verified Actions draft 50212755763."
+    }
+  }
 }

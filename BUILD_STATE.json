@@ -188,13 +188,13 @@
         "id": "F5",
         "title": "Story scenes",
         "status": "in_progress",
-        "notes": "StoryCar, StoryPerson, StoryMoney, StoryClock, StoryScales, StoryNumberLine complete & locally verified; queuing library-demo draft/final release on Actions."
+        "notes": "Draft 50212755763 succeeded; library-demo final queued."
       },
       {
         "id": "F6",
         "title": "Benchmark scene",
         "status": "in_progress",
-        "notes": "Storyboard written; Revision 1 rendered (36.4s) and visually audited (5 faults logged); implementing Revision 2 (tighten to ~30s, eliminate 3s dead start, keep car bright during clock rewind, widen equation separation, enlarge StoryPerson frame fill)."
+        "notes": "Revision 2 hit 31.55s; Revision 3 (3rd revision) built with vertical deductive stack, gold pre_reveal cue, and zero edge clipping."
       },
       {
         "id": "F7",
@@ -216,7 +216,7 @@
       "Authoring sandbox cannot reach Cloudflare or Gemini hosts (egress allowlist); all such calls must run in GitHub Actions workflows."
     ],
     "next_step": "Release library-demo draft->final for F5, and iterate F6 benchmark Revisions 2 & 3.",
-    "last_updated": "2026-12-18T02:52:18Z",
+    "last_updated": "2026-12-18T02:56:06Z",
     "releases": {
       "voice-sample": "lesson-voice-sample-50209095464-1",
       "motion-demo": "lesson-motion-demo-50212254467-1"

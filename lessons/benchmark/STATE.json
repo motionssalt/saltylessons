@@ -1,0 +1,29 @@
+{
+  "slug": "benchmark",
+  "status": "revision_3_created",
+  "lessonSha256": "679fa7f4c2342a00fab0bd994e06d6dc199ffa899720768d7e6104d3717dd8c4",
+  "revisions": [
+    {
+      "revision": 1,
+      "durationSeconds": 36.44,
+      "faultsFound": [
+        "Hook held 3s on small StoryPerson before trap equation appeared",
+        "Scene 2 focusMode=active dimmed Car and Clock while explaining rewind and froze car at 3.4s",
+        "Scene 3 spotlight bar jammed between 2(-3)+(-2)(-3)=0 and (-2)(-3)=+6",
+        "Total duration 36.44s over 30s target"
+      ],
+      "changesNext": "Tighten narration & prePause to ~30s; zoom StoryPerson viewBox in side columns; trigger trap equation at 0.55s; set Scene 2 focusMode=all + 5.6s car drive; widen Scene 3 equation column gap."
+    },
+    {
+      "revision": 2,
+      "durationSeconds": 31.55,
+      "faultsFound": [
+        "At 26s in Scene 3, panX + scale shifted side-by-side 2(-3)+(-2)(-3)=0 slightly off left margin clipping digit 2",
+        "At 20s-25s pre_reveal beat held 5s with no visual cue guiding the eye to the reveal",
+        "Undo reverse = forward! stroke in Scene 2 could be stronger in gold contrast"
+      ],
+      "changesNext": "Center-stack Scene 3 equations symmetrically below numberLine with 1.07x pushIn (zero left clip), add gold underline cue during pre_reveal beat, and switch Scene 2 handwritten takeaway to high-contrast gold."
+    }
+  ],
+  "approvals": {}
+}

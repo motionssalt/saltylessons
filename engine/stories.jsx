@@ -148,8 +148,8 @@ export function StoryPerson({ p, reverse, theme, a = {} }) {
   return (
     <g>
       {/* Sidewalk stage */}
-      <line x1="190" y1="172" x2="530" y2="170" stroke={theme.line} strokeWidth="4" strokeLinecap="round" />
-      <line x1="210" y1="180" x2="510" y2="178" stroke={theme.line} strokeWidth="1.5" opacity="0.45" />
+      <line x1={reaction === 'walk' ? 190 : 242} y1="172" x2={reaction === 'walk' ? 530 : 478} y2="170" stroke={theme.line} strokeWidth="4" strokeLinecap="round" />
+      <line x1={reaction === 'walk' ? 210 : 260} y1="180" x2={reaction === 'walk' ? 510 : 460} y2="178" stroke={theme.line} strokeWidth="1.5" opacity="0.45" />
 
       <g transform={`translate(${px} ${118 + bob}) scale(0.84)`}>
         {/* Floor shadow */}

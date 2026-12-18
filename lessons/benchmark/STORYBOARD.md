@@ -1,0 +1,12 @@
+# F6 Benchmark Storyboard: Why Negative × Negative = Positive (30s Landscape)
+
+**Format:** 1920×1080, ~30s total  
+**Voice:** Gemini TTS (`gemini-3.8-flash-tts`, warm `Charon` voice) with delivery presets & `prePause`  
+**Core idea:** Feel the common mistake first, ground "minus × minus" as *rewinding a backward move* (car + clock), prove it on the number line & zero balance, then lock the takeaway.
+
+| Scene | Time | Spoken Line & Delivery | Visual Move & Why | Camera & Transition | Sound |
+| --- | --- | --- | --- | --- | --- |
+| **1. Hook & Trap** | 0.0s–6.5s | `"Two negatives look like they should stay negative — minus two times minus three equals minus six?"` (`hook`) → `"Wrong! Watch what happens when we rewind."` (`obstacle`) | Person recoils (`oops`) with `!`; trap equation `(-2)(-3) ≠ -6` drops & shakes in rose (`drop` + `mistake` impact) so viewer feels the false instinct. Then `(-2)(-3) = ?` settles in gold and carries into Scene 2 (`carryId: neg-prod`). | `zoomThrough` → `pushIn` (1.11×) | `pop`, `wrong` hit + shake, `stroke` |
+| **2. Drive West & Rewind** | 6.5s–16.0s | `"Imagine driving west three units every minute — that's negative three."` (`story`) → `"Now rewind the tape backward two minutes — minus two."` (`explain`, `prePause: 0.14`) → `"Where were you before zero? Way out forward!"` (`reveal`) | Layered `StoryCar` with turning wheels, headlight cone, and suspension drives west (`pan` camera tracks motion). Reverse `StoryClock` sweeps `-2 min` counter-clockwise. Carried `(-2)(-3) = ?` sits on right panel; glowing nib handwrites `"Undo reverse = forward!"`. | `wipe` → `pan` | `whoosh`, `pop`, `write` |
+| **3. Number Line & Zero Proof** | 16.0s–25.0s | `"Each reversed minute jumps three steps right, balancing two times negative three back to zero."` (`hard_step`) → `"So minus two times minus three..."` (`pre_reveal`, `prePause: 0.28`) → `"snaps straight to plus six!"` (`reveal`) | Multi-jump `numberLine` arcs `0 → +3 → +6` with moving tracer; steady `2(-3) + (-2)(-3) = 0` anchors the algebraic invariant; after pause, `(-2)(-3) = +6` pops with overshoot, flash ring, radial particles, and carries to Scene 4 (`carryId: neg-ans`). | `slideLeft` → `pushIn` | `stroke`, tension pause, `hit` reveal burst |
+| **4. Takeaway** | 25.0s–30.0s | `"Undoing a negative always pushes forward."` (`recap`) | `(-2)(-3) = +6` glides cleanly to top header; `StoryPerson` celebrates (`aha` hop + gold rays); `recap` card stretches in (`KEEP THIS`). | `zoomThrough` → `pullBack` | `pop`, `correct` chime |

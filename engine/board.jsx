@@ -364,10 +364,16 @@ export function RenderActionContent({ a, p, bounds, index, i, fps, frame, scene 
       </>
     );
   }
+  const isPersonZoom = a.kind === 'story' && a.prop === 'person' && (a.reaction ?? 'walk') !== 'walk';
   const isCompactProp =
     (a.kind === 'story' && ['person', 'money', 'coin', 'clock', 'scales'].includes(a.prop)) ||
     ['countdown', 'geometry'].includes(a.kind);
-  const vb = isCompactProp && w / Math.max(1, h) < 2.2 ? "150 0 420 220" : "0 0 720 220";
+  const vb =
+    isPersonZoom && w / Math.max(1, h) < 1.8
+      ? "220 12 280 208"
+      : isCompactProp && w / Math.max(1, h) < 2.2
+        ? "150 0 420 220"
+        : "0 0 720 220";
   return (
     <svg x="0" y="0" width={w} height={h} viewBox={vb} overflow="visible">
       <Diagram a={a} p={p} frame={frame} fps={fps} />
