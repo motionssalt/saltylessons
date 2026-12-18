@@ -1,0 +1,1014 @@
+{
+ "title": "Differentiation: The Power Rule",
+ "voice": "adrian",
+ "ttsModel": "s3-pro-free",
+ "syncVersion": 3,
+ "theme": "light",
+ "music": {
+  "enabled": true,
+  "mood": "curious"
+ },
+ "sfx": "foley",
+ "formats": {
+  "long": [
+   {
+    "heading": "How fast, right now?",
+    "concept": "Differentiation measures rate of change",
+    "seconds": 22,
+    "transition": "slideLeft",
+    "camera": "pushIn",
+    "focusMode": "all",
+    "mood": "curious",
+    "metaphor": {
+     "id": "car-speedometer-instant-speed",
+     "why_this_visual": "A car that visibly speeds up beside a climbing speedometer makes 'speed at one moment' a felt question before any maths appears."
+    },
+    "beats": [
+     {
+      "text": "Imagine you're driving a car. At one moment, you're moving slowly. A few seconds later, you're speeding up.",
+      "delivery": "hook",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.35
+     },
+     {
+      "text": "But here's an interesting question: How do you know your exact speed at a particular moment?",
+      "delivery": "obstacle",
+      "actions": [
+       2
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "That's where differentiation comes in!",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       3
+      ],
+      "pause": 0.6
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "vehicle",
+      "props": {
+       "dir": 1,
+       "label": "driving"
+      },
+      "init": {
+       "x": 0.16,
+       "dir": 1,
+       "label": "driving"
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "moving",
+         "rule": "noun"
+        },
+        "set": {
+         "x": 0.36
+        },
+        "dur": 2.4,
+        "ease": "editorial"
+       },
+       {
+        "cue": {
+         "word": "speeding",
+         "rule": "noun"
+        },
+        "set": {
+         "x": 0.84,
+         "label": "speeding up"
+        },
+        "dur": 1.8,
+        "ease": "editorial",
+        "sfx": "paper"
+       }
+      ],
+      "cue": {
+       "word": "Imagine",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.02,
+       "w": 0.9,
+       "h": 0.36
+      },
+      "enacts": "Drives the car slowly along the road, then it surges toward the right edge as it speeds up"
+     },
+     {
+      "kind": "visual",
+      "gen": "meter",
+      "props": {
+       "min": 0,
+       "max": 80,
+       "unit": " km/h",
+       "label": "speedometer",
+       "marks": [
+        {
+         "at": 20,
+         "label": "20"
+        },
+        {
+         "at": 60,
+         "label": "60"
+        }
+       ],
+       "color": "teal"
+      },
+      "init": {
+       "value": 20
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "speeding",
+         "rule": "noun"
+        },
+        "set": {
+         "value": 60
+        },
+        "dur": 2.0,
+        "ease": "editorial"
+       }
+      ],
+      "cue": {
+       "word": "moving",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.05,
+       "y": 0.4,
+       "w": 0.9,
+       "h": 0.28
+      },
+      "enacts": "Speedometer bar fills from 20 km/h up to 60 km/h while the car accelerates"
+     },
+     {
+      "kind": "write",
+      "text": "exact speed right now?",
+      "color": "rose",
+      "cue": {
+       "word": "exact",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.7,
+       "w": 0.8,
+       "h": 0.12
+      },
+      "enacts": "Writes the guiding question under the speedometer"
+     },
+     {
+      "kind": "write",
+      "text": "= differentiation",
+      "color": "gold",
+      "cue": {
+       "word": "differentiation",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.14,
+       "y": 0.83,
+       "w": 0.72,
+       "h": 0.11
+      },
+      "enacts": "Writes the answer label with a reveal impact",
+      "preset": "pop",
+      "impact": "reveal"
+     }
+    ]
+   },
+   {
+    "heading": "Distance, time and slope",
+    "concept": "Differentiation measures rate of change",
+    "seconds": 26,
+    "transition": "wipe",
+    "camera": "followActive",
+    "focusMode": "all",
+    "mood": "curious",
+    "metaphor": {
+     "id": "distance-curve-sliding-tangent-speed",
+     "why_this_visual": "A distance-time curve with a gliding tangent shows that the rate of change at an instant is the steepness of the curve right there."
+    },
+    "beats": [
+     {
+      "text": "Differentiation is a mathematical process used to determine how quickly one quantity changes in relation to another.",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "In simpler terms, it helps us measure the rate of change.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "For example, if the distance travelled by a car changes over time, differentiation helps us calculate its speed.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ],
+      "pause": 0.6
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "graph2",
+      "props": {
+       "fn": "0.3*x^2",
+       "xr": [
+        0,
+        6
+       ],
+       "yr": [
+        0,
+        11
+       ],
+       "focus": [
+        3,
+        2.7
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 0,
+       "x": 1,
+       "tangent": 0,
+       "zoom": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "process",
+         "rule": "noun"
+        },
+        "set": {
+         "draw": 1
+        },
+        "dur": 2.4,
+        "ease": "editorial"
+       },
+       {
+        "cue": {
+         "word": "rate",
+         "rule": "noun",
+         "beat": 1
+        },
+        "set": {
+         "x": 2.2,
+         "tangent": 1
+        },
+        "dur": 1.6,
+        "ease": "editorial",
+        "sfx": "stroke"
+       },
+       {
+        "cue": {
+         "word": "distance",
+         "rule": "noun",
+         "beat": 2
+        },
+        "set": {
+         "x": 4.2
+        },
+        "dur": 2.6,
+        "ease": "editorial"
+       }
+      ],
+      "cue": {
+       "word": "Differentiation",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.58,
+       "h": 0.9
+      },
+      "enacts": "Draws the distance-time curve, then lays a tangent that glides along it as the point moves"
+     },
+     {
+      "kind": "write",
+      "text": "distance vs time",
+      "color": "teal",
+      "cue": {
+       "word": "quantity",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.64,
+       "y": 0.08,
+       "w": 0.33,
+       "h": 0.12
+      },
+      "enacts": "Labels the two quantities being compared"
+     },
+     {
+      "kind": "write",
+      "text": "rate of change",
+      "color": "gold",
+      "cue": {
+       "word": "rate",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.64,
+       "y": 0.38,
+       "w": 0.33,
+       "h": 0.12
+      },
+      "enacts": "Writes the name of the steepness measure"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\text{speed}=\\text{slope}",
+      "color": "teal",
+      "cue": {
+       "word": "speed",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.63,
+       "y": 0.64,
+       "w": 0.35,
+       "h": 0.18
+      },
+      "enacts": "Reveals that speed equals the slope of the tangent",
+      "preset": "pop",
+      "impact": "reveal"
+     }
+    ]
+   },
+   {
+    "heading": "A simple function",
+    "concept": "The Power Rule",
+    "seconds": 13,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "mood": "curious",
+    "metaphor": {
+     "id": "squaring-parabola-derivative-slot",
+     "why_this_visual": "The parabola for y equals x squared is drawn first so the question mark for its derivative has something concrete to point at."
+    },
+    "beats": [
+     {
+      "text": "Let's look at a simple example. Suppose we have the function:",
+      "delivery": "explain",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.35
+     },
+     {
+      "text": "Our goal is to find its derivative.",
+      "delivery": "obstacle",
+      "actions": [
+       2
+      ],
+      "pause": 0.5
+     }
+    ],
+    "actions": [
+     {
+      "kind": "visual",
+      "gen": "graph2",
+      "props": {
+       "fn": "x^2",
+       "xr": [
+        -3,
+        3
+       ],
+       "yr": [
+        -1,
+        9
+       ],
+       "focus": [
+        1,
+        1
+       ],
+       "curveColor": "teal"
+      },
+      "init": {
+       "draw": 0,
+       "x": 1,
+       "tangent": 0,
+       "zoom": 1
+      },
+      "keys": [
+       {
+        "cue": {
+         "word": "simple",
+         "rule": "noun"
+        },
+        "set": {
+         "draw": 1
+        },
+        "dur": 1.8,
+        "ease": "editorial"
+       }
+      ],
+      "cue": {
+       "word": "Let's",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.03,
+       "y": 0.04,
+       "w": 0.55,
+       "h": 0.9
+      },
+      "enacts": "Draws the parabola for the example function with a marked point on it"
+     },
+     {
+      "kind": "math",
+      "tex": "y=x^{2}",
+      "color": "teal",
+      "cue": {
+       "word": "function",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.62,
+       "y": 0.12,
+       "w": 0.35,
+       "h": 0.26
+      },
+      "enacts": "Writes the example function y equals x squared",
+      "preset": "settle",
+      "steady": true
+     },
+     {
+      "kind": "math",
+      "tex": "\\frac{dy}{dx}=\\,?",
+      "color": "gold",
+      "cue": {
+       "word": "derivative",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.62,
+       "y": 0.5,
+       "w": 0.35,
+       "h": 0.3
+      },
+      "enacts": "Reveals the empty derivative slot dy over dx equals a question mark",
+      "preset": "pop",
+      "impact": "reveal"
+     }
+    ]
+   },
+   {
+    "heading": "The Power Rule",
+    "concept": "The Power Rule",
+    "seconds": 20,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "mood": "curious",
+    "metaphor": {
+     "id": "exponent-comes-down-power-rule",
+     "why_this_visual": "The rule is shown as two labelled moves on one formula, exponent comes down in front and exponent drops by one, so the recipe is memorised as a picture."
+    },
+    "beats": [
+     {
+      "text": "We use a basic differentiation rule called the Power Rule. The Power Rule states that:",
+      "delivery": "explain",
+      "actions": [
+       0
+      ],
+      "pause": 0.35
+     },
+     {
+      "text": "To differentiate a power of x, multiply by the exponent and reduce the exponent by one.",
+      "delivery": "hard_step",
+      "actions": [
+       1,
+       2,
+       3
+      ],
+      "pause": 0.45
+     },
+     {
+      "text": "Now, let's apply this rule to our example.",
+      "delivery": "explain",
+      "pause": 0.6
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "text": "The Power Rule",
+      "color": "gold",
+      "cue": {
+       "word": "Power",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.04,
+       "w": 0.6,
+       "h": 0.15
+      },
+      "enacts": "Writes the rule's name across the top"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{d}{dx}\\left(x^{n}\\right)=n\\,x^{n-1}",
+      "color": "teal",
+      "cue": {
+       "word": "differentiate",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.25,
+       "w": 0.8,
+       "h": 0.32
+      },
+      "enacts": "Reveals the general power rule formula",
+      "preset": "pop",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "text": "times the exponent",
+      "color": "gold",
+      "cue": {
+       "word": "multiply",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.04,
+       "y": 0.64,
+       "w": 0.44,
+       "h": 0.13
+      },
+      "enacts": "Writes the first move: multiply by the exponent"
+     },
+     {
+      "kind": "write",
+      "text": "exponent minus one",
+      "color": "rose",
+      "cue": {
+       "word": "reduce",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.52,
+       "y": 0.64,
+       "w": 0.44,
+       "h": 0.13
+      },
+      "enacts": "Writes the second move: reduce the exponent by one"
+     }
+    ]
+   },
+   {
+    "heading": "Step 1: exponent, multiply",
+    "concept": "The Power Rule",
+    "step": true,
+    "seconds": 12,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "mood": "curious",
+    "metaphor": {
+     "id": "exponent-spotlight-then-product",
+     "why_this_visual": "The exponent is pulled out of y equals x squared and multiplied by the coefficient one so the first rule move is seen happening."
+    },
+    "beats": [
+     {
+      "text": "First, identify the exponent. In this case, it's two.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "Next, multiply the exponent by the coefficient. Two multiplied by one gives us two.",
+      "delivery": "explain",
+      "actions": [
+       2
+      ],
+      "pause": 0.5
+     }
+    ],
+    "actions": [
+     {
+      "kind": "math",
+      "tex": "y=x^{2}",
+      "color": "teal",
+      "cue": {
+       "word": "First",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.06,
+       "y": 0.06,
+       "w": 0.4,
+       "h": 0.3
+      },
+      "enacts": "Shows the function y equals x squared to read the exponent from",
+      "preset": "settle",
+      "steady": true
+     },
+     {
+      "kind": "math",
+      "tex": "\\text{exponent}=2",
+      "color": "gold",
+      "cue": {
+       "word": "exponent",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.54,
+       "y": 0.06,
+       "w": 0.42,
+       "h": 0.3
+      },
+      "enacts": "Pulls the exponent out as exponent equals two",
+      "preset": "pop",
+      "impact": "reveal"
+     },
+     {
+      "kind": "math",
+      "tex": "2\\times 1=2",
+      "color": "teal",
+      "cue": {
+       "word": "multiplied",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.22,
+       "y": 0.5,
+       "w": 0.56,
+       "h": 0.34
+      },
+      "enacts": "Multiplies exponent two by coefficient one to get two",
+      "preset": "pop",
+      "impact": "reveal"
+     }
+    ]
+   },
+   {
+    "heading": "Step 2: reduce the exponent",
+    "concept": "The Power Rule",
+    "step": true,
+    "seconds": 13,
+    "transition": "wipe",
+    "camera": "static",
+    "focusMode": "all",
+    "mood": "resolve",
+    "metaphor": {
+     "id": "exponent-minus-one-result",
+     "why_this_visual": "The subtraction two minus one sits between the written derivative and the final 2x so the cause of the new exponent is visible."
+    },
+    "beats": [
+     {
+      "text": "Finally, subtract one from the exponent. Two minus one gives us one.",
+      "delivery": "hard_step",
+      "actions": [
+       0,
+       1
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "And there we have it! The derivative of x squared is simply two x.",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       2
+      ],
+      "pause": 0.6
+     }
+    ],
+    "actions": [
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx}=2(1)x^{2-1}",
+      "color": "teal",
+      "cue": {
+       "word": "Finally",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.08,
+       "y": 0.04,
+       "w": 0.84,
+       "h": 0.26
+      },
+      "enacts": "Writes the rule applied with exponent two minus one",
+      "preset": "settle",
+      "steady": true
+     },
+     {
+      "kind": "math",
+      "tex": "2-1=1",
+      "color": "gold",
+      "cue": {
+       "word": "minus",
+       "rule": "count"
+      },
+      "pos": {
+       "x": 0.3,
+       "y": 0.36,
+       "w": 0.4,
+       "h": 0.2
+      },
+      "enacts": "Subtracts one from the exponent: two minus one is one",
+      "preset": "settle",
+      "steady": true
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx}=2x",
+      "color": "gold",
+      "cue": {
+       "word": "simply",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.62,
+       "w": 0.6,
+       "h": 0.3
+      },
+      "enacts": "Reveals the final derivative dy over dx equals 2x",
+      "preset": "pop",
+      "impact": "reveal"
+     }
+    ]
+   },
+   {
+    "heading": "Your turn",
+    "concept": "Test your understanding",
+    "seconds": 24,
+    "transition": "slideLeft",
+    "camera": "static",
+    "focusMode": "all",
+    "mood": "tense",
+    "metaphor": {
+     "id": "pause-and-answer-ring-timer",
+     "why_this_visual": "A quiet countdown ring turns the silence into thinking time before the answer lands, so the learner actually tries it."
+    },
+    "beats": [
+     {
+      "text": "Let's see if you've understood. What is the derivative of this function?",
+      "delivery": "practice",
+      "actions": [
+       0
+      ],
+      "pause": 0.3
+     },
+     {
+      "text": "Pause the video and try solving it yourself.",
+      "delivery": "practice",
+      "actions": [
+       1
+      ],
+      "pause": 8.0
+     },
+     {
+      "text": "Using the Power Rule, multiply the exponent by the coefficient, then reduce the exponent by one.",
+      "delivery": "reveal",
+      "prePause": 0.3,
+      "actions": [
+       2
+      ],
+      "pause": 0.5
+     },
+     {
+      "text": "Correct!",
+      "delivery": "reveal",
+      "actions": [
+       3
+      ],
+      "pause": 0.6
+     }
+    ],
+    "actions": [
+     {
+      "kind": "math",
+      "tex": "y=x^{3}",
+      "color": "teal",
+      "cue": {
+       "word": "function",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.06,
+       "y": 0.06,
+       "w": 0.58,
+       "h": 0.34
+      },
+      "enacts": "Shows the practice function y equals x cubed",
+      "preset": "settle",
+      "steady": true
+     },
+     {
+      "kind": "countdown",
+      "seconds": 8,
+      "color": "gold",
+      "cue": {
+       "word": "solving",
+       "rule": "count"
+      },
+      "pos": {
+       "x": 0.74,
+       "y": 0.06,
+       "w": 0.22,
+       "h": 0.36
+      },
+      "enacts": "Runs a quiet eight second thinking ring"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{dy}{dx}=3x^{2}",
+      "color": "gold",
+      "cue": {
+       "word": "reduce",
+       "rule": "punch"
+      },
+      "pos": {
+       "x": 0.06,
+       "y": 0.5,
+       "w": 0.62,
+       "h": 0.42
+      },
+      "enacts": "Reveals the answer dy over dx equals 3x squared",
+      "preset": "pop",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "text": "Correct!",
+      "color": "teal",
+      "cue": {
+       "word": "Correct",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.72,
+       "y": 0.62,
+       "w": 0.26,
+       "h": 0.16
+      },
+      "enacts": "Writes Correct beside the answer",
+      "preset": "pop",
+      "impact": "reveal"
+     }
+    ]
+   },
+   {
+    "heading": "What you learned",
+    "concept": "Test your understanding",
+    "seconds": 30,
+    "transition": "slideLeft",
+    "camera": "pullBack",
+    "focusMode": "all",
+    "mood": "resolve",
+    "metaphor": {
+     "id": "three-takeaways-then-one-formula",
+     "why_this_visual": "Three short lines build up on the board and then one formula lands underneath, so the whole lesson ends as a single memorable picture."
+    },
+    "beats": [
+     {
+      "text": "Today, you've learned what differentiation means, why it's useful, and how to differentiate simple powers using the Power Rule.",
+      "delivery": "recap",
+      "actions": [
+       0,
+       1,
+       2
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "Remember: Multiply by the exponent, then reduce the exponent by one.",
+      "delivery": "recap",
+      "actions": [
+       3
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "In our next lesson, we'll explore more differentiation rules.",
+      "delivery": "explain",
+      "actions": [
+       4
+      ],
+      "pause": 0.4
+     },
+     {
+      "text": "Keep learning, keep practising, and I'll see you in the next lesson!",
+      "delivery": "explain",
+      "pause": 0.8
+     }
+    ],
+    "actions": [
+     {
+      "kind": "write",
+      "text": "what it means",
+      "color": "teal",
+      "cue": {
+       "word": "means",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.03,
+       "w": 0.76,
+       "h": 0.12
+      },
+      "enacts": "Writes the first takeaway"
+     },
+     {
+      "kind": "write",
+      "text": "why it's useful",
+      "color": "gold",
+      "cue": {
+       "word": "useful",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.17,
+       "w": 0.76,
+       "h": 0.12
+      },
+      "enacts": "Writes the second takeaway"
+     },
+     {
+      "kind": "write",
+      "text": "the Power Rule",
+      "color": "teal",
+      "cue": {
+       "word": "Power",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.12,
+       "y": 0.31,
+       "w": 0.76,
+       "h": 0.12
+      },
+      "enacts": "Writes the third takeaway"
+     },
+     {
+      "kind": "equation",
+      "tex": "\\frac{d}{dx}\\left(x^{n}\\right)=n\\,x^{n-1}",
+      "color": "gold",
+      "cue": {
+       "word": "Remember",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.1,
+       "y": 0.48,
+       "w": 0.8,
+       "h": 0.3
+      },
+      "enacts": "Lands the power rule formula as the closing picture",
+      "preset": "pop",
+      "impact": "reveal"
+     },
+     {
+      "kind": "write",
+      "text": "more rules next",
+      "color": "rose",
+      "cue": {
+       "word": "next",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.2,
+       "y": 0.82,
+       "w": 0.6,
+       "h": 0.11
+      },
+      "enacts": "Writes the teaser for the next lesson"
+     }
+    ]
+   }
+  ]
+ }
+}

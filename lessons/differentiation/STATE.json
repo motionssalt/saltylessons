@@ -1,0 +1,16 @@
+{
+ "slug": "differentiation",
+ "round": 3,
+ "format": "long",
+ "provider": "fish-audio s3-pro-free adrian",
+ "revisions": [],
+ "blockers": [],
+ "ciRuns": [],
+ "decisions": [
+  "Numerals spelled out in narration (two, two x) so Fish TTS and whisper alignment match.",
+  "Source breakdown omitted the function after 'Suppose we have the function:'; y=x^2 is shown on screen on the word 'function'.",
+  "'Pause the video and try solving it yourself.' treated as spoken narration with an 8 s silent countdown.",
+  "No teaser: input format was long only. No scene3d: nothing in the script needs 3D, which also keeps CI fast."
+ ],
+ "lessonSha256Draft0": "81525f33ab15643d7b7d52550bee2827454eb9f00ba805f83edbfc4f9276a62f"
+}
