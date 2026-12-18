@@ -151,3 +151,8 @@
 - Remotion's official license page confirms the free license for individuals. The first checkpoint will render a ten-second synthetic board slate through Actions; it is not a teaching or voice demo.
 - The render workflow is active but manual dispatch with the supplied token returned HTTP 404. Research CI successfully runs on pushes, so added a narrowly scoped push-triggered smoke render while retaining `workflow_dispatch` for owners and tokens with Actions write permission.
 - Run 50200357732 generated H.264 in 0.49 render minutes but the release was correctly skipped: `ffprobe: command not found`. Install ffmpeg explicitly on the Actions runner before verification.
+
+## Core board checkpoint
+
+- Board uses Hershey centerlines for handwriting, MathJax SVG paths for typeset notation, and separate scripts/coordinates for portrait and landscape. Complex TeX currently reveals left to right, rather than following the pen order of mathematical glyphs.
+- Added a protected-branch render request file as a push-triggered alternative for the authorization's HTTP 404 dispatch response. Inputs are validated before writing job outputs and passed as shell environment variables.

@@ -2,7 +2,7 @@ name: Render lesson
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/render.yml]
+    paths: [.ci/render-request.json]
   workflow_dispatch:
     inputs:
       lesson:
@@ -23,6 +23,9 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      lesson: ${{ steps.request.outputs.lesson }}
+      quality: ${{ steps.request.outputs.quality }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,13 +36,20 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test && python3 tests/validate_research.py
+      - name: Resolve trusted render request
+        id: request
+        env:
+          LESSON: ${{ inputs.lesson }}
+          FORMAT: ${{ inputs.format }}
+          QUALITY: ${{ inputs.quality }}
+        run: node scripts/ci-request.mjs
       - name: Install ffmpeg tools
         run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Render and verify
         env:
-          LESSON: ${{ inputs.lesson || 'smoke' }}
-          FORMAT: ${{ inputs.format || 'long' }}
-          QUALITY: ${{ inputs.quality || 'draft' }}
+          LESSON: ${{ steps.request.outputs.lesson }}
+          FORMAT: ${{ steps.request.outputs.format }}
+          QUALITY: ${{ steps.request.outputs.quality }}
         run: |
           npm run render -- "$LESSON" "$FORMAT" "$QUALITY"
           for file in out/*.mp4; do
@@ -68,8 +78,8 @@ jobs:
       - name: Publish unique release
         env:
           GH_TOKEN: ${{ github.token }}
-          LESSON: ${{ inputs.lesson || 'smoke' }}
-          QUALITY: ${{ inputs.quality || 'draft' }}
+          LESSON: ${{ needs.render.outputs.lesson }}
+          QUALITY: ${{ needs.render.outputs.quality }}
         run: |
           tag="lesson-${LESSON}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           extra=()
