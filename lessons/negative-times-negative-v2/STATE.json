@@ -16,5 +16,16 @@
    "status": "ready_for_draft"
   }
  ],
- "approvals": {}
+ "approvals": {
+  "teaser": {
+   "draftRun": "50331267594",
+   "lessonSha256": "4229490b0dd557ad13d1324b3b6d7aeb1c6b965a987e208fffcef9de5eca2ba2",
+   "math": true,
+   "facts": true,
+   "visual": true,
+   "audio": true,
+   "sync": true,
+   "notes": "Inspected all 5 vertical 400px review PNGs from draft 50331267594 (85.5s, 156w, 126 WPM, adrian s3-pro-free, within 60-120s teaser window). Verified crisp [-3][x][-2][=][+6] tiles, number-line vector swinging 180 deg to -3 and full circle to +6, descending ladder pattern with +3 arrows, zero clipping or overlap. 17/17 sync checks ok (noun -213..-187ms, punch +133..+160ms), 14/14 blur frames ok, -14.01 LUFS, music -22.54 dB (curious-1), SFX peak -21.0 dBFS (4 events)."
+  }
+ }
 }

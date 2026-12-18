@@ -471,8 +471,8 @@ export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
         <text
           key={`lbl-${ax.key}`}
           data-role="label"
-          x={ax.p1.x + (ax.p1.x >= w / 2 ? 18 : -18)}
-          y={ax.p1.y + 10}
+          x={Math.max(22, Math.min(w - 22, ax.p1.x + (ax.p1.x >= w / 2 ? 18 : -18)))}
+          y={Math.max(42, Math.min(h3d - 10, ax.p1.y + 10))}
           textAnchor="middle"
           fontFamily={FONTS.display}
           fontWeight="700"

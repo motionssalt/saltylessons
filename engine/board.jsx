@@ -635,7 +635,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
             if (keyTweenActive) return null;
             const e = EASE_EDITORIAL(u);
             const bx = activeBounds.x, by = activeBounds.y, bw = activeBounds.w, bh = activeBounds.h;
-            const showBox = activeAction.kind !== 'visual';
+            const showBox = false;
             return (
               <g key={`pulse-${k}`} pointerEvents="none" opacity={1 - u}>
                 {showBox && <rect x={bx - 14 - 10 * e} y={by - 10 - 8 * e} width={bw + 28 + 20 * e} height={bh + 20 + 16 * e} rx={22} fill="none" stroke={theme.gold} strokeWidth={3} />}

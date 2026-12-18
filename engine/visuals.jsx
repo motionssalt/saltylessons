@@ -179,7 +179,7 @@ function Tree({ s, a, w, h, t }) {
   const edges = a.edges ?? [];
   const D = EASE_EDITORIAL(clamp(s.draw ?? 1));
   const hl = Math.round(s.hl ?? -1);
-  const pos = (n) => [n.x * w, n.y * h];
+  const pos = (n) => [n.x * w, Math.max(48, Math.min(h - 48, n.y * h + 18))];
   return (
     <g>
       {edges.map(([i, j], k) => {
@@ -594,7 +594,7 @@ function Balance({ s, a, w, h, t }) {
           <T x={0} y={98} size={44} weight={700} font={FONTS.display} fill={theme.ink} halo>{s.rightLabel ?? a.rightLabel ?? '6'}</T>
         </g>
       </g>
-      {a.label && <T x={cx} y={h * 0.14} size={42} weight={700} fill={bal ? theme.teal : theme.muted}>{a.label}</T>}
+      {a.label && <T x={cx} y={h * 0.2} size={42} weight={700} fill={bal ? theme.teal : theme.muted}>{a.label}</T>}
     </g>
   );
 }
