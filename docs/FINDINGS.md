@@ -249,3 +249,7 @@
 
 ## G6 gate
 - scripts/freshness-check.mjs + tests/freshness.test.mjs (8 tests). Hero visual = story/graph/geometry/numberLine/diagram/swap/visual actions; signature ignores cue/pos/colour/timing. Compared with the previous 5 lessons in lessons/HISTORY.json (build order); stale visual or reused metaphor id fails unless scene.metaphor.reuse_reason. Every `concept` needs scene.metaphor {id, why_this_visual}. Enforced in validate.mjs for syncVersion>=3 lessons and therefore before every render. Verbatim script check already lives in script-gate.mjs (G2).
+
+## G8 draft 1 (run 50287715470)
+- Length gate failed before video render: concept 2 got 28.8 s (<30). Gate works as designed. Added a "watch the gauge" beat (teaches the gauge-slope link) instead of padding; script now 163 words. Gemini TTS returns 429 on keys 2-4 under load; rotation continues to later keys.
+- Sandbox cannot read job logs; failures are read from check-run annotations (render.yml emits the log tail as an annotation).

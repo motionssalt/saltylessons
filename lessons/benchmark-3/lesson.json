@@ -243,6 +243,13 @@
       "actions": [
        2
       ]
+     },
+     {
+      "text": "Watch the gauge. It rises with the steepness, and falls when the curve levels off.",
+      "delivery": "explain",
+      "actions": [
+       3
+      ]
      }
     ],
     "actions": [
@@ -366,6 +373,20 @@
        "h": 0.1
       },
       "text": "steep = fast",
+      "color": "gold"
+     },
+     {
+      "kind": "arrow",
+      "cue": {
+       "word": "gauge",
+       "rule": "noun"
+      },
+      "pos": {
+       "x": 0.58,
+       "y": 0.3,
+       "w": 0.1,
+       "h": 0.1
+      },
       "color": "gold"
      }
     ],

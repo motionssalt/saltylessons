@@ -45,6 +45,9 @@ L.beat('story', 'Why care? Because slope is a rate. If the curve is distance tra
 L.beat('explain', 'A steep tangent means fast, and a flat tangent means stopped.', [
     A.write('steep = fast', 'steep', (0.66, 0.84, 0.3, 0.1), color='gold'),
 ])
+L.beat('explain', 'Watch the gauge. It rises with the steepness, and falls when the curve levels off.', [
+    A.arrow('gauge', (0.58, 0.3, 0.1, 0.1), color='gold'),
+])
 g1, m1 = L.data['long'][-1]['actions'][0], L.data['long'][-1]['actions'][1]
 g1['keys'] = [
     {'cue': {'word': 'steep', 'rule': 'noun', 'beat': 1}, 'set': {'x': 0.4}, 'dur': 0.8, 'ease': 'morph'},

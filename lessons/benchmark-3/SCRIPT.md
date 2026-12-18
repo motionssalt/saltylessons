@@ -18,6 +18,8 @@ Why care? Because slope is a rate. If the curve is distance travelled, the slope
 
 A steep tangent means fast, and a flat tangent means stopped.
 
+Watch the gauge. It rises with the steepness, and falls when the curve levels off.
+
 So the derivative is just a number that tells you how fast things change, right at that moment.
 
 At the top, it reads zero, because for one instant nothing is changing.
