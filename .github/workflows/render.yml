@@ -43,20 +43,29 @@ jobs:
           FORMAT: ${{ inputs.format }}
           QUALITY: ${{ inputs.quality }}
         run: node scripts/ci-request.mjs
+      - name: Cache Gemini TTS audio
+        if: steps.request.outputs.lesson != 'smoke'
+        uses: actions/cache@v4
+        with:
+          path: .cache/voice
+          key: voice-${{ runner.os }}-${{ hashFiles('scripts/voice.py') }}-${{ github.run_id }}
+          restore-keys: |
+            voice-${{ runner.os }}-${{ hashFiles('scripts/voice.py') }}-
+            voice-${{ runner.os }}-
       - name: Install ffmpeg tools
         run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - name: Install narration tools
-        if: steps.request.outputs.lesson != 'smoke'
-        run: |
-          command -v espeak-ng >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng)
-          python3 -m venv /tmp/salty-voice
-          /tmp/salty-voice/bin/pip install --no-input edge-tts==7.4.2
-          echo "/tmp/salty-voice/bin" >> "$GITHUB_PATH"
       - name: Render and verify
         env:
           LESSON: ${{ steps.request.outputs.lesson }}
           FORMAT: ${{ steps.request.outputs.format }}
           QUALITY: ${{ steps.request.outputs.quality }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY_BACKUP }}
         run: |
           npm run render -- "$LESSON" "$FORMAT" "$QUALITY"
           for file in out/*.mp4; do

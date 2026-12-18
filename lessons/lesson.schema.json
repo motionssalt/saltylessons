@@ -1,10 +1,345 @@
 {
- "$schema":"http://json-schema.org/draft-07/schema#",
- "type":"object","required":["title","formats"],"additionalProperties":false,
- "properties":{"title":{"type":"string","minLength":1,"maxLength":100},"formats":{"type":"object","minProperties":1,"additionalProperties":false,"properties":{"long":{"$ref":"#/definitions/scenes"},"teaser":{"$ref":"#/definitions/scenes"}}}},
- "definitions":{
-  "scenes":{"type":"array","minItems":1,"maxItems":32,"items":{"$ref":"#/definitions/scene"}},
-  "scene":{"type":"object","additionalProperties":false,"required":["heading","seconds","actions"],"anyOf":[{"required":["narration"]},{"required":["beats"]}],"properties":{"heading":{"type":"string","minLength":1,"maxLength":42},"seconds":{"type":"number","minimum":2,"maximum":40},"narration":{"type":"string","minLength":1,"maxLength":500},"actions":{"type":"array","minItems":1,"maxItems":4,"items":{"$ref":"#/definitions/action"}},"beats":{"type":"array","minItems":1,"maxItems":8,"items":{"type":"object","additionalProperties":false,"required":["text"],"properties":{"text":{"type":"string","minLength":1,"maxLength":240},"actions":{"type":"array","maxItems":4,"uniqueItems":true,"items":{"type":"integer","minimum":0,"maximum":3}},"pause":{"type":"number","minimum":0.05,"maximum":8}}}}}},
-  "action":{"type":"object","required":["kind","start"],"additionalProperties":false,"properties":{"kind":{"enum":["write","math","equation","cancel","cross","circle","underline","highlight","arrow","pointer","numberLine","graph","geometry","diagram","swap","story","countdown","recap"]},"start":{"type":"number","minimum":0,"maximum":38},"seconds":{"type":"number","minimum":0.15,"maximum":10},"text":{"type":"string","minLength":1,"maxLength":54},"tex":{"type":"string","minLength":1,"maxLength":260},"color":{"enum":["ink","teal","gold","rose"]},"sfx":{"enum":["write","stroke","pop","whoosh","hit","correct","wrong"]},"pop":{"type":"boolean"},"reverse":{"type":"boolean"},"prop":{"enum":["car","person","coin","clock","box"]},"carry":{"type":"string","minLength":1,"maxLength":12},"sourceRow":{"type":"integer","minimum":0,"maximum":2},"words":{"type":"array","minItems":2,"maxItems":3,"items":{"type":"string","minLength":1,"maxLength":10}},"points":{"type":"array","minItems":2,"maxItems":48,"items":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number","minimum":-2.7,"maximum":2.7}}},"from":{"type":"number","minimum":-6,"maximum":6},"to":{"type":"number","minimum":-6,"maximum":6}},"allOf":[{"if":{"properties":{"kind":{"const":"write"}}},"then":{"required":["text"]}},{"if":{"properties":{"kind":{"enum":["math","equation"]}}},"then":{"required":["tex"]}}]}
- }
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "title",
+    "formats"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "formats": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "long": {
+          "$ref": "#/definitions/scenes"
+        },
+        "teaser": {
+          "$ref": "#/definitions/scenes"
+        }
+      }
+    },
+    "voice": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "ttsModel": {
+      "enum": [
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts"
+      ]
+    }
+  },
+  "definitions": {
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/definitions/scene"
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "heading",
+        "seconds",
+        "actions"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "narration"
+          ]
+        },
+        {
+          "required": [
+            "beats"
+          ]
+        }
+      ],
+      "properties": {
+        "heading": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 42
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 40
+        },
+        "narration": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/definitions/action"
+          }
+        },
+        "beats": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "actions": {
+                "type": "array",
+                "maxItems": 4,
+                "uniqueItems": true,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 3
+                }
+              },
+              "pause": {
+                "type": "number",
+                "minimum": 0.05,
+                "maximum": 8
+              },
+              "delivery": {
+                "enum": [
+                  "hook",
+                  "obstacle",
+                  "story",
+                  "explain",
+                  "hard_step",
+                  "pre_reveal",
+                  "reveal",
+                  "practice",
+                  "recap"
+                ]
+              },
+              "style": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "prePause": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 5
+              }
+            }
+          }
+        },
+        "delivery": {
+          "enum": [
+            "hook",
+            "obstacle",
+            "story",
+            "explain",
+            "hard_step",
+            "pre_reveal",
+            "reveal",
+            "practice",
+            "recap"
+          ]
+        },
+        "style": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": [
+        "kind",
+        "start"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "write",
+            "math",
+            "equation",
+            "cancel",
+            "cross",
+            "circle",
+            "underline",
+            "highlight",
+            "arrow",
+            "pointer",
+            "numberLine",
+            "graph",
+            "geometry",
+            "diagram",
+            "swap",
+            "story",
+            "countdown",
+            "recap"
+          ]
+        },
+        "start": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 38
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 0.15,
+          "maximum": 10
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 54
+        },
+        "tex": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 260
+        },
+        "color": {
+          "enum": [
+            "ink",
+            "teal",
+            "gold",
+            "rose"
+          ]
+        },
+        "sfx": {
+          "enum": [
+            "write",
+            "stroke",
+            "pop",
+            "whoosh",
+            "hit",
+            "correct",
+            "wrong"
+          ]
+        },
+        "pop": {
+          "type": "boolean"
+        },
+        "reverse": {
+          "type": "boolean"
+        },
+        "prop": {
+          "enum": [
+            "car",
+            "person",
+            "coin",
+            "clock",
+            "box"
+          ]
+        },
+        "carry": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12
+        },
+        "sourceRow": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "words": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 10
+          }
+        },
+        "points": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 48,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number",
+              "minimum": -2.7,
+              "maximum": 2.7
+            }
+          }
+        },
+        "from": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 6
+        },
+        "to": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 6
+        },
+        "at": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "delay": {
+          "type": "number",
+          "minimum": -2,
+          "maximum": 10
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "write"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "text"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "math",
+                  "equation"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "tex"
+            ]
+          }
+        }
+      ]
+    }
+  }
 }

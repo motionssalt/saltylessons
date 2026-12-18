@@ -179,3 +179,9 @@
 - Downloaded all released MP4s (`negative-times-negative` long & teaser, `your-youre`, `slope-rate-of-change`, `library-demo`, `equation-demo`) and inspected frame contact sheets plus 0.5s close-up sequences.
 - Verified F1 live on `https://saltylessons.pages.dev/api/login`: wrong passcode -> `401`, new passcode -> `200`.
 - Key visual findings logged in `docs/QUALITY_AUDIT.md` with timestamps: MathJax `Formula` slices characters vertically (`width={ww*p}`), `countdown` freezes at `(0)` for ~3s, `Story` car slides backwards with static wheels, `voice.py` spreads actions evenly over beat duration causing 3.5s dead holds or premature reveals, and `LessonBoard` stacks every action in rigid equal slots with zero camera motion or focus dimming.
+
+## 2026-12-18 — F3: Gemini TTS voice pipeline implemented
+- Replaced Edge/eSpeak in `scripts/voice.py` with `gemini-3.8-flash-tts` (`Charon` warm teaching voice) via `v1beta/interactions`.
+- Added delivery style presets (`hook`, `obstacle`, `story`, `explain`, `hard_step`, `pre_reveal`, `reveal`, `practice`, `recap`), `prePause` before reveals, SHA-256 content-addressed caching in `.cache/voice/`, and measured PCM speech-island alignment for `at` word anchors.
+- Observed `key_1` returning HTTP 429 on one call while `key_2..key_6` succeeded immediately, confirming rotation across keys 1..6 handles independent quotas cleanly; `GEMINI_API_KEY_BACKUP` is only invoked if all 6 primary keys fail, and total failure exits non-zero (no robotic fallback).
+- Added `tests/voice.test.mjs`, updated `lessons/lesson.schema.json`, `scripts/render.mjs` (also exports MP3), and `.github/workflows/render.yml`.

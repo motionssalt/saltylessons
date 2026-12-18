@@ -1,56 +1,439 @@
-import asyncio, json, subprocess, sys, tempfile
+import base64
+import hashlib
+import json
+import math
+import os
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+import wave
 from pathlib import Path
 
+DEFAULT_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
+DEFAULT_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Charon")
+CACHE_DIR = Path(os.environ.get("SALTY_VOICE_CACHE", ".cache/voice"))
+
+BASE_STYLE = (
+    "Warm, natural, articulate human educator teaching clearly and conversationally, "
+    "never robotic or monotone."
+)
+
+DELIVERY_PRESETS = {
+    "hook": "Curious, energetic opening hook with lively inflection and inviting tone.",
+    "obstacle": "Knowing, conversational tone highlighting a common mistake with clear contrast.",
+    "story": "Engaging, warm storyteller rhythm; clear diction and steady conversational flow.",
+    "explain": "Clear, warm teaching tone with natural conversational emphasis.",
+    "hard_step": "Calm, slightly slower, deliberate pace; articulate every step clearly without rushing.",
+    "pre_reveal": "Measured, anticipatory tone building gentle curiosity right before the answer.",
+    "reveal": "Warm, confident payoff with crisp emphasis on the key result.",
+    "practice": "Friendly, encouraging tone inviting the viewer to pause and try.",
+    "recap": "Grounded, memorable closing takeaway.",
+}
+
+
 def command(*args):
-    return subprocess.check_output(args, stderr=subprocess.DEVNULL, text=True)
+    subprocess.run(args, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
 
-def duration(path):
-    return float(command('ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(path)))
 
-async def edge(text, path):
-    import edge_tts
-    pieces=[]
-    with path.open('wb') as out:
-        async for item in edge_tts.Communicate(text, 'en-US-AriaNeural', rate='-5%', boundary='SentenceBoundary', connect_timeout=4, receive_timeout=8).stream():
-            if item['type']=='audio':out.write(item['data'])
-            elif item['type']=='SentenceBoundary':pieces.append({'start':item['offset']/1e7,'end':(item['offset']+item['duration'])/1e7,'text':item['text']})
-    if not pieces:raise RuntimeError('Edge returned no sentence boundaries')
-    return pieces
+def wav_duration(path: Path) -> float:
+    with wave.open(str(path), "rb") as w:
+        return w.getnframes() / float(w.getframerate())
 
-def generate(data, folder):
-    folder.mkdir(parents=True,exist_ok=True)
-    use_edge=True
+
+def measure_speech_islands(wav_path: Path):
+    with wave.open(str(wav_path), "rb") as w:
+        sr = w.getframerate()
+        nf = w.getnframes()
+        raw = w.readframes(nf)
+    samples = struct.unpack(f"<{nf}h", raw)
+    win = max(1, int(sr * 0.01))  # 10ms
+    rms = []
+    for i in range(0, len(samples) - win + 1, win):
+        chunk = samples[i : i + win]
+        rms.append(math.sqrt(sum(s * s for s in chunk) / win))
+
+    active = [r > 180 for r in rms]
+    # Merge tiny gaps (< 120ms = 12 windows) inside speech
+    gap = 0
+    in_speech = False
+    for idx, flag in enumerate(active):
+        if flag:
+            if in_speech and 0 < gap <= 12:
+                for g in range(idx - gap, idx):
+                    active[g] = True
+            in_speech = True
+            gap = 0
+        else:
+            gap += 1
+
+    islands = []
+    start = None
+    for idx, flag in enumerate(active):
+        if flag and start is None:
+            start = idx * 0.01
+        elif not flag and start is not None:
+            end = idx * 0.01
+            if end - start >= 0.05:
+                islands.append([round(start, 3), round(end, 3)])
+            start = None
+    if start is not None:
+        end = len(active) * 0.01
+        if end - start >= 0.05:
+            islands.append([round(start, 3), round(end, 3)])
+    return islands
+
+
+def trim_edges_and_normalize(raw_wav: Path, out_wav: Path):
+    with wave.open(str(raw_wav), "rb") as w:
+        sr = w.getframerate()
+        nf = w.getnframes()
+        params = w.getparams()
+        raw = w.readframes(nf)
+    samples = struct.unpack(f"<{nf}h", raw)
+    win = max(1, int(sr * 0.01))
+    rms = [
+        math.sqrt(sum(s * s for s in samples[i : i + win]) / win)
+        for i in range(0, len(samples) - win + 1, win)
+    ]
+    active = [i for i, r in enumerate(rms) if r > 120]
+    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
+        trimmed_path = Path(tf.name)
+    try:
+        if active:
+            s_idx = max(0, active[0] * win - int(sr * 0.045))
+            e_idx = min(nf, (active[-1] + 1) * win + int(sr * 0.06))
+            with wave.open(str(trimmed_path), "wb") as wo:
+                wo.setnchannels(params.nchannels)
+                wo.setsampwidth(params.sampwidth)
+                wo.setframerate(sr)
+                wo.writeframes(raw[s_idx * 2 * params.nchannels : e_idx * 2 * params.nchannels])
+        else:
+            shutil.copyfile(raw_wav, trimmed_path)
+
+        command(
+            "ffmpeg",
+            "-nostdin",
+            "-v",
+            "error",
+            "-y",
+            "-i",
+            str(trimmed_path),
+            "-af",
+            "loudnorm=I=-18:TP=-3:LRA=9",
+            "-ar",
+            "48000",
+            "-ac",
+            "1",
+            str(out_wav),
+        )
+    finally:
+        if trimmed_path.exists():
+            trimmed_path.unlink()
+
+
+def load_keys():
+    primaries = []
+    for i in range(1, 7):
+        val = os.environ.get(f"GEMINI_API_KEY_{i}", "").strip()
+        if val:
+            primaries.append((f"key_{i}", val))
+    if not primaries:
+        single = os.environ.get("GEMINI_API_KEY", "").strip()
+        if single:
+            primaries.append(("key_single", single))
+    backup = os.environ.get("GEMINI_API_KEY_BACKUP", "").strip()
+    return primaries, backup
+
+
+def extract_audio_b64(res: dict):
+    for step in res.get("steps", []):
+        for item in step.get("content", []):
+            if item.get("type") == "audio" and item.get("data"):
+                return item["data"]
+    for out in res.get("outputs", []):
+        if out.get("type") == "audio" and out.get("data"):
+            return out["data"]
+    return None
+
+
+class GeminiTTSClient:
+    def __init__(self):
+        self.primaries, self.backup = load_keys()
+        if not self.primaries and not self.backup:
+            raise RuntimeError(
+                "No Gemini API keys configured (GEMINI_API_KEY_1..6 or GEMINI_API_KEY)."
+            )
+        self.cursor = 0
+        self.stats = {
+            "cacheHits": 0,
+            "apiCalls": 0,
+            "keyRotations": 0,
+            "usedBackup": False,
+            "keysSucceeded": [],
+            "errors": [],
+        }
+
+    def _call_once(self, key_label: str, api_key: str, model: str, text: str, voice: str, style: str):
+        payload = {
+            "model": model,
+            "input": [
+                {
+                    "type": "text",
+                    "text": text,
+                    "annotations": [{"type": "speech_metadata", "style": style}],
+                }
+            ],
+            "response_format": {"type": "audio"},
+            "generation_config": {
+                "speech_config": [{"language": "en-US", "voice": voice}]
+            },
+            "store": False,
+        }
+        url = f"https://generativelanguage.googleapis.com/v1beta/interactions?key={api_key}"
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            res = json.loads(resp.read().decode("utf-8"))
+        b64 = extract_audio_b64(res)
+        if not b64:
+            raise RuntimeError(f"Empty audio payload from {model}")
+        return base64.b64decode(b64)
+
+    def synthesize(self, text: str, voice: str, style: str, model: str) -> tuple[Path, float, list]:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cache_key = hashlib.sha256(
+            json.dumps(
+                {"v": 2, "model": model, "voice": voice, "style": style, "text": text},
+                sort_keys=True,
+            ).encode("utf-8")
+        ).hexdigest()
+        wav_path = CACHE_DIR / f"{cache_key}.wav"
+        meta_path = CACHE_DIR / f"{cache_key}.json"
+
+        if wav_path.exists() and meta_path.exists():
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            self.stats["cacheHits"] += 1
+            return wav_path, float(meta["duration"]), meta.get("islands", [])
+
+        last_err = None
+        if self.primaries:
+            n = len(self.primaries)
+            for attempt in range(n):
+                idx = (self.cursor + attempt) % n
+                label, key = self.primaries[idx]
+                try:
+                    self.stats["apiCalls"] += 1
+                    raw_bytes = self._call_once(label, key, model, text, voice, style)
+                    self.cursor = (idx + 1) % n
+                    if label not in self.stats["keysSucceeded"]:
+                        self.stats["keysSucceeded"].append(label)
+                    return self._store(raw_bytes, wav_path, meta_path, model, voice, style)
+                except urllib.error.HTTPError as e:
+                    err_msg = f"{label}: HTTP {e.code}"
+                    print(f"[voice] {err_msg}; rotating key", file=sys.stderr)
+                    self.stats["errors"].append(err_msg)
+                    self.stats["keyRotations"] += 1
+                    last_err = err_msg
+                    if e.code in (429, 500, 502, 503, 504):
+                        time.sleep(min(4.0, 0.8 * (attempt + 1)))
+                except Exception as e:
+                    err_msg = f"{label}: {type(e).__name__}"
+                    print(f"[voice] {err_msg}; rotating key", file=sys.stderr)
+                    self.stats["errors"].append(err_msg)
+                    self.stats["keyRotations"] += 1
+                    last_err = err_msg
+                    time.sleep(0.5)
+
+        if self.backup:
+            print("[voice] All primary keys failed; trying backup key", file=sys.stderr)
+            self.stats["usedBackup"] = True
+            try:
+                self.stats["apiCalls"] += 1
+                raw_bytes = self._call_once("backup", self.backup, model, text, voice, style)
+                if "backup" not in self.stats["keysSucceeded"]:
+                    self.stats["keysSucceeded"].append("backup")
+                return self._store(raw_bytes, wav_path, meta_path, model, voice, style)
+            except urllib.error.HTTPError as e:
+                last_err = f"backup: HTTP {e.code}"
+                self.stats["errors"].append(last_err)
+            except Exception as e:
+                last_err = f"backup: {type(e).__name__}"
+                self.stats["errors"].append(last_err)
+
+        raise RuntimeError(
+            f"Gemini TTS failed across all primary keys and backup ({last_err}). "
+            "No robotic fallback allowed; holding back render."
+        )
+
+    def _store(self, raw_bytes: bytes, wav_path: Path, meta_path: Path, model: str, voice: str, style: str):
+        with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
+            raw_path = Path(tf.name)
+            tf.write(raw_bytes)
+        try:
+            trim_edges_and_normalize(raw_path, wav_path)
+        finally:
+            if raw_path.exists():
+                raw_path.unlink()
+        dur = wav_duration(wav_path)
+        islands = measure_speech_islands(wav_path)
+        meta_path.write_text(
+            json.dumps(
+                {"duration": dur, "islands": islands, "model": model, "voice": voice, "style": style}
+            ),
+            encoding="utf-8",
+        )
+        return wav_path, dur, islands
+
+
+def resolve_ratio_offset(ratio: float, duration: float, islands: list) -> float:
+    ratio = max(0.0, min(1.0, ratio))
+    if not islands:
+        return round(ratio * duration, 3)
+    total_speech = sum(b - a for a, b in islands)
+    if total_speech <= 0:
+        return round(ratio * duration, 3)
+    target_speech = ratio * total_speech
+    acc = 0.0
+    for a, b in islands:
+        span = b - a
+        if acc + span >= target_speech:
+            return round(a + (target_speech - acc), 3)
+        acc += span
+    return round(islands[-1][1], 3)
+
+
+def resolve_anchor_offset(text: str, anchor: str, duration: float, islands: list) -> float:
+    if not anchor:
+        return 0.0
+    m = re.search(re.escape(anchor), text, re.IGNORECASE)
+    if not m:
+        return 0.0
+    prefix = re.sub(r"\s+", "", text[: m.start()])
+    total = re.sub(r"\s+", "", text)
+    ratio = len(prefix) / max(1, len(total))
+    return resolve_ratio_offset(ratio, duration, islands)
+
+
+def build_style(beat: dict, scene: dict) -> str:
+    parts = [BASE_STYLE]
+    delivery = beat.get("delivery") or scene.get("delivery")
+    if delivery and delivery in DELIVERY_PRESETS:
+        parts.append(DELIVERY_PRESETS[delivery])
+    custom = beat.get("style") or scene.get("style")
+    if custom:
+        parts.append(custom)
+    return " ".join(parts)
+
+
+def generate(data: list, folder: Path, voice: str = DEFAULT_VOICE, model: str = DEFAULT_MODEL):
+    folder.mkdir(parents=True, exist_ok=True)
+    client = GeminiTTSClient()
+
     for i, scene in enumerate(data):
-        beats=scene.get('beats') or [{'text':scene['narration'],'actions':list(range(len(scene['actions'])))}]
-        subtitles=[]; assets=[]; providers=[]; t=0.15
-        with tempfile.TemporaryDirectory() as tmp:
-            for n,beat in enumerate(beats):
-                text=beat['text']; wav=Path(tmp)/f'{n}.wav'; raw=Path(tmp)/f'{n}.mp3'; provider='edge'
-                if use_edge:
-                    try:
-                        parts=asyncio.run(asyncio.wait_for(edge(text,raw),14)); source=raw
-                    except Exception as e:
-                        print(f'Edge TTS failed ({type(e).__name__}); using offline eSpeak NG for remaining beats',file=sys.stderr); use_edge=False
-                if not use_edge:
-                    provider='espeak-ng'; source=Path(tmp)/f'local-{n}.wav'; command('espeak-ng','-v','en-us','-s','153','-w',str(source),'--',text)
-                    parts=[{'start':0,'end':duration(source),'text':text}]
-                command('ffmpeg','-nostdin','-v','error','-y','-i',str(source),'-af','loudnorm=I=-18:TP=-3:LRA=9','-ar','48000','-ac','1',str(wav))
-                length=duration(wav); assets.append({'path':str(wav),'time':t}); providers.append(provider)
-                for p in parts:
-                    a=t+min(max(0,p['start']),length-.02); b=t+min(length,max(p['start']+.02,p['end'])); subtitles.append({'start':a,'end':b,'text':p['text']})
-                if scene.get('beats'):
-                    for j, index in enumerate(beat.get('actions',[])):
-                        act=scene['actions'][index]; act['start']=round(t+(j/max(1,len(beat['actions'])))*length,3)
-                t+=length+float(beat.get('pause',.24))
-            scene['seconds']=max(scene.get('seconds',0),t+.35,max((a['start']+a.get('seconds',1.6)+.2 for a in scene['actions']),default=0))
-            scene['seconds']=round(scene['seconds']*30+0.999)/30
-            target=folder/f'{i}.wav'; cmd=['ffmpeg','-nostdin','-v','error','-y','-f','lavfi','-i','anullsrc=r=48000:cl=mono']
-            for asset in assets:cmd.extend(['-i',asset['path']])
-            filters=[f'[{j+1}:a]adelay={round(a["time"]*1000)}:all=1[d{j}]' for j,a in enumerate(assets)]
-            mixed='[0:a]'+''.join(f'[d{j}]' for j in range(len(assets)))+f'amix=inputs={len(assets)+1}:normalize=0[m]'
-            command(*cmd,'-filter_complex',';'.join(filters+[mixed]),'-map','[m]','-t',str(scene['seconds']),str(target))
-            scene.update(audio=str(target.relative_to('public')),subtitles=subtitles,providers=providers)
-    return data
+        beats = scene.get("beats") or [
+            {"text": scene["narration"], "actions": list(range(len(scene["actions"])))}
+        ]
+        subtitles = []
+        assets = []
+        providers = []
+        t = 0.18
 
-if __name__=='__main__':
-    src, dest, slug, fmt=sys.argv[1:]; data=json.loads(Path(src).read_text()); output=generate(data,Path('public/generated')/slug/fmt); Path(dest).write_text(json.dumps(output))
+        with tempfile.TemporaryDirectory() as tmp:
+            for n, beat in enumerate(beats):
+                text = beat["text"]
+                pre_pause = float(beat.get("prePause", 0.0))
+                if pre_pause > 0:
+                    t += pre_pause
+
+                style = build_style(beat, scene)
+                beat_voice = beat.get("voice") or scene.get("voice") or voice
+                beat_model = beat.get("ttsModel") or scene.get("ttsModel") or model
+
+                cached_wav, length, islands = client.synthesize(text, beat_voice, style, beat_model)
+                local_wav = Path(tmp) / f"{n}.wav"
+                shutil.copyfile(cached_wav, local_wav)
+
+                assets.append({"path": str(local_wav), "time": t})
+                providers.append(f"gemini:{beat_model}:{beat_voice}")
+                subtitles.append({"start": round(t, 3), "end": round(t + length, 3), "text": text})
+
+                if scene.get("beats"):
+                    beat_actions = beat.get("actions", [])
+                    for j, index in enumerate(beat_actions):
+                        act = scene["actions"][index]
+                        if act.get("at"):
+                            offset = resolve_anchor_offset(text, act["at"], length, islands)
+                        elif len(beat_actions) > 1:
+                            offset = resolve_ratio_offset(j / len(beat_actions), length, islands)
+                        else:
+                            offset = 0.0
+                        delay = float(act.get("delay", 0.0))
+                        act["start"] = round(max(0.0, t + offset + delay), 3)
+
+                t += length + float(beat.get("pause", 0.28))
+
+            scene["seconds"] = max(
+                scene.get("seconds", 0),
+                t + 0.40,
+                max((a["start"] + a.get("seconds", 1.6) + 0.20 for a in scene["actions"]), default=0),
+            )
+            scene["seconds"] = math.ceil(scene["seconds"] * 30.0) / 30.0
+
+            target = folder / f"{i}.wav"
+            cmd = [
+                "ffmpeg",
+                "-nostdin",
+                "-v",
+                "error",
+                "-y",
+                "-f",
+                "lavfi",
+                "-i",
+                "anullsrc=r=48000:cl=mono",
+            ]
+            for asset in assets:
+                cmd.extend(["-i", asset["path"]])
+            filters = [
+                f"[{j+1}:a]adelay={round(a['time']*1000)}:all=1[d{j}]"
+                for j, a in enumerate(assets)
+            ]
+            mixed = (
+                "[0:a]"
+                + "".join(f"[d{j}]" for j in range(len(assets)))
+                + f"amix=inputs={len(assets)+1}:normalize=0[m]"
+            )
+            command(
+                *cmd,
+                "-filter_complex",
+                ";".join(filters + [mixed]),
+                "-map",
+                "[m]",
+                "-t",
+                str(scene["seconds"]),
+                str(target),
+            )
+            scene.update(
+                audio=str(target.relative_to("public")),
+                subtitles=subtitles,
+                providers=sorted(set(providers)),
+            )
+
+    return {"scenes": data, "voiceStats": client.stats}
+
+
+if __name__ == "__main__":
+    src, dest, slug, fmt = sys.argv[1:5]
+    voice = sys.argv[5] if len(sys.argv) > 5 and sys.argv[5] else DEFAULT_VOICE
+    model = sys.argv[6] if len(sys.argv) > 6 and sys.argv[6] else DEFAULT_MODEL
+    data = json.loads(Path(src).read_text(encoding="utf-8"))
+    output = generate(data, Path("public/generated") / slug / fmt, voice=voice, model=model)
+    Path(dest).write_text(json.dumps(output), encoding="utf-8")

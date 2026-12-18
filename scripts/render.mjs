@@ -4,12 +4,13 @@ import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {inputs} from './inputs.mjs';
 import {mathSvg} from './math.mjs';
 import {captions} from './captions.mjs';
-import {validateLesson} from "./validate.mjs";
-import {finalGate} from "./final-gate.mjs";
+import {validateLesson} from './validate.mjs';
+import {finalGate} from './final-gate.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {mkdtemp,rm} from 'node:fs/promises';
+
 const requested=inputs(...process.argv.slice(2));
 if(requested.quality==="final"&&requested.slug!=="smoke")await finalGate(requested.slug,requested.formats);
 const lesson=JSON.parse(await readFile(`lessons/${requested.slug}/lesson.json`,'utf8'));
@@ -19,6 +20,8 @@ await mkdir('out',{recursive:true});
 const outputs=[];
 const tracks={};
 const providers={};
+const voiceStats={};
+
 for(const format of requested.formats){
   const scenes=lesson.formats?.[format];
   if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
@@ -27,8 +30,14 @@ for(const format of requested.formats){
   try {
     const src=join(temp,"src.json"),dest=join(temp,"ready.json");
     await writeFile(src,JSON.stringify(scenes));
-    execFileSync("python3",["scripts/voice.py",src,dest,requested.slug,format],{stdio:"inherit",timeout:360000});
-    tracks[format]=JSON.parse(await readFile(dest,"utf8"));
+    execFileSync(
+      "python3",
+      ["scripts/voice.py",src,dest,requested.slug,format,lesson.voice??"",lesson.ttsModel??""],
+      {stdio:"inherit",timeout:360000}
+    );
+    const parsed=JSON.parse(await readFile(dest,"utf8"));
+    tracks[format]=parsed.scenes??parsed;
+    if(parsed.voiceStats)voiceStats[format]=parsed.voiceStats;
     providers[format]=[...new Set(tracks[format].flatMap(s=>s.providers))];
     for(const scene of tracks[format]) for(const a of scene.actions){
       const sound=a.sfx??({write:"write",math:"stroke",equation:"stroke",cross:"wrong",cancel:"stroke",recap:"correct"}[a.kind]);
@@ -36,6 +45,7 @@ for(const format of requested.formats){
     }
   } finally {await rm(temp,{force:true,recursive:true});}
 }
+
 const serveUrl=await bundle({entryPoint:"engine/index.jsx"});
 for(const format of requested.formats){
   const scenes=tracks[format];
@@ -47,7 +57,9 @@ for(const format of requested.formats){
   await renderMedia({serveUrl,composition,codec:'h264',inputProps,outputLocation:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:2});
   outputs.push(name);
   if(ready){const srt=`${requested.slug}-${format}.srt`;await writeFile(`out/${srt}`,captions(ready));outputs.push(srt);}
+  if(ready){const mp3=`${requested.slug}-${format}.mp3`;execFileSync("ffmpeg",["-nostdin","-v","error","-y","-i",`out/${name}`,"-vn","-c:a","libmp3lame","-b:a","160k",`out/${mp3}`]);outputs.push(mp3);}
 }
-const metrics={...requested,outputs,providers,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
+
+const metrics={...requested,outputs,providers,voiceStats,renderMinutes:Number(((Date.now()-started)/60000).toFixed(2))};
 await writeFile('out/render-metrics.json',JSON.stringify(metrics,null,2)+'\n');
 console.log(metrics);
