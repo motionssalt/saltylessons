@@ -1,0 +1,26 @@
+name: Voice audition
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install --quiet faster-whisper==1.1.1 numpy scipy requests "av==14.2.0"
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: whisper-small-en-v1}
+      - env:
+          FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
+        run: python3 scripts/voice-audition.py 2>&1 | tee audition.log
+      - uses: actions/upload-artifact@v4
+        with: {name: audition, path: out/, retention-days: 7}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out && zip -qr audition-samples.zip audition && cd ..
+          gh release create "fish-voice-audition-v2-$GITHUB_RUN_ID" out/audition-samples.zip out/audition.json --prerelease --latest=false --title "Fish voice audition v2" --notes "Auto-measured samples"
