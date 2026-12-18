@@ -1,10 +1,23 @@
 {
-  "status": "draft_pending",
+  "status": "final_queued",
   "review": {
     "math": false,
     "facts": false,
     "visual": false,
     "audio": false
   },
-  "releases": []
+  "releases": [
+    "lesson-your-youre-50201286497-1"
+  ],
+  "approvals": {
+    "long": {
+      "draftRun": 50201286497,
+      "lessonSha256": "97bf70e9263c4dc5af873086dcd76e894d7d612a386e2d68cca6e200ffce3572",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true
+    }
+  }
 }
