@@ -427,5 +427,34 @@
    "Duration 165.9s is ratio 1.25 of T_expected 133s (inside 0.85-1.35 gate) because narration pacing and an 8s practice countdown run longer than the script timestamps.",
    "Source script omitted the function after \"Suppose we have the function:\"; y=x^2 was added on screen."
   ]
+ },
+ "fix_round_4": {
+  "status": "in_progress",
+  "started": "2026-12-18",
+  "queue": [
+   {
+    "id": "K1",
+    "title": "Voice catalogue",
+    "status": "in_progress",
+    "started_at": "2026-12-18T20:16:06.850683Z"
+   },
+   {
+    "id": "K2",
+    "title": "Kinetic energy",
+    "status": "pending"
+   },
+   {
+    "id": "K3",
+    "title": "Skills review and mandatory docs",
+    "status": "pending"
+   },
+   {
+    "id": "K4",
+    "title": "Site form and prompt template",
+    "status": "pending"
+   }
+  ],
+  "decisions": [],
+  "next_step": "K1"
  }
 }
