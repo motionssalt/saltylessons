@@ -19,3 +19,9 @@
 - **Selection:** weakest long-form performer by public views.
 - **Metadata observed:** title `Can You Solve This JEE Advanced Derivative Problem? d¹⁰/dx¹⁰ (x²−1)¹⁰`; displayed duration `5:17`; public view count `1600`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/X750RYbyEmw.md`.
+
+## RZNbpMGUZps — long sample item
+
+- **Selection:** second strongest long-form by public views.
+- **Metadata observed:** title `How Euler Pulled π Out of Thin Air (The Basel Problem)`; displayed duration `4:47`; public view count `6600`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/RZNbpMGUZps.md`.
