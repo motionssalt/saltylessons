@@ -235,7 +235,7 @@ function Graph2({ s, a, w, h, t }) {
   const hasPt = s.x != null && s.x !== '';
   const X = Number(s.x ?? 0), Y = hasPt ? evalFn(a.fn ?? 'x^2', X) : 0, eps = 1e-3;
   const slope = hasPt ? (evalFn(a.fn ?? 'x^2', X + eps) - evalFn(a.fn ?? 'x^2', X - eps)) / (2 * eps) : 0;
-  const tu = clamp(s.tangent ?? 0), len = 1.6 * tu;
+  const tu = clamp(s.tangent ?? 0), len = 1.1 * tu;
   return (
     <g>
       {gx.map((k) => <line key={`x${k}`} x1={px(k)} y1={24} x2={px(k)} y2={h - 36} stroke={theme.dot} strokeWidth={2.5} />)}
@@ -245,7 +245,7 @@ function Graph2({ s, a, w, h, t }) {
       <path d={d} fill="none" stroke={c} strokeWidth={4.5} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - EASE_EDITORIAL(clamp(s.draw ?? 1))} />
       {hasPt && tu > 0 && <line x1={px(X - len)} y1={py(Y - slope * len)} x2={px(X + len)} y2={py(Y + slope * len)} stroke={theme.gold} strokeWidth={4.5} strokeLinecap="round" />}
       {hasPt && <g transform={`translate(${px(X)} ${py(Y)})`}><circle r={20} fill={theme.gold} opacity={0.22} /><circle r={10} fill={theme.gold} stroke={theme.surface} strokeWidth={3} /></g>}
-      {hasPt && tu > 0.5 && <T x={Math.min(w - 120, px(X) + 40)} y={py(Y) - 24} size={34} anchor="start" weight={700} fill={theme.goldText} font={FONTS.display}>{s.slopeLabel ?? `slope ${Math.round(slope * 10) / 10}`}</T>}
+      {hasPt && tu > 0.5 && <T x={Math.min(w - 120, px(X) + 40)} y={py(Y) - 54} size={34} anchor="start" weight={700} fill={theme.goldText} font={FONTS.display}>{s.slopeLabel ?? `slope ${Math.round(slope * 10) / 10}`}</T>}
     </g>
   );
 }

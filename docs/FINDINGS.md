@@ -256,3 +256,6 @@
 
 ## G8 revision 1 (frame review of run 50288306510)
 Faults seen in the draft frames: (1) `\text{...}` letters spread apart and overlapping: ROOT CAUSE scripts/math.mjs kept each glyph's own `transform` attribute in the markup AND folded it into `matrix` (8 of 12 glyphs double-shifted); fixed + tests/math-glyphs.test.mjs. (2) pushIn clipped the graph's left axis: graphs moved right, zoom 1.04. (3) "steep = fast" stayed up while the gauge read 0: now "slope = speed". (4) underline crossed the answer: moved below. (5) content sat in the top half: graph boxes now 0.92 high.
+
+## G8 revision 2
+Frame review of run 50290608388: scenes 2 and 3 opened on a blank canvas for ~5 s (first cue word late in the beat) = static hold > 4.5 s; tangent ran off the left edge; slope label sat on the curve; faint arrows unreadable. Fixes: first visual of each scene cues on its first word, tangent half-length 1.1, label raised, arrows replaced by written labels.

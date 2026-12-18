@@ -102,7 +102,7 @@
          "beat": 2
         },
         "set": {
-         "x": 0.5
+         "x": 0.9
         },
         "dur": 0.5
        },
@@ -186,17 +186,18 @@
       "color": "gold"
      },
      {
-      "kind": "arrow",
+      "kind": "write",
       "cue": {
-       "word": "slope",
+       "word": "steepness",
        "rule": "noun"
       },
       "pos": {
        "x": 0.68,
        "y": 0.36,
-       "w": 0.14,
+       "w": 0.3,
        "h": 0.1
       },
+      "text": "slope = steepness",
       "color": "gold"
      },
      {
@@ -250,16 +251,14 @@
      {
       "text": "Watch the gauge. It rises with the steepness, and falls when the curve levels off.",
       "delivery": "explain",
-      "actions": [
-       3
-      ]
+      "actions": []
      }
     ],
     "actions": [
      {
       "kind": "visual",
       "cue": {
-       "word": "curve",
+       "word": "Why",
        "rule": "noun"
       },
       "pos": {
@@ -283,7 +282,7 @@
       },
       "init": {
        "draw": 1,
-       "x": 1.1,
+       "x": 0.9,
        "tangent": 1
       },
       "keys": [
@@ -377,20 +376,6 @@
       },
       "text": "slope = speed",
       "color": "gold"
-     },
-     {
-      "kind": "arrow",
-      "cue": {
-       "word": "gauge",
-       "rule": "noun"
-      },
-      "pos": {
-       "x": 0.58,
-       "y": 0.3,
-       "w": 0.1,
-       "h": 0.1
-      },
-      "color": "gold"
      }
     ],
     "concept": "Slope is a rate of change",
@@ -435,7 +420,7 @@
      {
       "kind": "equation",
       "cue": {
-       "word": "derivative",
+       "word": "So",
        "rule": "noun"
       },
       "pos": {
