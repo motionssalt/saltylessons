@@ -150,6 +150,62 @@
         ]
       },
       {
+        "heading": "Story objects",
+        "seconds": 10,
+        "actions": [
+          {
+            "kind": "story",
+            "prop": "person",
+            "start": 0,
+            "seconds": 2.2
+          },
+          {
+            "kind": "story",
+            "prop": "coin",
+            "start": 2,
+            "seconds": 2.2
+          },
+          {
+            "kind": "story",
+            "prop": "clock",
+            "start": 4,
+            "seconds": 2.2
+          },
+          {
+            "kind": "story",
+            "prop": "box",
+            "start": 6,
+            "seconds": 2.2
+          }
+        ],
+        "beats": [
+          {
+            "text": "Move a person between places.",
+            "actions": [
+              0
+            ]
+          },
+          {
+            "text": "Follow a coin through a payment.",
+            "actions": [
+              1
+            ]
+          },
+          {
+            "text": "Turn a clock to make time visible.",
+            "actions": [
+              2
+            ]
+          },
+          {
+            "text": "Move a box to represent an object.",
+            "actions": [
+              3
+            ]
+          }
+        ]
+      },
+      {
         "heading": "Practice and remember",
         "seconds": 8,
         "actions": [

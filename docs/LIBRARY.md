@@ -7,7 +7,7 @@ All actions accept `kind`, `start` (seconds), optional `seconds` (animation dura
 | Kind | Parameters and use |
 | --- | --- |
 | `write` | `text`: one short line. Hershey centerline paths draw one pen stroke at a time. |
-| `math`, `equation` | `tex`: MathJax SVG; ordered reveal of typeset notation. Put each worked step in a separate action. `equation` adds a moving cue. |
+| `math`, `equation` | `tex`: MathJax SVG; ordered reveal of typeset notation. Put each worked step in a separate action. `equation` optionally carries a highlighted term (`carry`, `sourceRow`) from an earlier row; author the target row in TeX. |
 | `cancel`, `cross` | Animate a slash or an X. Rose is useful for the mistake case. Stock paths are standalone marks, not automatic term overlays. |
 | `circle`, `underline`, `highlight` | Animated emphasis marks. The stock variants use fixed shapes and occupy their own slots. |
 | `arrow`, `pointer` | Direction and change-of-attention cues; the pointer is angled. |
@@ -15,7 +15,7 @@ All actions accept `kind`, `start` (seconds), optional `seconds` (animation dura
 | `graph` | `points` as `[x,y]` pairs within −2.7..2.7. Draws a line through the points. Label magnitude and units separately when they matter. |
 | `geometry` | Sketches a right triangle with base and height labels. |
 | `diagram`, `swap` | `words`: two or three short labels. Bracket an English clause, or animate a swap of the first two labels. |
-| `story` | Animated two-stop car scene. Narration supplies its role and units. |
+| `story` | Animated two-stop scene: `prop` selects car, person, coin, clock, or box; `reverse` switches direction. Narration supplies the units. |
 | `countdown` | `seconds`: integer suggested. Match the following beat's pause to a real practice window. |
 | `recap` | `text`: one short recall cue. |
 | Scene transition | Every scene fades in over nine frames; the board/footer stay consistent. |

@@ -10,7 +10,8 @@ export function validateLesson(lesson){
  for (const [fmt,scenes] of Object.entries(lesson.formats))for(const scene of scenes){
   const refs=scene.beats?.flatMap(b=>b.actions??[]);
   if(refs&&(refs.some(x=>x>=scene.actions.length)||new Set(refs).size!==refs.length))throw Error(`Invalid or duplicate beat/action reference: ${fmt}/${scene.heading}`);
-  for(const a of scene.actions){
+  for(const [index,a] of scene.actions.entries()){
+   if (a.carry&&(a.kind!=="equation"||!Number.isInteger(a.sourceRow)||a.sourceRow>=index||!["equation","math"].includes(scene.actions[a.sourceRow]?.kind)))throw Error("Carry must come from an earlier equation row");
    if(a.start>=scene.seconds)throw Error(`Action starts after scene: ${scene.heading}`);
    if(a.kind==='write'){
     const {width,strokes}=glyphs(a.text);
