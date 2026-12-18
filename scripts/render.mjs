@@ -14,6 +14,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {mkdtemp,rm} from 'node:fs/promises';
 
+const browser=process.env.CHROME_BIN?{browserExecutable:process.env.CHROME_BIN,chromiumOptions:{gl:'swangle',disableWebSecurity:false}}:{};
 const requested=inputs(...process.argv.slice(2));
 if(requested.quality==="final"&&requested.slug!=="smoke")await finalGate(requested.slug,requested.formats);
 const lesson=JSON.parse(await readFile(`lessons/${requested.slug}/lesson.json`,'utf8'));
@@ -80,9 +81,9 @@ for(const format of requested.formats){
   if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
   const ready=scenes?.map(scene=>({...scene,actions:scene.actions.map(a=>({...a,...(a.tex?{math:mathSvg(a.tex)}:{})}))}));
   const inputProps={lesson:ready?{title:lesson.title,theme:lesson.theme??'light',scenes:ready}:lesson,format,durationInFrames:ready?.reduce((sum,s)=>sum+Math.round(s.seconds*30),0)};
-  const composition=await selectComposition({serveUrl,id:'Board',inputProps});
+  const composition=await selectComposition({serveUrl,id:'Board',inputProps,...browser});
   const name=`${requested.slug}-${format}.mp4`;
-  await renderMedia({serveUrl,composition,codec:'h264',inputProps,outputLocation:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:2});
+  await renderMedia({serveUrl,composition,codec:'h264',inputProps,...browser,outputLocation:`out/${name}`,scale:requested.quality==='draft'?.5:1,concurrency:Math.min(2,(await import('node:os')).availableParallelism())});
   outputs.push(name);
   if(ready){const srt=`${requested.slug}-${format}.srt`;await writeFile(`out/${srt}`,captions(ready));outputs.push(srt);}
   if(ready){const mp3=`${requested.slug}-${format}.mp3`;execFileSync("ffmpeg",["-nostdin","-v","error","-y","-i",`out/${name}`,"-vn","-c:a","libmp3lame","-b:a","160k",`out/${mp3}`]);outputs.push(mp3);}
