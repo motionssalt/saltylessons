@@ -37,3 +37,9 @@
 - **Selection:** strongest long-form by public views.
 - **Metadata observed:** title `How Feynman Solved "Impossible" Integrals`; displayed duration `4:21`; public view count `9500`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/MaAmjGJTWQU.md`.
+
+## wFwHCFewv5I — long sample item
+
+- **Selection:** weak public performer and applied-probability topic.
+- **Metadata observed:** title `What's the Probability You Meet Someone Wandering Randomly in a City?`; displayed duration `4:09`; public view count `1100`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/wFwHCFewv5I.md`.
