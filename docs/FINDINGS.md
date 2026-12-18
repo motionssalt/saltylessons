@@ -109,3 +109,9 @@
 - **Selection:** newest Short, cryptography topic.
 - **Metadata observed:** title `Did AI Break Bitcoin's Math?`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
 - **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/XT_9Sf6bFso.md`.
+
+## IntkyX2eASQ — short sample item
+
+- **Selection:** newest Short, foundational calculus topic.
+- **Metadata observed:** title `The Integral Is Much Bigger Than "Area Under a Curve"`; displayed duration `unknown`; public view count `unknown`; checked 2026-12-18.
+- **Evidence:** `watched`. Detailed analyzer output is in `research/raw-analysis/IntkyX2eASQ.md`.
