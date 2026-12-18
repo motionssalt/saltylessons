@@ -35,6 +35,8 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - name: Install ffmpeg tools
+        run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - run: npm test && node scripts/validate.mjs && python3 tests/validate_research.py
       - name: Resolve trusted render request
         id: request
@@ -52,8 +54,6 @@ jobs:
           restore-keys: |
             voice-${{ runner.os }}-${{ hashFiles('scripts/voice.py') }}-
             voice-${{ runner.os }}-
-      - name: Install ffmpeg tools
-        run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Render and verify
         env:
           LESSON: ${{ steps.request.outputs.lesson }}

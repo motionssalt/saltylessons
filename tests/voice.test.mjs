@@ -31,6 +31,12 @@ def fake_call(self, label, api_key, model, text, style_voice, style):
 voice.GeminiTTSClient._call_once = fake_call
 voice.CACHE_DIR = Path(${JSON.stringify(join(dir, "cache"))})
 voice.time.sleep = lambda s: None
+import shutil
+def fake_cmd(*args):
+    if args and args[0] == "ffmpeg":
+        src = args[args.index("-i") + 1]
+        shutil.copyfile(src, args[-1])
+voice.command = fake_cmd
 
 os.environ.update({
     "GEMINI_API_KEY_1": "k1", "GEMINI_API_KEY_2": "k2", "GEMINI_API_KEY_3": "k3",
