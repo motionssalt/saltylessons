@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "model": "s3-pro-free",
+ "how_to_add": "Audition with scripts/voice-audition.py, then append a profile here and a row in docs/VOICES.md in the same commit.",
+ "rejected": [
+  {
+   "reference_id": "7d8934cbaf5a480db7023a7dfb6c8bea",
+   "reason": "[curious] garbled numbers (heard-error 0.68); entertainment voice"
+  }
+ ],
+ "voices": [
+  {
+   "voice": "adrian",
+   "reference_id": "bf322df2096a46f18c579d0baa36f41d",
+   "gender": "male",
+   "tone": "warm, deep, steady",
+   "pace": "measured (~130 wpm)",
+   "energy": "low-medium",
+   "accent": "neutral English",
+   "best_for_subjects": "algebra, calculus, proofs, physics derivations",
+   "best_for_levels": "senior secondary, college",
+   "avoid_for": "primary-age fun content; high-energy hooks",
+   "emotion_tag_notes": "Tags change energy little; [confident] adds a slightly longer pause before the answer. Best default for serious derivations.",
+   "default_speed": 0.9,
+   "measured": {
+    "wpm": 130,
+    "median_pitch_hz": 114,
+    "pitch_range_hz": [
+     82,
+     206
+    ],
+    "longest_pause_s": 0.98
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "sarah",
+   "reference_id": "933563129e564b19a115bedd57b7406a",
+   "gender": "female",
+   "tone": "warm, engaged, sincere",
+   "pace": "moderate (~134 wpm)",
+   "energy": "medium",
+   "accent": "neutral English",
+   "best_for_subjects": "any subject, explanations with worked examples, English and grammar",
+   "best_for_levels": "junior secondary to college",
+   "avoid_for": "none known",
+   "emotion_tag_notes": "[curious] and [confident] lift pitch about 15 Hz and add a little speed; reliable, no tag artefacts.",
+   "default_speed": 0.86,
+   "measured": {
+    "wpm": 133,
+    "median_pitch_hz": 196,
+    "pitch_range_hz": [
+     150,
+     329
+    ],
+    "longest_pause_s": 0.92
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "ethan",
+   "reference_id": "536d3a5e000945adb7038665781a4aca",
+   "gender": "male",
+   "tone": "curious, clear, slightly brisk",
+   "pace": "brisk (~141 wpm)",
+   "energy": "medium",
+   "accent": "neutral English",
+   "best_for_subjects": "quick concept explainers, geometry, statistics, science",
+   "best_for_levels": "junior secondary, senior secondary",
+   "avoid_for": "long dense derivations (reduce speed to 0.82)",
+   "emotion_tag_notes": "Emotion tags barely change pace; pitch widens under [curious].",
+   "default_speed": 0.86,
+   "measured": {
+    "wpm": 141,
+    "median_pitch_hz": 103,
+    "pitch_range_hz": [
+     82,
+     247
+    ],
+    "longest_pause_s": 0.79
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "hannah",
+   "reference_id": "9a9cf47702da476aa4629e2506d4a857",
+   "gender": "female",
+   "tone": "confident classroom delivery",
+   "pace": "brisk (~145 wpm)",
+   "energy": "medium-high",
+   "accent": "neutral English",
+   "best_for_subjects": "exam technique, step-by-step methods, English grammar drills",
+   "best_for_levels": "junior and senior secondary",
+   "avoid_for": "very slow reflective content",
+   "emotion_tag_notes": "Tags are subtle; delivery stays level and clear. Shortest pauses, so add explicit [break] before key reveals.",
+   "default_speed": 0.86,
+   "measured": {
+    "wpm": 145,
+    "median_pitch_hz": 225,
+    "pitch_range_hz": [
+     180,
+     350
+    ],
+    "longest_pause_s": 0.7
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "laura",
+   "reference_id": "e3cd384158934cc9a01029cd7d278634",
+   "gender": "female",
+   "tone": "warm educational narrator",
+   "pace": "moderate-brisk (~141 wpm)",
+   "energy": "medium",
+   "accent": "neutral English",
+   "best_for_subjects": "storytelling lessons, English, vocabulary, history of maths",
+   "best_for_levels": "primary to senior secondary",
+   "avoid_for": "dense symbolic algebra",
+   "emotion_tag_notes": "[confident] speeds it up (+8 wpm) and [curious] widens pitch the most (123-364 Hz); pauses are short, so add [break].",
+   "default_speed": 0.86,
+   "measured": {
+    "wpm": 142,
+    "median_pitch_hz": 175,
+    "pitch_range_hz": [
+     123,
+     364
+    ],
+    "longest_pause_s": 0.68
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "jordan",
+   "reference_id": "79d0bd3e4e5444b18f7b6d89b5927bf1",
+   "gender": "male",
+   "tone": "measured, authoritative",
+   "pace": "moderate (~139 wpm)",
+   "energy": "medium",
+   "accent": "neutral English",
+   "best_for_subjects": "definitions, formal results, physics, economics, college material",
+   "best_for_levels": "senior secondary, college",
+   "avoid_for": "primary level; playful content",
+   "emotion_tag_notes": "Widest pitch range of the set; tags give a clear change in emphasis. Pauses of about 0.9 s read as authoritative.",
+   "default_speed": 0.88,
+   "measured": {
+    "wpm": 139,
+    "median_pitch_hz": 139,
+    "pitch_range_hz": [
+     81,
+     397
+    ],
+    "longest_pause_s": 0.92
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "selene",
+   "reference_id": "b347db033a6549378b48d00acb0d06cd",
+   "gender": "female",
+   "tone": "calm, gentle, unhurried",
+   "pace": "slow (~123 wpm)",
+   "energy": "low",
+   "accent": "neutral English",
+   "best_for_subjects": "primary level, anxious learners, first introductions, revision recaps, mindfulness-style pacing",
+   "best_for_levels": "primary, junior secondary",
+   "avoid_for": "fast-moving exam drills; hype",
+   "emotion_tag_notes": "Tags barely alter delivery; stable and clean. The slowest voice, long pauses up to 1.3 s on [confident].",
+   "default_speed": 0.9,
+   "measured": {
+    "wpm": 124,
+    "median_pitch_hz": 153,
+    "pitch_range_hz": [
+     133,
+     216
+    ],
+    "longest_pause_s": 1.31
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "slax-narrator",
+   "reference_id": "9032b5f2e2554b5a957ad655c052af16",
+   "gender": "male",
+   "tone": "older, rich narrator",
+   "pace": "slow (~120 wpm)",
+   "energy": "low",
+   "accent": "neutral English",
+   "best_for_subjects": "history of maths, big-picture stories, science narratives",
+   "best_for_levels": "junior secondary to college",
+   "avoid_for": "fast exam drills",
+   "emotion_tag_notes": "Handles tags cleanly; [confident] gives the most pitch variation. Slowest male voice.",
+   "default_speed": 0.88,
+   "measured": {
+    "wpm": 121,
+    "median_pitch_hz": 141,
+    "pitch_range_hz": [
+     81,
+     327
+    ],
+    "longest_pause_s": 0.65
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "slax-teacher",
+   "reference_id": "9585d19da6cd4c089cb80d376b631a49",
+   "gender": "male",
+   "tone": "older, educational, gentle",
+   "pace": "slow (~115 wpm)",
+   "energy": "low",
+   "accent": "neutral English",
+   "best_for_subjects": "patient step-by-step explanations, primary and junior level",
+   "best_for_levels": "primary, junior secondary",
+   "avoid_for": "energetic hooks",
+   "emotion_tag_notes": "Clean on all three tags; very short pauses, so add [break] for the pause-and-think moment.",
+   "default_speed": 0.88,
+   "measured": {
+    "wpm": 115,
+    "median_pitch_hz": 126,
+    "pitch_range_hz": [
+     78,
+     327
+    ],
+    "longest_pause_s": 0.49
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "baldi",
+   "reference_id": "7a5fad9a7eb3442ca187d6a469912921",
+   "gender": "male",
+   "tone": "older, educational, expressive",
+   "pace": "slow (~114 wpm)",
+   "energy": "medium",
+   "accent": "neutral English, slight character colour",
+   "best_for_subjects": "engaging stories and analogies, junior level",
+   "best_for_levels": "primary, junior secondary",
+   "avoid_for": "[calm] tag (mis-pronounced numbers in the audition); serious college proofs",
+   "emotion_tag_notes": "Use [curious] or [confident] only; [calm] produced recognition errors.",
+   "default_speed": 0.88,
+   "measured": {
+    "wpm": 114,
+    "median_pitch_hz": 161,
+    "pitch_range_hz": [
+     99,
+     282
+    ],
+    "longest_pause_s": 0.6
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  },
+  {
+   "voice": "polo-teacher",
+   "reference_id": "ea320beb19854fe2932bfd597d376751",
+   "gender": "female",
+   "tone": "young, bright, educational",
+   "pace": "moderate-slow (~126 wpm)",
+   "energy": "medium-high",
+   "accent": "neutral English",
+   "best_for_subjects": "primary and junior secondary explainers, vocabulary, motivation",
+   "best_for_levels": "primary, junior secondary",
+   "avoid_for": "college proofs; long dense derivations",
+   "emotion_tag_notes": "[curious] and [confident] raise pitch and speed (+5 wpm); clean and stable.",
+   "default_speed": 0.88,
+   "measured": {
+    "wpm": 126,
+    "median_pitch_hz": 240,
+    "pitch_range_hz": [
+     175,
+     369
+    ],
+    "longest_pause_s": 0.8
+   },
+   "added": "2026-12-18",
+   "audition": "fish-voice-audition-v2-50379980014"
+  }
+ ]
+}

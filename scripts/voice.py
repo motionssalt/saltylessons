@@ -215,6 +215,13 @@ def resolve_fish_voice(voice: str | None) -> tuple[str, str, float]:
     if not v or v.lower() == "charon":
         v = FISH_DEFAULT_VOICE
     low = v.lower()
+    try:
+        cat = json.loads((Path(__file__).resolve().parent.parent / "voices" / "CATALOG.json").read_text())
+        for c in cat["voices"]:
+            if low == c["voice"].lower() or low == c["reference_id"].lower():
+                return c["voice"], c["reference_id"], float(c.get("default_speed", 0.88))
+    except FileNotFoundError:
+        pass
     if low in FISH_VOICES:
         cfg = FISH_VOICES[low]
         return low, cfg["id"], cfg["speed"]

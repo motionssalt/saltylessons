@@ -10,6 +10,7 @@ import {runVisualReview} from './visual-review.mjs';
 import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
 import {checkSync,buildAlignment} from './sync-check.mjs';
 import {planMotion} from './motion-plan.mjs';
+import {checkVoice,loadCatalog} from './voice-gate.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -27,6 +28,12 @@ if(requested.slug!=="smoke"){
   await writeFile(`out/${requested.slug}-visual-review.json`,JSON.stringify(vr,null,1));
   if(vr.errors.length&&!lesson.gateExempt)throw Error(`Visual review failed before render:\n- ${vr.errors.join("\n- ")}`);
 }
+if(requested.slug!=="smoke"&&!lesson.gateExempt&&!lesson.archivedLegacyVoice){
+  const hist=JSON.parse(await readFile('lessons/HISTORY.json','utf8')).filter(x=>x!==requested.slug);
+  let prev=null;for(const h of hist.reverse()){try{prev=JSON.parse(await readFile(`lessons/${h}/lesson.json`,'utf8')).voice;if(prev)break;}catch{}}
+  const vg=checkVoice(lesson,await loadCatalog(),{previousVoice:prev});vg.warnings.forEach(w=>console.warn('voice warning:',w));
+  if(vg.errors.length)throw Error(`Voice gate failed:\n- ${vg.errors.join('\n- ')}`);
+}
 const started=Date.now();
 await mkdir('out',{recursive:true});
 const outputs=[];
@@ -43,6 +50,7 @@ for(const format of requested.formats){
   try {
     const src=join(temp,"src.json"),dest=join(temp,"ready.json");
     const gated=requested.slug!=="smoke"&&!lesson.gateExempt;
+    console.log(`voice for ${format}: ${lesson.voice??"(default)"}`);
     if(gated){ // stage 1, before any TTS call: the whole input script must be present word for word
       let md;try{md=await readFile(`lessons/${requested.slug}/SCRIPT${format==="teaser"?".teaser":""}.md`,'utf8');}catch{throw Error(`Render prohibited: lessons/${requested.slug}/SCRIPT${format==="teaser"?".teaser":""}.md (verbatim input script) is missing`);}
       const pre=preRenderCheck({format,scriptMd:md,scenes});

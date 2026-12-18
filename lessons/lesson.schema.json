@@ -29,7 +29,13 @@
    "type": "string",
    "minLength": 1,
    "maxLength": 64,
-   "description": "Voice alias (adrian default, sarah second option, ethan, hannah, laura, jordan, selene) or 32-hex Fish reference_id"
+   "description": "Voice name from voices/CATALOG.json (or its 32-hex reference_id)"
+  },
+  "voice_choice_reason": {
+   "type": "string",
+   "minLength": 20,
+   "maxLength": 400,
+   "description": "Why this catalogue voice suits this lesson (subject, level, mood). Required for real lessons; see voices/CATALOG.json"
   },
   "ttsModel": {
    "type": "string",
