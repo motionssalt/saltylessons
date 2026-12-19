@@ -169,3 +169,7 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
 ### Rigid paper hinge (`scene3d` → `paperFold`)
 
 Animate `foldDeg` from 0° (open) to 180° (closed) via a word-bound key. `orbitDeg` controls the oblique camera, `crease` reveals the two strokes, and `props.mark` selects a cue (`tips`, `edge`, `corner`, `distance`, `outline`) via the `mark` key. `props.notched` exposes the missing patch at closure. Use `entrance: "none"` for established stages whose action happens inside the prop; the stage still needs an opening word cue.
+
+### Fixed reading rail (`visual` → `syntaxrail`)
+
+`props.phase` selects the first eight garden-path beats. Drive `init.progress` from 0 to 1 with a word-bound key; `props.enter` defines the moving annotation’s trajectory while the five printed tile positions remain fixed. The last phase pivots the bracket at the same boundary pin.

@@ -1,0 +1,633 @@
+{
+  "title": "The garden-path parser",
+  "theme": "light",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "adrian",
+  "voice_choice_reason": "Adrian’s measured pace and clear lower register suit a college-level syntax puzzle and leave space for the double take.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 1
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Read it once",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B001"
+        ],
+        "seconds": 6.1,
+        "focusMode": "all",
+        "camera": "static",
+        "transitionIn": "marginSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Read this once without looking ahead: the old man the boats.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B001",
+            "cue": {
+              "word": "Read",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 0,
+              "enter": "railApproach"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "once",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.42,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ],
+            "enacts": "The visor tucks upward, revealing all five lowercase word tiles without a grouping cue."
+          }
+        ]
+      },
+      {
+        "heading": "A noun prediction",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B002"
+        ],
+        "seconds": 5.9,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.045,
+          "focusX": 0.56
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "focusPin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Pause after man, where most readers first see a noun.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B002",
+            "cue": {
+              "word": "Pause",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 1,
+              "enter": "springPin"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "noun",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.44,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "A tentative NOUN stamp locks directly beneath MAN; a thin dotted outline marks it as a prediction."
+          }
+        ]
+      },
+      {
+        "heading": "Group the first words",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B003"
+        ],
+        "seconds": 5.8,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pan",
+          "fromX": -28,
+          "toX": -3,
+          "zoom": 1.025
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "The words the old man fit a familiar noun phrase.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B003",
+            "cue": {
+              "word": "The",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 2,
+              "enter": "ribbonSweep"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "fit",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.62,
+                "ease": "editorial",
+                "sfx": "stroke"
+              }
+            ],
+            "enacts": "A cobalt bracket threads beneath THE OLD MAN and cinches its ends into one noun phrase."
+          }
+        ]
+      },
+      {
+        "heading": "A provisional bracket",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B004"
+        ],
+        "seconds": 6.3,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.045
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "offsetWindow",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "A parser can favor that reading before the sentence is complete.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B004",
+            "cue": {
+              "word": "A",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 3,
+              "enter": "paperSlip"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "before",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.38,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ],
+            "enacts": "A side-mounted PREDICTION tag attaches to the bracket while the remaining word tiles stay available."
+          }
+        ]
+      },
+      {
+        "heading": "The empty verb socket",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B005"
+        ],
+        "seconds": 7.1,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.63
+        },
+        "transitionIn": "offsetWindow",
+        "transitionOut": "gutterOpen",
+        "mood": "tense",
+        "musicMute": true,
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "But now the boats arrives, and that structure has no main verb.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B005"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B005",
+            "cue": {
+              "word": "But",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 4,
+              "enter": "stampSnap"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "verb",
+                  "rule": "count"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.28,
+                "ease": "editorial",
+                "sfx": "hit"
+              }
+            ],
+            "enacts": "A hinged verb socket opens empty beneath the join. One brief impact ripples through the outline, not the text."
+          }
+        ]
+      },
+      {
+        "heading": "Count the same words",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B006"
+        ],
+        "seconds": 6.1,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pan",
+          "fromX": -16,
+          "toX": 4,
+          "zoom": 1.02
+        },
+        "transitionIn": "gutterOpen",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Punctuation isn't the obstacle, and no word needs to be added.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B006",
+            "cue": {
+              "word": "Punctuation",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 5,
+              "enter": "counterSlide"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "added",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.4,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "The socket retracts; five light registration dots align under exactly five tiles. No punctuation token enters."
+          }
+        ]
+      },
+      {
+        "heading": "Mark the first boundary",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B007"
+        ],
+        "seconds": 5.4,
+        "focusMode": "all",
+        "camera": {
+          "mode": "zoomFocus",
+          "focusX": 0.59,
+          "focusY": 0.42,
+          "toZoom": 1.055
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "slashForward",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "The trouble is the boundary we drew after man.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B007"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B007",
+            "cue": {
+              "word": "The",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 6,
+              "enter": "baselineLock"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "boundary",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.36,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "A terracotta pin locks in the gap after MAN; the original closed bracket remains visible above its base."
+          }
+        ]
+      },
+      {
+        "heading": "The bracket opens",
+        "concept": "A plausible first reading",
+        "beatIds": [
+          "B008"
+        ],
+        "seconds": 7,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.055
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "chevronReturn",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "This is a garden path: a plausible commitment that later words overturn.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B008",
+            "cue": {
+              "word": "This",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 7,
+              "enter": "hingeUnfold"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "overturn",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.68,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ],
+            "enacts": "The bracket lifts as a rigid hinged latch; its right end stays tethered to the pin; the sentence remains readable above it."
+          }
+        ]
+      }
+    ]
+  }
+}

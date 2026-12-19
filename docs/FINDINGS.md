@@ -545,3 +545,7 @@ Assembly previously checked ordered spans and source hashes without checking the
 ### 2026-12-19T01:34:55Z — Symmetry chunk 01 source checkpoint
 
 Eight scenes implement the first proof chunk. Rigid geometry keeps the crease fixed and lands the tips only at closure. Geometry tests compare distance rather than signed zero; schema and visual review passed (24 sampled SVG frames). Previous source-only Actions run 50425976404 passed both proof plan gates. Do not start the next symmetry source chunk before reviewing the narrated preview.
+
+### 2026-12-19T01:35:47Z — Garden-path chunk 01 source checkpoint
+
+Implemented the first eight scenes. Cold SVG checks flagged that a 42 px label fell below the 36 px floor during spring compression; enlarged the role badges to 52 px and reran all 24 frame samples successfully. The five lexical tiles are invariant while the bracket pivots at the fixed pin. This does not certify the narrated clip or the second chunk.

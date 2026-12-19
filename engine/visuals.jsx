@@ -1,6 +1,7 @@
 // G5/G6: parameterized visual generators driven by keyframeable state `s` (from stateAt). Pure geometry/SVG functions
 // on theme tokens so every lesson generates fresh visuals on light paper with phone-readable strokes (>= 3 px) and type (>= 36 px labels, never < 26 px).
 import React from 'react';
+import { SyntaxRail } from './syntax-rail.jsx';
 import { FLOORS, FONTS, theme } from './theme.mjs';
 import { clamp, EASE_EDITORIAL, spring, SPRINGS } from './presets.mjs';
 
@@ -1711,6 +1712,7 @@ export const GENERATORS = {
   matrixwarp: MatrixWarp,
   comparisonbridge: ComparisonBridge,
   layoutmorph: LayoutMorph,
+  syntaxrail: SyntaxRail,
   bags: Bags,
 };
 export const GEN_NAMES = Object.keys(GENERATORS);

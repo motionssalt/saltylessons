@@ -152,3 +152,17 @@ test('layoutmorph cut removes corner piece and minus switches dimensions', () =>
   assert.ok(before.includes('b²') && !after.includes('b²'));
   assert.ok(after.includes('x − 4'));
 });
+
+test('syntax rail keeps all five word coordinates during prediction and latch motion', () => {
+  const sample = (phase,progress) => draw('syntaxrail',{phase,enter:'springPin'},{progress});
+  const words = (svg)=>[...svg.matchAll(/<text[^>]*x="([^\"]+)"[^>]*>(the|old|man|boats)<\/text>/g)].map(([,x,word])=>[Number(x),word]);
+  const first = words(sample(0,1));
+  assert.deepEqual(first.map(([,word])=>word),['the','old','man','the','boats']);
+  for(const phase of [1,2,3,4,5,6,7]) {
+    assert.deepEqual(words(sample(phase,.25)),first);
+    assert.deepEqual(words(sample(phase,1)),first);
+  }
+  assert.match(sample(1,1),/>NOUN</);
+  assert.match(sample(4,1),/>NO VERB</);
+  assert.match(sample(7,1),/rotate\(8 /);
+});

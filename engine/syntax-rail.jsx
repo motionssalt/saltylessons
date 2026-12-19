@@ -1,0 +1,52 @@
+import React from 'react';
+import {FONTS,theme} from './theme.mjs';
+import {ENTRANCES,moveTransform} from './round6-motion.mjs';
+
+export const WORDS=['the','old','man','the','boats'];
+const clamp=(n)=>Math.max(0,Math.min(1,n));
+
+export function SyntaxRail({a={},s={},w,h}) {
+  const p=clamp(s.progress??0), phase=a.phase??0;
+  const cell=w*.177, stride=w*.196, x=i=>(w-4*stride)/2+i*stride;
+  const y=h*.23, wordSize=Math.max(56,Math.min(78,cell*.32));
+  const bracketY=h*.45, pinX=(x(2)+x(3))/2, left=x(0)-cell*.43, right=x(2)+cell*.43;
+  const text=(label,cx,cy,fs=45,fill=theme.ink)=><text data-role="label" x={cx} y={cy} fill={fill} textAnchor="middle" fontFamily={FONTS.sans} fontSize={fs} fontWeight="700">{label}</text>;
+  const badge=(label,cx,cy,dashed=false)=> <g>
+    <rect x={cx-138} y={cy-48} width={276} height={76} rx={14} fill={theme.bg} stroke={theme.gold} strokeWidth={4} strokeDasharray={dashed?'9 8':undefined}/>
+    {text(label,cx,cy+8,52)}
+  </g>;
+  const bracket=(head,tail,sy,u=1)=><path d={`M ${head} ${sy-24} Q ${head} ${sy} ${head+20} ${sy} H ${tail-20} Q ${tail} ${sy} ${tail} ${sy-24}`} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1-u} stroke={theme.teal} fill="none" strokeWidth={7} strokeLinecap="round"/>;
+  const pin=<g>
+    <line x1={pinX} x2={pinX} y1={y-50} y2={bracketY+52} stroke={theme.gold} strokeWidth={5} strokeDasharray="9 7"/>
+    <circle cx={pinX} cy={bracketY} r={13} fill={theme.bg} stroke={theme.gold} strokeWidth={6}/>
+  </g>;
+  const eq=ENTRANCES[a.enter];
+  const motion=eq&&moveTransform(a.enter,p*30*eq[6],30,'enter');
+  const [anchorX,anchorY]=phase===1?[x(2),h*.68]:phase===4?[w*.65,h*.80]:phase===6?[pinX,bracketY]:[(left+right)/2,bracketY];
+  const active=(node)=><g opacity={motion?.opacity??p} transform={motion?`translate(${motion.tx} ${motion.ty}) translate(${anchorX} ${anchorY}) rotate(${motion.rotate}) scale(${motion.scaleX} ${motion.scaleY}) translate(${-anchorX} ${-anchorY})`:undefined}>{node}</g>;
+  return <g data-syntax-phase={phase}>
+    <g data-word-rail="fixed" opacity={phase===0?p:1}>
+      {WORDS.map((word,i)=><g key={i}>
+        <rect x={x(i)-cell/2} y={y-79} width={cell} height={133} rx={18} fill={theme.bg} stroke={theme.ink} strokeOpacity={.28} strokeWidth={4}/>
+        {text(word,x(i),y+11,wordSize)}
+      </g>)}
+    </g>
+    {phase===0&&p<1&&<path d={`M ${x(0)-cell/2} ${y+59-150*p} H ${x(4)+cell/2}`} stroke={theme.teal} strokeWidth={8} opacity={1-p}/>}
+    {phase===1&&active(badge('NOUN',x(2),h*.61,true))}
+    {phase===2&&active(bracket(left,right,bracketY,p))}
+    {phase>=3&&phase<7&&bracket(left,right,bracketY)}
+    {phase===3&&active(text('PREDICTION',(left+right)/2,h*.68,45,theme.goldText))}
+    {phase===4&&active(badge('NO VERB',w*.69,h*.79,true))}
+    {(phase===5||phase===6)&&<g opacity={phase===5?p:.62}>
+      {WORDS.map((word,i)=><circle key={i} cx={x(i)} cy={h*.78} r={8} fill={theme.teal}/>)}
+    </g>}
+    {phase===6&&active(pin)}
+    {phase===7&&<g>
+      {pin}
+      <g transform={`rotate(${p*8} ${pinX} ${bracketY})`}>
+        {bracket(left,pinX,bracketY)}
+        <circle cx={pinX} cy={bracketY} r={8} fill={theme.teal}/>
+      </g>
+    </g>}
+  </g>;
+}
