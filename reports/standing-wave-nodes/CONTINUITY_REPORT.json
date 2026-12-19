@@ -1,0 +1,54 @@
+{
+  "draft_run": 50488965780,
+  "draft_release": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-standing-wave-nodes-50488965780-1",
+  "continuity": {
+    "ok": true,
+    "errors": [],
+    "planned_silences": [],
+    "music_stem": {
+      "file": "out/standing-wave-nodes-long-music.wav",
+      "duration": 182.233,
+      "head_db": -39.7,
+      "median_active_db": -39.2,
+      "dropout_threshold_db": -52.0,
+      "dropouts": [],
+      "max_sample_jump_fs": 0.0173,
+      "restart_check": {
+        "max_xcorr": 0.507,
+        "at_sec": 179.0,
+        "flagged": false
+      },
+      "errors": []
+    },
+    "final_mix": {
+      "file": "out/standing-wave-nodes-long.mp4",
+      "duration": 182.233,
+      "dropouts": [],
+      "errors": []
+    }
+  },
+  "mix": {
+    "duration": 182.233,
+    "voice_lufs": -14.04,
+    "voice_peak_dbfs": -2.0,
+    "speech_fraction": 0.807,
+    "music_architecture": "continuous-single-bed",
+    "music_tracks": [
+      "curious-0"
+    ],
+    "music_crossfades": [],
+    "planned_silences": [],
+    "music_vs_voice_speech_db": -22.69,
+    "music_lufs": -36.05,
+    "sfx_peak_dbfs": -21.0,
+    "sfx_vs_voice_peak_db": -19.0,
+    "sfx_events": 26,
+    "final_lufs": -14.14,
+    "true_peak_dbfs": -2.72,
+    "music_gain_db": {
+      "min": -3.0,
+      "max": 2.6
+    },
+    "errors": []
+  }
+}

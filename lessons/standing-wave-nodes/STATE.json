@@ -55,5 +55,16 @@
       "takeaway": "Single continuous 48 kHz integer-bar music bed mixed offline with equal-power fades and verified by check-audio-continuity.py."
     }
   },
-  "approvals": {}
+  "approvals": {
+    "long": {
+      "lessonSha256": "7fc8ba6d1d0854d9a5ca259b0bf2a0bcd3a41b9e67eef14b16d2d25e9662f93a",
+      "draftRun": "50488965780",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Full draft 50488965780 passed all gates including 400px blur check, loudness (-14.14 LUFS), and continuous-bed audio continuity (0 dropouts, max_sample_jump_fs=0.0173). Weak: kineticWords=0, maxStill=8.97s."
+    }
+  }
 }
