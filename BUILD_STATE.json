@@ -614,7 +614,8 @@
       {
         "id": "C5",
         "title": "Docs and site prompt",
-        "status": "pending"
+        "status": "in_progress",
+        "notes": "Prompt and token reload regression test implemented; live deployment and remaining doc work pending."
       },
       {
         "id": "C6",

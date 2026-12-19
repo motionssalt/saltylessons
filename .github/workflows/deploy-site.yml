@@ -57,5 +57,6 @@ jobs:
           has_kinetic=$(printf '%s' "$prompt_json" | grep -c 'kinetic')
           has_enacts=$(printf '%s' "$prompt_json" | grep -c 'enacts')
           has_metaphor=$(printf '%s' "$prompt_json" | grep -c 'metaphor')
+          printf '%s' "$prompt_json" | jq -e '.prompt | contains("blueprint/CHUNKS.json") and contains("Never hold back or rush the planning stage") and contains("build chunk by chunk exactly as planned") and contains("<PASTE_GITHUB_PAT>")' >/dev/null
           echo "::notice::wrong=$bad new=$good tpl=$tpl_code start=$has_start bp_guide=$has_bp_guide bp_md=$has_bp_md bp_json=$has_bp_json dev=$has_dev docs_read=$has_docs_read fish=$has_fish kinetic=$has_kinetic enacts=$has_enacts metaphor=$has_metaphor"
           test "$bad" = 401 && test "$good" = 200 && test "$tpl_code" = 200 && test "$has_start" -ge 1 && test "$has_bp_guide" -ge 1 && test "$has_bp_md" -ge 1 && test "$has_bp_json" -ge 1 && test "$has_dev" -ge 1 && test "$has_docs_read" -ge 1 && test "$has_fish" -ge 1 && test "$has_kinetic" -ge 1 && test "$has_enacts" -ge 1 && test "$has_metaphor" -ge 1

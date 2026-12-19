@@ -490,3 +490,7 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 
 - Added version 2 chunk manifest, resumable review, SHA-256 assembly, separate per-chunk git history checks, and a build-status ledger that leaves planning bytes unchanged. Version 1 is preserved for existing lessons. Teasers have their own chunk directory. Git history establishes commit order, not remote push times.
 - `npm test`: 104 passed; `node scripts/validate.mjs`: passed. A fresh local clone fixture resumed chunk 02 with chunk 01 continuity; this is not the full proof-lesson resume. Next: GitHub Actions validation without a media-render trigger.
+
+## 2026-12-19 — Round 6 site prompt checkpoint
+
+- Updated the generated prompt for resumable chunk writing, per-beat choreography, teaser chunks, and chunk-by-chunk fidelity review. Left the four-field form and app code unchanged. Browser-runtime fixture passed token restore after reload, local insertion, and no network transmission. Pushing to start the existing Pages deployment; live verification pending.
