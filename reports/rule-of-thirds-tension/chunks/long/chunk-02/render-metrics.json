@@ -1,0 +1,44 @@
+{
+  "slug": "rule-of-thirds-tension",
+  "formats": [
+    "long"
+  ],
+  "quality": "draft",
+  "chunk": "chunk-02",
+  "outputs": [
+    "rule-of-thirds-tension-long.mp4",
+    "rule-of-thirds-tension-long-music.wav",
+    "rule-of-thirds-tension-long-mix-report.json",
+    "rule-of-thirds-tension-long-continuity-report.json",
+    "rule-of-thirds-tension-long.srt",
+    "rule-of-thirds-tension-long.mp3"
+  ],
+  "providers": {
+    "long": [
+      "fish:s3-pro-free:sarah"
+    ]
+  },
+  "voiceStats": {
+    "long": {
+      "fish": {
+        "provider": "fish",
+        "cacheHits": 0,
+        "apiCalls": 9,
+        "retries": 0,
+        "chunks": 9,
+        "errors": []
+      },
+      "gemini": {
+        "provider": "gemini",
+        "cacheHits": 0,
+        "apiCalls": 0,
+        "keyRotations": 0,
+        "usedBackup": false,
+        "keysSucceeded": [],
+        "errors": []
+      }
+    }
+  },
+  "gateInfo": {},
+  "renderMinutes": 4.02
+}
