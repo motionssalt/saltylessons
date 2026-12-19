@@ -1,0 +1,1169 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial canvas with ink #151517, dark #111114 focus stages, and violetCyan accents.",
+    "motifs": "The lighthouse beam triangle rig anchors the concept cleanly across beats.",
+    "palette": "Pale #F4F5F7 base, dark #111114 focus glow, violetCyan accent preset.",
+    "onScreen": "A translucent 3D sine wave surface ripples calmly in studio lighting.",
+    "handoff": "Hands off cleanly to Special angles."
+  },
+  "beats": [
+    {
+      "id": "B001",
+      "concept": "Introduction to trigonometry",
+      "narration": "Trigonometry studies the hidden link between angles and side lengths inside right triangles.",
+      "emotion": "curious",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "angles",
+          "rule": "punch"
+        },
+        "color": "#22D3EE",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "A cyan right triangle glows softly on a dark studio backdrop.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On angles.",
+        "why": "Guide the learner cleanly onto angles."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "angles",
+            "moment": "Soft tactile chime accompanies angles."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "angles",
+          "rule": "punch",
+          "visual": "A cyan right triangle glows softly on a dark studio backdrop."
+        }
+      ],
+      "wowFactor": "Physical luminousTag metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept: Introduction to trigonometry introduces lighthouse beam triangle rig."
+      },
+      "transitions": {
+        "in": {
+          "type": "marginSweep",
+          "motivation": "New concept: Introduction to trigonometry introduces lighthouse beam triangle rig."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A cyan right triangle glows softly on a dark studio backdrop.",
+        "elements": [
+          {
+            "id": "hero-b001",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on angles.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "angles"
+            }
+          },
+          {
+            "id": "label-b001",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on angles for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "angles"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "angles"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime hit lands right with angles."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "arcAway": "arcAway mirrors arcingLift cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B002",
+      "concept": "Introduction to trigonometry",
+      "narration": "Picture a lighthouse beam tilting upward against a steep cliff wall.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "depthFog",
+      "recipe": "apertureCallouts",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A glowing beam cuts across fog creating a clear right triangle with theta at the base.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On lighthouse.",
+        "why": "Guide the learner cleanly onto lighthouse."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "lighthouse",
+            "moment": "Soft tactile paper accompanies lighthouse."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "lighthouse",
+          "rule": "noun",
+          "visual": "A glowing beam cuts across fog creating a clear right triangle with theta at the base."
+        }
+      ],
+      "wowFactor": "Physical apertureCallouts metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A glowing beam cuts across fog creating a clear right triangle with theta at the base.",
+        "elements": [
+          {
+            "id": "hero-b002",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on lighthouse.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "lighthouse"
+            }
+          },
+          {
+            "id": "label-b002",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on lighthouse for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "lighthouse"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "lighthouse"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with lighthouse."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "hingeShut": "hingeShut mirrors hingeUnfold cleanly across scene handoffs.",
+          "paperSlip": "paperSlip rotates across label entrances for readable calm variety.",
+          "paperReturn": "paperReturn pairs with paperSlip on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B003",
+      "concept": "Introduction to trigonometry",
+      "narration": "The longest slanted beam is the hypotenuse, the flat ground is adjacent, and the cliff height is opposite.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "focusBrackets",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Three clean brackets tag Opposite, Adjacent, and Hypotenuse around angle theta.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On opposite.",
+        "why": "Guide the learner cleanly onto opposite."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "opposite",
+            "moment": "Soft tactile paper accompanies opposite."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "opposite",
+          "rule": "noun",
+          "visual": "Three clean brackets tag Opposite, Adjacent, and Hypotenuse around angle theta."
+        }
+      ],
+      "wowFactor": "Physical focusBrackets metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Three clean brackets tag Opposite, Adjacent, and Hypotenuse around angle theta.",
+        "elements": [
+          {
+            "id": "hero-b003",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on opposite.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "opposite"
+            }
+          },
+          {
+            "id": "label-b003",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on opposite for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "opposite"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "opposite"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with opposite."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "rubberRelease": "rubberRelease mirrors rubberPull cleanly across scene handoffs.",
+          "counterSlide": "counterSlide rotates across label entrances for readable calm variety.",
+          "reverseRail": "reverseRail pairs with counterSlide on label exits.",
+          "squashTap": "squashTap is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B004",
+      "concept": "Introduction to trigonometry",
+      "narration": "Sine divides opposite by hypotenuse, measuring how steeply the triangle climbs.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "nodeWiring",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Opposite and hypotenuse wire smoothly into the sine fraction.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On sine.",
+        "why": "Guide the learner cleanly onto sine."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "sine",
+            "moment": "Soft tactile paper accompanies sine."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "sine",
+          "rule": "noun",
+          "visual": "Opposite and hypotenuse wire smoothly into the sine fraction."
+        }
+      ],
+      "wowFactor": "Physical nodeWiring metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Opposite and hypotenuse wire smoothly into the sine fraction.",
+        "elements": [
+          {
+            "id": "hero-b004",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on sine.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "sine"
+            }
+          },
+          {
+            "id": "label-b004",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on sine for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "sine"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "sine"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with sine."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "stampRecoil": "stampRecoil mirrors stampSnap cleanly across scene handoffs.",
+          "softFocus": "softFocus rotates across label entrances for readable calm variety.",
+          "softenAway": "softenAway pairs with softFocus on label exits.",
+          "lean": "lean is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B005",
+      "concept": "Introduction to trigonometry",
+      "narration": "Cosine divides adjacent by hypotenuse, measuring how far the triangle reaches forward.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "apertureCallouts",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Adjacent and hypotenuse link directly into the cosine fraction.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On cosine.",
+        "why": "Guide the learner cleanly onto cosine."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "cosine",
+            "moment": "Soft tactile paper accompanies cosine."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "cosine",
+          "rule": "noun",
+          "visual": "Adjacent and hypotenuse link directly into the cosine fraction."
+        }
+      ],
+      "wowFactor": "Physical apertureCallouts metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Adjacent and hypotenuse link directly into the cosine fraction.",
+        "elements": [
+          {
+            "id": "hero-b005",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on cosine.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "cosine"
+            }
+          },
+          {
+            "id": "label-b005",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on cosine for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "cosine"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "cosine"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with cosine."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "foldedFall": "foldedFall mirrors foldedDrop cleanly across scene handoffs.",
+          "baselineLock": "baselineLock rotates across label entrances for readable calm variety.",
+          "baselineLower": "baselineLower pairs with baselineLock on label exits.",
+          "arcEcho": "arcEcho is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B006",
+      "concept": "Introduction to trigonometry",
+      "narration": "Tangent divides opposite by adjacent, matching the slope straight up the cliff.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "apertureCallouts",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Opposite over adjacent highlights the vertical-to-horizontal rise.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On tangent.",
+        "why": "Guide the learner cleanly onto tangent."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "tangent",
+            "moment": "Soft tactile paper accompanies tangent."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "tangent",
+          "rule": "noun",
+          "visual": "Opposite over adjacent highlights the vertical-to-horizontal rise."
+        }
+      ],
+      "wowFactor": "Physical apertureCallouts metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "reverseSweep",
+          "motivation": "Lock the classic three-part mnemonic cleanly onto one steady stage."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Opposite over adjacent highlights the vertical-to-horizontal rise.",
+        "elements": [
+          {
+            "id": "hero-b006",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on tangent.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "tangent"
+            }
+          },
+          {
+            "id": "label-b006",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on tangent for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "tangent"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "tangent"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with tangent."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "ribbonPeel": "ribbonPeel mirrors ribbonSweep cleanly across scene handoffs.",
+          "railApproach": "railApproach rotates across label entrances for readable calm variety.",
+          "railDepart": "railDepart pairs with railApproach on label exits.",
+          "hold": "hold is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B007",
+      "concept": "Introduction to trigonometry",
+      "narration": "Put all three initials together to get the friendly memory key: soh cah toa.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "toolbarExtension",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Three crisp ratio cards snap side by side spelling SOH, CAH, TOA.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On initials.",
+        "why": "Guide the learner cleanly onto initials."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "initials",
+            "moment": "Soft tactile paper accompanies initials."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "initials",
+          "rule": "noun",
+          "visual": "Three crisp ratio cards snap side by side spelling SOH, CAH, TOA."
+        }
+      ],
+      "wowFactor": "Physical toolbarExtension metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Lock the classic three-part mnemonic cleanly onto one steady stage."
+      },
+      "transitions": {
+        "in": {
+          "type": "reverseSweep",
+          "motivation": "Lock the classic three-part mnemonic cleanly onto one steady stage."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Three crisp ratio cards snap side by side spelling SOH, CAH, TOA.",
+        "elements": [
+          {
+            "id": "hero-b007",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softLanding",
+            "exit": "settleUnder",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on initials.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "initials"
+            }
+          },
+          {
+            "id": "label-b007",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on initials for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "initials"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "initials"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with initials."
+          }
+        ],
+        "motifs": {
+          "softLanding": "softLanding repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "settleUnder": "settleUnder mirrors softLanding cleanly across scene handoffs.",
+          "letterpress": "letterpress rotates across label entrances for readable calm variety.",
+          "pressAway": "pressAway pairs with letterpress on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B008",
+      "concept": "Introduction to trigonometry",
+      "narration": "Watch that ratio trace across time and you generate a smooth repeating sine wave.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "apertureCallouts",
+      "focusMoment": {
+        "variant": "spotlightCone",
+        "cue": {
+          "word": "wave",
+          "rule": "punch"
+        },
+        "color": "#7C5CFF",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "A translucent 3D sine wave surface ripples calmly in studio lighting.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset violetCyan.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On wave.",
+        "why": "Guide the learner cleanly onto wave."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": {
+        "object": "sinewave",
+        "material": "translucent frosted glass with crisp metallic edges",
+        "action": "smooth slow orbit rotation revealing depth and edges",
+        "angle": "elevated three-quarter view at 28 degrees",
+        "why3dBeats2d": "Connect right-triangle sine ratios to the repeating 3D sine wave."
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "wave",
+            "moment": "Soft tactile chime accompanies wave."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "wave",
+          "rule": "punch",
+          "visual": "A translucent 3D sine wave surface ripples calmly in studio lighting."
+        }
+      ],
+      "wowFactor": "Physical apertureCallouts metaphor lets learners see Introduction to trigonometry in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "skylight",
+          "motivation": "New concept: Special angles introduces stained glass special angle clock."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A translucent 3D sine wave surface ripples calmly in studio lighting.",
+        "elements": [
+          {
+            "id": "hero-b008",
+            "type": "3d",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on wave.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "wave"
+            }
+          },
+          {
+            "id": "label-b008",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on wave for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "wave"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "wave"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime hit lands right with wave."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "pinRelease": "pinRelease mirrors springPin cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    }
+  ]
+}
