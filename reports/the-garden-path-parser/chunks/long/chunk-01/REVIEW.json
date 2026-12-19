@@ -1,8 +1,8 @@
 {
-  "draftRun": "50462436673",
-  "sceneSha256": "00017108286b29533a6efff871ce5155485e8d556e261043510fd6391b0e5404",
-  "blueprintSha256": "317e6082c5b17efd987ec57266ee3ff6aba33bbd2f6e80e15c8911481e5414b6",
-  "previewSha256": "4345be5d0077d90d10d157cc509886b467cbd3668354bcfa49c7312a5ed503b1",
+  "draftRun": "50471052262",
+  "sceneSha256": "dc7bf66c6a94bfcb08eaf7b92a442e0c0d88ab05b408134a51f5a3aa5cb06068",
+  "blueprintSha256": "f1122a13635bf753bd8ffe19ddee3ea455ddc66b1db9a38bd6a3c261edd6ba1d",
+  "previewSha256": "b6c8d2033b57a131c74f73e5db296050f8790673d0bcf609f71daa157a00153a",
   "beats": {
     "B001": {
       "result": "matched",
@@ -21,20 +21,20 @@
       "notes": "Continuation: bracket stays, PREDICTION label added beneath it. Clear and legible."
     },
     "B005": {
-      "result": "matched",
-      "notes": "Real scene change (focusPin) to the titled stage: NO main verb caption with the rail re-framed. Start frame is mid-entrance and sparse."
+      "result": "fixed",
+      "notes": "Re-reviewed after camera change to punchIn (run 50471052262). Start frame shows the focusPin mask opening; mid frame has eased back to rest, end frame shows NO main verb and the NO VERB badge, all legible. The punch-in is brief and mostly gone by the mid still, so its effect is only visible in motion; not verified frame by frame."
     },
     "B006": {
-      "result": "matched",
-      "notes": "Real scene change (reverseSweep) back to the full-size rail; start frame shows the rail entering from the edge, then counting dots appear."
+      "result": "fixed",
+      "notes": "Camera is now whipPan from the side: the start still shows real horizontal motion blur on partly cropped tiles, mid and end are sharp with the five dots appearing. Whip plus the reverseSweep mask on the same boundary is busy for a moment; accepted because it settles in under 0.6 s and no working text is in flight."
     },
     "B007": {
       "result": "fixed",
       "notes": "Continuation: same rail with bracket and count dots stay; boundary pin is added at the first boundary."
     },
     "B008": {
-      "result": "matched",
-      "notes": "Real scene change (diamondBloom) to the titled stage a GARDEN PATH with the bracket opening. Start frame is a squashed entrance, logged as weak."
+      "result": "fixed",
+      "notes": "Camera is now rackFocus: the start still shows the diamondBloom mask with blurred tiles, the mid and end stills are sharp with GARDEN PATH kinetic text and the hinge bracket. Focus pull reads as intended. Lower third of the canvas remains empty (known weak spot, logged earlier)."
     }
   }
 }

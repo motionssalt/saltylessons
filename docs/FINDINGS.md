@@ -642,3 +642,6 @@ Run 50469087164 succeeded (about 3 render min): release round6-camera-reel-50469
 
 ### 2026-12-19 (pass 3 agent) — Using the new camera modes in garden-path
 About to: set camera on the scene_change scenes (scene 4 punchIn, 5 whipPan left, 7 rackFocus, 8 whipPan right), mirror in blueprint chunk-01/02 beats B005/B006/B008/B009 (json+md), add dollyZoom/handheld/punchIn to blueprint schema enum, reassemble. The chunk gate then (correctly) demands re-review of chunk-01 and chunk-02; order: dispatch chunk-01 preview, read stills cold, write-chunk-review, then chunk-02, draft, approval, final. Remember: GH_TOKEN must be exported in every shell call (a fresh shell has none; a push without it fails with 'Invalid username or token').
+
+### 2026-12-19 (pass 3 agent) — chunk-01 re-reviewed with new cameras (run 50471052262)
+Stills read cold: B006 whip shows true motion blur then settles; B008 rack focus blur resolves inside the diamondBloom mask; B005 punch-in has eased out by the mid still. REVIEW.json rewritten with write-chunk-review.mjs. Dispatching chunk-02 next.
