@@ -1,0 +1,42 @@
+{
+  "slug": "fold-test-symmetry",
+  "formats": [
+    "long"
+  ],
+  "quality": "draft",
+  "chunk": "chunk-01",
+  "outputs": [
+    "fold-test-symmetry-long.mp4",
+    "fold-test-symmetry-long-mix-report.json",
+    "fold-test-symmetry-long.srt",
+    "fold-test-symmetry-long.mp3"
+  ],
+  "providers": {
+    "long": [
+      "fish:s3-pro-free:sarah"
+    ]
+  },
+  "voiceStats": {
+    "long": {
+      "fish": {
+        "provider": "fish",
+        "cacheHits": 8,
+        "apiCalls": 0,
+        "retries": 0,
+        "chunks": 0,
+        "errors": []
+      },
+      "gemini": {
+        "provider": "gemini",
+        "cacheHits": 0,
+        "apiCalls": 0,
+        "keyRotations": 0,
+        "usedBackup": false,
+        "keysSucceeded": [],
+        "errors": []
+      }
+    }
+  },
+  "gateInfo": {},
+  "renderMinutes": 3.14
+}
