@@ -42,7 +42,7 @@
       "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
       "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
       "Treat public views as a packaging signal only; do not claim private retention causes.",
-      "Use the channel page’s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
+      "Use the channel page\u2019s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
     ],
     "known_issues": [
       "YouTube transcript requests were blocked by IP restriction.",
@@ -121,7 +121,7 @@
       "eSpeak NG is the offline fallback, not a natural voice.",
       "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
       "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
-      "The slope final ran 80.53 s, over the generated brief’s 45–65 s target. The deployed template now requires measuring against the target before final."
+      "The slope final ran 80.53 s, over the generated brief\u2019s 45\u201365 s target. The deployed template now requires measuring against the target before final."
     ],
     "deployment": {
       "urls": {
@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-18T19:36:56.908235Z",
+  "last_updated": "2026-12-19T06:04:29Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -589,7 +589,7 @@
   },
   "fix_round_6": {
     "started": "2026-12-19T01:02:12Z",
-    "status": "in_progress",
+    "status": "partial",
     "queue": [
       {
         "id": "C1",
@@ -600,20 +600,20 @@
       {
         "id": "C2",
         "title": "Motion language and showcase",
-        "status": "in_progress",
-        "notes": "42 motion trajectories, 27 named transitions and an existing verified 1080p catalogue showcase. Rigid 3D paper hinge and fixed syntax rail source tested; full camera language and narrated motion fidelity remain open."
+        "status": "partial",
+        "notes": "42 motion trajectories, 27 named transitions and an existing verified 1080p catalogue showcase. Rigid 3D paper hinge and fixed syntax rail source tested; full camera language and narrated motion fidelity remain open. Final-render motion reports for both proofs show 0 kinetic words, 0 impacts and longest stillness 4.42 s / 5.17 s against a 3.5 s target. Full camera language (whip pan, dolly zoom, rack focus) is not demonstrated in a narrated lesson. Open."
       },
       {
         "id": "C3",
         "title": "Detailed beat and transition plans",
-        "status": "in_progress",
-        "notes": "Both 16-beat plans pass detail, continuity, variety and script gates. First-chunk source matches transition names and includes explicit planned SFX; measured sync and relative levels remain unverified."
+        "status": "partial",
+        "notes": "Both 16-beat plans pass detail, continuity, variety and script gates. First-chunk source matches transition names and includes explicit planned SFX; measured sync and relative levels remain unverified. Plans and gates exist; measured SFX-to-motion sync and relative levels were not verified."
       },
       {
         "id": "C4",
         "title": "Chunk build fidelity",
-        "status": "in_progress",
-        "notes": "First-chunk source preflight checks blueprint order and selected-scene coverage before narration. Both first chunks have 24 sampled SVG frames and no reported layout violations. Narrated clips, per-beat comparison evidence and contact sheets are not produced."
+        "status": "partial",
+        "notes": "First-chunk source preflight checks blueprint order and selected-scene coverage before narration. Both first chunks have 24 sampled SVG frames and no reported layout violations. Narrated clips, per-beat comparison evidence and contact sheets are not produced. Chunk previews and per-chunk cold reviews exist for both proofs (reports/<slug>/chunks/long/, REVIEW.json, 4x4 contact sheets). Per-beat comparison lists are in REVIEW.json; weak beats listed in FINDINGS.md were logged, not all fixed."
       },
       {
         "id": "C5",
@@ -624,23 +624,22 @@
       {
         "id": "C6",
         "title": "Two proof lessons",
-        "status": "in_progress",
-        "notes": "Both lessons have 2 reviewed blueprint chunks, 16 planned beats and 8 verified-at-source scene mappings. Neither has a narrated preview or release. Cold resume of the symmetry plan is documented at 2faf1c3."
+        "status": "done_with_caveats",
+        "notes": "Both proofs rendered at final quality and released: fold-test-symmetry (release lesson-fold-test-symmetry-50450194826-1, 94.2 s, 2 chunks, 16 beats) and the-garden-path-parser (lesson-the-garden-path-parser-50450196597-1, 99.4 s, 2 chunks, 16 beats). Each is only ~95-100 s and two chunks, which is short of the 20-60 s/chunk x many-chunk intent. Dead-agent cold resume of the symmetry plan documented at 2faf1c3. Weak beats are listed in each BLUEPRINT_REPORT.md."
       }
     ],
     "decisions": [
       "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials.",
       "Integrated the separately pushed round-6 history on main; retain its chunk format so no existing proof checkpoint needs migration.",
       "Preserve the existing deployed site and showcase; continue proof authoring from the latest main branch and distinguish source validation from render approval.",
-      "Preserve the chunk-by-chunk build-and-review order: write the first source chunk for each proof and run source-only Actions, but do not create the second source chunks or claim rendered fidelity before the first preview is reviewed."
+      "Preserve the chunk-by-chunk build-and-review order: write the first source chunk for each proof and run source-only Actions, but do not create the second source chunks or claim rendered fidelity before the first preview is reviewed.",
+      "Earlier Fish Audio blocker cleared by the task brief; finals rendered with cached voice (16 cache hits, 0 API calls).",
+      "Reported round 6 as partial rather than done: C2/C3/C4 acceptance criteria are not fully met and are recorded as open instead of being marked verified."
     ],
-    "render_minutes_so_far": 2,
-    "last_updated": "2026-12-19T01:37:53Z",
-    "next_step": "With explicit authorization for new narrated media generation, run chunk-01 drafts using Fish Audio s3-pro-free, review and commit the evidence, then build chunk-02 and complete the proof release checks.",
-    "blockers": [
-      "New Fish Audio s3-pro-free narration and narrated media generation require explicit confirmation; no proof render was started.",
-      "The required chunk-01 narrated review must precede chunk-02 scene production. Consequently final contact sheets, mix and sync measurements, render approvals and both MP4 releases remain unverified."
-    ],
+    "render_minutes_so_far": 25.68,
+    "last_updated": "2026-12-19T06:04:29Z",
+    "next_step": "Close C2/C3/C4 gaps: add kinetic-word and impact beats to both proofs, break up stillness over 3.5 s, demonstrate whip pan / dolly zoom / rack focus in a narrated beat, verify SFX sync, then re-render finals. Optionally extend each proof to 4+ chunks.",
+    "blockers": [],
     "source_validation": {
       "action_run": 50426367288,
       "head": "b41cbd4",
