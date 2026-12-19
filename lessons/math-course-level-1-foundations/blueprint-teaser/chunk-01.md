@@ -22,7 +22,7 @@
 > Add, subtract, multiply and divide are the four tools that move between them.
 - Visual: Four crisp physical tool pills (+, −, ×, ÷) snap out along a floating toolbar rail and pulse in spoken sequence.
 
-### T006 (surprising, bg: depthFog, recipe: focusBrackets, boundary: scene_change)
+### T006 (surprising, bg: depthFog, recipe: focusBrackets, boundary: continuation)
 > One rule keeps every calculation honest: multiplication beats addition.
 - Visual: Priority ladder rises inside fog; orange focus brackets lock onto multiplication above addition.
 - Focus moment: `spotlightCone`

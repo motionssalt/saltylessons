@@ -17,7 +17,7 @@
 - Visual: Dark stage spotlight flips one glowing central tile between three crisp outfits: 1/2, 0.5, and 50%.
 - Focus moment: `darkGlow`
 
-### T014 (confident, bg: lightLeaks, recipe: metricCountUp, boundary: scene_change)
+### T014 (calm, bg: lightLeaks, recipe: metricCountUp, boundary: continuation)
 > Twenty percent of two hundred is forty, and you can check it fast.
 - Visual: Two clean 100-blocks highlight twenty squares each (20 + 20) as a crisp counter rolls smoothly to 40.
 
@@ -25,7 +25,7 @@
 > Compare two quantities side by side to see ratios and proportions.
 - Visual: Two balanced plates display 10 boys and 5 girls, smoothly simplifying into the clean 2:1 ratio chip.
 
-### T016 (curious, bg: parallaxPlanes, recipe: apertureCallouts, boundary: scene_change)
+### T016 (curious, bg: parallaxPlanes, recipe: apertureCallouts, boundary: continuation)
 > Round off messy digits on a hillside signpost to make quick estimates.
 - Visual: A steep number ridge peaks at 45; marker 47 rolls smoothly down to signpost 50 while 42 settles back at 40.
 

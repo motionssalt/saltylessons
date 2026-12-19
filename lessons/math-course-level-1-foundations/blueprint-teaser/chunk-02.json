@@ -30,7 +30,7 @@
       },
       "camera": {
         "moves": [
-          "pushIn"
+          "push"
         ],
         "when": "On fractions.",
         "why": "Focus crisply on the equal cuts and the shaded numerator."
@@ -117,8 +117,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "letterpress",
+            "exit": "pressAway",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -144,7 +144,12 @@
           "softLanding": "softLanding repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "settleUnder": "settleUnder pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "counterSlide": "counterSlide rotates across label entrances for calm readable variety.",
+          "reverseRail": "reverseRail rotates across label exits to match its entrance cleanly.",
+          "hold": "hold is a deliberate ambient motion motif connecting beats in this teaser.",
+          "letterpress": "letterpress rotates cleanly for readable label variety.",
+          "pressAway": "pressAway exits cleanly matching letterpress."
         }
       }
     },
@@ -178,7 +183,7 @@
       },
       "motion": {
         "techniques": [
-          "glide"
+          "arcCarry"
         ],
         "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
       },
@@ -210,7 +215,7 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+          "motivation": "No transition: continues active elements from previous beat."
         },
         "out": {
           "type": "none",
@@ -258,8 +263,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "springPin",
+            "exit": "pinRelease",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -285,7 +290,12 @@
           "counterSlide": "counterSlide repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "reverseRail": "reverseRail pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "softFocus": "softFocus rotates across label entrances for calm readable variety.",
+          "softenAway": "softenAway rotates across label exits to match its entrance cleanly.",
+          "nudge": "nudge is a deliberate ambient motion motif connecting beats in this teaser.",
+          "springPin": "springPin rotates cleanly for readable label variety.",
+          "pinRelease": "pinRelease exits cleanly matching springPin."
         }
       }
     },
@@ -312,7 +322,7 @@
       },
       "camera": {
         "moves": [
-          "zoomFocus"
+          "zoom"
         ],
         "when": "On percentage.",
         "why": "Let the viewer visually count columns out of one hundred."
@@ -351,11 +361,11 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+          "motivation": "No transition: continues active elements from previous beat."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "gutterOpen",
+          "motivation": "Signature dark glow pause unifying fractions, decimals, and percentages."
         }
       },
       "plan": {
@@ -425,8 +435,9 @@
         "motifs": {
           "inkRise": "inkRise repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "inkLift": "inkLift pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
-          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLock": "baselineLock rotates across label entrances for calm readable variety.",
+          "baselineLower": "baselineLower rotates across label exits to match its entrance cleanly.",
+          "breath": "breath is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     },
@@ -461,7 +472,7 @@
       },
       "camera": {
         "moves": [
-          "pushIn"
+          "push"
         ],
         "when": "On outfits.",
         "why": "Celebrate the core insight as one bold luminous statement."
@@ -548,8 +559,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "railApproach",
+            "exit": "railDepart",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -575,7 +586,10 @@
           "softFocus": "softFocus repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "softenAway": "softenAway pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "railApproach": "railApproach rotates across label entrances for calm readable variety.",
+          "railDepart": "railDepart rotates across label exits to match its entrance cleanly.",
+          "hold": "hold is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     },
@@ -583,7 +597,7 @@
       "id": "T014",
       "concept": "Every number has a family",
       "narration": "Twenty percent of two hundred is forty, and you can check it fast.",
-      "emotion": "confident",
+      "emotion": "calm",
       "energy": "medium",
       "signatureMoment": false,
       "background": "lightLeaks",
@@ -602,7 +616,7 @@
       },
       "camera": {
         "moves": [
-          "followActive"
+          "follow"
         ],
         "when": "On forty.",
         "why": "Frame the fast mental-math breakdown clearly for phone viewing."
@@ -635,17 +649,17 @@
       "complexity": "medium",
       "status": "planned",
       "boundary": {
-        "type": "scene_change",
-        "reason": "Shift from concept equivalence into a concrete mental-math win."
+        "type": "continuation",
+        "carries": "The active vertical rail and layout cards stay on screen and reconfigure for the next step."
       },
       "transitions": {
         "in": {
-          "type": "lensStretch",
-          "motivation": "Shift from concept equivalence into a concrete mental-math win."
+          "type": "none",
+          "motivation": "No transition: continues active elements from previous beat."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "chevronCarry",
+          "motivation": "New concept shift into ratio and proportion comparisons."
         }
       },
       "plan": {
@@ -689,8 +703,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "letterpress",
+            "exit": "pressAway",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -716,7 +730,10 @@
           "paperSlip": "paperSlip repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "paperReturn": "paperReturn pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "letterpress": "letterpress rotates across label entrances for calm readable variety.",
+          "pressAway": "pressAway rotates across label exits to match its entrance cleanly.",
+          "hold": "hold is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     },
@@ -743,14 +760,14 @@
       },
       "camera": {
         "moves": [
-          "pullBack"
+          "pull"
         ],
         "when": "On proportions.",
         "why": "Keep both equal ratios (10:5 and 2:1) comfortably framed."
       },
       "motion": {
         "techniques": [
-          "glide"
+          "arcCarry"
         ],
         "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
       },
@@ -830,8 +847,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "inkRise",
+            "exit": "inkLift",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -857,7 +874,10 @@
           "arcingLift": "arcingLift repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "arcAway": "arcAway pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "inkRise": "inkRise rotates across label entrances for calm readable variety.",
+          "inkLift": "inkLift rotates across label exits to match its entrance cleanly.",
+          "lean": "lean is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     },
@@ -917,17 +937,17 @@
       "complexity": "medium",
       "status": "planned",
       "boundary": {
-        "type": "scene_change",
-        "reason": "Final Level 1 concept introduces rounding and approximation."
+        "type": "continuation",
+        "carries": "The active vertical rail and layout cards stay on screen and reconfigure for the next step."
       },
       "transitions": {
         "in": {
-          "type": "horizonStretch",
-          "motivation": "Final Level 1 concept introduces rounding and approximation."
+          "type": "none",
+          "motivation": "No transition: continues active elements from previous beat."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "slashForward",
+          "motivation": "Transition from individual tools out to the grand course overview."
         }
       },
       "plan": {
@@ -971,8 +991,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -998,7 +1018,10 @@
           "rubberPull": "rubberPull repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "rubberRelease": "rubberRelease pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "paperSlip": "paperSlip rotates across label entrances for calm readable variety.",
+          "paperReturn": "paperReturn rotates across label exits to match its entrance cleanly.",
+          "arcEcho": "arcEcho is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     },
@@ -1033,7 +1056,7 @@
       },
       "camera": {
         "moves": [
-          "pullBack"
+          "pull"
         ],
         "when": "On unlock.",
         "why": "Show the full 44-lesson staircase blooming upward above the base."
@@ -1120,8 +1143,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -1147,7 +1170,10 @@
           "springPin": "springPin repeats selectively as part of the crisp physical-UI motif across the teaser.",
           "pinRelease": "pinRelease pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "counterSlide": "counterSlide rotates across label entrances for calm readable variety.",
+          "reverseRail": "reverseRail rotates across label exits to match its entrance cleanly.",
+          "squashTap": "squashTap is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     },
@@ -1182,7 +1208,7 @@
       },
       "camera": {
         "moves": [
-          "pushIn"
+          "push"
         ],
         "when": "On foundation.",
         "why": "End warmly and steadily on the core brand promise."
@@ -1221,11 +1247,11 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+          "motivation": "No transition: continues active elements from previous beat."
         },
         "out": {
           "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "motivation": "Final beat holds gently into the two-second tail fade."
         }
       },
       "plan": {
@@ -1269,8 +1295,8 @@
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
+            "entrance": "softFocus",
+            "exit": "softenAway",
             "exitTiming": "Holds steady throughout the spoken line.",
             "motion": "hold",
             "easing": "editorial",
@@ -1294,7 +1320,10 @@
         ],
         "motifs": {
           "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
-          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+          "baselineLower": "Labels step off quietly when replaced by the next phrase.",
+          "softFocus": "softFocus rotates across label entrances for calm readable variety.",
+          "softenAway": "softenAway rotates across label exits to match its entrance cleanly.",
+          "hold": "hold is a deliberate ambient motion motif connecting beats in this teaser."
         }
       }
     }
