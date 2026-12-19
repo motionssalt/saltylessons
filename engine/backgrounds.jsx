@@ -250,8 +250,8 @@ export function DynamicBackground({
               const ox = Math.sin(t * (0.28 + i * 0.14) + sceneIndex) * 42 * depth + parX * depth;
               const oy = Math.cos(t * (0.22 + i * 0.11)) * 22 * depth + parY * depth;
               return (
-                <g key={i} transform={`translate(${ox.toFixed(1)} ${oy.toFixed(1)}) rotate(${(i - 1) * 6 + Math.sin(t * 0.18 + i) * 3} ${cx} ${cy})`} opacity={0.14 + i * 0.08}>
-                  <rect x={width * (0.1 + i * 0.14)} y={height * (0.12 + i * 0.08)} width={width * 0.52} height={height * 0.44} rx={28} fill={i === 1 ? accent : i === 2 ? accent2 : lineCol} opacity={i === 0 ? 0.5 : 0.35} />
+                <g key={i} transform={`translate(${ox.toFixed(1)} ${oy.toFixed(1)}) rotate(${(i - 1) * 6 + Math.sin(t * 0.18 + i) * 3} ${cx} ${cy})`} opacity={0.08 + i * 0.04}>
+                  <rect x={width * (0.1 + i * 0.14)} y={height * (0.12 + i * 0.08)} width={width * 0.52} height={height * 0.44} rx={28} fill={i === 1 ? accent : i === 2 ? accent2 : lineCol} opacity={i === 0 ? 0.25 : 0.18} />
                   <rect x={width * (0.1 + i * 0.14)} y={height * (0.12 + i * 0.08)} width={width * 0.52} height={height * 0.44} rx={28} fill="none" stroke={i === 2 ? accent2 : lineCol} data-role="accent" strokeWidth={2} />
                 </g>
               );
@@ -315,7 +315,7 @@ export function DynamicBackground({
                 rx={width * (0.62 + i * 0.08)}
                 ry={height * 0.18}
                 fill={i % 2 === 0 ? accent : accent2}
-                opacity={darkBase ? 0.09 + i * 0.02 : 0.06 + i * 0.015}
+                opacity={darkBase ? 0.04 : 0.025}
               />
             ))}
           </>
@@ -360,10 +360,10 @@ export function DynamicBackground({
                     width={spacing * 0.82}
                     height={112}
                     rx={18}
-                    fill={darkBase ? '#1F212A' : '#E7E9EF'}
+                    fill="none"
                     stroke={col % 3 === 0 ? accent : lineCol}
                     data-role="accent" strokeWidth={1.8}
-                    opacity={darkBase ? 0.42 : 0.48}
+                    opacity={darkBase ? 0.26 : 0.28}
                   />
                 );
               });
@@ -373,8 +373,8 @@ export function DynamicBackground({
 
         {type === 'darkStage' && (
           <>
-            <circle cx={width * (0.5 + 0.1 * Math.sin(t * 0.3))} cy={height * 0.45} r={Math.min(width, height) * 0.52} fill={`url(#${uid}-blob1)`} opacity={0.85} />
-            <circle cx={width * (0.35 + 0.12 * Math.cos(t * 0.22))} cy={height * 0.65} r={Math.min(width, height) * 0.44} fill={`url(#${uid}-blob2)`} opacity={0.65} />
+            <circle cx={width * (0.5 + 0.1 * Math.sin(t * 0.3))} cy={height * 0.45} r={Math.min(width, height) * 0.42} fill={`url(#${uid}-blob1)`} opacity={0.35} />
+            <circle cx={width * (0.35 + 0.12 * Math.cos(t * 0.22))} cy={height * 0.65} r={Math.min(width, height) * 0.34} fill={`url(#${uid}-blob2)`} opacity={0.25} />
             {Array.from({ length: 24 }).map((_, i) => {
               const px = (hash(i * 5 + sceneIndex) * width + t * (10 + hash(i) * 18)) % width;
               const py = (hash(i * 11 + sceneIndex) * height - t * (6 + hash(i + 3) * 14) + height) % height;
@@ -486,7 +486,7 @@ export function FocusMomentOverlay({ focus, width, height }) {
           width={width}
           height={height}
           fill="#111114"
-          opacity={focus.bgDim}
+          opacity={Math.min(0.68, focus.bgDim)}
           mask={type === 'vignetteClose' ? undefined : `url(#${uid}-mask)`}
         />
       )}

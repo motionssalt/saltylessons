@@ -58,18 +58,18 @@ export const DNYX_RECIPE_LIST = Object.freeze([
 ]);
 
 const cardBg = () => (theme.isLight ? '#FFFFFF' : '#1A1B20');
-const cardStroke = () => theme.line;
+const cardStroke = () => (theme.isLight ? '#2B303A' : '#DCE0E8');
 const inkCol = () => theme.ink;
-const mutedCol = () => theme.muted;
+const mutedCol = () => (theme.isLight ? '#383C45' : '#D5D9E2');
 const acc1 = () => theme.gold ?? '#FF7038';
 const acc2 = () => theme.teal ?? '#427BFF';
 const mintCol = () => theme.mint ?? '#65D79D';
 
-function SoftCard({ x, y, w, h, rx = 20, fill, stroke, strokeWidth = 3, shadow = true, opacity = 1, children }) {
+function SoftCard({ x, y, w, h, rx = 20, fill, stroke, strokeWidth = 3.5, shadow = true, opacity = 1, children }) {
   return (
     <g opacity={opacity}>
       {shadow && (
-        <rect x={x} y={y + 8} width={w} height={h} rx={rx} fill={theme.isLight ? 'rgba(21,21,23,0.08)' : 'rgba(0,0,0,0.42)'} />
+        <rect x={x} y={y + 8} width={w} height={h} rx={rx} fill={theme.isLight ? 'rgba(21,21,23,0.14)' : 'rgba(255,255,255,0.10)'} />
       )}
       <rect x={x} y={y} width={w} height={h} rx={rx} fill={fill ?? cardBg()} stroke={stroke ?? cardStroke()} strokeWidth={strokeWidth} data-role="accent" />
       {children}
