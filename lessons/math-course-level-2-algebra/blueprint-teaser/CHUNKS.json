@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "version": 2,
+    "round": 7,
+    "slug": "math-course-level-2-algebra",
+    "format": "teaser",
+    "aspect": "1080x1920",
+    "title": "Mathematics from zero: Level two teaser",
+    "level": "Any level",
+    "voice": "adrian",
+    "theme": "light",
+    "accent": "electricMint",
+    "imaginationRuleAcknowledged": true,
+    "verticalLayout": "Vertical 1080x1920 portrait framing: hero centered in middle third (y=520..1120, width 880 px), steady headings above (y=260..460), keeping 8% side margins and bottom 18% completely clear."
+  },
+  "chunks": [
+    {
+      "id": "chunk-01",
+      "scriptSpan": {
+        "start": 5,
+        "end": 12
+      },
+      "durationSeconds": 44,
+      "emotionalArc": "Curious opening flips fear of letters into a friendly envelope, spice jars, and balanced scale.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Soft lift on the opening hook and mid-teaser reveal.",
+        "ducks": "Continuous curious bed under adrian.",
+        "drops": "No hard mutes; seamless bed across both chunks.",
+        "keyChanges": "Matches the long lesson key."
+      }
+    },
+    {
+      "id": "chunk-02",
+      "scriptSpan": {
+        "start": 13,
+        "end": 20
+      },
+      "durationSeconds": 48,
+      "emotionalArc": "Rising energy crosses railway tracks, arches a parabola, folds powers, and closes on a luminous log dial.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Smooth bloom on the closing horizon tag.",
+        "ducks": "Continuous curious bed under adrian.",
+        "drops": "Two-second cosine tail fade at the end only.",
+        "keyChanges": "Calm harmonic lift on the closing line."
+      }
+    }
+  ]
+}

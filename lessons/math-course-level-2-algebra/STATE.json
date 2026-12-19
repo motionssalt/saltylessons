@@ -48,7 +48,7 @@
     },
     "docs/PALETTE.md": {
       "sha256": "547b6c9904e5c4b0728cbf4eb9649b7187f582f1b394336fcdf28632104a73d5",
-      "takeaway": "Clean pale #F4F5F7 base, #151517 ink, #111114 dark focus stages, electricMint preset for math."
+      "takeaway": "Clean pale #F4F5F7 base, #151517 ink, #111114 dark focus stages, per-lesson accent preset."
     },
     "docs/AUDIO_ARCHITECTURE.md": {
       "sha256": "97fc9c411ea14db9beecfb2024c81b68e48fc02bcc92b8e685cf4f705e8be5b8",
@@ -58,7 +58,7 @@
   "approvals": {},
   "stage": "script_done_blueprint_pending",
   "decisions": [
-    "Voice set to adrian (130 WPM, calm grounded register) for formal algebra, equations, exponents, and logarithms.",
-    "Accent set to electricMint for math clarity and proof contrast."
+    "Voice set to adrian: Adrian provides a calm, steady baritone ideal for introducing algebraic symbols, equation balancing, quadratics, exponents, and logarithms.",
+    "Accent preset set to electricMint with crisp pale #F4F5F7 base and #111114 dark glow focus scenes."
   ]
 }
