@@ -1,5 +1,7 @@
 # Expressive Blueprint Guide — SaltyLessons Fix Round 5
 
+> For new v2 lessons, follow the Round 6 chunk workflow in [`ROUND_6_CHUNKS.md`](ROUND_6_CHUNKS.md); the existing expressive blueprint and teaching safeguards still apply.
+
 > **THE IMAGINATION RULE (copy into every `BLUEPRINT.md` and `BLUEPRINT.teaser.md` header):**
 > Write the best, most beautiful, most expressive version of every beat with **no regard for difficulty**. Do NOT consider how hard it is to build, how long it will take, or what the framework makes easy. Do NOT self-censor, do NOT simplify, and do NOT write "keep simple", "static for now", or "easy version". If you notice yourself writing the easy option, stop and write the ambitious one. Ambition must still serve teaching clarity: working text and equations stay steady and readable, and all length, sync, phone-floor, and clutter rules from earlier rounds apply to the blueprint.
 

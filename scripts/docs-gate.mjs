@@ -2,7 +2,7 @@
 // omits any required doc from docs/START_HERE.md, has a missing/short takeaway,
 // or records a stale SHA-256 content hash.
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -16,9 +16,11 @@ export const REQUIRED_DOCS = [
   'docs/QUALITY_GATE.md',
 ];
 
-export function computeDocHashes(rootDir = '.') {
+export const ROUND_6_DOCS = [...REQUIRED_DOCS, 'docs/ROUND_6_CHUNKS.md'];
+
+export function computeDocHashes(rootDir = '.', required = REQUIRED_DOCS) {
   const out = {};
-  for (const rel of REQUIRED_DOCS) {
+  for (const rel of required) {
     const bytes = readFileSync(join(rootDir, rel));
     out[rel] = createHash('sha256').update(bytes).digest('hex');
   }
@@ -44,16 +46,16 @@ function normalizeEntries(raw) {
   return map;
 }
 
-export function checkDocsRead(state, rootDir = '.') {
+export function checkDocsRead(state, rootDir = '.', required = REQUIRED_DOCS) {
   const errors = [];
   if (!state || typeof state !== 'object' || !state.docs_read) {
     return [
       'STATE.json is missing docs_read. Read docs/START_HERE.md and every listed doc, then run `node scripts/docs-gate.mjs --hashes` to record exact SHA-256 hashes and one-line takeaways.',
     ];
   }
-  const current = computeDocHashes(rootDir);
+  const current = computeDocHashes(rootDir, required);
   const entries = normalizeEntries(state.docs_read);
-  for (const rel of REQUIRED_DOCS) {
+  for (const rel of required) {
     const entry = entries.get(rel);
     if (!entry) {
       errors.push(`docs_read is missing required doc: ${rel}`);
@@ -76,9 +78,10 @@ export function checkDocsRead(state, rootDir = '.') {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const arg = process.argv[2];
   if (arg === '--hashes') {
-    const hashes = computeDocHashes('.');
+    const required = process.argv.includes('--legacy') ? REQUIRED_DOCS : ROUND_6_DOCS;
+    const hashes = computeDocHashes('.', required);
     const template = Object.fromEntries(
-      REQUIRED_DOCS.map((rel) => [rel, { sha256: hashes[rel], takeaway: '<one-line takeaway from reading this doc>' }]),
+      required.map((rel) => [rel, { sha256: hashes[rel], takeaway: '<one-line takeaway from reading this doc>' }]),
     );
     console.log(JSON.stringify(template, null, 2));
     process.exit(0);
@@ -88,10 +91,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     process.exit(2);
   }
   const state = JSON.parse(readFileSync(`lessons/${arg}/STATE.json`, 'utf8'));
-  const errs = checkDocsRead(state, '.');
+  const lessonPath = `lessons/${arg}/lesson.json`;
+  const required = existsSync(lessonPath) && JSON.parse(readFileSync(lessonPath,'utf8')).blueprintVersion === 1 ? REQUIRED_DOCS : ROUND_6_DOCS;
+  const errs = checkDocsRead(state, '.', required);
   if (errs.length) {
     console.error(`docs-gate FAILED for ${arg}:\n- ${errs.join('\n- ')}`);
     process.exit(1);
   }
-  console.log(`docs-gate PASSED for ${arg} (${REQUIRED_DOCS.length}/${REQUIRED_DOCS.length} docs verified)`);
+  console.log(`docs-gate PASSED for ${arg} (${required.length}/${REQUIRED_DOCS.length} docs verified)`);
 }
