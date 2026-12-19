@@ -1,12 +1,12 @@
 {
-  "draftRun": "50463104524",
-  "sceneSha256": "623143cbafd6e39ea8297da6c921b34bada5641c7de665f71a52faa0d242d9c0",
-  "blueprintSha256": "ad8fdc6aba25d2c10006a8a6f420334d67fec392bcc3f4d2e958562bc6f44b46",
-  "previewSha256": "e0b87311224da00db24e071d469824c2eb628af46b69ea5b1fbeb49ab99e87cd",
+  "draftRun": "50471569084",
+  "sceneSha256": "a5457b0f6c8af91429f957360e122f36e15e2012380c6edbaa4250aa13c482d6",
+  "blueprintSha256": "891ff50fb4047f5cb5e14de1593ccfafb222c9b5c74dbc04cf0b8d1481289523",
+  "previewSha256": "a20a9d7afd466ec26119571795ede2938bd5a1dc65f1df1dcb161bbbcfc6d6ec",
   "beats": {
     "B009": {
-      "result": "matched",
-      "notes": "Tiles slide in from the right and the pin appears at the back-up point; the first frame still clips a tile at the edge during the entrance, which is a motion-in-progress frame, not a layout fault."
+      "result": "fixed",
+      "notes": "Camera is now whipPan from the right (run 50471569084). Start still is almost empty with one blurred tile entering at the right edge, mid shows the pin and bracket settled with sharp tiles, end shows both guides. The near-empty first frame lasts about one frame and reads as the whip arriving; no working text is in flight during the whip. Lower third of the canvas stays empty (known weak spot)."
     },
     "B010": {
       "result": "matched",
