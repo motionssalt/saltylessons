@@ -675,3 +675,14 @@ All planned closeout work is done and pushed:
 - `cf449a8`: added per-element-type catalogue matrix (`>= 6` entrances & `>= 6` exits for text, equations, shapes, graphs, 3D objects, labels), reel links, classic principles, and variety rule to `docs/MOTION_LANGUAGE.md`; refreshed `docs_read` hashes.
 - `e04aa32`: documented new closeout checks in `docs/QUALITY_GATE.md`, updated both `reports/<slug>/BLUEPRINT_REPORT.md` files to reflect final runs `50476208797` and `50472846389` with honest remaining weaknesses, refreshed `docs_read` hashes.
 Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_research.py` `4/4` pass, `docs-gate.mjs` `10/7` pass (both proofs), `blueprint-gate.mjs --stage=final` pass (both proofs), `visual-review.mjs` `0` errors / `0` warnings (both proofs), `verify-sfx-sync.mjs` `9/9` pass (both finals). Note: `numpy` is not installed in the AI Studio sandbox so `test_mixer.py` requires CI Python. Remaining honest caveats recorded in `BUILD_STATE.json` (stillness `3.53 s` / `4.33 s` vs `3.5 s` target, empty lower third, `dollyZoom`/`handheld` reel-only, short 2-chunk proofs, teaser not exercised, repo public visibility + PAT rotation note for Victor).
+
+
+## Fix Round 7
+
+### 2026-12-19T11:42:14Z — Start Fix Round 7 (D1 in_progress)
+- GitHub API check: `GET /repos/motionssalt/saltylessons` returned HTTP 200 (`private: false`, `default_branch: main`, admin/push access).
+- Working git method: HTTPS clone with temporary `GIT_ASKPASS` script reading `GITHUB_PAT` from environment (no token in remote URL or repo files).
+- Sandbox tools available: node v22.24.0, npm, python3 3.11.2, ffmpeg 4.4.2, ffprobe, curl.
+- Prior round check: all `fix_round_6` items are `done` or `done_with_caveats`.
+- Saved redacted prompt to `docs/FIX_ROUND_7_PROMPT.md` (verified no credential values).
+- About to start D1: reproduce and diagnose the music dropout and restart bug by inspecting `scripts/mixer.py`, `scripts/audio-assets.py`, `scripts/render.mjs`, `engine/board.jsx`, `engine/index.jsx`, and recent rendered releases.

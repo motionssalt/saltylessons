@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T10:59:05Z",
+  "last_updated": "2026-12-19T11:42:14Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -669,5 +669,65 @@
       "sfx_sync_verify": "PASSED (9/9 both final releases)",
       "python_note": "numpy not installed in AI Studio sandbox so test_mixer.py was skipped locally; CI has numpy."
     }
+  },
+  "fix_round_7": {
+    "started": "2026-12-19T11:42:14Z",
+    "status": "in_progress",
+    "notes": "All fix_round_6 items are done or done_with_caveats. Starting fix_round_7: music-cutting bug root cause & fix, limits audit, dynamic backgrounds & focus moments, DNYX palette, DNYX recipe library + showcase reel, docs/gate/site prompt, two proof lessons, public repo secret scan.",
+    "decisions": [
+      "Saved redacted prompt to docs/FIX_ROUND_7_PROMPT.md with credential placeholders only.",
+      "host-frontend/index.html already exists in repo; leaving untouched per rule."
+    ],
+    "render_minutes": 0,
+    "queue": [
+      {
+        "id": "D1",
+        "title": "Find and fix the music dropout and restart bug",
+        "status": "in_progress",
+        "notes": ""
+      },
+      {
+        "id": "D2",
+        "title": "Limits audit: undo every rule or code path that limits motion",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "D3",
+        "title": "Dynamic backgrounds and focus moments",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "D4",
+        "title": "Palette from the researched style",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "D5",
+        "title": "Bring the DNYX style into the engine",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "D6",
+        "title": "Docs, gate and site prompt",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "D7",
+        "title": "Prove it (two new lessons through full pipeline)",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "D8",
+        "title": "Public repo hygiene (secret scan report)",
+        "status": "pending",
+        "notes": ""
+      }
+    ]
   }
 }
