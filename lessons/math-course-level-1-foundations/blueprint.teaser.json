@@ -21,7 +21,7 @@
     {
       "id": "chunk-02",
       "mdSha256": "63f4d9cd24d30817d8a92ef3188e10ea7f7c8c7a6e8ff2875f125deb135ffce4",
-      "jsonSha256": "0893287c356b222e907ddaecc5aacb863cb11e73dbcfa91db239d379d7064b52"
+      "jsonSha256": "0fa8054458adfdb12570cc8b57261274c63442b2b52a95f9bd6c57cd14db10b5"
     }
   ],
   "beats": [
@@ -1396,7 +1396,7 @@
       },
       "sync": [
         {
-          "word": "fractions",
+          "word": "slice",
           "rule": "noun",
           "visual": "A crisp whole chocolate bar slices down into four equal glowing pieces; three shade bright orange for 3/4."
         }

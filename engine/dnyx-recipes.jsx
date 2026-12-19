@@ -577,16 +577,23 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
 
     // 20. Route trace: dashed curve drawn with tracked moving marker
     case 'routeTrace': {
-      const d = `M ${cx - 380} ${cy + 90} C ${cx - 180} ${cy - 150}, ${cx + 120} ${cy + 160}, ${cx + 380} ${cy - 90}`;
-      const mx = cx - 380 + 760 * eio;
-      const my = cy + 90 * Math.cos(eio * Math.PI) - Math.sin(eio * Math.PI * 2) * 58;
+      const cw = Math.min(820, w * 0.92);
+      const half = cw * 0.42;
+      const d = `M ${cx - half} ${cy + 95} C ${cx - half * 0.45} ${cy - 110}, ${cx + half * 0.32} ${cy + 135}, ${cx + half} ${cy - 55}`;
+      const mx = cx - half + half * 2 * eio;
+      const my = cy + 80 * Math.cos(eio * Math.PI) - Math.sin(eio * Math.PI * 2) * 48;
       return (
         <g>
-          <path d={d} fill="none" stroke={theme.line} strokeWidth={6} strokeLinecap="round" strokeDasharray="10 14" />
-          <path d={d} fill="none" stroke={color2} strokeWidth={7} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - eio} />
-          <circle cx={cx - 380} cy={cy + 90} r={14} fill={color2} />
-          <circle cx={cx + 380} cy={cy - 90} r={16} fill={u > 0.92 ? mintCol() : theme.line} />
-          <circle cx={mx} cy={my} r={18} fill={color} stroke="#FFFFFF" strokeWidth={4} />
+          <SoftCard x={cx - cw / 2} y={cy - 165} w={cw} h={330} rx={28} stroke={cardStroke()} strokeWidth={3.5}>
+            <text x={cx} y={cy - 112} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.display} fontSize={fitRecipeText(38, title, cw - 72)} fontWeight="700">
+              {title}
+            </text>
+            <path d={d} fill="none" stroke={theme.isLight ? "#8A909E" : "#5A6070"} strokeWidth={6} strokeLinecap="round" strokeDasharray="10 14" />
+            <path d={d} fill="none" stroke={color2} strokeWidth={8} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - eio} />
+            <circle cx={cx - half} cy={cy + 95} r={15} fill={color2} />
+            <circle cx={cx + half} cy={cy - 55} r={17} fill={u > 0.92 ? mintCol() : theme.ink} />
+            <circle cx={mx} cy={my} r={19} fill={color} stroke="#FFFFFF" strokeWidth={4} />
+          </SoftCard>
         </g>
       );
     }
