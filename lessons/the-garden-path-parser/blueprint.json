@@ -11,13 +11,13 @@
   "sources": [
     {
       "id": "chunk-01",
-      "mdSha256": "68a6302ce8cdb81214f4e706e02906b7b51b4379bc7c3aece23ed544423d3333",
-      "jsonSha256": "c8e810050cd12fc186634604d23925ae33497ec5a31b44d255ceaa49c7962ce8"
+      "mdSha256": "5d5720c91bafbc070a7d091f2f30aeda6db80b6e279a4cbcfc9ee5ecd5154608",
+      "jsonSha256": "98ab4ef627d41a7d71b594610cbda5e9fcc1c269ee43d9a5e239dd0ad26ca624"
     },
     {
       "id": "chunk-02",
-      "mdSha256": "9311db909f2b6104fa1c693fce6976906f81176ebbf10675271e8ed23d98f42c",
-      "jsonSha256": "4c1e341cab27dd945a66ef4f0060e0f82d7098f21a090c2f63d1d742e137365c"
+      "mdSha256": "f9ccc011d7b3312a6ee1bfab0b64900d97937e56c18b8c12e919ad9afcf559a6",
+      "jsonSha256": "82d9ede87d286dbea4b15a74bc2b1dc0092f7d71af8c5cb6dbd67366b2261f39"
     }
   ],
   "beats": [
@@ -564,10 +564,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "punchIn"
         ],
         "when": "Start at verb; settle before the reading hold.",
-        "why": "Let the empty space be the reveal; arrest the camera before the viewer has to reread the sentence."
+        "why": "A fast punch-in lands on the missing verb, then eases out so the empty space is the reveal; the camera is at rest before the viewer has to reread the sentence."
       },
       "motion": {
         "techniques": [
@@ -695,10 +695,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "whipPan"
         ],
         "when": "Start at added; settle before the reading hold.",
-        "why": "Use the side glide along the five dots to draw attention to what did not change."
+        "why": "A whip arrives from the side along the five dots, overshoots and settles, drawing attention to what did not change."
       },
       "motion": {
         "techniques": [
@@ -957,10 +957,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "rackFocus"
         ],
         "when": "Start at overturn; settle before the reading hold.",
-        "why": "The raised latch creates a real open question: which earlier gap can take the pin?"
+        "why": "Focus pulls onto the raised latch as the background softens, which creates a real open question: which earlier gap can take the pin?"
       },
       "motion": {
         "techniques": [
@@ -1088,10 +1088,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "whipPan"
         ],
         "when": "Start at old; settle before the reading hold.",
-        "why": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement."
+        "why": "A whip carries us left with the pin while the five printed tiles remain unaltered; this is revision, not rearrangement."
       },
       "motion": {
         "techniques": [

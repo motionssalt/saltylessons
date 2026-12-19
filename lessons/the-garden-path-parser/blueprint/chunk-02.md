@@ -8,7 +8,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **End:** The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.
 
-**Choreography:** pan on *old*. Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement. orbitDock → orbitRelease.
+**Choreography:** whipPan on *old*. A whip carries us left with the pin while the five printed tiles remain unaltered; this is revision, not rearrangement. orbitDock → orbitRelease.
 
 **Boundary:** scene_change. The lesson backs up one word on a clear full-size canvas to revise the structure. Transition in: chevronReturn; out: none.
 

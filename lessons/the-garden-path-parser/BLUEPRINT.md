@@ -64,7 +64,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **End:** A hinged verb socket opens empty beneath the join. One brief impact ripples through the outline, not the text.
 
-**Choreography:** push on *verb*. Let the empty space be the reveal; arrest the camera before the viewer has to reread the sentence. stampSnap → stampRecoil.
+**Choreography:** punchIn on *verb*. A fast punch-in lands on the missing verb, then eases out so the empty space is the reveal; the camera is at rest before the viewer has to reread the sentence. stampSnap → stampRecoil.
 
 **Boundary:** scene_change. The missing main verb gets a titled stage; the rail is re-framed smaller beneath a kinetic caption. Transition in: focusPin; out: reverseSweep.
 
@@ -76,7 +76,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **End:** The socket retracts; five light registration dots align under exactly five tiles. No punctuation token enters.
 
-**Choreography:** pan on *added*. Use the side glide along the five dots to draw attention to what did not change. counterSlide → reverseRail.
+**Choreography:** whipPan on *added*. A whip arrives from the side along the five dots, overshoots and settles, drawing attention to what did not change. counterSlide → reverseRail.
 
 **Boundary:** scene_change. Back to the full-size rail for counting: the same words are tallied on a clear canvas. Transition in: reverseSweep; out: none.
 
@@ -100,7 +100,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **End:** The bracket lifts as a rigid hinged latch; its right end stays tethered to the pin; the sentence remains readable above it.
 
-**Choreography:** pull on *overturn*. The raised latch creates a real open question: which earlier gap can take the pin? hingeUnfold → hingeShut.
+**Choreography:** rackFocus on *overturn*. Focus pulls onto the raised latch as the background softens, which creates a real open question: which earlier gap can take the pin? hingeUnfold → hingeShut.
 
 **Boundary:** scene_change. The bracket opening is named on a titled stage; the rail is re-framed beneath the caption. Transition in: diamondBloom; out: chevronReturn.
 
@@ -126,7 +126,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **End:** The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.
 
-**Choreography:** pan on *old*. Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement. orbitDock → orbitRelease.
+**Choreography:** whipPan on *old*. A whip carries us left with the pin while the five printed tiles remain unaltered; this is revision, not rearrangement. orbitDock → orbitRelease.
 
 **Boundary:** scene_change. The lesson backs up one word on a clear full-size canvas to revise the structure. Transition in: chevronReturn; out: none.
 

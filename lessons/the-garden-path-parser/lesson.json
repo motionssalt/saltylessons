@@ -4,7 +4,7 @@
   "blueprintVersion": 2,
   "syncVersion": 3,
   "voice": "adrian",
-  "voice_choice_reason": "Adrian’s measured pace and clear lower register suit a college-level syntax puzzle and leave space for the double take.",
+  "voice_choice_reason": "Adrian\u2019s measured pace and clear lower register suit a college-level syntax puzzle and leave space for the double take.",
   "ttsModel": "s3-pro-free",
   "sfx": "foley",
   "music": {
@@ -32,7 +32,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -110,7 +110,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -189,7 +189,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -266,7 +266,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -335,9 +335,11 @@
         "seconds": 7.1,
         "focusMode": "all",
         "camera": {
-          "mode": "pushIn",
-          "zoom": 1.05,
-          "focusX": 0.63
+          "mode": "punchIn",
+          "at": 1.6,
+          "zoom": 1.22,
+          "focusX": 0.63,
+          "focusY": 0.5
         },
         "transitionIn": "focusPin",
         "transitionOut": "reverseSweep",
@@ -345,7 +347,7 @@
         "musicMute": true,
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -436,17 +438,15 @@
         "seconds": 6.1,
         "focusMode": "all",
         "camera": {
-          "mode": "pan",
-          "fromX": -16,
-          "toX": 4,
-          "zoom": 1.02
+          "mode": "whipPan",
+          "dir": "left"
         },
         "transitionIn": "reverseSweep",
         "transitionOut": "none",
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -525,7 +525,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -594,15 +594,16 @@
         "seconds": 7,
         "focusMode": "all",
         "camera": {
-          "mode": "pullBack",
-          "fromZoom": 1.055
+          "mode": "rackFocus",
+          "fromBlur": 9,
+          "dur": 0.8
         },
         "transitionIn": "diamondBloom",
         "transitionOut": "chevronReturn",
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -694,17 +695,15 @@
         "seconds": 5.2,
         "focusMode": "all",
         "camera": {
-          "mode": "pan",
-          "fromX": -18,
-          "toX": 4,
-          "zoom": 1.025
+          "mode": "whipPan",
+          "dir": "right"
         },
         "transitionIn": "chevronReturn",
         "transitionOut": "none",
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -782,7 +781,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -861,7 +860,7 @@
         "mood": "tense",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -941,7 +940,7 @@
         "mood": "curious",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -1018,7 +1017,7 @@
         "mood": "calm",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -1097,7 +1096,7 @@
         "mood": "calm",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -1175,7 +1174,7 @@
         "mood": "resolve",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
@@ -1252,7 +1251,7 @@
         "mood": "calm",
         "metaphor": {
           "id": "fixed-word-rail-and-hinged-parse-latch",
-          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail\u2019s removable boundary and grouping brackets change."
         },
         "beats": [
           {
