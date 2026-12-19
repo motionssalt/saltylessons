@@ -1,0 +1,1302 @@
+{
+  "continuity": {
+    "visualLanguage": "Same crisp vertical editorial language shifting cleanly from pale math tools to luminous dark closing stage.",
+    "motifs": "One shaded quantity morphs seamlessly from bar slice to ruler tick to 100-square grid to unified outfits medallion.",
+    "palette": "Pale #F4F5F7 base, electricMint accents #427BFF and #65D79D with warm #FF7038 highlights, #111114 closing stage.",
+    "onScreen": "Luminous Level 1 foundation tag glows softly beneath Algebra, Geometry, Trigonometry, and Calculus pills.",
+    "handoff": "End of teaser: invites viewer cleanly into Level 1 full lesson."
+  },
+  "beats": [
+    {
+      "id": "T010",
+      "concept": "Every number has a family",
+      "narration": "Now slice one whole bar into equal pieces and meet fractions.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "barReorientation",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A crisp whole chocolate bar slices down into four equal glowing pieces; three shade bright orange for 3/4.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pushIn"
+        ],
+        "when": "On fractions.",
+        "why": "Focus crisply on the equal cuts and the shaded numerator."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "fractions",
+            "moment": "Soft tactile pencil lands with fractions."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "fractions",
+          "rule": "noun",
+          "visual": "A crisp whole chocolate bar slices down into four equal glowing pieces; three shade bright orange for 3/4."
+        }
+      ],
+      "wowFactor": "A physical snap-slice turns division into something you can immediately count.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Chunk 2 opens a new visual chapter moving from whole integers to parts of a whole."
+      },
+      "transitions": {
+        "in": {
+          "type": "marginSweep",
+          "motivation": "Chunk 2 opens a new visual chapter moving from whole integers to parts of a whole."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Whole rectangular bar floating on pale drift.",
+        "compositionEnd": "Four equal segments with 3/4 shaded and crisp bold label.",
+        "elements": [
+          {
+            "id": "hero-t010",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softLanding",
+            "exit": "settleUnder",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word fractions.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "fractions"
+            }
+          },
+          {
+            "id": "label-t010",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on fractions for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "fractions"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "fractions"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pencil sound mirrors the physical landing on fractions."
+          }
+        ],
+        "motifs": {
+          "softLanding": "softLanding repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "settleUnder": "settleUnder pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T011",
+      "concept": "Every number has a family",
+      "narration": "Slide along a ruler to read the same piece as a decimal.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "traySlide",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A sleek calibrated decimal ruler slides cleanly underneath the fraction bar, aligning 1/2 straight onto 0.50 and 3/4 onto 0.75.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On decimal.",
+        "why": "Follow the sliding decimal marker across the tick marks."
+      },
+      "motion": {
+        "techniques": [
+          "glide"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "decimal",
+            "moment": "Soft tactile tick lands with decimal."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "decimal",
+          "rule": "noun",
+          "visual": "A sleek calibrated decimal ruler slides cleanly underneath the fraction bar, aligning 1/2 straight onto 0.50 and 3/4 onto 0.75."
+        }
+      ],
+      "wowFactor": "Seeing the ruler line up right underneath the slices removes fraction-decimal mystery.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Same fraction bar anchors on top while the decimal ruler tray slides neatly below."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fraction bar standing alone on grid.",
+        "compositionEnd": "Aligned fraction bar above sliding decimal ruler pinned at 0.75.",
+        "elements": [
+          {
+            "id": "hero-t011",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on the word decimal.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "decimal"
+            }
+          },
+          {
+            "id": "label-t011",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on decimal for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "decimal"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "decimal"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft tick sound mirrors the physical landing on decimal."
+          }
+        ],
+        "motifs": {
+          "counterSlide": "counterSlide repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "reverseRail": "reverseRail pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T012",
+      "concept": "Every number has a family",
+      "narration": "Light up a hundred square grid and it turns into a percentage.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "gridExpansion",
+      "focusMoment": null,
+      "visuals": {
+        "description": "The single bar expands smoothly into a crisp 10x10 grid; 50 bright mint tiles illuminate to lock in 50%.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "zoomFocus"
+        ],
+        "when": "On percentage.",
+        "why": "Let the viewer visually count columns out of one hundred."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "percentage",
+            "moment": "Soft tactile pop lands with percentage."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "percentage",
+          "rule": "punch",
+          "visual": "The single bar expands smoothly into a crisp 10x10 grid; 50 bright mint tiles illuminate to lock in 50%."
+        }
+      ],
+      "wowFactor": "One continuous visual morph links slices, ruler ticks, and hundred-squares.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Same proportional amount stays lit while expanding into the 100-square grid."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Decimal ruler pinned cleanly at midpoint.",
+        "compositionEnd": "Crisp 10x10 percentage grid with fifty glowing squares.",
+        "elements": [
+          {
+            "id": "hero-t012",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on the word percentage.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "percentage"
+            }
+          },
+          {
+            "id": "label-t012",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on percentage for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "percentage"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "percentage"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pop sound mirrors the physical landing on percentage."
+          }
+        ],
+        "motifs": {
+          "inkRise": "inkRise repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "inkLift": "inkLift pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T013",
+      "concept": "Every number has a family",
+      "narration": "Half, zero point five, and fifty percent are three outfits for one idea.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "typoShuffle",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "outfits",
+          "rule": "punch"
+        },
+        "color": "#65D79D",
+        "intensity": 0.9
+      },
+      "visuals": {
+        "description": "Dark stage spotlight flips one glowing central tile between three crisp outfits: 1/2, 0.5, and 50%.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pushIn"
+        ],
+        "when": "On outfits.",
+        "why": "Celebrate the core insight as one bold luminous statement."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "outfits",
+            "moment": "Soft tactile chime lands with outfits."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "outfits",
+          "rule": "punch",
+          "visual": "Dark stage spotlight flips one glowing central tile between three crisp outfits: 1/2, 0.5, and 50%."
+        }
+      ],
+      "wowFactor": "Flipping outfits proves three scary symbols mean the exact same quantity.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Signature dark glow pause unifying fractions, decimals, and percentages."
+      },
+      "transitions": {
+        "in": {
+          "type": "gutterOpen",
+          "motivation": "Signature dark glow pause unifying fractions, decimals, and percentages."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dark stage with three separate chips floating apart.",
+        "compositionEnd": "Three chips fused into one glowing medallion showing 1/2 = 0.5 = 50%.",
+        "elements": [
+          {
+            "id": "hero-t013",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word outfits.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "outfits"
+            }
+          },
+          {
+            "id": "label-t013",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on outfits for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "outfits"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "outfits"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime sound mirrors the physical landing on outfits."
+          }
+        ],
+        "motifs": {
+          "softFocus": "softFocus repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "softenAway": "softenAway pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T014",
+      "concept": "Every number has a family",
+      "narration": "Twenty percent of two hundred is forty, and you can check it fast.",
+      "emotion": "confident",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "lightLeaks",
+      "recipe": "metricCountUp",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Two clean 100-blocks highlight twenty squares each (20 + 20) as a crisp counter rolls smoothly to 40.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "followActive"
+        ],
+        "when": "On forty.",
+        "why": "Frame the fast mental-math breakdown clearly for phone viewing."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "forty",
+            "moment": "Soft tactile tick lands with forty."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "forty",
+          "rule": "count",
+          "visual": "Two clean 100-blocks highlight twenty squares each (20 + 20) as a crisp counter rolls smoothly to 40."
+        }
+      ],
+      "wowFactor": "Two twenties literally slide together to demystify percentage calculations.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift from concept equivalence into a concrete mental-math win."
+      },
+      "transitions": {
+        "in": {
+          "type": "lensStretch",
+          "motivation": "Shift from concept equivalence into a concrete mental-math win."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Soft warm light leaks framing two blank 100-cards.",
+        "compositionEnd": "Counter locked at 40 beside twin highlighted 20-strips.",
+        "elements": [
+          {
+            "id": "hero-t014",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word forty.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "forty"
+            }
+          },
+          {
+            "id": "label-t014",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on forty for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "forty"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "forty"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft tick sound mirrors the physical landing on forty."
+          }
+        ],
+        "motifs": {
+          "paperSlip": "paperSlip repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "paperReturn": "paperReturn pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T015",
+      "concept": "Every number has a family",
+      "narration": "Compare two quantities side by side to see ratios and proportions.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "platePivot",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Two balanced plates display 10 boys and 5 girls, smoothly simplifying into the clean 2:1 ratio chip.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pullBack"
+        ],
+        "when": "On proportions.",
+        "why": "Keep both equal ratios (10:5 and 2:1) comfortably framed."
+      },
+      "motion": {
+        "techniques": [
+          "glide"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "ratios",
+            "moment": "Soft tactile paper lands with ratios."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "ratios",
+          "rule": "noun",
+          "visual": "Two balanced plates display 10 boys and 5 girls, smoothly simplifying into the clean 2:1 ratio chip."
+        }
+      ],
+      "wowFactor": "Grouping into pairs lets the viewer see 2:1 before reading the symbol.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept shift into ratio and proportion comparisons."
+      },
+      "transitions": {
+        "in": {
+          "type": "chevronCarry",
+          "motivation": "New concept shift into ratio and proportion comparisons."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Level pale canvas introducing twin comparison trays.",
+        "compositionEnd": "Balanced ratio display showing 10:5 collapsing cleanly into 2:1.",
+        "elements": [
+          {
+            "id": "hero-t015",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on the word ratios.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "ratios"
+            }
+          },
+          {
+            "id": "label-t015",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on ratios for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "ratios"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "ratios"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper sound mirrors the physical landing on ratios."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "arcAway": "arcAway pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T016",
+      "concept": "Every number has a family",
+      "narration": "Round off messy digits on a hillside signpost to make quick estimates.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "apertureCallouts",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A steep number ridge peaks at 45; marker 47 rolls smoothly down to signpost 50 while 42 settles back at 40.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On estimates.",
+        "why": "Follow the rolling dot choosing the nearer ten signpost."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "estimates",
+            "moment": "Soft tactile pop lands with estimates."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "estimates",
+          "rule": "punch",
+          "visual": "A steep number ridge peaks at 45; marker 47 rolls smoothly down to signpost 50 while 42 settles back at 40."
+        }
+      ],
+      "wowFactor": "Gravity makes the round-at-five rule unforgettable.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Final Level 1 concept introduces rounding and approximation."
+      },
+      "transitions": {
+        "in": {
+          "type": "horizonStretch",
+          "motivation": "Final Level 1 concept introduces rounding and approximation."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Stylized hillside ridge showing 40 and 50 signposts.",
+        "compositionEnd": "47 tipped confidently right toward 50 and 3.678 locked cleanly at 3.68.",
+        "elements": [
+          {
+            "id": "hero-t016",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on the word estimates.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "estimates"
+            }
+          },
+          {
+            "id": "label-t016",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on estimates for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "estimates"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "estimates"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pop sound mirrors the physical landing on estimates."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "rubberRelease": "rubberRelease pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T017",
+      "concept": "Every number has a family",
+      "narration": "Learn these nine building blocks and forty more lessons unlock before you.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "colorFlood",
+      "recipe": "reactionBurst",
+      "focusMoment": {
+        "variant": "pulseRing",
+        "cue": {
+          "word": "unlock",
+          "rule": "punch"
+        },
+        "color": "#427BFF",
+        "intensity": 0.85
+      },
+      "visuals": {
+        "description": "Nine bright Level 1 blocks lock into a clean square foundation, launching a vibrant wave of glowing course tiles upward.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pullBack"
+        ],
+        "when": "On unlock.",
+        "why": "Show the full 44-lesson staircase blooming upward above the base."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "unlock",
+            "moment": "Soft tactile chime lands with unlock."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "unlock",
+          "rule": "punch",
+          "visual": "Nine bright Level 1 blocks lock into a clean square foundation, launching a vibrant wave of glowing course tiles upward."
+        }
+      ],
+      "wowFactor": "Seeing all nine blocks physically unlock the rest of maths creates real excitement.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Transition from individual tools out to the grand course overview."
+      },
+      "transitions": {
+        "in": {
+          "type": "slashForward",
+          "motivation": "Transition from individual tools out to the grand course overview."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Nine compact foundation blocks snapping together.",
+        "compositionEnd": "Radiant staircase of levels blooming upward across the portrait canvas.",
+        "elements": [
+          {
+            "id": "hero-t017",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on the word unlock.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "unlock"
+            }
+          },
+          {
+            "id": "label-t017",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on unlock for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "unlock"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "unlock"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime sound mirrors the physical landing on unlock."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "pinRelease": "pinRelease pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T018",
+      "concept": "Every number has a family",
+      "narration": "Algebra, geometry, trigonometry and calculus all stand on this quiet foundation.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "foundation",
+          "rule": "punch"
+        },
+        "color": "#65D79D",
+        "intensity": 0.9
+      },
+      "visuals": {
+        "description": "Luminous dark studio ending: Algebra, Geometry, Trig, and Calculus float cleanly atop a calm glowing Level 1 foundation tag.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pushIn"
+        ],
+        "when": "On foundation.",
+        "why": "End warmly and steadily on the core brand promise."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "foundation",
+            "moment": "Soft tactile chime lands with foundation."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "foundation",
+          "rule": "punch",
+          "visual": "Luminous dark studio ending: Algebra, Geometry, Trig, and Calculus float cleanly atop a calm glowing Level 1 foundation tag."
+        }
+      ],
+      "wowFactor": "DNYX luminous dark ending turns the whole course roadmap into one calm invitation.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Same unlocked staircase darkens gracefully so the luminous closing foundation tag glows cleanly."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Wide staircase dims toward calm studio black #111114.",
+        "compositionEnd": "Crisp luminous closing tag inviting learners to begin Level 1.",
+        "elements": [
+          {
+            "id": "hero-t018",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word foundation.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "foundation"
+            }
+          },
+          {
+            "id": "label-t018",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on foundation for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "foundation"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "foundation"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime sound mirrors the physical landing on foundation."
+          }
+        ],
+        "motifs": {
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    }
+  ]
+}
