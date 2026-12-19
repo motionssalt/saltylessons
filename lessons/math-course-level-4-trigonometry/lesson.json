@@ -1,0 +1,2896 @@
+{
+  "title": "Mathematics from zero: Level four, trigonometry",
+  "theme": "light",
+  "accent": "violetCyan",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "adrian",
+  "voice_choice_reason": "Adrian provides calm, measured clarity well suited to angle ratios, exact radical values, and trigonometric identities.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 1
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Introduction to trigonometry",
+        "concept": "Introduction to trigonometry",
+        "beatIds": [
+          "B001",
+          "B002",
+          "B003",
+          "B004",
+          "B005",
+          "B006"
+        ],
+        "seconds": 37.65,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "lighthouse-beam-triangle-rig",
+          "why_this_visual": "A rotating lighthouse beam projecting onto a cliff wall makes opposite, adjacent, and hypotenuse unmistakable."
+        },
+        "beats": [
+          {
+            "text": "Trigonometry studies the hidden link between angles and side lengths inside right triangles.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          },
+          {
+            "text": "Picture a lighthouse beam tilting upward against a steep cliff wall.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          },
+          {
+            "text": "The longest slanted beam is the hypotenuse, the flat ground is adjacent, and the cliff height is opposite.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          },
+          {
+            "text": "Sine divides opposite by hypotenuse, measuring how steeply the triangle climbs.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          },
+          {
+            "text": "Cosine divides adjacent by hypotenuse, measuring how far the triangle reaches forward.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B005"
+            ]
+          },
+          {
+            "text": "Tangent divides opposite by adjacent, matching the slope straight up the cliff.",
+            "actions": [
+              8,
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Angles lock to sides",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "angles"
+            ],
+            "beatId": "B001",
+            "cue": {
+              "word": "angles",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights angles crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B001",
+            "cue": {
+              "word": "angles",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "A cyan right triangle glows softly on a dark stu",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s0-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "A cyan right triangle glows softly on a dark studio backdrop.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B002",
+            "cue": {
+              "word": "lighthouse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "A glowing beam cuts across fog creating a clear ",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s0-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A glowing beam cuts across fog creating a clear right triangle with theta at the base.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B003",
+            "cue": {
+              "word": "opposite",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "Three clean brackets tag Opposite, Adjacent, and",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s0-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three clean brackets tag Opposite, Adjacent, and Hypotenuse around angle theta.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B004",
+            "cue": {
+              "word": "sine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "Opposite and hypotenuse wire smoothly into the s",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s0-b3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Opposite and hypotenuse wire smoothly into the sine fraction.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sin\\theta = \\frac{O}{H}",
+            "steady": true,
+            "beatId": "B004",
+            "cue": {
+              "word": "sine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sine is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B005",
+            "cue": {
+              "word": "cosine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "Adjacent and hypotenuse link directly into the c",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s0-b4",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Adjacent and hypotenuse link directly into the cosine fraction.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\cos\\theta = \\frac{A}{H}",
+            "steady": true,
+            "beatId": "B005",
+            "cue": {
+              "word": "cosine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cosine is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B006",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "Opposite over adjacent highlights the vertical-t",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s0-b5",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Opposite over adjacent highlights the vertical-to-horizontal rise.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\tan\\theta = \\frac{O}{A}",
+            "steady": true,
+            "beatId": "B006",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as tangent is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#22D3EE",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Remembering SOH CAH TOA",
+        "concept": "Introduction to trigonometry",
+        "step": true,
+        "beatIds": [
+          "B007",
+          "B008"
+        ],
+        "seconds": 13.62,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "lighthouse-beam-triangle-rig",
+          "why_this_visual": "A rotating lighthouse beam projecting onto a cliff wall makes opposite, adjacent, and hypotenuse unmistakable."
+        },
+        "beats": [
+          {
+            "text": "Put all three initials together to get the friendly memory key: soh cah toa.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B007"
+            ]
+          },
+          {
+            "text": "Watch that ratio trace across time and you generate a smooth repeating sine wave.",
+            "actions": [
+              3
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "SOH - CAH - TOA",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "soh"
+            ],
+            "beatId": "B007",
+            "cue": {
+              "word": "initials",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights initials crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "B007",
+            "cue": {
+              "word": "initials",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO TRIGONOMETRY",
+              "title": "Three crisp ratio cards snap side by side spelli",
+              "items": [
+                "SOH: O/H",
+                "CAH: A/H",
+                "TOA: O/A",
+                "Angle θ"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s1-b0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three crisp ratio cards snap side by side spelling SOH, CAH, TOA.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{SOH}\\;\\text{CAH}\\;\\text{TOA}",
+            "steady": true,
+            "beatId": "B007",
+            "cue": {
+              "word": "initials",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as initials is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "sinewave",
+            "beatId": "B008",
+            "cue": {
+              "word": "wave",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "chime",
+            "enacts": "A translucent 3D sine wave surface ripples calmly in studio lighting.",
+            "keepBright": true,
+            "seconds": 1
+          }
+        ],
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 7.31,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#7C5CFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Special angles",
+        "concept": "Special angles",
+        "beatIds": [
+          "B009",
+          "B010",
+          "B011",
+          "B012",
+          "B013"
+        ],
+        "seconds": 44.21,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "zoomFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "stained-glass-special-angle-clock",
+          "why_this_visual": "Five calibrated wedges around a quarter circle let exact special-angle values stay visible without a calculator."
+        },
+        "beats": [
+          {
+            "text": "Five special angles appear everywhere in science and design: zero, thirty, forty five, sixty, and ninety degrees.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          },
+          {
+            "text": "At zero degrees, sine is zero, cosine is one, and tangent is zero.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          },
+          {
+            "text": "At thirty degrees, sine climbs to one half, cosine sits at root three over two, and tangent is one over root three.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B011"
+            ]
+          },
+          {
+            "text": "At forty five degrees, opposite equals adjacent, so sine and cosine match at one over root two and tangent equals one.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B012"
+            ]
+          },
+          {
+            "text": "At sixty degrees, sine and cosine trade places: root three over two and one half, with tangent root three.",
+            "actions": [
+              8,
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Five exact angles",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "angles"
+            ],
+            "beatId": "B009",
+            "cue": {
+              "word": "angles",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights angles crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B009",
+            "cue": {
+              "word": "angles",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Five bright wedges fan cleanly across a quarter-",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s2-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Five bright wedges fan cleanly across a quarter-circle clock face.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B010",
+            "cue": {
+              "word": "zero",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Flat baseline row locks 0, 1, 0 neatly on the an",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s2-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Flat baseline row locks 0, 1, 0 neatly on the angle strip.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "0^\\circ:\\;0,\\;1,\\;0",
+            "steady": true,
+            "beatId": "B010",
+            "cue": {
+              "word": "zero",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as zero is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B011",
+            "cue": {
+              "word": "thirty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Thirty-degree wedge highlights cleanly beside ex",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s2-b2",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Thirty-degree wedge highlights cleanly beside exact radical fractions.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "30^\\circ:\\;\\tfrac{1}{2},\\;\\tfrac{\\sqrt{3}}{2}",
+            "steady": true,
+            "beatId": "B011",
+            "cue": {
+              "word": "thirty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as thirty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B012",
+            "cue": {
+              "word": "forty",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Symmetric half-right triangle glows confirming t",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s2-b3",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Symmetric half-right triangle glows confirming tangent equals exactly one.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "45^\\circ:\\;\\tan45^\\circ=1",
+            "steady": true,
+            "beatId": "B012",
+            "cue": {
+              "word": "forty",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as forty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "B013",
+            "cue": {
+              "word": "sixty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Two fraction cards literally flip positions betw",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s2-b4",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two fraction cards literally flip positions between thirty and sixty degrees.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "60^\\circ:\\;\\tfrac{\\sqrt{3}}{2},\\;\\tfrac{1}{2}",
+            "steady": true,
+            "beatId": "B013",
+            "cue": {
+              "word": "sixty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sixty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 25.55,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#22D3EE",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Why tangent ninety is undefined",
+        "concept": "Special angles",
+        "step": true,
+        "beatIds": [
+          "B014",
+          "B015",
+          "B016"
+        ],
+        "seconds": 20.89,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "zoomFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "stained-glass-special-angle-clock",
+          "why_this_visual": "Five calibrated wedges around a quarter circle let exact special-angle values stay visible without a calculator."
+        },
+        "beats": [
+          {
+            "text": "At ninety degrees, sine peaks at one and cosine falls all the way down to zero.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B014"
+            ]
+          },
+          {
+            "text": "Because tangent divides by cosine, dividing one by zero makes tangent ninety undefined.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B015"
+            ]
+          },
+          {
+            "text": "Learn those five rows once and you read exact trigonometry without touching a calculator.",
+            "actions": [
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Vertical edge at 90°",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "edge"
+            ],
+            "beatId": "B014",
+            "cue": {
+              "word": "peaks",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights peaks crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B014",
+            "cue": {
+              "word": "peaks",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Vertical ray stands straight up showing zero hor",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s3-b0",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Vertical ray stands straight up showing zero horizontal run.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "90^\\circ:\\;\\sin=1,\\;\\cos=0",
+            "steady": true,
+            "beatId": "B014",
+            "cue": {
+              "word": "peaks",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as peaks is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B015",
+            "cue": {
+              "word": "undefined",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Warning rose marker highlights division by zero ",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s3-b1",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Warning rose marker highlights division by zero along the vertical wall.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\tan 90^\\circ = \\text{undefined}",
+            "steady": true,
+            "beatId": "B015",
+            "cue": {
+              "word": "undefined",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as undefined is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B016",
+            "cue": {
+              "word": "exact",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "All five special-angle rows sweep cleanly under ",
+              "items": [
+                "0° & 90°",
+                "30°: 1/2",
+                "45°: 1/√2",
+                "60°: √3/2"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s3-b2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "All five special-angle rows sweep cleanly under a luminous violet light.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "lightSweep",
+          "start": 14.58,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#7C5CFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Trigonometric identities",
+        "concept": "Trigonometric identities",
+        "beatIds": [
+          "B017",
+          "B018",
+          "B019",
+          "B020"
+        ],
+        "seconds": 23.1,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "interlocking-brass-ratio-gears",
+          "why_this_visual": "Four meshing identities stay permanently locked together regardless of which angle you dial in."
+        },
+        "beats": [
+          {
+            "text": "A trigonometric identity stays permanently true for every angle you substitute.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B017"
+            ]
+          },
+          {
+            "text": "Place a right triangle with hypotenuse one inside a circle, and Pythagoras immediately speaks.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B018"
+            ]
+          },
+          {
+            "text": "Sine squared theta plus cosine squared theta always equals exactly one.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B019"
+            ]
+          },
+          {
+            "text": "Second, tangent theta always equals sine theta divided by cosine theta.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B020"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Always true for every angle",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "every"
+            ],
+            "beatId": "B017",
+            "cue": {
+              "word": "identity",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights identity crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B017",
+            "cue": {
+              "word": "identity",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Four interlocking gear badges lock smoothly toge",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s4-b0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Four interlocking gear badges lock smoothly together in constant motion.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B018",
+            "cue": {
+              "word": "circle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Radius-one hypotenuse locks inside a sleek circl",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s4-b1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Radius-one hypotenuse locks inside a sleek circle with sine vertical and cosine flat.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B019",
+            "cue": {
+              "word": "equals",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Master identity gleams brightly on studio black ",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s4-b2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Master identity gleams brightly on studio black above the unit circle.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sin^2\\theta+\\cos^2\\theta=1",
+            "steady": true,
+            "beatId": "B019",
+            "cue": {
+              "word": "equals",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as equals is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B020",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Fraction bracket aligns sine directly over cosin",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s4-b3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Fraction bracket aligns sine directly over cosine collapsing to tangent.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}",
+            "steady": true,
+            "beatId": "B020",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as tangent is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 12.74,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#22D3EE",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Deriving the secant and cosecant identitie",
+        "concept": "Trigonometric identities",
+        "step": true,
+        "beatIds": [
+          "B021",
+          "B022",
+          "B023",
+          "B024"
+        ],
+        "seconds": 24.48,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "interlocking-brass-ratio-gears",
+          "why_this_visual": "Four meshing identities stay permanently locked together regardless of which angle you dial in."
+        },
+        "beats": [
+          {
+            "text": "Divide the master identity by cosine squared theta across every single term.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B021"
+            ]
+          },
+          {
+            "text": "That immediately gives one plus tangent squared theta equals secant squared theta.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B022"
+            ]
+          },
+          {
+            "text": "Divide by sine squared instead to unlock one plus cotangent squared equals cosecant squared.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B023"
+            ]
+          },
+          {
+            "text": "With triangles, angles, waves, and identities ready, statistics and probability await next.",
+            "actions": [
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Two cousin identities",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "identities"
+            ],
+            "beatId": "B021",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights divide crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B021",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Each term cleanly splits over cosine squared.",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s5-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Each term cleanly splits over cosine squared.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B022",
+            "cue": {
+              "word": "secant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Clean simplification snaps directly to one plus ",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s5-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Clean simplification snaps directly to one plus tan squared equals sec squared.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "1+\\tan^2\\theta=\\sec^2\\theta",
+            "steady": true,
+            "beatId": "B022",
+            "cue": {
+              "word": "secant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as secant is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B023",
+            "cue": {
+              "word": "cosecant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Mirrored gear flips cleanly revealing one plus c",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s5-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Mirrored gear flips cleanly revealing one plus cot squared equals cosec squared.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "1+\\cot^2\\theta=\\operatorname{cosec}^2\\theta",
+            "steady": true,
+            "beatId": "B023",
+            "cue": {
+              "word": "cosecant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cosecant is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B024",
+            "cue": {
+              "word": "probability",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIGONOMETRIC IDENTITIES",
+              "title": "Luminous closing card marks Level 4 Trigonometry",
+              "items": [
+                "sin²+cos²=1",
+                "tan=sin/cos",
+                "1+tan²=sec²",
+                "1+cot²=cosec²"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-l-s5-b3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card marks Level 4 Trigonometry complete and opens Level 5.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 19.09,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#7C5CFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "Connect angles to waves",
+        "concept": "Connect angles to waves",
+        "beatIds": [
+          "T001"
+        ],
+        "seconds": 5.89,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-4-trigonometry-teaser-s1",
+          "why_this_visual": "Dark stage illuminates a right triangle rippling smoothly into a wave."
+        },
+        "beats": [
+          {
+            "text": "Every wave, bridge cable, and orbit hides a simple right triangle inside.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "T001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Angles unlock waves",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "unlock"
+            ],
+            "beatId": "T001",
+            "cue": {
+              "word": "triangle",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights triangle crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "torus",
+            "beatId": "T001",
+            "cue": {
+              "word": "triangle",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "allowOverlap": true,
+            "sfx": "chime",
+            "enacts": "A sleek 3D torus orbit ring glows gently behind a crisp right triangle.",
+            "keepBright": true,
+            "seconds": 1
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#22D3EE",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Connect angles to waves",
+        "concept": "Connect angles to waves",
+        "beatIds": [
+          "T002",
+          "T003",
+          "T004",
+          "T005"
+        ],
+        "seconds": 20.32,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-4-trigonometry-teaser-s2",
+          "why_this_visual": "Three clean brackets tag the glowing triangle sides."
+        },
+        "beats": [
+          {
+            "text": "Tilt a lighthouse beam upward and name opposite, adjacent, and hypotenuse.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T002"
+            ]
+          },
+          {
+            "text": "Sine divides opposite by hypotenuse to measure how steep the climb feels.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T003"
+            ]
+          },
+          {
+            "text": "Cosine measures forward reach, dividing adjacent by hypotenuse cleanly.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T004"
+            ]
+          },
+          {
+            "text": "Tangent pairs opposite over adjacent to match pure slope.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T005"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "T002",
+            "cue": {
+              "word": "lighthouse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "RIGHT TRIANGLES",
+              "title": "Three clean brackets tag the glowing triangl",
+              "items": [
+                "RIGHT TRIANGLES"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s1-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three clean brackets tag the glowing triangle sides.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "T003",
+            "cue": {
+              "word": "sine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "SINE",
+              "title": "Opposite over hypotenuse lights cyan.",
+              "items": [
+                "SINE"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s1-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Opposite over hypotenuse lights cyan.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sin\\theta = O/H",
+            "steady": true,
+            "beatId": "T003",
+            "cue": {
+              "word": "sine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sine is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "T004",
+            "cue": {
+              "word": "cosine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "COSINE",
+              "title": "Adjacent over hypotenuse slides into place.",
+              "items": [
+                "COSINE"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s1-b2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Adjacent over hypotenuse slides into place.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\cos\\theta = A/H",
+            "steady": true,
+            "beatId": "T004",
+            "cue": {
+              "word": "cosine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cosine is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "T005",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "TANGENT",
+              "title": "Rise over run wires together cleanly.",
+              "items": [
+                "TANGENT"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s1-b3",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Rise over run wires together cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\tan\\theta = O/A",
+            "steady": true,
+            "beatId": "T005",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as tangent is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Connect angles to waves",
+        "concept": "Connect angles to waves",
+        "beatIds": [
+          "T006",
+          "T007"
+        ],
+        "seconds": 11.32,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-4-trigonometry-teaser-s6",
+          "why_this_visual": "Luminous SOH CAH TOA trio glows across studio black."
+        },
+        "beats": [
+          {
+            "text": "Keep all three together with one tiny phrase: soh cah toa.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "T006"
+            ]
+          },
+          {
+            "text": "Watch sine stretch through three dimensional space as a smooth repeating wave.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T007"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T006",
+            "cue": {
+              "word": "phrase",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MEMORY KEY",
+              "title": "Luminous SOH CAH TOA trio glows across studi",
+              "items": [
+                "MEMORY KEY"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s2-b0",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous SOH CAH TOA trio glows across studio black.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{SOH}\\;\\text{CAH}\\;\\text{TOA}",
+            "steady": true,
+            "beatId": "T006",
+            "cue": {
+              "word": "phrase",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as phrase is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "sinewave",
+            "beatId": "T007",
+            "cue": {
+              "word": "wave",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "Translucent 3D sine wave surface ripples calmly.",
+            "keepBright": true,
+            "seconds": 1
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#7C5CFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Connect angles to waves",
+        "concept": "Connect angles to waves",
+        "beatIds": [
+          "T008",
+          "T009",
+          "T010",
+          "T011"
+        ],
+        "seconds": 23.1,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-4-trigonometry-teaser-s8",
+          "why_this_visual": "Five fanned angle cards lock exact radical values."
+        },
+        "beats": [
+          {
+            "text": "Lock down exact values for zero, thirty, forty five, sixty, and ninety degrees.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T008"
+            ]
+          },
+          {
+            "text": "At forty five degrees, opposite matches adjacent so tangent equals exactly one.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
+          },
+          {
+            "text": "Notice thirty and sixty simply trade sine and cosine back and forth.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T010"
+            ]
+          },
+          {
+            "text": "At ninety degrees cosine drops to zero, turning tangent undefined.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T011"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "T008",
+            "cue": {
+              "word": "exact",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "SPECIAL ANGLES",
+              "title": "Five fanned angle cards lock exact radical v",
+              "items": [
+                "SPECIAL ANGLES"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s3-b0",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Five fanned angle cards lock exact radical values.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "T009",
+            "cue": {
+              "word": "matches",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "45° SYMMETRY",
+              "title": "Symmetric half-square highlights tan 45° = 1",
+              "items": [
+                "45° SYMMETRY"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s3-b1",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Symmetric half-square highlights tan 45° = 1.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\tan 45^\\circ = 1",
+            "steady": true,
+            "beatId": "T009",
+            "cue": {
+              "word": "matches",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as matches is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "T010",
+            "cue": {
+              "word": "trade",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "30° ↔ 60°",
+              "title": "Half and root-three-halves trade cleanly on ",
+              "items": [
+                "30° ↔ 60°"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s3-b2",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Half and root-three-halves trade cleanly on flip.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "T011",
+            "cue": {
+              "word": "undefined",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "90° LIMIT",
+              "title": "Vertical edge flags division by zero.",
+              "items": [
+                "90° LIMIT"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s3-b3",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Vertical edge flags division by zero.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Connect angles to waves",
+        "concept": "Connect angles to waves",
+        "beatIds": [
+          "T012",
+          "T013",
+          "T014",
+          "T015",
+          "T016"
+        ],
+        "seconds": 26.68,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-4-trigonometry-teaser-s12",
+          "why_this_visual": "Unit circle wraps smoothly around the right triangle."
+        },
+        "beats": [
+          {
+            "text": "Then place the triangle on a circle of radius one to reveal one giant law.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T012"
+            ]
+          },
+          {
+            "text": "Sine squared plus cosine squared always sums cleanly to one.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T013"
+            ]
+          },
+          {
+            "text": "Divide once for secant squared and again for cosecant squared.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T014"
+            ]
+          },
+          {
+            "text": "Three focused lessons turn trigonometry from memorising into seeing.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T015"
+            ]
+          },
+          {
+            "text": "Step inside Level four and unlock the language of waves.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "T012",
+            "cue": {
+              "word": "circle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "IDENTITIES",
+              "title": "Unit circle wraps smoothly around the right ",
+              "items": [
+                "IDENTITIES"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s4-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Unit circle wraps smoothly around the right triangle.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T013",
+            "cue": {
+              "word": "sums",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MASTER IDENTITY",
+              "title": "Master identity gleams cleanly on studio bla",
+              "items": [
+                "MASTER IDENTITY"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s4-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Master identity gleams cleanly on studio black.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sin^2\\theta+\\cos^2\\theta=1",
+            "steady": true,
+            "beatId": "T013",
+            "cue": {
+              "word": "sums",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sums is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "T014",
+            "cue": {
+              "word": "secant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "DERIVED RULES",
+              "title": "Interlocking gears reveal both derived ident",
+              "items": [
+                "DERIVED RULES"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s4-b2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Interlocking gears reveal both derived identities.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "T015",
+            "cue": {
+              "word": "seeing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "3 CORE LESSONS",
+              "title": "Three bright Level 4 badges glow neatly.",
+              "items": [
+                "3 CORE LESSONS"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s4-b3",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three bright Level 4 badges glow neatly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Unlock the language of waves",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "waves"
+            ],
+            "beatId": "T016",
+            "cue": {
+              "word": "waves",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights waves crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T016",
+            "cue": {
+              "word": "waves",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "START LEVEL 4",
+              "title": "Luminous closing card invites viewers into L",
+              "items": [
+                "START LEVEL 4"
+              ]
+            },
+            "carryId": "math-course-level-4-trigonometry-t-s4-b4",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card invites viewers into Level 4.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 7.77,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#22D3EE",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ]
+  }
+}
