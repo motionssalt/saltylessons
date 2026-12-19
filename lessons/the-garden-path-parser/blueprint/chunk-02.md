@@ -42,7 +42,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Start:** Solid SUBJECT and VERB annotations anchor the left half of the rail.
 
-**End:** Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label.
+**End:** Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.
 
 **Choreography:** pan on *object*. Lead with the edge nearest the verb and allow the far edge to answer a few frames later. arcingLift → arcAway.
 
@@ -64,7 +64,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 ### B014 — What changed is which group owns each word.
 
-**Start:** The numbered references remain low-contrast below the three syntax roles.
+**Start:** The five numbered references remain low-contrast below the three syntax roles.
 
 **End:** Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.
 

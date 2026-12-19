@@ -533,3 +533,7 @@ Repository API returned HTTP 200 and the maintained `main` checkpoint cloned cle
 ### 2026-12-19T01:32:17Z — Garden-path chunk 01 cold review
 
 Moved the visor reveal ahead of the quoted sentence so the five lowercase tiles are steady before they are read. Kept the provisional noun stamp beneath the word, and isolated the empty verb socket from the printed rail.
+
+### 2026-12-19T01:32:30Z — Garden-path plan assembled
+
+Cold review kept OBJECT to the right of the stationary VERB and allowed a separate quiet read of all five fixed words. Checked the raised latch and relocated pin at the chunk break, then the peak-to-hold energy change after the role flip. The canonical assembly, per-chunk history and full plan gate passed (2 chunks, 16 beats).

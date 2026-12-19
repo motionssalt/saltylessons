@@ -389,7 +389,7 @@
       "energy": "high",
       "signatureMoment": false,
       "visuals": {
-        "description": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label.",
+        "description": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
         "drawOrder": [
           "printed word rail",
           "object bracket"
@@ -444,7 +444,7 @@
       "status": "planned",
       "plan": {
         "compositionStart": "Solid SUBJECT and VERB annotations anchor the left half of the rail.",
-        "compositionEnd": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label.",
+        "compositionEnd": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
         "elements": [
           {
             "id": "word-rail",
@@ -682,7 +682,7 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "The numbered references remain low-contrast below the three syntax roles.",
+        "compositionStart": "The five numbered references remain low-contrast below the three syntax roles.",
         "compositionEnd": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
         "elements": [
           {
