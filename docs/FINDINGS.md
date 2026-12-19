@@ -645,3 +645,6 @@ About to: set camera on the scene_change scenes (scene 4 punchIn, 5 whipPan left
 
 ### 2026-12-19 (pass 3 agent) — chunk-01 re-reviewed with new cameras (run 50471052262)
 Stills read cold: B006 whip shows true motion blur then settles; B008 rack focus blur resolves inside the diamondBloom mask; B005 punch-in has eased out by the mid still. REVIEW.json rewritten with write-chunk-review.mjs. Dispatching chunk-02 next.
+
+### 2026-12-19 (pass 3 agent) — Draft 50472114873 approved; final dispatched
+Camera modes confirmed in the draft motion report (punchIn, whipPan x2, rackFocus). Audio identical to the previous draft (cache hits 16, 0 API calls). Approval recorded against the new lesson.json SHA. Note: each shell call is limited to 300 s, so poll Actions in slices of under 4 minutes; a single long poll loop killed one call but the pushed work and the dispatched run were unaffected.

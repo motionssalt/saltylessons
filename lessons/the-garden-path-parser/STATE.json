@@ -44,14 +44,14 @@
   },
   "approvals": {
     "long": {
-      "lessonSha256": "6b45e6b48e9e8594ac006e12145dc55c82d0ab85f968210b79211ad59083f9b4",
-      "draftRun": "50463674707",
+      "lessonSha256": "79a132dcd61dbc2b11b4a17548d2efac65cb1e38547a560cfc30e8025c299a7a",
+      "draftRun": "50472114873",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
       "sync": true,
-      "notes": "Full draft 50463674707 after B014/B013 fix and camera moves on scenes 0 and 13: 99.4 s, mix -14.2 LUFS, TP -2.99 dBFS, music -24.6 dB under speech, sfx -18.5 dB vs voice peak, 10 kinetic words, 2 impacts. Chunk stills (runs 50462436673, 50463104524) read cold: B014 owner colours and guides now visible. Weak: stillness still up to 4.33 s in scenes 0,1,4,5,7 (events per scene, not fixed), lower third of the canvas empty, B016 dots touch bracket lines."
+      "notes": "Full draft 50472114873 with new camera language: punchIn (scene 4), whipPan left (5), rackFocus (7), whipPan right (8); motion report confirms all four modes rendered. 99.4 s, mix -14.2 LUFS, TP -2.99 dBFS, music -24.6 dB under speech, sfx -18.5 dB vs voice peak, 10 kinetic words, 2 impacts, audio unchanged. Chunk stills (runs 50471052262, 50471569084) read cold: whip blur and rack-focus blur resolve to sharp text before any working text is read. Weak: stillness still up to 4.33 s (events per scene), lower third of canvas empty, whip plus mask on the same boundary is busy for under 0.6 s."
     }
   },
   "round6": {
