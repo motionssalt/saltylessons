@@ -1118,6 +1118,65 @@ function LayoutMorph({ s, a, w, h, t }) {
   );
 }
 
+
+// ---------- bags: canvas bags tip over and spill equal groups of oranges (multiplication as repeated groups) ----------
+function Bags({ s, a, w, h, t }) {
+  const groups = Math.max(1, Math.min(6, Math.round(a.groups ?? 3)));
+  const per = Math.max(1, Math.min(8, Math.round(a.per ?? 4)));
+  const show = s.show ?? groups;
+  const spill = clamp(s.spill ?? 0);
+  const tag = clamp(s.tag ?? 0);
+  const hl = Math.round(s.hl ?? -1);
+  const slot = w / groups;
+  const bw = Math.min(slot * 0.62, 230), bh = bw * 0.86;
+  const r = Math.min(bw * 0.17, 34);
+  const bagY = h * 0.1;
+  const colsN = Math.min(2, per), rowsN = Math.ceil(per / colsN);
+  return (
+    <g>
+      {Array.from({ length: groups }, (_, i) => {
+        const cx = slot * (i + 0.5);
+        const u = popIn(clamp(show - i));
+        if (u <= 0.01) return null;
+        const sp = clamp(spill * (1 + 0.28 * (groups - 1)) - i * 0.28);
+        const tip = Math.sin(Math.PI * clamp(sp * 1.15)) * 16 * (i % 2 ? -1 : 1);
+        const lit = i === hl;
+        return (
+          <g key={`bag${i}`}>
+            <g transform={`translate(${cx} ${bagY + bh * 0.5}) rotate(${tip}) scale(${u} ${u * (1 - 0.05 * Math.sin(Math.PI * clamp(sp * 2)))}) translate(${-cx} ${-(bagY + bh * 0.5)})`}>
+              <path d={`M${cx - bw * 0.3} ${bagY + 4} Q${cx} ${bagY - bh * 0.34} ${cx + bw * 0.3} ${bagY + 4}`} fill="none" stroke={theme.ink} strokeWidth={SW} strokeLinecap="round" />
+              <path d={`M${cx - bw * 0.36} ${bagY} L${cx + bw * 0.36} ${bagY} L${cx + bw * 0.5} ${bagY + bh} Q${cx} ${bagY + bh * 1.07} ${cx - bw * 0.5} ${bagY + bh} Z`} fill={lit ? theme.goldFill : theme.surface2} stroke={lit ? theme.gold : theme.ink} strokeWidth={lit ? SW + 1 : SW} strokeLinejoin="round" />
+              <path d={`M${cx - bw * 0.3} ${bagY + bh * 0.26} L${cx + bw * 0.3} ${bagY + bh * 0.26}`} stroke={theme.shadowInk} strokeWidth={SW} strokeLinecap="round" />
+            </g>
+            {Array.from({ length: per }, (_, j) => {
+              const k = clamp(sp * (per + 1.4) - j * 0.9);
+              if (k <= 0.01) return null;
+              const c = j % colsN, rw = Math.floor(j / colsN);
+              const tx = cx + (c - (colsN - 1) / 2) * r * 2.35;
+              const ty = bagY + bh + 34 + r + rw * r * 2.35;
+              const ex = popIn(k);
+              const x = lerp(cx + (j % 2 ? 10 : -10), tx, ex);
+              const y = lerp(bagY + bh * 0.9, ty, ex) - Math.sin(Math.PI * Math.min(1, k)) * 26;
+              return (
+                <g key={j} transform={`translate(${x} ${y}) rotate(${(1 - ex) * 140})`}>
+                  <circle r={r} fill={theme.goldFill} stroke={theme.gold} strokeWidth={SW} />
+                  <path d={`M0 ${-r} q${r * 0.5} ${-r * 0.55} ${r * 0.8} ${-r * 0.3}`} fill="none" stroke={theme.green} strokeWidth={SW} strokeLinecap="round" />
+                </g>
+              );
+            })}
+            {tag > 0.02 && (
+              <g opacity={tag} transform={`translate(0 ${(1 - tag) * 12})`}>
+                <T x={cx} y={bagY + bh + 34 + r * 2 + rowsN * r * 2.35 + 34} size={48} weight={700} fill={theme.goldText} font={FONTS.display}>{a.tag ?? String(per)}</T>
+              </g>
+            )}
+          </g>
+        );
+      })}
+      {a.label && <T x={w / 2} y={h - 10} size={42} weight={600} fill={theme.muted}>{a.label}</T>}
+    </g>
+  );
+}
+
 export const GENERATORS = {
   chips: Chips,
   meter: Meter,
@@ -1136,6 +1195,7 @@ export const GENERATORS = {
   matrixwarp: MatrixWarp,
   comparisonbridge: ComparisonBridge,
   layoutmorph: LayoutMorph,
+  bags: Bags,
 };
 export const GEN_NAMES = Object.keys(GENERATORS);
 

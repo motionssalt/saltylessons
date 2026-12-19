@@ -81,3 +81,13 @@ test('layoutmorph renders pieces in both layouts with dimension rulers >= 26px',
   assert.notEqual(heap, done);
   for (const mm of (heap + done).matchAll(/font-size=\"(\d+(?:\.\d+)?)\"/g)) assert.ok(Number(mm[1]) >= 26, `font ${mm[1]}`);
 });
+
+test('bags generator tips bags, spills groups of oranges and tags the group size >= 26px', () => {
+  assert.ok(GEN_NAMES.includes('bags'));
+  const closed = draw('bags', { groups: 3, per: 4 }, { show: 3, spill: 0, tag: 0 });
+  const spilled = draw('bags', { groups: 3, per: 4 }, { show: 3, spill: 1, tag: 1 });
+  assert.equal((closed.match(/<circle/g) || []).length, 0);
+  assert.equal((spilled.match(/<circle/g) || []).length, 12);
+  assert.ok(spilled.includes('>4<'));
+  for (const m of spilled.matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
+});
