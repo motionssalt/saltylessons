@@ -529,3 +529,7 @@ Reviewed the second chunk against the first: the tip marks repeat without promis
 ### 2026-12-19T01:31:06Z — Round 6 proof continuation
 
 Repository API returned HTTP 200 and the maintained `main` checkpoint cloned cleanly. Continue garden-path planning from its committed manifest, then implement and check proof sources. No approval or release will be recorded without its evidence.
+
+### 2026-12-19T01:32:17Z — Garden-path chunk 01 cold review
+
+Moved the visor reveal ahead of the quoted sentence so the five lowercase tiles are steady before they are read. Kept the provisional noun stamp beneath the word, and isolated the empty verb socket from the printed rail.

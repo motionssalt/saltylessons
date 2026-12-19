@@ -22,13 +22,13 @@
           "static"
         ],
         "when": "Start at once; settle before the reading hold.",
-        "why": "The visor holds behind the viewer until the instruction has landed; keep the word baseline still."
+        "why": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins."
       },
       "motion": {
         "techniques": [
           "stagger"
         ],
-        "feel": "The visor holds behind the viewer until the instruction has landed; keep the word baseline still."
+        "feel": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins."
       },
       "threeD": null,
       "transitions": {
@@ -58,6 +58,7 @@
           "visual": "reading visor"
         }
       ],
+      "wowFactor": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
@@ -107,7 +108,7 @@
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
             "timing": "Land the change on “once”; allow the unchanged words to be reread.",
-            "secondary": "The visor holds behind the viewer until the instruction has landed; keep the word baseline still.",
+            "secondary": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins.",
             "trigger": {
               "word": "once"
             }
@@ -184,6 +185,7 @@
           "visual": "noun stamp"
         }
       ],
+      "wowFactor": "The camera closes in just enough to reveal that the noun stamp is tentative, not an answer.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
@@ -310,6 +312,7 @@
           "visual": "three-word bracket"
         }
       ],
+      "wowFactor": "Track the thread from the determiner to the noun so the group closes on man, not on old.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
@@ -436,6 +439,7 @@
           "visual": "provisional tag"
         }
       ],
+      "wowFactor": "Pull back to keep the unassigned tiles in the same frame as the provisional label.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
@@ -689,6 +693,7 @@
           "visual": "five-slot checksum"
         }
       ],
+      "wowFactor": "Use the side glide along the five dots to draw attention to what did not change.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
@@ -815,6 +820,7 @@
           "visual": "removable boundary pin"
         }
       ],
+      "wowFactor": "Centre the gap, not the final word, and allow one small pin recoil before it settles.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
@@ -941,6 +947,7 @@
           "visual": "raised bracket latch"
         }
       ],
+      "wowFactor": "The raised latch creates a real open question: which earlier gap can take the pin?",
       "complexity": "medium",
       "status": "planned",
       "plan": {

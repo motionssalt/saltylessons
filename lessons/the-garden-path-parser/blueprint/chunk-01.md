@@ -8,7 +8,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **End:** The visor tucks upward, revealing all five lowercase word tiles without a grouping cue.
 
-**Choreography:** static on *once*. The visor holds behind the viewer until the instruction has landed; keep the word baseline still. railApproach → railDepart.
+**Choreography:** static on *once*. The visor uncovers the rail on once, then stops moving before the quoted sentence begins. railApproach → railDepart.
 
 **Boundary:** skylight. A top-down reveal narrows from all five tiles to the provisional annotation.
 
