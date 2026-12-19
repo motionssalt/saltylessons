@@ -57,7 +57,7 @@ export const DNYX_RECIPE_LIST = Object.freeze([
   'fringedHook',        // 42
 ]);
 
-const cardBg = () => (theme.isLight ? '#FFFFFF' : '#1A1B20');
+const cardBg = () => (theme.isLight ? '#FFFFFF' : '#131419');
 const cardStroke = () => (theme.isLight ? '#151517' : '#E6E9F0');
 const inkCol = () => theme.ink;
 const mutedCol = () => (theme.isLight ? '#383C45' : '#D5D9E2');
@@ -68,8 +68,8 @@ const mintCol = () => theme.mint ?? '#65D79D';
 function SoftCard({ x, y, w, h, rx = 20, fill, stroke, strokeWidth = 3.5, shadow = true, opacity = 1, children }) {
   return (
     <g opacity={opacity}>
-      {shadow && (
-        <rect x={x} y={y + 8} width={w} height={h} rx={rx} fill={theme.isLight ? 'rgba(21,21,23,0.14)' : 'rgba(255,255,255,0.10)'} />
+      {shadow && theme.isLight && (
+        <rect x={x} y={y + 8} width={w} height={h} rx={rx} fill="rgba(21,21,23,0.14)" />
       )}
       <rect x={x} y={y} width={w} height={h} rx={rx} fill={fill ?? cardBg()} stroke={stroke ?? cardStroke()} strokeWidth={strokeWidth} data-role="accent" />
       {children}
@@ -632,12 +632,12 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
         <g>
           {children.map((ch, i) => {
             const cyOff = (i - 1) * 126;
-            const pathP = Math.max(0.28, clamp((u - i * 0.06) / 0.30));
-            const nodeP = Math.max(0.72, clamp((u - 0.06 - i * 0.06) / 0.24));
+            const pathP = Math.max(0.45, clamp((u - i * 0.06) / 0.28));
+            const nodeP = Math.max(0.85, clamp((u - 0.04 - i * 0.06) / 0.22));
             const d = `M ${cx - 210} ${cy} C ${cx - 60} ${cy}, ${cx - 60} ${cy + cyOff}, ${cx + 90} ${cy + cyOff}`;
             return (
               <g key={i}>
-                <path d={d} fill="none" stroke={theme.isLight ? '#2B303A' : '#DCE0E8'} strokeOpacity={0.35} strokeWidth={3.5} />
+                <path d={d} fill="none" stroke={theme.isLight ? '#2B303A' : '#DCE0E8'} strokeOpacity={0.62} strokeWidth={3.5} />
                 <path d={d} fill="none" stroke={color2} strokeWidth={5} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - pathP} />
                 <g opacity={nodeP}>
                   <SoftCard x={cx + 90} y={cy + cyOff - 40} w={250} h={80} rx={20} stroke={i === 1 ? color : color2} strokeWidth={4}>
@@ -663,12 +663,16 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
       const target = params.value ?? 100;
       const suffix = params.suffix ?? '%';
       const val = Math.round(target * eo);
+      const mcFill = theme.isLight ? '#151517' : '#FAFAFA';
+      const mcInk = theme.isLight ? '#FAFAFA' : '#111114';
+      const mcSub = theme.isLight ? '#FAFAFA' : '#151517';
       return (
-        <SoftCard x={cx - 280} y={cy - 125} w={560} h={250} rx={32} stroke={color} strokeWidth={3}>
-          <text x={cx} y={cy + 12} textAnchor="middle" fill={color} fontFamily={FONTS.mono} fontSize={96} fontWeight="700">
+        <SoftCard x={cx - 300} y={cy - 134} w={600} h={268} rx={32} fill={mcFill} stroke={color} strokeWidth={5} shadow={false}>
+          <rect x={cx - 90} y={cy - 104} width={180} height={8} rx={4} fill={color} />
+          <text x={cx} y={cy + 16} textAnchor="middle" fill={mcInk} fontFamily={FONTS.mono} fontSize={100} fontWeight="700">
             {`${val}${suffix}`}
           </text>
-          <text x={cx} y={cy + 78} textAnchor="middle" fill={mutedCol()} fontFamily={FONTS.sans} fontSize={fitRecipeText(32, title, 500)} fontWeight="600">
+          <text x={cx} y={cy + 82} textAnchor="middle" fill={mcSub} fontFamily={FONTS.sans} fontSize={Math.max(28, fitRecipeText(32, title, 520))} fontWeight="700">
             {title}
           </text>
         </SoftCard>
@@ -940,12 +944,20 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
               </g>
             );
           })}
-          <g transform={`translate(${cx} ${cy}) scale(${0.65 + 0.35 * eo})`} opacity={Math.max(0.92, clamp((u - 0.04) / 0.22))}>
-            <circle r={96} fill="#151517" stroke={color} strokeWidth={6} />
-            <text y={11} textAnchor="middle" fill="#FAFAFA" fontFamily={FONTS.sans} fontSize={Math.max(28, fitRecipeText(34, label, 168, 0.54))} fontWeight="700">
-              {label}
-            </text>
-          </g>
+          {(() => {
+            const txt = String(label ?? '');
+            const fs = Math.max(28, fitRecipeText(34, txt, Math.min(w * 0.78, 660), 0.56));
+            const pw = Math.max(240, Math.min(w * 0.88, Math.ceil(txt.length * fs * 0.62) + 76));
+            return (
+              <g transform={`translate(${cx} ${cy}) scale(${0.68 + 0.32 * eo})`} opacity={Math.max(0.94, clamp((u - 0.04) / 0.22))}>
+                <SoftCard x={-pw / 2} y={-56} w={pw} h={112} rx={56} fill="#151517" stroke={color} strokeWidth={6} shadow={false}>
+                  <text y={11} textAnchor="middle" fill="#FAFAFA" fontFamily={FONTS.sans} fontSize={fs} fontWeight="700">
+                    {txt}
+                  </text>
+                </SoftCard>
+              </g>
+            );
+          })()}
         </g>
       );
     }

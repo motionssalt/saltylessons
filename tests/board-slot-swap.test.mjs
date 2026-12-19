@@ -20,8 +20,8 @@ test("dnyx-recipes.jsx keeps high-contrast plates and immediate node visibility 
   const src = readFileSync("engine/dnyx-recipes.jsx", "utf8");
   assert.match(src, /stroke=\{color\} strokeWidth=\{5\}/);
   assert.match(src, /Math\.max\(0\.92, eo\)/);
-  assert.match(src, /Math\.max\(0\.72, clamp/);
-  assert.match(src, /Math\.max\(0\.28, clamp/);
+  assert.match(src, /Math\.max\(0\.(72|85), clamp/);
+  assert.match(src, /Math\.max\(0\.(28|45), clamp/);
   const bsrc = readFileSync("engine/board.jsx", "utf8");
   assert.match(bsrc, /a\.kind !== 'write' && a\.kind !== 'kinetic'/);
 });
