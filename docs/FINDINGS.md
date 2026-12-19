@@ -733,3 +733,5 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
 - Not yet done: blueprint chunks, lesson.json, draft/final renders. Next step is recorded in BUILD_STATE.json math_course.queue.
 
 - Unit 1 blueprint: 12 chunks written and reviewed one commit each, assembled to BLUEPRINT.md and blueprint.json; plan gate passed after replacing hyphenated trigger words (the gate tokenizer splits on hyphens). Next: lesson.json build, teaser blueprint.
+
+- Draft run 50512676411 failed in forced alignment: Whisper split spoken decimals into ' 0' + '.5,' so 'point' vanished and only 79% of words matched. Fixed scripts/align.py expand_asr to glue a bare '.N' token onto the digits before it; unit test added in tests/test_align.py. Annotations are the only way to read CI errors from this sandbox (job log download is redirected to a blocked host).

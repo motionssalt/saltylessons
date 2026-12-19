@@ -64,3 +64,11 @@ class TestNumeralExpansion(unittest.TestCase):
             ("agreement", 4.1, 4.6), ("at", 4.6, 4.7), ("$1.80.", 4.7, 5.4),
         ])
         self.assertEqual(align.match_ratio(align.map_asr_to_script(words, asr, 5.5)), 1.0)
+
+
+class TestSplitDecimals(unittest.TestCase):
+    def test_whisper_split_decimal_keeps_point(self):
+        import align
+        asr = [(" like", 0, 1), (" 0", 1, 1.4), (".5,", 1.4, 1.8), (" 1", 1.8, 2.1), (".25,", 2.1, 2.6)]
+        words = [w for w, _, _ in align.expand_asr(asr)]
+        self.assertEqual(words, [" like", "zero", "point", "five", "one", "point", "two", "five"])

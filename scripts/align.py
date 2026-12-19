@@ -65,6 +65,16 @@ def expand_asr(asr):
     """Whisper writes '$80', '50%', '-3', 'twenty-five'; the script spells them ('eighty dollars', 'fifty percent', 'minus three').
     Expand currency, percentages, numbers, and hyphenated compounds into spoken words, splitting time evenly."""
     out = []
+    # Whisper can split "0.5" into " 0" + ".5,": glue a bare decimal fraction onto the digits before it
+    merged = []
+    for w, st, en in asr:
+        r = w.strip()
+        if merged and re.match(r"^\.\d+[.,;:!?]?$", r) and re.match(r"^[+\-\u2212\u2013]?\d+$", merged[-1][0].strip()):
+            pw, pst, _ = merged[-1]
+            merged[-1] = (pw.rstrip() + r, pst, en)
+        else:
+            merged.append((w, st, en))
+    asr = merged
     for w, st, en in asr:
         raw = w.strip().strip(".,;:!?\"'()")
         if not raw:
