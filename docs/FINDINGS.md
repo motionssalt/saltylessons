@@ -711,3 +711,8 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
 - Scanned all 648 tracked files + full git history (`git log --all -p`) for PATs, Cloudflare tokens/account IDs, Gemini/Fish/Freesound/OpenAI keys, private keys, passcodes, and personal emails.
 - Result: **0 live secrets** in current files or git history. Verified `docs/FIX_ROUND_7_PROMPT.md` has all credentials stripped.
 - Report saved to `reports/SECRET_SCAN.md`.
+
+
+## Complete Mathematics Course: scoping decision
+
+The input is a 44-lesson, six-level outline (about 14k characters) with `teaser: true`. Decision: build six per-level lessons (queue L1..L6 in BUILD_STATE.json) rather than one video. Reason: a single video would run 45+ minutes and need about 60 chunks and hundreds of beats, each separately reviewed and rendered. Every outline point stays covered and in order. Voice `sarah` for all levels (learner has little or no prior maths). Level 1 is built first.

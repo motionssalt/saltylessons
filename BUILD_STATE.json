@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T11:53:04Z",
+  "last_updated": "2026-12-19T12:52:05.014700Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -729,5 +729,120 @@
         "notes": "Scanned all 648 tracked files and full git history (git log --all -p). Zero live secrets, tokens, keys, passcodes, or personal emails found in repo or history. Wrote reports/SECRET_SCAN.md with placeholders only."
       }
     ]
+  },
+  "complete_mathematics_course": {
+    "status": "in_progress",
+    "branch": "course/complete-mathematics",
+    "source": "uploaded saltylessons-complete-mathematics-course.md (teaser: true, level: Any level)",
+    "decisions": [
+      {
+        "decision": "Split the 44-lesson course into six per-level lessons, built one after another, instead of one single video.",
+        "reason": "One video would need roughly 45+ minutes, about 60 chunks and several hundred beats; the length gate and the 20-60 s chunk rule make that one unreviewable lesson. Per-level lessons are each valid, shippable and every spoken word of the outline is still covered, in order."
+      },
+      {
+        "decision": "Voice: sarah for every level.",
+        "reason": "Learner has little or no prior maths; sarah is the bright, approachable, intuition-first voice. Same voice keeps the series consistent."
+      }
+    ],
+    "queue": [
+      {
+        "id": "L1",
+        "slug": "complete-mathematics-level-1-foundations",
+        "title": "Level 1 Mathematical Foundations (lessons 1-9)",
+        "status": "pending",
+        "steps": [
+          "script",
+          "blueprint chunks",
+          "blueprint assembled+plan gate",
+          "lesson.json build",
+          "local gates",
+          "draft render",
+          "cold review",
+          "final render"
+        ]
+      },
+      {
+        "id": "L2",
+        "slug": "complete-mathematics-level-2-algebra",
+        "title": "Level 2 Pre-Algebra and Algebra (lessons 10-19)",
+        "status": "pending",
+        "steps": [
+          "script",
+          "blueprint chunks",
+          "blueprint assembled+plan gate",
+          "lesson.json build",
+          "local gates",
+          "draft render",
+          "cold review",
+          "final render"
+        ]
+      },
+      {
+        "id": "L3",
+        "slug": "complete-mathematics-level-3-geometry",
+        "title": "Level 3 Geometry and Measurement (lessons 20-26)",
+        "status": "pending",
+        "steps": [
+          "script",
+          "blueprint chunks",
+          "blueprint assembled+plan gate",
+          "lesson.json build",
+          "local gates",
+          "draft render",
+          "cold review",
+          "final render"
+        ]
+      },
+      {
+        "id": "L4",
+        "slug": "complete-mathematics-level-4-trigonometry",
+        "title": "Level 4 Trigonometry (lessons 27-29)",
+        "status": "pending",
+        "steps": [
+          "script",
+          "blueprint chunks",
+          "blueprint assembled+plan gate",
+          "lesson.json build",
+          "local gates",
+          "draft render",
+          "cold review",
+          "final render"
+        ]
+      },
+      {
+        "id": "L5",
+        "slug": "complete-mathematics-level-5-statistics-probability",
+        "title": "Level 5 Statistics and Probability (lessons 30-35)",
+        "status": "pending",
+        "steps": [
+          "script",
+          "blueprint chunks",
+          "blueprint assembled+plan gate",
+          "lesson.json build",
+          "local gates",
+          "draft render",
+          "cold review",
+          "final render"
+        ]
+      },
+      {
+        "id": "L6",
+        "slug": "complete-mathematics-level-6-advanced",
+        "title": "Level 6 Advanced Mathematics (lessons 36-44)",
+        "status": "pending",
+        "steps": [
+          "script",
+          "blueprint chunks",
+          "blueprint assembled+plan gate",
+          "lesson.json build",
+          "local gates",
+          "draft render",
+          "cold review",
+          "final render"
+        ]
+      }
+    ],
+    "known_issues": [],
+    "last_session_note": "Queue created; nothing built yet."
   }
 }
