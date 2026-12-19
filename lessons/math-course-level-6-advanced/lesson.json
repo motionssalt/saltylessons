@@ -1272,7 +1272,9 @@
                 "AP: a+(n-1)d",
                 "GP: arⁿ⁻¹",
                 "Common diff vs rat"
-              ]
+              ],
+              "value": 8,
+              "suffix": ""
             },
             "carryId": "B017-l-s4-b0",
             "allowOverlap": true,
@@ -1355,13 +1357,15 @@
             },
             "props": {
               "label": "SEQUENCES AND SERIES",
-              "title": "2, 4, 6, 8...",
+              "title": "a + (n-1)d",
               "items": [
                 "2, 4, 6, 8...",
                 "AP: a+(n-1)d",
                 "GP: arⁿ⁻¹",
                 "Common diff vs rat"
-              ]
+              ],
+              "value": 10,
+              "suffix": "th"
             },
             "carryId": "B019-l-s4-b2",
             "allowOverlap": true,
@@ -4464,13 +4468,15 @@
             },
             "props": {
               "label": "VECTORS",
-              "title": "A = (3, 4)",
+              "title": "3² + 4² = 25",
               "items": [
                 "a = (3, 4)",
                 "Magnitude |a|",
                 "Direction",
                 "|a| = 5"
-              ]
+              ],
+              "value": 25,
+              "suffix": ""
             },
             "carryId": "B061-l-s15-b1",
             "allowOverlap": true,
@@ -5518,10 +5524,12 @@
             },
             "props": {
               "label": "SEQUENCES",
-              "title": "Sequences",
+              "title": "2, 4, 8, 16...",
               "items": [
                 "SEQUENCES"
-              ]
+              ],
+              "value": 16,
+              "suffix": ""
             },
             "carryId": "T004-t-s1-b2",
             "allowOverlap": true,

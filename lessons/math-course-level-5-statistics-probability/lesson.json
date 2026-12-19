@@ -291,13 +291,15 @@
             },
             "props": {
               "label": "INTRODUCTION TO STATISTICS",
-              "title": "Collect",
+              "title": "Statistics cycle",
               "items": [
                 "Collect",
                 "Organize",
                 "Analyze",
                 "Interpret"
-              ]
+              ],
+              "value": 4,
+              "suffix": " steps"
             },
             "carryId": "m5-l-s0-a5",
             "allowOverlap": true,
@@ -834,13 +836,15 @@
             },
             "props": {
               "label": "MEASURES OF CENTRAL TENDENCY",
-              "title": "Mean = 5",
+              "title": "Mean of 2,4,6,8",
               "items": [
                 "Mean = 5",
                 "Median = 6",
                 "Mode = 3",
                 "Center values"
-              ]
+              ],
+              "value": 5,
+              "suffix": ""
             },
             "carryId": "m5-l-s3-a1",
             "allowOverlap": true,
@@ -2875,13 +2879,15 @@
             },
             "props": {
               "label": "PERMUTATION AND COMBINATION",
-              "title": "5! = 120",
+              "title": "5! = 5×4×3×2×1",
               "items": [
                 "5! = 120",
                 "nPr order matters",
                 "nCr order ignored",
                 "Podium vs team"
-              ]
+              ],
+              "value": 120,
+              "suffix": ""
             },
             "carryId": "m5-l-s10-a2",
             "allowOverlap": true,
@@ -3505,10 +3511,12 @@
             },
             "props": {
               "label": "MEAN",
-              "title": "Mean",
+              "title": "Mean of 2,4,6,8",
               "items": [
                 "MEAN"
-              ]
+              ],
+              "value": 5,
+              "suffix": ""
             },
             "carryId": "m5-t-s1-a1",
             "allowOverlap": true,
@@ -4097,10 +4105,12 @@
             },
             "props": {
               "label": "FACTORIALS",
-              "title": "Factorials",
+              "title": "5! = 5×4×3×2×1",
               "items": [
                 "FACTORIALS"
-              ]
+              ],
+              "value": 120,
+              "suffix": ""
             },
             "carryId": "m5-t-s5-a0",
             "allowOverlap": true,

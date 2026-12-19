@@ -2284,13 +2284,15 @@
             },
             "props": {
               "label": "EXPANSION OF BRACKETS",
-              "title": "3(X + 2)",
+              "title": "Collected result",
               "items": [
                 "3(x + 2)",
                 "3 · x",
                 "3 · 2",
                 "3x + 6"
-              ]
+              ],
+              "value": 5,
+              "suffix": "x+5"
             },
             "carryId": "math-course-level-2-algebra-l-s7-b4",
             "allowOverlap": true,
@@ -4736,13 +4738,15 @@
             },
             "props": {
               "label": "INDICES AND EXPONENTS",
-              "title": "Aᵐ·Aⁿ=Aᵐ⁺ⁿ",
+              "title": "Exponent count",
               "items": [
                 "aᵐ·aⁿ=aᵐ⁺ⁿ",
                 "aᵐ÷aⁿ=aᵐ⁻ⁿ",
                 "a⁰ = 1",
                 "a⁻ⁿ=1/aⁿ"
-              ]
+              ],
+              "value": 3,
+              "suffix": ""
             },
             "carryId": "math-course-level-2-algebra-l-s16-b0",
             "allowOverlap": true,
@@ -4802,13 +4806,15 @@
             },
             "props": {
               "label": "INDICES AND EXPONENTS",
-              "title": "Aᵐ·Aⁿ=Aᵐ⁺ⁿ",
+              "title": "2 × 2 × 2",
               "items": [
                 "aᵐ·aⁿ=aᵐ⁺ⁿ",
                 "aᵐ÷aⁿ=aᵐ⁻ⁿ",
                 "a⁰ = 1",
                 "a⁻ⁿ=1/aⁿ"
-              ]
+              ],
+              "value": 8,
+              "suffix": ""
             },
             "carryId": "math-course-level-2-algebra-l-s16-b2",
             "allowOverlap": true,
@@ -5036,13 +5042,15 @@
             },
             "props": {
               "label": "INDICES AND EXPONENTS",
-              "title": "Aᵐ·Aⁿ=Aᵐ⁺ⁿ",
+              "title": "Subtract powers",
               "items": [
                 "aᵐ·aⁿ=aᵐ⁺ⁿ",
                 "aᵐ÷aⁿ=aᵐ⁻ⁿ",
                 "a⁰ = 1",
                 "a⁻ⁿ=1/aⁿ"
-              ]
+              ],
+              "value": 2,
+              "suffix": ""
             },
             "carryId": "math-course-level-2-algebra-l-s17-b1",
             "allowOverlap": true,
@@ -5092,13 +5100,15 @@
             },
             "props": {
               "label": "INDICES AND EXPONENTS",
-              "title": "Aᵐ·Aⁿ=Aᵐ⁺ⁿ",
+              "title": "Multiply powers",
               "items": [
                 "aᵐ·aⁿ=aᵐ⁺ⁿ",
                 "aᵐ÷aⁿ=aᵐ⁻ⁿ",
                 "a⁰ = 1",
                 "a⁻ⁿ=1/aⁿ"
-              ]
+              ],
+              "value": 6,
+              "suffix": ""
             },
             "carryId": "math-course-level-2-algebra-l-s17-b2",
             "allowOverlap": true,
@@ -6816,10 +6826,12 @@
             },
             "props": {
               "label": "POWERS & LOGS",
-              "title": "Powers & Logs",
+              "title": "2³ = 8 · log₂8 = 3",
               "items": [
                 "POWERS & LOGS"
-              ]
+              ],
+              "value": 8,
+              "suffix": ""
             },
             "carryId": "math-course-level-2-algebra-t-s6-b0",
             "allowOverlap": true,

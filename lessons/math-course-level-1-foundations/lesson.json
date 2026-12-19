@@ -10869,12 +10869,14 @@
             },
             "props": {
               "label": "QUICK CHECK",
-              "title": "Find 20%",
+              "title": "20% of 200",
               "items": [
                 "20",
                 "+ 20",
                 "= 40"
-              ]
+              ],
+              "value": 40,
+              "suffix": ""
             },
             "allowOverlap": true,
             "entrance": "arcingLift",

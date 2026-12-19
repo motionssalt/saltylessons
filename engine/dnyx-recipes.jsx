@@ -129,7 +129,7 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
   switch (recipe) {
     // 01. Icon-to-pill: same object expands smoothly into a labeled pill
     case 'iconToPill': {
-      const pw = 110 + 340 * eo;
+      const pw = 110 + Math.max(340, String(label).length * 23 + 48) * eo;
       const ph = 104;
       const x = cx - pw / 2;
       const y = cy - ph / 2;
@@ -433,12 +433,12 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
       const splitX = cx + (0.25 - 0.5) * w * (1 - eo);
       return (
         <g>
-          <rect x={cx - 480} y={cy - 190} width={Math.max(80, splitX - (cx - 480))} height={380} rx={24} fill="#FFFFFF" stroke={cardStroke()} strokeWidth={3.5} />
-          <rect x={splitX} y={cy - 190} width={Math.max(80, (cx + 480) - splitX)} height={380} rx={24} fill="#111114" stroke={color} strokeWidth={3.5} />
-          <text x={cx - 240} y={cy - 10} textAnchor="middle" fill="#151517" fontFamily={FONTS.sans} fontSize={36} fontWeight="700">
+          <rect x={cx - Math.min(480, w * 0.47)} y={cy - 190} width={Math.max(80, splitX - (cx - Math.min(480, w * 0.47)))} height={380} rx={24} fill="#FFFFFF" stroke={cardStroke()} strokeWidth={3.5} />
+          <rect x={splitX} y={cy - 190} width={Math.max(80, (cx + Math.min(480, w * 0.47)) - splitX)} height={380} rx={24} fill="#111114" stroke={color} strokeWidth={3.5} />
+          <text x={cx - Math.min(240, w * 0.235)} y={cy - 10} textAnchor="middle" fill="#151517" fontFamily={FONTS.sans} fontSize={fitRecipeText(36, items[0] ?? "Before", Math.min(420, w * 0.4))} fontWeight="700">
             {items[0] ?? 'Before'}
           </text>
-          <text x={cx + 240} y={cy - 10} textAnchor="middle" fill="#FAFAFA" fontFamily={FONTS.sans} fontSize={36} fontWeight="700">
+          <text x={cx + Math.min(240, w * 0.235)} y={cy - 10} textAnchor="middle" fill="#FAFAFA" fontFamily={FONTS.sans} fontSize={fitRecipeText(36, items[1] ?? "After", Math.min(420, w * 0.4))} fontWeight="700">
             {items[1] ?? 'After'}
           </text>
           <line x1={splitX} y1={cy - 205} x2={splitX} y2={cy + 205} stroke={color} strokeWidth={5} strokeLinecap="round" />
@@ -633,7 +633,7 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
           <text x={cx} y={cy + 12} textAnchor="middle" fill={color} fontFamily={FONTS.mono} fontSize={96} fontWeight="700">
             {`${val}${suffix}`}
           </text>
-          <text x={cx} y={cy + 78} textAnchor="middle" fill={mutedCol()} fontFamily={FONTS.sans} fontSize={32} fontWeight="600">
+          <text x={cx} y={cy + 78} textAnchor="middle" fill={mutedCol()} fontFamily={FONTS.sans} fontSize={fitRecipeText(32, title, 500)} fontWeight="600">
             {title}
           </text>
         </SoftCard>
