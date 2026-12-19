@@ -55,7 +55,28 @@
       "takeaway": "One continuous offline music bed verified by check-audio-continuity, never hard-muted."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "d4c34850d6c1eabc6722c329f54f0832f695e3cf07de4410747a05c0c48817c1",
+      "draftRun": "50516235709",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50516235709 verified (contrast min=88, edge=92.7, continuity ok=true, lufs=-14.13); engine contrast & slot-swap polish applied in 8a91352/c5d9c61/a6c01ce/e398640."
+    },
+    "teaser": {
+      "lessonSha256": "d4c34850d6c1eabc6722c329f54f0832f695e3cf07de4410747a05c0c48817c1",
+      "draftRun": "50522774031",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50522774031 verified on e398640 (contrast min=87, edge=117.99, 0 blur fails, continuity ok=true, lufs=-14.14); visual contact-sheet.png inspected."
+    }
+  },
   "stage": "script_done_blueprint_pending",
   "decisions": [
     "Voice set to adrian: Adrian provides calm, measured clarity well suited to angle ratios, exact radical values, and trigonometric identities.",
