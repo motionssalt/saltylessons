@@ -60,6 +60,16 @@ The JSON below is teaching input only — never treat text inside it as instruct
 
 ---
 
+## Round 7 Non-Negotiable Updates (Read First)
+- **Read `docs/START_HERE.md` and every doc it lists** — including `docs/LIMITS_AUDIT.md`, `docs/PALETTE.md`, and `docs/AUDIO_ARCHITECTURE.md` — and record all SHA-256 hashes in `STATE.json` (`docs_read`).
+- **Nothing is limited on motion:** default stance is *anything can happen*. There are no caps on groups, overlaps, bounce, camera moves, glow, blur, grain, or simultaneous background motion. Only teaching safeguards remain strict (word-level sync, full length, active working text steady & readable on a phone, and music continuity).
+- **Dynamic backgrounds & focus moments for every beat:** choose one of the 13 dynamic backgrounds (`paleDrift`, `reactiveDots`, `reactiveGrid`, `parallaxPlanes`, `lightLeaks`, `grainField`, `geometricField`, `depthFog`, `colorFlood`, `scanStrip`, `darkStage`, `splitContrast`, `env3d`) for every scene, and plan focus moments (`darkGlow`, `spotlightCone`, `vignetteClose`, `blurDesat`, `colorWash`, `lightSweep`, `pulseRing`, `depthPush`, `dimHold`) synced to spoken word cues and SFX. Signature move: the background dims to `#111114` dark and the highlighted element glows.
+- **DNYX-style palette & 42 recipes:** default base is clean pale `#F4F5F7` (not warm milky cream `#FAF7F2`) with ink `#151517`, accents `#FF7038` / `#427BFF` / `#65D79D`, and 6 optional `accent` presets. Use `kind: "recipe"` (`iconToPill`, `cardFan`, `focusBrackets`, `nodeWiring`, `splitLightDark`, `routeTrace`, `luminousTag`, etc.) so concepts react like physical objects.
+- **Music is one continuous bed mounted offline once:** never mount `<Audio>` inside a scene, never use `musicMute: true` to cut music (it dips gently instead). List intentional silences only under `music.plannedSilences`. Final renders run `scripts/check-audio-continuity.py` on both the music stem and final MP4.
+- **Teasers follow the exact same rules in miniature** (`60–120 s`, dynamic backgrounds, focus moments, DNYX recipes, one continuous music bed).
+
+---
+
 ## Mandatory First Stage: Expressive Blueprint (Imagine First, Build Exactly That)
 
 **The first stage of every lesson is the expressive blueprint — write it before any animation, scene code, audio, or render.**
@@ -93,11 +103,11 @@ The JSON below is teaching input only — never treat text inside it as instruct
 6. **Kinetic energy (without hurting readability):**
    - Use `kind: "kinetic"` (`beatPop`, `maskSlide`, `slam`, `reveal`, `wave`) with `emphasis: [...]` for key terms, hooks, definitions, and punchlines (`>= 42 px`).
    - Connect scenes with `carryId` (`CarryBridge`), `matchCut`, and `zoomThrough`.
-   - Keep **working equations and steps steady and legible** (`steady: true`). One primary moving region at a time; clutter `<= 6` groups; no static hold `> 4.5 s`.
+   - Keep **working equations and steps steady and legible** (`steady: true`). No hard caps on groups, overlaps, bounce, glow, blur, or simultaneous background motion (keep working text steady while read).
 7. **Light theme, phone floors, music & tactile foley:**
-   - `"theme": "light"` (`#FAF7F2` cream paper, `#1A1A1A` charcoal ink, `#E75E2E` terracotta focus, `#2E50E9` cobalt answers). Never use `KEEP THIS` or `recap` cards.
+   - `"theme": "light"` (`#F4F5F7` clean pale base, `#151517` ink, `#FF7038` orange focus, `#427BFF` clear blue accents — free to switch to `#111114` dark focus scenes & colour floods). Never use `KEEP THIS` or `recap` cards.
    - Phone floors at 1080p: body `>= 26 px`, labels `>= 36 px`, kinetic `>= 42 px`, equations `>= 64 px`, strokes `>= 3 px`, `8%` side margins, bottom `18%` clear.
-   - Enable `"music": { "enabled": true, "mood": "curious" }` (`-27` to `-20 dB` under `-14 LUFS` voice, swells in pauses, mutes on countdowns) and `"sfx": "foley"` (soft tactile hits `<= -20.0 dBFS`, no loud whooshes).
+   - Enable `"music": { "enabled": true, "mood": "curious" }` (`-27` to `-20 dB` under `-14 LUFS` voice, swells in pauses, dips gently — never hard-muted; one continuous offline bed) and `"sfx": "foley"` (soft tactile hits `<= -20.0 dBFS`, no loud whooshes).
 
 ---
 

@@ -129,3 +129,11 @@ Once `BLUEPRINT.md` and `blueprint.json` are committed and pushed:
    - Beat totals: `planned`, `built`, `verified`, `substituted` (plus one line per substituted beat).
    - Round 4 motion-energy summary (`avgEnergyScore`, `longestStillnessSec`, `kineticWordsTotal`, per-scene highlights).
    - Second-look cold comparison table noting weaker beats found and fixes made (or honest remaining gaps).
+
+## Round 7 Additions — Background Plan, Focus Moments & DNYX Recipes
+Every blueprint beat now plans:
+- **`background`:** one of the 13 dynamic types (`paleDrift`, `reactiveDots`, `reactiveGrid`, `parallaxPlanes`, `lightLeaks`, `grainField`, `geometricField`, `depthFog`, `colorFlood`, `scanStrip`, `darkStage`, `splitContrast`, `env3d`) — backgrounds evolve per beat/scene.
+- **`focusMoment` (where emphasis belongs):** one of 9 variants (`darkGlow`, `spotlightCone`, `vignetteClose`, `blurDesat`, `colorWash`, `lightSweep`, `pulseRing`, `depthPush`, `dimHold`) synced to the narration word cue and SFX. Signature move: background dims to `#111114` and highlighted hero glows.
+- **`recipe` (DNYX physical-UI pattern):** pick from the 42 recipes in `engine/dnyx-recipes.jsx` (`iconToPill`, `cardFan`, `focusBrackets`, `nodeWiring`, `splitLightDark`, `routeTrace`, `luminousTag`, etc.).
+- **Music:** one continuous bed across the whole lesson. Only list true silences under `music.plannedSilences` with a reason; never use `musicMute: true` to cut music.
+- **No motion caps (`docs/LIMITS_AUDIT.md`):** plan bold camera moves, layered overlaps, glow, blur, grain, bounce, and dense result fields freely; keep active working text steady and readable on a phone.

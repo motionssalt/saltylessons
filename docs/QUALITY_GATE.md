@@ -90,3 +90,9 @@ Canonical assembly checks every chunk’s narration against its final script spa
   ```bash
   node scripts/verify-sfx-sync.mjs --dir <dir> --slug <slug> --format long --release <tag> --out-json reports/<slug>/SFX_SYNC_REPORT.json --out-md reports/<slug>/SFX_SYNC_REPORT.md
   ```
+
+## Round 7 Gate Updates
+- **NEW — Audio Continuity Gate (`scripts/check-audio-continuity.py`):** runs automatically inside `scripts/render.mjs` on **both** the isolated music stem (`<base>-music.wav`) and final MP4 audio. Fails on duration mismatch, opening silence, unplanned dropouts outside `music.plannedSilences` & final fade, unplanned restarts (cross-correlation >= `0.72`), or clicks (`>= 0.08 FS`). `tests/audio-continuity.test.mjs` also verifies zero `<Audio>` tags exist anywhere in `engine/`.
+- **Relaxed to non-blocking warnings (`docs/LIMITS_AUDIT.md`):** `groups > 6`, `cadenceCheck` hold `> 4.5 s`, blueprint camera/motion/emotion variety quotas & `> 65%` share, sibling overlap `> 28%`, and `SHAKE.minGapSec` forced stripping.
+- **Kept strict:** word-level sync (`syncVersion: 3`), full-length script gate, phone legibility & contrast of active working text, safe bottom 18% zone for copy, two signature voices, fresh metaphors, no recap cards, and scene-change-only transitions.
+- **`docs_read` for Round 7 lessons (`ROUND_7_DOCS`):** adds `docs/LIMITS_AUDIT.md`, `docs/PALETTE.md`, and `docs/AUDIO_ARCHITECTURE.md`.

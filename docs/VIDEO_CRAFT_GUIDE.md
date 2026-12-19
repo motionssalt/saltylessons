@@ -141,3 +141,9 @@ Use `kind: "kinetic"` for **key terms, hooks, definitions, and punchlines** (not
 ## Transitions mark real scene changes only (round 6)
 
 A viewer reads a transition as "we are somewhere new now". When the same diagram stays on screen and the narration simply moves to the next sentence, the next beat continues with no transition: the camera drifts or eases on, an element animates, or a new element is added. Reserve named transitions for genuine scene changes (new topic, new canvas, different setting) and choose each for the idea it carries (see `docs/TRANSITIONS.md`). A lesson full of transitions is a wrongly marked blueprint, not a richer one.
+
+## Round 7 Update — Unlimited Dynamic Motion, DNYX Style & Continuous Music
+- **Default stance (`docs/LIMITS_AUDIT.md`):** *anything can happen.* Camera locks, `maxGroups <= 6`, `SHAKE.minGapSec = 20`, glow/blur/grain/glitch bans, and overlap hard errors are removed or relaxed to non-blocking guidelines. Working text stays crisp and steady while read.
+- **Palette (`docs/PALETTE.md`):** default base is clean pale `#F4F5F7` (not warm cream `#FAF7F2`), dark focus stage `#111114`, ink `#151517`, accents `#FF7038` / `#427BFF` / `#65D79D`, plus 6 optional `ACCENT_PRESETS`.
+- **DNYX structure:** plain space for the single idea → responsive physical UI action → busier result field → dark luminous closing card (`luminousTag`).
+- **Audio (`docs/AUDIO_ARCHITECTURE.md`):** one continuous offline music bed; gentle dips (`-6 dB` max on `musicMute`/`countdown`, `-4.5 dB` on `punch`/`mistake`, `-3 dB` on `reveal`); zero unplanned hard silences; verified by `scripts/check-audio-continuity.py`.

@@ -178,3 +178,17 @@ Animate `foldDeg` from 0° (open) to 180° (closed) via a word-bound key. `orbit
 ## Camera modes added in round 6 (pass 3)
 
 `whipPan`, `dollyZoom`, `rackFocus`, `handheld`, `punchIn` join `static`, `followActive`, `pushIn`, `pan`, `pullBack`, `zoomFocus` in `computeCamera()`. Extra output channels: `roll`, `blur`, `bgZoom`, `bgBlur`. Parameters and when-to-use are in `docs/MOTION_LANGUAGE.md` under "Camera and depth". Unit tests: `tests/motion.test.mjs` ("Round 6 camera language").
+
+## Round 7 Library Additions — Dynamic Backgrounds, Focus Moments & 42 DNYX Recipes
+### Dynamic Backgrounds (`engine/backgrounds.jsx`, `scene.background`)
+`paleDrift`, `reactiveDots`, `reactiveGrid`, `parallaxPlanes`, `lightLeaks`, `grainField`, `geometricField`, `depthFog`, `colorFlood`, `scanStrip`, `darkStage`, `splitContrast`, `env3d`.
+Accepts string shorthand (`"darkStage"`) or object (`{ type, accent, accent2, color, grain, grainOpacity, split, opacity, hideArcs }`).
+
+### Focus Moments (`engine/backgrounds.jsx`, `scene.focusMoment` / `scene.focusMoments`)
+`darkGlow` *(signature: dims background to `#111114`, glows hero)*, `spotlightCone`, `vignetteClose`, `blurDesat`, `colorWash`, `lightSweep`, `pulseRing`, `depthPush`, `dimHold`.
+Shape: `{ type, start, inDur?, hold?, outDur?, glowColor?, intensity?, target?: { x, y, w, h } | "active" }`.
+
+### DNYX-Style Recipes (`engine/dnyx-recipes.jsx`, `kind: "recipe"`)
+All 42 recipes from `research/dnyx/DNYX_STYLE_REPORT.md` implemented as pure-frame SVG components:
+`iconToPill`, `toolbarExtension`, `cursorConfirm`, `promptTyping`, `submitToLoader`, `cardFan`, `lateralCards`, `gridExpansion`, `spotlightPush`, `focusBrackets`, `contactMontage`, `darkBrightReset`, `splitLightDark`, `traySlide`, `textHighlight`, `contextMenuPop`, `typedMenuResult`, `taskHighlight`, `mapArrival`, `routeTrace`, `nodeWiring`, `metricCountUp`, `barReorientation`, `donutWipe`, `chatCascade`, `collabCursors`, `drawerSlide`, `apertureCallouts`, `notificationMosaic`, `hoverIsolate`, `reactionBurst`, `ringToIcon`, `radialConvergence`, `platePivot`, `perspectiveGag`, `cardFlip`, `typoShuffle`, `fragmentTitle`, `scanBehindCopy`, `bodyReplay`, `luminousTag`, `fringedHook`.
+Params: `{ recipe, title?, label?, items?, text?, color?, color2?, glowColor?, value?, suffix?, pct?, glyph?, icon?, focusIndex? }`.

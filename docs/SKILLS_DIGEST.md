@@ -56,3 +56,7 @@ Full review of both reference motion collections vendored under `reference/`:
 ## Round 6 addendum: boundaries
 
 Motion-skill references describe transitions as scene-to-scene devices. We adopt that only for real scene changes. Where the reference packs suggest a transition between every shot, the rule here wins: a boundary where the on-screen elements stay the same is a `continuation` and takes no transition at all (`docs/TRANSITIONS.md`).
+
+## Round 7 — DNYX Style Study Integration (`research/dnyx/DNYX_STYLE_REPORT.md`)
+- **Adopted:** physical-UI cause-and-effect grammar; pale `#F4F5F7` base ↔ `#111114` luminous dark focus contrast; all 42 recipes implemented as lesson-ready components (`engine/dnyx-recipes.jsx`); continuous single-bed music across hard visual resets; plain hero ↔ busy field ↔ dark glowing closing card (`luminousTag`).
+- **Conflict resolution:** DNYX energetic motion, layered overlaps, focus glow, and dynamic backgrounds override older Margin calm-canvas / locked-camera / `maxGroups <= 6` restrictions. Teaching safeguards (word sync, full length, readable working text, music continuity) always win.
