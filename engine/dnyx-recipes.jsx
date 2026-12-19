@@ -1063,7 +1063,7 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
             </filter>
           </defs>
           <rect x={4} y={4} width={w - 8} height={h - 8} rx={28} fill="#111114" stroke={color} strokeWidth={5} />
-          <rect x={18} y={18} width={w - 36} height={h - 36} rx={20} fill="none" stroke="rgba(250,250,250,0.22)" strokeWidth={2} />
+          <rect x={18} y={18} width={w - 36} height={h - 36} rx={20} fill="none" stroke="rgba(250,250,250,0.26)" strokeWidth={3} data-role="accent" />
           <rect x={cx - 120} y={cy - 108} width={240} height={8} rx={4} fill={color} />
           <text x={cx} y={cy + 20} textAnchor="middle" fill={params.glowColor ?? '#FAFAFA'} fontFamily={FONTS.display} fontSize={fitRecipeText(78, title, w * 0.86)} fontWeight="700" filter="url(#dnyx-bloom)" opacity={0.18 + bloom * 1.1}>
             {title}
