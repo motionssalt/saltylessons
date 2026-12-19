@@ -69,7 +69,7 @@
       ],
       "wowFactor": "Dark-to-luminous hook gives immediate DNYX stopping power on a phone feed.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Vertical teaser opening: dark luminous hook pulls viewers in immediately."
@@ -213,7 +213,7 @@
       ],
       "wowFactor": "Tactile card fan turns abstract counting into something you can hold.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Bright contrast switch from dark hook into welcoming pale number cards."
@@ -357,7 +357,7 @@
       ],
       "wowFactor": "Zero acts like an illuminated pivot between warm positives and cool negatives.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Number cards dock onto the continuous horizontal rail centered in the portrait frame."
@@ -509,7 +509,7 @@
       ],
       "wowFactor": "Split light-dark contrast physically shows negatives and positives as two halves of one family.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same number rail stays anchored while the split light/dark frame sweeps behind it."
@@ -610,7 +610,7 @@
       "recipe": "toolbarExtension",
       "focusMoment": null,
       "visuals": {
-        "description": "Four crisp physical tool pills (+, −, ×, ÷) snap out along a floating toolbar rail and pulse in spoken sequence.",
+        "description": "Four crisp physical tool pills (+, \u2212, \u00d7, \u00f7) snap out along a floating toolbar rail and pulse in spoken sequence.",
         "drawOrder": [
           "dynamic vertical background",
           "hero reactive recipe",
@@ -648,12 +648,12 @@
         {
           "word": "tools",
           "rule": "noun",
-          "visual": "Four crisp physical tool pills (+, −, ×, ÷) snap out along a floating toolbar rail and pulse in spoken sequence."
+          "visual": "Four crisp physical tool pills (+, \u2212, \u00d7, \u00f7) snap out along a floating toolbar rail and pulse in spoken sequence."
         }
       ],
       "wowFactor": "Operations feel like physical workshop switches ready to press.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New topic shift from number families to the four fundamental operations."
@@ -803,7 +803,7 @@
       ],
       "wowFactor": "Focus brackets literally crown the higher-priority operation.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active vertical rail and layout cards stay on screen and reconfigure for the next step."
@@ -912,7 +912,7 @@
         "intensity": 0.9
       },
       "visuals": {
-        "description": "Working equation 8 + 4 × 2 glows crisply on dark stage; 4 × 2 folds into 8, then lands on luminous 16 while 24 strikes out.",
+        "description": "Working equation 8 + 4 \u00d7 2 glows crisply on dark stage; 4 \u00d7 2 folds into 8, then lands on luminous 16 while 24 strikes out.",
         "drawOrder": [
           "dynamic vertical background",
           "hero reactive recipe",
@@ -950,12 +950,12 @@
         {
           "word": "sixteen",
           "rule": "punch",
-          "visual": "Working equation 8 + 4 × 2 glows crisply on dark stage; 4 × 2 folds into 8, then lands on luminous 16 while 24 strikes out."
+          "visual": "Working equation 8 + 4 \u00d7 2 glows crisply on dark stage; 4 \u00d7 2 folds into 8, then lands on luminous 16 while 24 strikes out."
         }
       ],
       "wowFactor": "Visual proof makes the wrong answer twenty-four vanish before your eyes.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same priority spotlight holds steady while the worked equation replaces the abstract rule."
@@ -971,7 +971,7 @@
         }
       },
       "plan": {
-        "compositionStart": "Darkened brackets framing 8 + 4 × 2.",
+        "compositionStart": "Darkened brackets framing 8 + 4 \u00d7 2.",
         "compositionEnd": "Luminous mint 16 glowing cleanly with muted crossed-out 24 below.",
         "elements": [
           {
@@ -1097,7 +1097,7 @@
       ],
       "wowFactor": "Factors read immediately as structural wiring holding a number together.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept shift from BODMAS calculation to hidden factor/multiple structure."
@@ -1241,7 +1241,7 @@
       ],
       "wowFactor": "Dual convergence shows HCF and LCM as two sides of one simple matching game.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same factor/multiple nodes stay visible and converge into the two shared badges."

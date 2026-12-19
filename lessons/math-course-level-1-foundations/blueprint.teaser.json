@@ -16,12 +16,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "1b761939247ce38b67a38dacbbe3ad238755dd0e8e67c5ffd363020c7727906f",
-      "jsonSha256": "43a92785a72a60f3485f9e0b8db7beb9b280286b8656ab8f422d8c01b84b26b3"
+      "jsonSha256": "fcbe00d331a915ae1f025c5c6110e5cc7e587b00aa6e77e9aaced8dd3f208dca"
     },
     {
       "id": "chunk-02",
       "mdSha256": "63f4d9cd24d30817d8a92ef3188e10ea7f7c8c7a6e8ff2875f125deb135ffce4",
-      "jsonSha256": "0fa8054458adfdb12570cc8b57261274c63442b2b52a95f9bd6c57cd14db10b5"
+      "jsonSha256": "4fed44f2b069e105acc18ef8b0992f15936de23c118f46ba9503d4cbb8a4eb67"
     }
   ],
   "beats": [
@@ -87,7 +87,7 @@
       ],
       "wowFactor": "Dark-to-luminous hook gives immediate DNYX stopping power on a phone feed.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Vertical teaser opening: dark luminous hook pulls viewers in immediately."
@@ -231,7 +231,7 @@
       ],
       "wowFactor": "Tactile card fan turns abstract counting into something you can hold.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Bright contrast switch from dark hook into welcoming pale number cards."
@@ -375,7 +375,7 @@
       ],
       "wowFactor": "Zero acts like an illuminated pivot between warm positives and cool negatives.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Number cards dock onto the continuous horizontal rail centered in the portrait frame."
@@ -527,7 +527,7 @@
       ],
       "wowFactor": "Split light-dark contrast physically shows negatives and positives as two halves of one family.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same number rail stays anchored while the split light/dark frame sweeps behind it."
@@ -671,7 +671,7 @@
       ],
       "wowFactor": "Operations feel like physical workshop switches ready to press.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New topic shift from number families to the four fundamental operations."
@@ -821,7 +821,7 @@
       ],
       "wowFactor": "Focus brackets literally crown the higher-priority operation.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active vertical rail and layout cards stay on screen and reconfigure for the next step."
@@ -973,7 +973,7 @@
       ],
       "wowFactor": "Visual proof makes the wrong answer twenty-four vanish before your eyes.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same priority spotlight holds steady while the worked equation replaces the abstract rule."
@@ -1115,7 +1115,7 @@
       ],
       "wowFactor": "Factors read immediately as structural wiring holding a number together.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept shift from BODMAS calculation to hidden factor/multiple structure."
@@ -1259,7 +1259,7 @@
       ],
       "wowFactor": "Dual convergence shows HCF and LCM as two sides of one simple matching game.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same factor/multiple nodes stay visible and converge into the two shared badges."
@@ -1403,7 +1403,7 @@
       ],
       "wowFactor": "A physical snap-slice turns division into something you can immediately count.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Chunk 2 opens a new visual chapter moving from whole integers to parts of a whole."
@@ -1549,7 +1549,7 @@
       ],
       "wowFactor": "Seeing the ruler line up right underneath the slices removes fraction-decimal mystery.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same fraction bar anchors on top while the decimal ruler tray slides neatly below."
@@ -1695,7 +1695,7 @@
       ],
       "wowFactor": "One continuous visual morph links slices, ruler ticks, and hundred-squares.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same proportional amount stays lit while expanding into the 100-square grid."
@@ -1845,7 +1845,7 @@
       ],
       "wowFactor": "Flipping outfits proves three scary symbols mean the exact same quantity.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Signature dark glow pause unifying fractions, decimals, and percentages."
@@ -1989,7 +1989,7 @@
       ],
       "wowFactor": "Two twenties literally slide together to demystify percentage calculations.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active vertical rail and layout cards stay on screen and reconfigure for the next step."
@@ -2133,7 +2133,7 @@
       ],
       "wowFactor": "Grouping into pairs lets the viewer see 2:1 before reading the symbol.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept shift into ratio and proportion comparisons."
@@ -2277,7 +2277,7 @@
       ],
       "wowFactor": "Gravity makes the round-at-five rule unforgettable.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active vertical rail and layout cards stay on screen and reconfigure for the next step."
@@ -2429,7 +2429,7 @@
       ],
       "wowFactor": "Seeing all nine blocks physically unlock the rest of maths creates real excitement.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Transition from individual tools out to the grand course overview."
@@ -2581,7 +2581,7 @@
       ],
       "wowFactor": "DNYX luminous dark ending turns the whole course roadmap into one calm invitation.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "Same unlocked staircase darkens gracefully so the luminous closing foundation tag glows cleanly."

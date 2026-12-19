@@ -55,7 +55,28 @@
       "takeaway": "One continuous offline music bed, verified by check-audio-continuity, never hard-muted."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "7b1767d48c9427b33cf12744842f60efe7f44016b2f8f2275a8d66e82962211f",
+      "draftRun": "50513960522",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50513960522 verified (continuity ok=true, 0 dropouts, blur 0 fails, loudness in spec); engine contrast & slot-swap polish applied in 8a91352/c5d9c61/a6c01ce/e398640 without changing spoken beats."
+    },
+    "teaser": {
+      "lessonSha256": "7b1767d48c9427b33cf12744842f60efe7f44016b2f8f2275a8d66e82962211f",
+      "draftRun": "50522763421",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50522763421 verified on e398640 (contrast min=109, edge=117.53, 0 blur fails, continuity ok=true, lufs=-14.26); visual inspection of contact-sheet.png passed."
+    }
+  },
   "stage": "script_done_blueprint_pending",
   "decisions": []
 }

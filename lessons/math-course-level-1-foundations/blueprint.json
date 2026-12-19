@@ -15,62 +15,62 @@
     {
       "id": "chunk-01",
       "mdSha256": "741586e07df72e2436f403616413be76da5ca48ed691a938a6c383330c52a337",
-      "jsonSha256": "08d158fea878b1430e95c78681e45298b3b908566f179e89ac9ba18235c129f6"
+      "jsonSha256": "4888a29a7d4456b053b15ba19af9f0f5f869790c9b9c8e463b2010dff96a1d39"
     },
     {
       "id": "chunk-02",
       "mdSha256": "875151e8f6844501157ef6d1b245aed65350973eb7de27d3f0fc3c78a455941e",
-      "jsonSha256": "c114fd376251db28fbba43211a9774bd46e47d99e1ba75e284ebb0332fe75562"
+      "jsonSha256": "acdf20ba4f78fd20fc59659cddc4e33ea0088a97b9631ff44d066b64dcacfdb4"
     },
     {
       "id": "chunk-03",
       "mdSha256": "adc37af3a0b3f28aa45aeb7aa59b890fcabc2a0b35963272847723b910d09335",
-      "jsonSha256": "f2d0120102fa195e11c8406ee049ad4f3604305528d504c7a6ca57e15214b0a2"
+      "jsonSha256": "f64f48c18df88137389c3caacf9331f75f476eef7a7e312c2c38180c3b732701"
     },
     {
       "id": "chunk-04",
       "mdSha256": "34605d70140ba6929e0bc9e48dddd42eb3ef891ff1ed503551d1fc5eb2e18255",
-      "jsonSha256": "c6cf40a532b813687e8ed080765a15ba1fe02330bb3415952fa28e9b01f60783"
+      "jsonSha256": "e1aa0d510b06d6efd0ecf74ea12ae93c101ffa8127a79779dddfef83d0d3a900"
     },
     {
       "id": "chunk-05",
       "mdSha256": "ba73b0f99ab57fed7303b2599a4cb82a814ec3db2f2a499daccc814c92c9a4cf",
-      "jsonSha256": "d8a3f27f2c9e8cd3826400b6bd26eaf6d204e32a023119ccb98c8e5843572ad1"
+      "jsonSha256": "c74853be46b51bd813efd78b696862ac52af40b246456f1953e11507531cae8f"
     },
     {
       "id": "chunk-06",
       "mdSha256": "f2efee353eac28021ab8afd7313a436dee1736a592e68feaff2c0c46b349ee1e",
-      "jsonSha256": "870a01956ced42006083f5d1edf61af86878d81841fd0266fdf1dc96237619a9"
+      "jsonSha256": "2688243056eba3e27aa809beb1de5d7118a84b1898eb676493ec8851fcf8964a"
     },
     {
       "id": "chunk-07",
       "mdSha256": "b772e301081dacd6370ab264fb8c6046f561280969488227fb66d1f7c714ce43",
-      "jsonSha256": "f5cfa8aa66ec0ec053f715e8433141682ea8dc31273e8c30078dbcc5e7be4763"
+      "jsonSha256": "2964f24a681ce6d8ed0ae6dc05655fa489903668e72a5f479626a10b49d60b62"
     },
     {
       "id": "chunk-08",
       "mdSha256": "3ed81efb0edaa1333a2bd967dbfa249ed956f51288d7856d485a1890f343bc4e",
-      "jsonSha256": "ad44a9c147538ed4fc69717c55bf64453a33aa7084d4ee14c3f03277517001c2"
+      "jsonSha256": "4ae0ca45e41f203ac6b17a060f7120ce4533a5f5310762267b9c4dd75f118312"
     },
     {
       "id": "chunk-09",
       "mdSha256": "e4d0103146b924f2255f68aed230bf82ec8700cde3477526f083659c4b982e87",
-      "jsonSha256": "6e0d1a27a8d9c44022e5f4e893b3228d536aec1738005915efccf8261f2412cf"
+      "jsonSha256": "b5f34c5ac04cc449261eb14c2f7872577aa2ce9cbca1fe40ca4f747373e3ad8b"
     },
     {
       "id": "chunk-10",
       "mdSha256": "174c14ef2e0a0397b899df95c674877f998ff5d1530786cf55f31ed6fef0dbf5",
-      "jsonSha256": "9a0e28ad793d50f759cb667999cc309dfd7d9242b18046fe499a5971042662fe"
+      "jsonSha256": "a5579a0f56f1cb74523a6c59c976fd00e5acedcc9f614e22b0c760813598c2e1"
     },
     {
       "id": "chunk-11",
       "mdSha256": "c87ce31e39d6cc78cccb9a3ea81e94818becc7448d6807f1c657c7ece6504a3d",
-      "jsonSha256": "c540df81e6569d43a7f2b103f47a31c3b58dbb810c8a7306978e872868fa5250"
+      "jsonSha256": "e7c23063e9a1f731038b630d47d1ebf870fb2cdcb6f4af58f368b15b8ae7bc56"
     },
     {
       "id": "chunk-12",
       "mdSha256": "e19a0e932fd2e3b90980033c1e5cc06385fba09f5fc6e3138308d7920ece5c90",
-      "jsonSha256": "c9db40af2c869ccde76c6c2f7cabf5665a6cfc31c0e0cd0c15d8b6641995f422"
+      "jsonSha256": "0a8488a61552fcbef5f7e8b5b00224e9b42e491dae2571fe78f2b8037a9d720e"
     }
   ],
   "beats": [
@@ -126,7 +126,7 @@
       ],
       "wowFactor": "The visual shows symbols acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B001",
       "boundary": {
         "type": "scene_change",
@@ -269,7 +269,7 @@
       ],
       "wowFactor": "The visual shows already acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B002",
       "boundary": {
         "type": "continuation",
@@ -412,7 +412,7 @@
       ],
       "wowFactor": "The visual shows onwards acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B003",
       "boundary": {
         "type": "continuation",
@@ -555,7 +555,7 @@
       ],
       "wowFactor": "The visual shows natural acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B004",
       "boundary": {
         "type": "continuation",
@@ -699,7 +699,7 @@
       ],
       "wowFactor": "Zero pops into the street as a glowing round house and the whole row relights as Whole numbers.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B005",
       "boundary": {
         "type": "scene_change",
@@ -841,7 +841,7 @@
       ],
       "wowFactor": "The visual shows backwards acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B006",
       "boundary": {
         "type": "scene_change",
@@ -984,7 +984,7 @@
       ],
       "wowFactor": "The visual shows Minus acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B007",
       "boundary": {
         "type": "continuation",
@@ -1128,7 +1128,7 @@
       ],
       "wowFactor": "The negative and positive halves of the street snap together under one big Integers arch.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B008",
       "boundary": {
         "type": "continuation",
@@ -1269,7 +1269,7 @@
       ],
       "wowFactor": "The visual shows even acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B009",
       "boundary": {
         "type": "scene_change",
@@ -1412,7 +1412,7 @@
       ],
       "wowFactor": "The visual shows eight acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B010",
       "boundary": {
         "type": "continuation",
@@ -1555,7 +1555,7 @@
       ],
       "wowFactor": "The visual shows Odd acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B011",
       "boundary": {
         "type": "continuation",
@@ -1698,7 +1698,7 @@
       ],
       "wowFactor": "The visual shows seven acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B012",
       "boundary": {
         "type": "continuation",
@@ -1841,7 +1841,7 @@
       ],
       "wowFactor": "The visual shows prime acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B013",
       "boundary": {
         "type": "scene_change",
@@ -1985,7 +1985,7 @@
       ],
       "wowFactor": "Prime numbers glow as unbreakable gold bricks while the background dims.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B014",
       "boundary": {
         "type": "continuation",
@@ -2127,7 +2127,7 @@
       ],
       "wowFactor": "The visual shows composite acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B015",
       "boundary": {
         "type": "continuation",
@@ -2270,7 +2270,7 @@
       ],
       "wowFactor": "The visual shows ten acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B016",
       "boundary": {
         "type": "continuation",
@@ -2412,7 +2412,7 @@
       ],
       "wowFactor": "The visual shows fraction acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B017",
       "boundary": {
         "type": "scene_change",
@@ -2555,7 +2555,7 @@
       ],
       "wowFactor": "The visual shows decimal acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B018",
       "boundary": {
         "type": "continuation",
@@ -2698,7 +2698,7 @@
       ],
       "wowFactor": "The visual shows rational acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B019",
       "boundary": {
         "type": "scene_change",
@@ -2841,7 +2841,7 @@
       ],
       "wowFactor": "The visual shows halves acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B020",
       "boundary": {
         "type": "continuation",
@@ -2984,7 +2984,7 @@
       ],
       "wowFactor": "The visual shows Irrational acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B021",
       "boundary": {
         "type": "scene_change",
@@ -3128,7 +3128,7 @@
       ],
       "wowFactor": "Pi and root two glow with endless digit trails that never repeat.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B022",
       "boundary": {
         "type": "continuation",
@@ -3270,7 +3270,7 @@
       ],
       "wowFactor": "The visual shows family acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B023",
       "boundary": {
         "type": "scene_change",
@@ -3413,7 +3413,7 @@
       ],
       "wowFactor": "The visual shows four acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B024",
       "boundary": {
         "type": "scene_change",
@@ -3555,7 +3555,7 @@
       ],
       "wowFactor": "The visual shows combining acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B025",
       "boundary": {
         "type": "continuation",
@@ -3698,7 +3698,7 @@
       ],
       "wowFactor": "The visual shows plus acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B026",
       "boundary": {
         "type": "continuation",
@@ -3842,7 +3842,7 @@
       ],
       "wowFactor": "Apples slide together and the total eight lands with a pulse ring.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B027",
       "boundary": {
         "type": "continuation",
@@ -3984,7 +3984,7 @@
       ],
       "wowFactor": "The visual shows taking acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B028",
       "boundary": {
         "type": "scene_change",
@@ -4127,7 +4127,7 @@
       ],
       "wowFactor": "The visual shows minus acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B029",
       "boundary": {
         "type": "continuation",
@@ -4270,7 +4270,7 @@
       ],
       "wowFactor": "The visual shows five acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B030",
       "boundary": {
         "type": "continuation",
@@ -4413,7 +4413,7 @@
       ],
       "wowFactor": "The visual shows repeated acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B031",
       "boundary": {
         "type": "scene_change",
@@ -4557,7 +4557,7 @@
       ],
       "wowFactor": "Each row lights up in turn and the tally climbs to a glowing twelve.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B032",
       "boundary": {
         "type": "continuation",
@@ -4698,7 +4698,7 @@
       ],
       "wowFactor": "The visual shows sharing acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B033",
       "boundary": {
         "type": "scene_change",
@@ -4841,7 +4841,7 @@
       ],
       "wowFactor": "The visual shows divided acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B034",
       "boundary": {
         "type": "continuation",
@@ -4985,7 +4985,7 @@
       ],
       "wowFactor": "Apples drop round-robin into three baskets, four each.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B035",
       "boundary": {
         "type": "continuation",
@@ -5127,7 +5127,7 @@
       ],
       "wowFactor": "The visual shows calculation acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B036",
       "boundary": {
         "type": "continuation",
@@ -5270,7 +5270,7 @@
       ],
       "wowFactor": "The visual shows mixes acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B037",
       "boundary": {
         "type": "scene_change",
@@ -5414,7 +5414,7 @@
       ],
       "wowFactor": "The word BODMAS slams in and unfolds into a glowing priority ladder.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B038",
       "boundary": {
         "type": "continuation",
@@ -5556,7 +5556,7 @@
       ],
       "wowFactor": "The visual shows brackets acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B039",
       "boundary": {
         "type": "continuation",
@@ -5699,7 +5699,7 @@
       ],
       "wowFactor": "The visual shows orders acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B040",
       "boundary": {
         "type": "continuation",
@@ -5841,7 +5841,7 @@
       ],
       "wowFactor": "The visual shows subtraction acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B041",
       "boundary": {
         "type": "continuation",
@@ -5984,7 +5984,7 @@
       ],
       "wowFactor": "The visual shows eight acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B042",
       "boundary": {
         "type": "scene_change",
@@ -6128,7 +6128,7 @@
       ],
       "wowFactor": "The visual shows Multiplication acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B043",
       "boundary": {
         "type": "continuation",
@@ -6270,7 +6270,7 @@
       ],
       "wowFactor": "The visual shows add acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B044",
       "boundary": {
         "type": "continuation",
@@ -6414,7 +6414,7 @@
       ],
       "wowFactor": "Eight and eight merge and a mint colour flood marks sixteen as the answer.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B045",
       "boundary": {
         "type": "continuation",
@@ -6556,7 +6556,7 @@
       ],
       "wowFactor": "The visual shows twenty-four acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B046",
       "boundary": {
         "type": "continuation",
@@ -6699,7 +6699,7 @@
       ],
       "wowFactor": "The visual shows detail acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B047",
       "boundary": {
         "type": "scene_change",
@@ -6842,7 +6842,7 @@
       ],
       "wowFactor": "The visual shows equal acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B048",
       "boundary": {
         "type": "continuation",
@@ -6984,7 +6984,7 @@
       ],
       "wowFactor": "The visual shows left acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B049",
       "boundary": {
         "type": "continuation",
@@ -7127,7 +7127,7 @@
       ],
       "wowFactor": "The visual shows factor acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B050",
       "boundary": {
         "type": "scene_change",
@@ -7270,7 +7270,7 @@
       ],
       "wowFactor": "The visual shows twelve acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B051",
       "boundary": {
         "type": "continuation",
@@ -7413,7 +7413,7 @@
       ],
       "wowFactor": "The visual shows multiple acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B052",
       "boundary": {
         "type": "scene_change",
@@ -7556,7 +7556,7 @@
       ],
       "wowFactor": "The visual shows twenty-four acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B053",
       "boundary": {
         "type": "continuation",
@@ -7699,7 +7699,7 @@
       ],
       "wowFactor": "The visual shows biggest acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B054",
       "boundary": {
         "type": "scene_change",
@@ -7842,7 +7842,7 @@
       ],
       "wowFactor": "The visual shows call acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B055",
       "boundary": {
         "type": "continuation",
@@ -7985,7 +7985,7 @@
       ],
       "wowFactor": "The visual shows twelve acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B056",
       "boundary": {
         "type": "continuation",
@@ -8127,7 +8127,7 @@
       ],
       "wowFactor": "The visual shows eighteen acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B057",
       "boundary": {
         "type": "continuation",
@@ -8271,7 +8271,7 @@
       ],
       "wowFactor": "The shared factors drift into the overlap and six swells into a glowing gold badge.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B058",
       "boundary": {
         "type": "continuation",
@@ -8413,7 +8413,7 @@
       ],
       "wowFactor": "The visual shows lowest acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B059",
       "boundary": {
         "type": "scene_change",
@@ -8556,7 +8556,7 @@
       ],
       "wowFactor": "The visual shows call acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B060",
       "boundary": {
         "type": "continuation",
@@ -8699,7 +8699,7 @@
       ],
       "wowFactor": "The visual shows sixteen acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B061",
       "boundary": {
         "type": "continuation",
@@ -8842,7 +8842,7 @@
       ],
       "wowFactor": "The visual shows eighteen acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B062",
       "boundary": {
         "type": "continuation",
@@ -8986,7 +8986,7 @@
       ],
       "wowFactor": "Two frogs land on twelve together and a ring pulses outward.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B063",
       "boundary": {
         "type": "continuation",
@@ -9128,7 +9128,7 @@
       ],
       "wowFactor": "The visual shows represents acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B064",
       "boundary": {
         "type": "scene_change",
@@ -9270,7 +9270,7 @@
       ],
       "wowFactor": "The visual shows quarters acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B065",
       "boundary": {
         "type": "continuation",
@@ -9413,7 +9413,7 @@
       ],
       "wowFactor": "The visual shows numerator acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B066",
       "boundary": {
         "type": "continuation",
@@ -9556,7 +9556,7 @@
       ],
       "wowFactor": "The visual shows denominator acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B067",
       "boundary": {
         "type": "continuation",
@@ -9699,7 +9699,7 @@
       ],
       "wowFactor": "The visual shows proper acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B068",
       "boundary": {
         "type": "scene_change",
@@ -9842,7 +9842,7 @@
       ],
       "wowFactor": "The visual shows improper acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B069",
       "boundary": {
         "type": "continuation",
@@ -9985,7 +9985,7 @@
       ],
       "wowFactor": "The visual shows mixed acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B070",
       "boundary": {
         "type": "continuation",
@@ -10128,7 +10128,7 @@
       ],
       "wowFactor": "The visual shows Equivalent acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B071",
       "boundary": {
         "type": "continuation",
@@ -10272,7 +10272,7 @@
       ],
       "wowFactor": "Three differently-cut bars show the same shaded amount and equals signs snap in between.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B072",
       "boundary": {
         "type": "continuation",
@@ -10413,7 +10413,7 @@
       ],
       "wowFactor": "The visual shows quarter acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B073",
       "boundary": {
         "type": "scene_change",
@@ -10556,7 +10556,7 @@
       ],
       "wowFactor": "The visual shows tops acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B074",
       "boundary": {
         "type": "continuation",
@@ -10699,7 +10699,7 @@
       ],
       "wowFactor": "The visual shows three acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B075",
       "boundary": {
         "type": "continuation",
@@ -10842,7 +10842,7 @@
       ],
       "wowFactor": "The visual shows half acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B076",
       "boundary": {
         "type": "scene_change",
@@ -10985,7 +10985,7 @@
       ],
       "wowFactor": "The visual shows different acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B077",
       "boundary": {
         "type": "continuation",
@@ -11128,7 +11128,7 @@
       ],
       "wowFactor": "The visual shows six acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B078",
       "boundary": {
         "type": "continuation",
@@ -11271,7 +11271,7 @@
       ],
       "wowFactor": "The visual shows sixths acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B079",
       "boundary": {
         "type": "continuation",
@@ -11415,7 +11415,7 @@
       ],
       "wowFactor": "Mismatched bars re-cut to sixths merge into one glowing five sixths bar.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B080",
       "boundary": {
         "type": "continuation",
@@ -11556,7 +11556,7 @@
       ],
       "wowFactor": "The visual shows minus acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B081",
       "boundary": {
         "type": "scene_change",
@@ -11699,7 +11699,7 @@
       ],
       "wowFactor": "The visual shows Two acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B082",
       "boundary": {
         "type": "scene_change",
@@ -11842,7 +11842,7 @@
       ],
       "wowFactor": "The visual shows tops acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B083",
       "boundary": {
         "type": "continuation",
@@ -11985,7 +11985,7 @@
       ],
       "wowFactor": "The visual shows bottoms acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B084",
       "boundary": {
         "type": "continuation",
@@ -12129,7 +12129,7 @@
       ],
       "wowFactor": "Six of twelve cells merge into a single half-bar.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B085",
       "boundary": {
         "type": "continuation",
@@ -12271,7 +12271,7 @@
       ],
       "wowFactor": "The visual shows divided acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B086",
       "boundary": {
         "type": "scene_change",
@@ -12415,7 +12415,7 @@
       ],
       "wowFactor": "The fraction card flips over and the division sign spins into multiplication.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B087",
       "boundary": {
         "type": "continuation",
@@ -12557,7 +12557,7 @@
       ],
       "wowFactor": "The visual shows quarters acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B088",
       "boundary": {
         "type": "continuation",
@@ -12699,7 +12699,7 @@
       ],
       "wowFactor": "The visual shows sixths acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B089",
       "boundary": {
         "type": "continuation",
@@ -12842,7 +12842,7 @@
       ],
       "wowFactor": "The visual shows Decimals acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B090",
       "boundary": {
         "type": "scene_change",
@@ -12985,7 +12985,7 @@
       ],
       "wowFactor": "The visual shows five acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B091",
       "boundary": {
         "type": "continuation",
@@ -13128,7 +13128,7 @@
       ],
       "wowFactor": "The visual shows quarter acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B092",
       "boundary": {
         "type": "continuation",
@@ -13271,7 +13271,7 @@
       ],
       "wowFactor": "The visual shows three acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B093",
       "boundary": {
         "type": "continuation",
@@ -13414,7 +13414,7 @@
       ],
       "wowFactor": "The visual shows plus acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B094",
       "boundary": {
         "type": "scene_change",
@@ -13557,7 +13557,7 @@
       ],
       "wowFactor": "The visual shows minus acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B095",
       "boundary": {
         "type": "continuation",
@@ -13700,7 +13700,7 @@
       ],
       "wowFactor": "The visual shows times acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B096",
       "boundary": {
         "type": "scene_change",
@@ -13842,7 +13842,7 @@
       ],
       "wowFactor": "The visual shows divided acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B097",
       "boundary": {
         "type": "continuation",
@@ -13986,7 +13986,7 @@
       ],
       "wowFactor": "The decimal points glow and drop into one vertical line.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B098",
       "boundary": {
         "type": "continuation",
@@ -14128,7 +14128,7 @@
       ],
       "wowFactor": "The visual shows hundred acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B099",
       "boundary": {
         "type": "scene_change",
@@ -14271,7 +14271,7 @@
       ],
       "wowFactor": "The visual shows symbol acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B100",
       "boundary": {
         "type": "continuation",
@@ -14414,7 +14414,7 @@
       ],
       "wowFactor": "The visual shows divide acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B101",
       "boundary": {
         "type": "continuation",
@@ -14557,7 +14557,7 @@
       ],
       "wowFactor": "The visual shows Twenty acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B102",
       "boundary": {
         "type": "scene_change",
@@ -14701,7 +14701,7 @@
       ],
       "wowFactor": "The visual shows forty acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B103",
       "boundary": {
         "type": "continuation",
@@ -14843,7 +14843,7 @@
       ],
       "wowFactor": "The visual shows percent acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B104",
       "boundary": {
         "type": "continuation",
@@ -14986,7 +14986,7 @@
       ],
       "wowFactor": "The hundred-square grid splits into five strips with one glowing as a fifth.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B105",
       "boundary": {
         "type": "continuation",
@@ -15128,7 +15128,7 @@
       ],
       "wowFactor": "The visual shows half acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B106",
       "boundary": {
         "type": "scene_change",
@@ -15271,7 +15271,7 @@
       ],
       "wowFactor": "The visual shows seventy-five acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B107",
       "boundary": {
         "type": "continuation",
@@ -15414,7 +15414,7 @@
       ],
       "wowFactor": "The visual shows ratio acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B108",
       "boundary": {
         "type": "scene_change",
@@ -15557,7 +15557,7 @@
       ],
       "wowFactor": "The visual shows class acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B109",
       "boundary": {
         "type": "continuation",
@@ -15700,7 +15700,7 @@
       ],
       "wowFactor": "The visual shows ten acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B110",
       "boundary": {
         "type": "continuation",
@@ -15844,7 +15844,7 @@
       ],
       "wowFactor": "Dots regroup into five identical bundles of two blue and one orange.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B111",
       "boundary": {
         "type": "continuation",
@@ -15986,7 +15986,7 @@
       ],
       "wowFactor": "The visual shows order acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B112",
       "boundary": {
         "type": "continuation",
@@ -16128,7 +16128,7 @@
       ],
       "wowFactor": "The visual shows girls acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B113",
       "boundary": {
         "type": "continuation",
@@ -16271,7 +16271,7 @@
       ],
       "wowFactor": "The visual shows Proportion acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B114",
       "boundary": {
         "type": "scene_change",
@@ -16414,7 +16414,7 @@
       ],
       "wowFactor": "The visual shows half acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B115",
       "boundary": {
         "type": "continuation",
@@ -16557,7 +16557,7 @@
       ],
       "wowFactor": "The visual shows recipes acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B116",
       "boundary": {
         "type": "continuation",
@@ -16700,7 +16700,7 @@
       ],
       "wowFactor": "The visual shows Rounding acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B117",
       "boundary": {
         "type": "scene_change",
@@ -16843,7 +16843,7 @@
       ],
       "wowFactor": "The visual shows round acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B118",
       "boundary": {
         "type": "continuation",
@@ -16986,7 +16986,7 @@
       ],
       "wowFactor": "The visual shows below acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B119",
       "boundary": {
         "type": "continuation",
@@ -17129,7 +17129,7 @@
       ],
       "wowFactor": "The visual shows Forty-seven acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B120",
       "boundary": {
         "type": "scene_change",
@@ -17271,7 +17271,7 @@
       ],
       "wowFactor": "The visual shows Forty-two acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B121",
       "boundary": {
         "type": "continuation",
@@ -17415,7 +17415,7 @@
       ],
       "wowFactor": "The eight nudges the seven up and the number rolls to three point six eight.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "id": "B122",
       "boundary": {
         "type": "continuation",
@@ -17557,7 +17557,7 @@
       ],
       "wowFactor": "The visual shows completes acting out the sentence instead of decorating it.",
       "complexity": "low",
-      "status": "planned",
+      "status": "verified",
       "id": "B123",
       "boundary": {
         "type": "continuation",
@@ -17700,7 +17700,7 @@
       ],
       "wowFactor": "The visual shows foundations acting out the sentence instead of decorating it.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "id": "B124",
       "boundary": {
         "type": "continuation",
