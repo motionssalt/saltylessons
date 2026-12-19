@@ -9731,7 +9731,7 @@
               0,
               1
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.1,
             "delivery": "hook",
             "beatIds": [
@@ -9780,7 +9780,7 @@
             },
             "props": {
               "label": "MATHS FROM ZERO",
-              "title": "One doorway opens the whole map",
+              "title": "Start here",
               "items": [
                 "Level 1",
                 "Foundations"
@@ -9797,7 +9797,7 @@
         ]
       },
       {
-        "heading": "The number families",
+        "heading": "Number families",
         "concept": "Every number has a family",
         "beatIds": [
           "T002",
@@ -9870,7 +9870,7 @@
               4,
               5
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "reveal",
             "beatIds": [
@@ -9919,7 +9919,7 @@
             },
             "props": {
               "label": "NATURAL NUMBERS",
-              "title": "Five cards fan like fingers",
+              "title": "Counting numbers",
               "items": [
                 "1",
                 "2",
@@ -9952,7 +9952,7 @@
             },
             "props": {
               "label": "NUMBER RAIL",
-              "title": "Zero pivots positive and negative",
+              "title": "Zero & negatives",
               "items": [
                 "-3",
                 "-2",
@@ -10010,7 +10010,7 @@
             },
             "props": {
               "label": "INTEGERS",
-              "title": "Negatives, zero and positives unite",
+              "title": "The integers",
               "items": [
                 "Negatives",
                 "0",
@@ -10052,7 +10052,7 @@
         ]
       },
       {
-        "heading": "Four tools and one rule",
+        "heading": "Order of operations",
         "concept": "Every number has a family",
         "beatIds": [
           "T005",
@@ -10124,7 +10124,7 @@
               4,
               5
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "reveal",
             "beatIds": [
@@ -10173,7 +10173,7 @@
             },
             "props": {
               "label": "OPERATIONS",
-              "title": "Press any tool to move numbers",
+              "title": "Four operations",
               "items": [
                 "+ Add",
                 "− Sub",
@@ -10205,7 +10205,7 @@
             },
             "props": {
               "label": "PRIORITY RULE",
-              "title": "Multiplication beats addition",
+              "title": "Order of ops",
               "items": [
                 "Brackets",
                 "Orders",
@@ -10261,7 +10261,7 @@
             },
             "props": {
               "label": "BODMAS WIN",
-              "title": "4 × 2 = 8 first, then + 8 = 16",
+              "title": "Multiply first",
               "items": [
                 "8 + (4 × 2)",
                 "= 16"
@@ -10301,7 +10301,7 @@
         ]
       },
       {
-        "heading": "Factors and multiples",
+        "heading": "Factors & multiples",
         "concept": "Every number has a family",
         "beatIds": [
           "T008",
@@ -10346,7 +10346,7 @@
               2,
               3
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "reveal",
             "beatIds": [
@@ -10395,7 +10395,7 @@
             },
             "props": {
               "label": "INSIDE TWELVE",
-              "title": "Factor roots and multiple hops",
+              "title": "Factors",
               "items": [
                 "1, 2, 3",
                 "4, 6, 12"
@@ -10425,7 +10425,7 @@
             },
             "props": {
               "label": "HCF & LCM",
-              "title": "Shared peak and first meeting",
+              "title": "HCF & LCM",
               "items": [
                 "HCF = 6",
                 "LCM = 12"
@@ -10465,7 +10465,7 @@
         ]
       },
       {
-        "heading": "Slices, ruler and grid",
+        "heading": "Fractions to percent",
         "concept": "Every number has a family",
         "beatIds": [
           "T010",
@@ -10522,7 +10522,7 @@
               4,
               5
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "reveal",
             "beatIds": [
@@ -10637,7 +10637,7 @@
             },
             "props": {
               "label": "DECIMALS",
-              "title": "A ruler slides below the slices",
+              "title": "Decimals",
               "items": [
                 "0.25",
                 "0.50",
@@ -10691,7 +10691,7 @@
             },
             "props": {
               "label": "PERCENTAGES",
-              "title": "Parts out of one hundred",
+              "title": "Percentages",
               "items": [
                 "50 / 100",
                 "50%"
@@ -10789,7 +10789,7 @@
               2,
               3
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "explain",
             "beatIds": [
@@ -10838,7 +10838,7 @@
             },
             "props": {
               "label": "ONE QUANTITY",
-              "title": "Swap costumes, keep value",
+              "title": "Three outfits",
               "items": [
                 "1/2",
                 "0.5",
@@ -10869,7 +10869,7 @@
             },
             "props": {
               "label": "QUICK CHECK",
-              "title": "20% of 200 lands on 40",
+              "title": "Find 20%",
               "items": [
                 "20",
                 "+ 20",
@@ -10910,7 +10910,7 @@
         ]
       },
       {
-        "heading": "Ratios and rounding",
+        "heading": "Ratios & rounding",
         "concept": "Every number has a family",
         "beatIds": [
           "T015",
@@ -10952,7 +10952,7 @@
               2,
               3
             ],
-            "pause": 0.35,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "explain",
             "beatIds": [
@@ -11001,7 +11001,7 @@
             },
             "props": {
               "label": "RATIO & PROPORTION",
-              "title": "10 : 5 simplifies to 2 : 1",
+              "title": "Ratios",
               "items": [
                 "10 : 5",
                 "2 : 1"
@@ -11031,7 +11031,7 @@
             },
             "props": {
               "label": "ROUNDING",
-              "title": "Tip past five toward the next ten",
+              "title": "Rounding",
               "items": [
                 "42 -> 40",
                 "47 -> 50"
@@ -11071,7 +11071,7 @@
         ]
       },
       {
-        "heading": "Ready for forty more",
+        "heading": "Ready for Level 2",
         "concept": "Every number has a family",
         "beatIds": [
           "T017",
@@ -11129,7 +11129,7 @@
               2,
               3
             ],
-            "pause": 0.4,
+            "pause": 0.9,
             "prePause": 0.05,
             "delivery": "reveal",
             "beatIds": [
@@ -11178,7 +11178,7 @@
             },
             "props": {
               "label": "LEVEL 1 COMPLETE",
-              "title": "Forty more lessons open above",
+              "title": "40 more lessons",
               "items": [
                 "Algebra",
                 "Geometry",
@@ -11210,7 +11210,7 @@
             },
             "props": {
               "label": "COMPLETE MATHS COURSE",
-              "title": "Build from zero, one step at a time",
+              "title": "Level 1 ready",
               "items": [
                 "Start Level 1"
               ]
