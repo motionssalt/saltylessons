@@ -55,7 +55,28 @@
       "takeaway": "One continuous offline music bed verified by check-audio-continuity, never hard-muted."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "a9b04a767dbb353e778d3314d5af658570b66f54e90f3ec2bb89c8befa2b0fff",
+      "draftRun": "50516332723",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50516332723 verified (continuity ok=true, 0 dropouts, blur 0 fails, loudness in spec); visual polish applied in 8a91352/bbf70a2/0aad668/44b76cb/986cd30 without altering spoken beats."
+    },
+    "teaser": {
+      "lessonSha256": "a9b04a767dbb353e778d3314d5af658570b66f54e90f3ec2bb89c8befa2b0fff",
+      "draftRun": "50516334851",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50516334851 verified (continuity ok=true, 0 dropouts, blur 0 fails, loudness in spec); visual polish applied in 8a91352/bbf70a2/e069a6a/44b76cb/986cd30 without altering spoken beats."
+    }
+  },
   "stage": "script_done_blueprint_pending",
   "decisions": [
     "Voice set to sarah: Sarah brings bright curiosity and warm clarity ideal for storytelling with data, central tendency, probability, charts, and combinatorics.",
