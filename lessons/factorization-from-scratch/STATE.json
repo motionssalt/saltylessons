@@ -5,23 +5,23 @@
   "voice": "sarah",
   "docs_read": {
     "docs/START_HERE.md": {
-      "sha256": "84a58c14dc8070e178d1101401434015e981ecfebdd1869467a49bd70368fe79",
+      "sha256": "b692b10c947a1ae16669ddb3466aa665970ae7ef639bae9f913125fa6f699195",
       "takeaway": "Blueprint is committed and pushed before lesson.json; two voices only; word-bound sync; light theme; draft then final."
     },
     "docs/BLUEPRINT_GUIDE.md": {
-      "sha256": "3132885fc25fd02d037b4b40d8beadabd6464b492682b78a5d5b2e5780dc5002",
+      "sha256": "2c574a3d44ee4ec775b6244d958ed152aa443da95981602a6fc16eb72f6bf4b6",
       "takeaway": "Imagination Rule blueprint first, build every beat as planned, status planned->built->verified, max 10% logged substitutions."
     },
     "docs/VIDEO_CRAFT_GUIDE.md": {
-      "sha256": "3cfb88a3e9b0282340692a22bbdc5091d0d7ce7bfda2dc17d77878c01800a74f",
+      "sha256": "050362ed4f93d147d07583b5d78188613d8ae925f7ab3d5adabb83030f39e053",
       "takeaway": "Length window 0.85-1.35x T_expected, cue rules noun/count/punch, steady equations, kinetic keywords, phone floors and clutter limits."
     },
     "docs/SKILLS_DIGEST.md": {
-      "sha256": "f09dbbd9b172495492645f34c96c6e49317849a4741efcbec165b45102ff481f",
+      "sha256": "7e2c558cfc937173fb4af800e8424f97d7834f45258b8c1c27a543533eb93dd5",
       "takeaway": "Directional easing, arc carry, one moving region at a time, contact-sheet review; Round 4/5 rules win on conflicts."
     },
     "docs/LIBRARY.md": {
-      "sha256": "47e70633d91a6164495a6f20d3f74181cde972d2dcfec485aa75d2ecb1c51f3f",
+      "sha256": "feb42c155fc8cab39eda4ac8d77ff47c0e90031c0223723bb3c11139bf0b47d2",
       "takeaway": "Action kinds and generators (tiles, tree, balance, ladder, kinetic, equation) with props and keys; new helpers must be documented."
     },
     "docs/VOICES.md": {
@@ -29,7 +29,7 @@
       "takeaway": "Pick adrian or sarah only; sarah suits warm intuition-first beginner maths; record voice_choice_reason; teaser shares voice."
     },
     "docs/QUALITY_GATE.md": {
-      "sha256": "51b9e86e29eac31e45ad409daad912fea9f18bce2584dccd16b3866dc47d4a13",
+      "sha256": "d597db8ca9e4a45e004f98b257086dc8a6dd7f61e5ada30cbd6313cbd48c3a2d",
       "takeaway": "Schema, voice, docs, freshness, immersion, legibility, script, sync, blueprint and final gates must pass before final render."
     }
   },
