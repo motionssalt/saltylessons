@@ -3,7 +3,7 @@
     "visualLanguage": "Pale #F4F5F7 editorial canvas with ink #151517, dark #111114 focus stages, and emberGold accents.",
     "motifs": "The brass surveyor protractor gate anchors the concept cleanly across beats.",
     "palette": "Pale #F4F5F7 base, dark #111114 focus glow, emberGold accent preset.",
-    "onScreen": "The circular arc closes neatly at a glowing 360° full turn.",
+    "onScreen": "The circular arc closes neatly at a glowing 360\u00b0 full turn.",
     "handoff": "Hands off cleanly to Triangles."
   },
   "beats": [
@@ -61,7 +61,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Angles introduces brass surveyor protractor gate."
@@ -203,7 +203,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -345,7 +345,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -495,7 +495,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Angles in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -637,7 +637,7 @@
       ],
       "wowFactor": "Physical platePivot metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -736,7 +736,7 @@
       "recipe": "apertureCallouts",
       "focusMoment": null,
       "visuals": {
-        "description": "Both rays lock flat into one smooth horizontal rule reading 180°.",
+        "description": "Both rays lock flat into one smooth horizontal rule reading 180\u00b0.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -774,12 +774,12 @@
         {
           "word": "straight",
           "rule": "noun",
-          "visual": "Both rays lock flat into one smooth horizontal rule reading 180°."
+          "visual": "Both rays lock flat into one smooth horizontal rule reading 180\u00b0."
         }
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -796,7 +796,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Both rays lock flat into one smooth horizontal rule reading 180°.",
+        "compositionEnd": "Both rays lock flat into one smooth horizontal rule reading 180\u00b0.",
         "elements": [
           {
             "id": "hero-b014",
@@ -921,7 +921,7 @@
       ],
       "wowFactor": "Physical routeTrace metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Finish the sweep past straight into reflex and full circle."
@@ -1028,7 +1028,7 @@
         "intensity": 0.88
       },
       "visuals": {
-        "description": "The circular arc closes neatly at a glowing 360° full turn.",
+        "description": "The circular arc closes neatly at a glowing 360\u00b0 full turn.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -1066,12 +1066,12 @@
         {
           "word": "complete",
           "rule": "punch",
-          "visual": "The circular arc closes neatly at a glowing 360° full turn."
+          "visual": "The circular arc closes neatly at a glowing 360\u00b0 full turn."
         }
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Angles in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1088,7 +1088,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "The circular arc closes neatly at a glowing 360° full turn.",
+        "compositionEnd": "The circular arc closes neatly at a glowing 360\u00b0 full turn.",
         "elements": [
           {
             "id": "hero-b016",

@@ -15,37 +15,37 @@
     {
       "id": "chunk-01",
       "mdSha256": "55b136e2477304e9a2eb718f8a1e0039b54582747c34aa208a6c5bc2180565f7",
-      "jsonSha256": "ab1c6609f8e03a23a7c03539d6b7ee6846650897c3e5e162a688beb057c24f41"
+      "jsonSha256": "a66268dd739d10b070f5627c6d39849536ae0136c05ef549d638b984e2c1f24e"
     },
     {
       "id": "chunk-02",
       "mdSha256": "643aee3fd2b6fb7b322b7595188f0be0935d9f4d2d13243a16b4840fc4c900ea",
-      "jsonSha256": "c75ac30648458ae18f41095fb7163672babce76fc7e2e73f2593fb1991beed37"
+      "jsonSha256": "f465f8e34c3d3161cb03b60a5dad548da6a303045c1348f63135b240e4da5f8e"
     },
     {
       "id": "chunk-03",
       "mdSha256": "de5bbac00da7c1a0e1f7af0c6572bdd2e10c18c5889d8a43848e1a021160b160",
-      "jsonSha256": "c67a90765dc493a79bc68a6792fd9f1de76bbf8c4fa56fc1776e584154cca3f7"
+      "jsonSha256": "be64aa97069fddfb4a14dbe9e2e15f08ff916538dabf9603f276f192d7ab32b0"
     },
     {
       "id": "chunk-04",
       "mdSha256": "68d08e7757340386882d4e064bc6fe9002ddeb5145f690ac8fd9c68e8bc71c52",
-      "jsonSha256": "5043392b1b05ba139fa846d730709ec8ccd0e1e98c877e6288c425793e454013"
+      "jsonSha256": "c71936968714e6cddd6ff39edcd89bad908e9a993c63a65cd52063bc86640e9c"
     },
     {
       "id": "chunk-05",
       "mdSha256": "41afac2ba17a8074618cf5360152f129b10e9782cf1ab28f4516091b7734e554",
-      "jsonSha256": "5c2f1e1db8d737b1e9b049f041103182eab2f2e130096812b2d44865118241ee"
+      "jsonSha256": "57b920526bd7f3fe9c72d6c5aabfcf28f12966bee2d70d984dbf9b90516bfee3"
     },
     {
       "id": "chunk-06",
       "mdSha256": "1e60a1c95022ece6453d4c14c4286a26d7524678a8bdfcf432394b82c17bc85b",
-      "jsonSha256": "ea1b19c6cac436f1494e5c7eb4b157f3858a9902c8dc346d7d0769b0903e12c5"
+      "jsonSha256": "d63e1fb98a66eae3fe1c3363f629bbd83d50023851c67770731f09647d39f719"
     },
     {
       "id": "chunk-07",
       "mdSha256": "22ed0aa4141e76abb58ba7d26e6ace0b4df09cab0cf730bcdd6994384dc9d895",
-      "jsonSha256": "1b5b9208d736213ee7b6c8c493b23e07583cd25c2b546c8521d4a1b8805d1e39"
+      "jsonSha256": "d00181989d9118726251966aaf3ae1f40a9de25791f60acb02e5d0fdfec631a1"
     }
   ],
   "beats": [
@@ -111,7 +111,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Basic geometric shapes introduces wooden drafting stencil board."
@@ -253,7 +253,7 @@
       ],
       "wowFactor": "Physical cardFan metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -395,7 +395,7 @@
       ],
       "wowFactor": "Physical cardFan metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -537,7 +537,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -679,7 +679,7 @@
       ],
       "wowFactor": "Physical cardFan metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -821,7 +821,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -963,7 +963,7 @@
       ],
       "wowFactor": "Physical toolbarExtension metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Lock all seven shapes cleanly onto one reference shelf."
@@ -1113,7 +1113,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Basic geometric shapes in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1255,7 +1255,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Angles introduces brass surveyor protractor gate."
@@ -1397,7 +1397,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1539,7 +1539,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1689,7 +1689,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Angles in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1831,7 +1831,7 @@
       ],
       "wowFactor": "Physical platePivot metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1973,7 +1973,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -2115,7 +2115,7 @@
       ],
       "wowFactor": "Physical routeTrace metaphor lets learners see Angles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Finish the sweep past straight into reflex and full circle."
@@ -2265,7 +2265,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Angles in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -2407,7 +2407,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Triangles introduces bridge truss steel frames."
@@ -2549,7 +2549,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -2691,7 +2691,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -2833,7 +2833,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -2983,7 +2983,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Triangles in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -3125,7 +3125,7 @@
       ],
       "wowFactor": "Physical barReorientation metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Fold a triangle neatly inside its enclosing base-by-height rectangle."
@@ -3267,7 +3267,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -3409,7 +3409,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -3551,7 +3551,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Perimeter and area introduces fenced garden grass sod."
@@ -3693,7 +3693,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -3835,7 +3835,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -3977,7 +3977,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -4119,7 +4119,7 @@
       ],
       "wowFactor": "Physical routeTrace metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Unroll a circular rim flat to introduce pi cleanly."
@@ -4261,7 +4261,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -4411,7 +4411,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Perimeter and area in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -4553,7 +4553,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -4701,7 +4701,7 @@
       ],
       "wowFactor": "Physical cardFlip metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Volume and surface area introduces glass display museum solids."
@@ -4849,7 +4849,7 @@
       ],
       "wowFactor": "Physical cardFlip metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -4991,7 +4991,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -5133,7 +5133,7 @@
       ],
       "wowFactor": "Physical barReorientation metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -5289,7 +5289,7 @@
       ],
       "wowFactor": "Physical cardFlip metaphor lets learners see Volume and surface area in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Inspect curved 3D solids rotating smoothly in space."
@@ -5437,7 +5437,7 @@
       ],
       "wowFactor": "Physical cardFlip metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -5585,7 +5585,7 @@
       ],
       "wowFactor": "Physical cardFlip metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -5727,7 +5727,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Volume and surface area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -5869,7 +5869,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Pythagoras theorem introduces carpenters three square bench."
@@ -6011,7 +6011,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -6161,7 +6161,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -6303,7 +6303,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Tile the classic nine plus sixteen equals twenty-five example."
@@ -6445,7 +6445,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -6587,7 +6587,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -6737,7 +6737,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -6879,7 +6879,7 @@
       ],
       "wowFactor": "Physical cursorConfirm metaphor lets learners see Pythagoras theorem in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -7021,7 +7021,7 @@
       ],
       "wowFactor": "Physical mapArrival metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Coordinate geometry introduces city street grid beacon."
@@ -7163,7 +7163,7 @@
       ],
       "wowFactor": "Physical mapArrival metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -7305,7 +7305,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -7447,7 +7447,7 @@
       ],
       "wowFactor": "Physical routeTrace metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Connect Pythagoras straight to the coordinate distance and midpoint formulas."
@@ -7589,7 +7589,7 @@
       ],
       "wowFactor": "Physical mapArrival metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -7731,7 +7731,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -7873,7 +7873,7 @@
       ],
       "wowFactor": "Physical mapArrival metaphor lets learners see Coordinate geometry in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -8023,7 +8023,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Coordinate geometry in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."

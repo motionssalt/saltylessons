@@ -61,7 +61,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Triangles introduces bridge truss steel frames."
@@ -203,7 +203,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -345,7 +345,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -487,7 +487,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -594,7 +594,7 @@
         "intensity": 0.88
       },
       "visuals": {
-        "description": "Three torn corner wedges swing smoothly together forming one straight 180° line.",
+        "description": "Three torn corner wedges swing smoothly together forming one straight 180\u00b0 line.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -632,12 +632,12 @@
         {
           "word": "interior",
           "rule": "punch",
-          "visual": "Three torn corner wedges swing smoothly together forming one straight 180° line."
+          "visual": "Three torn corner wedges swing smoothly together forming one straight 180\u00b0 line."
         }
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Triangles in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -654,7 +654,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Three torn corner wedges swing smoothly together forming one straight 180° line.",
+        "compositionEnd": "Three torn corner wedges swing smoothly together forming one straight 180\u00b0 line.",
         "elements": [
           {
             "id": "hero-b021",
@@ -779,7 +779,7 @@
       ],
       "wowFactor": "Physical barReorientation metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Fold a triangle neatly inside its enclosing base-by-height rectangle."
@@ -921,7 +921,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1063,7 +1063,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Triangles in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."

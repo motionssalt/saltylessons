@@ -55,7 +55,28 @@
       "takeaway": "One continuous offline music bed verified by check-audio-continuity, never hard-muted."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "70f2e36442cc5fc8f20b70befc48a2dd2d0e6588773c1a75ca232c21fe0b2114",
+      "draftRun": "50516141005",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50516141005 verified (contrast min=88, edge=85.1, continuity ok=true, lufs=-14.13); engine contrast & slot-swap polish applied in 8a91352/c5d9c61/a6c01ce/e398640."
+    },
+    "teaser": {
+      "lessonSha256": "70f2e36442cc5fc8f20b70befc48a2dd2d0e6588773c1a75ca232c21fe0b2114",
+      "draftRun": "50522770364",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50522770364 verified on e398640 (contrast min=86, edge=116.35, 0 blur fails, continuity ok=true, lufs=-14.15); visual contact-sheet.png inspected."
+    }
+  },
   "stage": "script_done_blueprint_pending",
   "decisions": [
     "Voice set to adrian: Adrian brings steady spatial clarity suited to geometric proofs, angle classification, three dimensional solids, Pythagoras, and coordinate formulas.",

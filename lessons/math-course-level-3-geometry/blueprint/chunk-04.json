@@ -3,7 +3,7 @@
     "visualLanguage": "Pale #F4F5F7 editorial canvas with ink #151517, dark #111114 focus stages, and emberGold accents.",
     "motifs": "The fenced garden grass sod anchors the concept cleanly across beats.",
     "palette": "Pale #F4F5F7 base, dark #111114 focus glow, emberGold accent preset.",
-    "onScreen": "Side-by-side badges contrast cm distance against cm² surface tiles.",
+    "onScreen": "Side-by-side badges contrast cm distance against cm\u00b2 surface tiles.",
     "handoff": "Hands off cleanly to Volume and surface area."
   },
   "beats": [
@@ -61,7 +61,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Perimeter and area introduces fenced garden grass sod."
@@ -203,7 +203,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -345,7 +345,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -487,7 +487,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -629,7 +629,7 @@
       ],
       "wowFactor": "Physical routeTrace metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Unroll a circular rim flat to introduce pi cleanly."
@@ -771,7 +771,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -878,7 +878,7 @@
         "intensity": 0.88
       },
       "visuals": {
-        "description": "Glowing concentric rings fill the interior cleanly reading A = πr².",
+        "description": "Glowing concentric rings fill the interior cleanly reading A = \u03c0r\u00b2.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -916,12 +916,12 @@
         {
           "word": "inside",
           "rule": "punch",
-          "visual": "Glowing concentric rings fill the interior cleanly reading A = πr²."
+          "visual": "Glowing concentric rings fill the interior cleanly reading A = \u03c0r\u00b2."
         }
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Perimeter and area in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -938,7 +938,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Glowing concentric rings fill the interior cleanly reading A = πr².",
+        "compositionEnd": "Glowing concentric rings fill the interior cleanly reading A = \u03c0r\u00b2.",
         "elements": [
           {
             "id": "hero-b031",
@@ -1020,7 +1020,7 @@
       "recipe": "splitLightDark",
       "focusMoment": null,
       "visuals": {
-        "description": "Side-by-side badges contrast cm distance against cm² surface tiles.",
+        "description": "Side-by-side badges contrast cm distance against cm\u00b2 surface tiles.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -1058,12 +1058,12 @@
         {
           "word": "squares",
           "rule": "noun",
-          "visual": "Side-by-side badges contrast cm distance against cm² surface tiles."
+          "visual": "Side-by-side badges contrast cm distance against cm\u00b2 surface tiles."
         }
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Perimeter and area in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1080,7 +1080,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Side-by-side badges contrast cm distance against cm² surface tiles.",
+        "compositionEnd": "Side-by-side badges contrast cm distance against cm\u00b2 surface tiles.",
         "elements": [
           {
             "id": "hero-b032",
