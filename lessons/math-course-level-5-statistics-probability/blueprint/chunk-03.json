@@ -1,0 +1,1155 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial canvas with ink #151517, dark #111114 focus stages, and emeraldSlate accents.",
+    "motifs": "The elastic ribbon spread ruler anchors the concept cleanly across beats.",
+    "palette": "Pale #F4F5F7 base, dark #111114 focus glow, emeraldSlate accent preset.",
+    "onScreen": "Luminous comparison card contrasts low versus high spread clearly.",
+    "handoff": "Hands off cleanly to Probability."
+  },
+  "beats": [
+    {
+      "id": "B017",
+      "concept": "Range and variance",
+      "narration": "Two datasets can share the exact same mean yet tell completely different stories about spread.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "barReorientation",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Tight clustered dots contrast vividly against wide scattered dots sharing one center.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On spread.",
+        "why": "Guide the learner cleanly onto spread."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "spread",
+            "moment": "Soft tactile paper accompanies spread."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "spread",
+          "rule": "noun",
+          "visual": "Tight clustered dots contrast vividly against wide scattered dots sharing one center."
+        }
+      ],
+      "wowFactor": "Physical barReorientation metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept: Range and variance introduces elastic ribbon spread ruler."
+      },
+      "transitions": {
+        "in": {
+          "type": "shutterSplit",
+          "motivation": "New concept: Range and variance introduces elastic ribbon spread ruler."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Tight clustered dots contrast vividly against wide scattered dots sharing one center.",
+        "elements": [
+          {
+            "id": "hero-b017",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softLanding",
+            "exit": "settleUnder",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on spread.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "spread"
+            }
+          },
+          {
+            "id": "label-b017",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on spread for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "spread"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "spread"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with spread."
+          }
+        ],
+        "motifs": {
+          "softLanding": "softLanding repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "settleUnder": "settleUnder mirrors softLanding cleanly across scene handoffs.",
+          "counterSlide": "counterSlide rotates across label entrances for readable calm variety.",
+          "reverseRail": "reverseRail pairs with counterSlide on label exits.",
+          "arcEcho": "arcEcho is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B018",
+      "concept": "Range and variance",
+      "narration": "The simplest measure of spread is the range: highest value minus lowest value.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "apertureCallouts",
+      "focusMoment": null,
+      "visuals": {
+        "description": "An elastic ribbon stretches tightly from minimum pin to maximum pin.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On range.",
+        "why": "Guide the learner cleanly onto range."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "range",
+            "moment": "Soft tactile paper accompanies range."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "range",
+          "rule": "noun",
+          "visual": "An elastic ribbon stretches tightly from minimum pin to maximum pin."
+        }
+      ],
+      "wowFactor": "Physical apertureCallouts metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "ledgerSplit",
+          "motivation": "Work out range cleanly, then visualize variance distances from the mean."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "An elastic ribbon stretches tightly from minimum pin to maximum pin.",
+        "elements": [
+          {
+            "id": "hero-b018",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on range.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "range"
+            }
+          },
+          {
+            "id": "label-b018",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on range for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "range"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "range"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with range."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "pinRelease": "pinRelease mirrors springPin cleanly across scene handoffs.",
+          "softFocus": "softFocus rotates across label entrances for readable calm variety.",
+          "softenAway": "softenAway pairs with softFocus on label exits.",
+          "hold": "hold is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B019",
+      "concept": "Range and variance",
+      "narration": "For two, four, six, eight, and ten, subtract two from ten to get a range of eight.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "routeTrace",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Span indicator bridges 2 to 10 locking cleanly at Range = 8.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On subtract.",
+        "why": "Guide the learner cleanly onto subtract."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "subtract",
+            "moment": "Soft tactile tick accompanies subtract."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "subtract",
+          "rule": "noun",
+          "visual": "Span indicator bridges 2 to 10 locking cleanly at Range = 8."
+        }
+      ],
+      "wowFactor": "Physical routeTrace metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Work out range cleanly, then visualize variance distances from the mean."
+      },
+      "transitions": {
+        "in": {
+          "type": "ledgerSplit",
+          "motivation": "Work out range cleanly, then visualize variance distances from the mean."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Span indicator bridges 2 to 10 locking cleanly at Range = 8.",
+        "elements": [
+          {
+            "id": "hero-b019",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on subtract.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "subtract"
+            }
+          },
+          {
+            "id": "label-b019",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on subtract for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "subtract"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "subtract"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft tick hit lands right with subtract."
+          }
+        ],
+        "motifs": {
+          "orbitDock": "orbitDock repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "orbitRelease": "orbitRelease mirrors orbitDock cleanly across scene handoffs.",
+          "baselineLock": "baselineLock rotates across label entrances for readable calm variety.",
+          "baselineLower": "baselineLower pairs with baselineLock on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B020",
+      "concept": "Range and variance",
+      "narration": "Range sees only the two ends, so variance measures how far every point sits from the mean.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "nodeWiring",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Every individual dot wires a crisp gap arrow back toward mean line mu.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On variance.",
+        "why": "Guide the learner cleanly onto variance."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "variance",
+            "moment": "Soft tactile paper accompanies variance."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "variance",
+          "rule": "noun",
+          "visual": "Every individual dot wires a crisp gap arrow back toward mean line mu."
+        }
+      ],
+      "wowFactor": "Physical nodeWiring metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Every individual dot wires a crisp gap arrow back toward mean line mu.",
+        "elements": [
+          {
+            "id": "hero-b020",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on variance.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "variance"
+            }
+          },
+          {
+            "id": "label-b020",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on variance for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "variance"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "variance"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with variance."
+          }
+        ],
+        "motifs": {
+          "perspectiveRush": "perspectiveRush repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "perspectiveRetreat": "perspectiveRetreat mirrors perspectiveRush cleanly across scene handoffs.",
+          "railApproach": "railApproach rotates across label entrances for readable calm variety.",
+          "railDepart": "railDepart pairs with railApproach on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B021",
+      "concept": "Range and variance",
+      "narration": "Subtract the mean from each value so negative and positive gaps appear.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "barReorientation",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Leftward and rightward difference bars fan softly away from the center line.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On gaps.",
+        "why": "Guide the learner cleanly onto gaps."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "gaps",
+            "moment": "Soft tactile paper accompanies gaps."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "gaps",
+          "rule": "noun",
+          "visual": "Leftward and rightward difference bars fan softly away from the center line."
+        }
+      ],
+      "wowFactor": "Physical barReorientation metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Leftward and rightward difference bars fan softly away from the center line.",
+        "elements": [
+          {
+            "id": "hero-b021",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on gaps.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "gaps"
+            }
+          },
+          {
+            "id": "label-b021",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on gaps for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "gaps"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "gaps"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with gaps."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "arcAway": "arcAway mirrors arcingLift cleanly across scene handoffs.",
+          "letterpress": "letterpress rotates across label entrances for readable calm variety.",
+          "pressAway": "pressAway pairs with letterpress on label exits.",
+          "squashTap": "squashTap is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B022",
+      "concept": "Range and variance",
+      "narration": "Square every gap so opposite signs stop cancelling each other out.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "gridExpansion",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Each distance bar unfolds smoothly into a clean positive square.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On square.",
+        "why": "Guide the learner cleanly onto square."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "square",
+            "moment": "Soft tactile paper accompanies square."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "square",
+          "rule": "noun",
+          "visual": "Each distance bar unfolds smoothly into a clean positive square."
+        }
+      ],
+      "wowFactor": "Physical gridExpansion metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Each distance bar unfolds smoothly into a clean positive square.",
+        "elements": [
+          {
+            "id": "hero-b022",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on square.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "square"
+            }
+          },
+          {
+            "id": "label-b022",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on square for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "square"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "square"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with square."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "hingeShut": "hingeShut mirrors hingeUnfold cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "lean": "lean is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B023",
+      "concept": "Range and variance",
+      "narration": "Add those squares together and divide by the total count N.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "barReorientation",
+      "focusMoment": null,
+      "visuals": {
+        "description": "All gap squares average neatly into one single spread indicator.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On divide.",
+        "why": "Guide the learner cleanly onto divide."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "divide",
+            "moment": "Soft tactile paper accompanies divide."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "divide",
+          "rule": "noun",
+          "visual": "All gap squares average neatly into one single spread indicator."
+        }
+      ],
+      "wowFactor": "Physical barReorientation metaphor lets learners see Range and variance in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "All gap squares average neatly into one single spread indicator.",
+        "elements": [
+          {
+            "id": "hero-b023",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on divide.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "divide"
+            }
+          },
+          {
+            "id": "label-b023",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on divide for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "divide"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "divide"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with divide."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "rubberRelease": "rubberRelease mirrors rubberPull cleanly across scene handoffs.",
+          "paperSlip": "paperSlip rotates across label entrances for readable calm variety.",
+          "paperReturn": "paperReturn pairs with paperSlip on label exits.",
+          "arcEcho": "arcEcho is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B024",
+      "concept": "Range and variance",
+      "narration": "Small variance means tight consistency; large variance signals wide scatter.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "consistency",
+          "rule": "punch"
+        },
+        "color": "#3B82F6",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "Luminous comparison card contrasts low versus high spread clearly.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On consistency.",
+        "why": "Guide the learner cleanly onto consistency."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "consistency",
+            "moment": "Soft tactile chime accompanies consistency."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "consistency",
+          "rule": "punch",
+          "visual": "Luminous comparison card contrasts low versus high spread clearly."
+        }
+      ],
+      "wowFactor": "Physical luminousTag metaphor lets learners see Range and variance in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "diamondBloom",
+          "motivation": "New concept: Probability introduces brass coin and zero one gauge."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Luminous comparison card contrasts low versus high spread clearly.",
+        "elements": [
+          {
+            "id": "hero-b024",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on consistency.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "consistency"
+            }
+          },
+          {
+            "id": "label-b024",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on consistency for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "consistency"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "consistency"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime hit lands right with consistency."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "stampRecoil": "stampRecoil mirrors stampSnap cleanly across scene handoffs.",
+          "counterSlide": "counterSlide rotates across label entrances for readable calm variety.",
+          "reverseRail": "reverseRail pairs with counterSlide on label exits.",
+          "hold": "hold is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    }
+  ]
+}
