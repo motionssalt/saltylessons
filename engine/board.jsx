@@ -498,6 +498,8 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
     const end = computeCamera({ camera: prevScene.camera ?? 'followActive', frame: prevFrames - 1, fps, durationInFrames: prevFrames, width, height });
     const k = easeInOutCubic(clamp(f / Math.max(1, fps * 0.5)));
     cam = { ...cam0, zoom: end.zoom + (cam0.zoom - end.zoom) * k, panX: end.panX + (cam0.panX - end.panX) * k, panY: end.panY + (cam0.panY - end.panY) * k };
+    const mix = (a, b, d) => (a ?? d) + ((b ?? d) - (a ?? d)) * k;
+    cam = { ...cam, roll: mix(end.roll, cam0.roll, 0), blur: mix(end.blur, cam0.blur, 0), bgZoom: mix(end.bgZoom, cam0.bgZoom, 1), bgBlur: mix(end.bgBlur, cam0.bgBlur, 0) };
   }
 
   // Heading settle entrance (no slow dim fade)
@@ -519,6 +521,8 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
   }
 
   // Parallax offsets: far contour arcs (0.14x), mid dot grid (0.38x), foreground hero (1.0x)
+  const camBgStyle = (cam.bgBlur ?? 0) > 0.05 ? { filter: `blur(${cam.bgBlur.toFixed(2)}px)` } : undefined;
+  const camStageStyle = (cam.blur ?? 0) > 0.05 ? { filter: `blur(${cam.blur.toFixed(2)}px)` } : undefined;
   const parFarX = (cam.panX + driftX + sceneTx * 0.35) * 0.14;
   const parFarY = (cam.panY + driftY) * 0.14;
   const parMidX = (cam.panX + driftX + sceneTx * 0.25) * 0.38;
@@ -547,11 +551,11 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
         <rect width={width} height={height} fill={theme.navy} />
         <rect width={width} height={height} fill="url(#board-glow)" opacity={theme.isLight ? 0.9 : 0.65} />
         {/* Far parallax editorial contour arcs (subtle spatial depth, zero clutter) */}
-        <g pointerEvents="none" data-role="accent" transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)})`} opacity={theme.isLight ? 0.42 : 0.2}>
+        <g pointerEvents="none" data-role="accent" style={camBgStyle} transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)}) translate(${width / 2} ${height / 2}) scale(${(cam.bgZoom ?? 1).toFixed(4)}) translate(${-width / 2} ${-height / 2})`} opacity={theme.isLight ? 0.42 : 0.2}>
           <circle cx={width * 0.88} cy={height * 0.18} r={Math.min(width, height) * 0.36} fill="none" stroke={theme.line} strokeWidth={2.5} />
           <circle cx={width * 0.10} cy={height * 0.86} r={Math.min(width, height) * 0.30} fill="none" stroke={theme.line} strokeWidth={2.5} strokeDasharray="10 14" />
         </g>
-        <rect width={width} height={height} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} />
+        <g style={camBgStyle} transform={`translate(${width / 2} ${height / 2}) scale(${(cam.bgZoom ?? 1).toFixed(4)}) translate(${-width / 2} ${-height / 2})`}><rect x={-width * 0.3} y={-height * 0.3} width={width * 1.6} height={height * 1.6} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} /></g>
 
         {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
         <g opacity={sceneOpacity} style={boundary?.clipPath ? {clipPath:boundary.clipPath,transformBox:'view-box'} : undefined}>
@@ -566,7 +570,8 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
 
           {/* Camera zoom & pan stage for lesson actions */}
           <g
-            transform={`translate(${width / 2 + sceneTx + driftX + cam.panX + camShakeX} ${(vertical ? 300 : 230) + sceneTy + driftY + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 300 : 230)})`}
+            style={camStageStyle}
+            transform={`rotate(${(cam.roll ?? 0).toFixed(3)} ${width / 2} ${height / 2}) translate(${width / 2 + sceneTx + driftX + cam.panX + camShakeX} ${(vertical ? 300 : 230) + sceneTy + driftY + cam.panY + camShakeY}) scale(${sceneScale * cam.zoom}) translate(${-width / 2} ${-(vertical ? 300 : 230)})`}
           >
 
           {scene.actions.map((a, i) => {

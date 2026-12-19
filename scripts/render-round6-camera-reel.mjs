@@ -1,0 +1,10 @@
+import {bundle} from '@remotion/bundler';
+import {selectComposition, renderMedia, renderStill} from '@remotion/renderer';
+import {mkdir} from 'node:fs/promises';
+await mkdir('out',{recursive:true});
+const browser=process.env.CHROME_BIN?{browserExecutable:process.env.CHROME_BIN}:{};
+const serveUrl=await bundle({entryPoint:'engine/round6-camera-reel.jsx'});
+const composition=await selectComposition({serveUrl,id:'Round6CameraReel',...browser});
+await renderStill({serveUrl,composition,frame:8,output:'out/round6-camera-whip.png',...browser});
+await renderStill({serveUrl,composition,frame:2*90+70,output:'out/round6-camera-dolly.png',...browser});
+await renderMedia({serveUrl,composition,...browser,codec:'h264',outputLocation:'out/round6-camera-reel.mp4',concurrency:4});

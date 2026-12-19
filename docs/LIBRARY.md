@@ -174,3 +174,7 @@ Animate `foldDeg` from 0° (open) to 180° (closed) via a word-bound key. `orbit
 ### Fixed reading rail (`visual` → `syntaxrail`)
 
 `props.phase` selects the first eight garden-path beats. Drive `init.progress` from 0 to 1 with a word-bound key; `props.enter` defines the moving annotation’s trajectory while the five printed tile positions remain fixed. The last phase pivots the bracket at the same boundary pin.
+
+## Camera modes added in round 6 (pass 3)
+
+`whipPan`, `dollyZoom`, `rackFocus`, `handheld`, `punchIn` join `static`, `followActive`, `pushIn`, `pan`, `pullBack`, `zoomFocus` in `computeCamera()`. Extra output channels: `roll`, `blur`, `bgZoom`, `bgBlur`. Parameters and when-to-use are in `docs/MOTION_LANGUAGE.md` under "Camera and depth". Unit tests: `tests/motion.test.mjs` ("Round 6 camera language").

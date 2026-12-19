@@ -63,4 +63,20 @@ Action fields: `entrance`, `exit`, and optional `accent`. Values below describe 
 
 ## Camera and depth
 
-Use the existing camera staging, parallax, physical 3D and keyed focus for spatial explanations. Reserve whip movement for a genuine change of attention. Keep equations steady while the voice works through them. Rack focus and dolly zoom should not be claimed when the effect is only an opacity or scale change.
+Implemented in `computeCamera()` (`engine/motion.mjs`), applied in `engine/board.jsx`, selectable per scene as `camera: "<mode>"` or `camera: {mode, ...}` in lesson.json, and demonstrated by the camera reel (`engine/round6-camera-reel.jsx`, workflow `round-6-camera-reel.yml`, Release `round6-camera-reel-*`). Each mode can also output `roll` (degrees), `blur` (stage, px), `bgZoom` and `bgBlur` (background layers), so the effects are real, not opacity or scale tricks.
+
+| Mode | Feel | When | Parameters | Preview |
+| --- | --- | --- | --- | --- |
+| `static` | locked | Working equations being copied; silence on purpose. | none | reel |
+| `followActive` | gentle | Default: subtle push toward the active element. | none | reel |
+| `pushIn` | steady | Attention narrows to one element. | `zoom` 1.0-2.5, `focusX/Y` | reel segment 7 |
+| `pullBack` | releasing | Reveal the whole picture after a detail. | `fromZoom` | existing lessons |
+| `pan` | travelling | Follow a long object or a trend left to right. | `fromX`, `toX`, `zoom` | existing lessons |
+| `zoomFocus` | microscope | "Zoom into the curve until it looks straight". | `fromZoom`, `toZoom`, `focusX/Y`, `fromSec`, `toSec` | reel segment 8 |
+| `whipPan` | snap, urgent | Arrival of a genuine `scene_change`; never on a continuation. | `dir` left/right, `dur` 0.3-1.2 s | reel segments 1-2 |
+| `dollyZoom` | vertigo, unease | The moment something is wrong or a surprise lands; at most once per lesson. | `amount` 0.08-0.5 | reel segment 3 |
+| `rackFocus` | shift of attention | Move the viewer from setting to subject. Stage sharpens, background softens. | `fromBlur` 2-24, `dur`, `fromSec` | reel segment 4 |
+| `handheld` | alive, human | Long holds and story beats so the frame breathes; amplitude stays under 12 px and 0.5 degrees. | `amount` 0.2-2.5, `seed` | reel segment 5 |
+| `punchIn` | emphasis | A key word lands: fast overshoot in, hold, slow release. | `at` (s), `zoom`, `hold` | reel segment 6 |
+
+Rules: a whip pan only opens a `scene_change` beat. A dolly zoom is a once-per-lesson device. Keep working equations steady (use `static` or `handheld` at low amount) while the voice works through them. Rack focus and dolly zoom are claimed only when these modes are used, never for a plain opacity or scale change.

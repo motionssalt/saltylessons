@@ -1,0 +1,47 @@
+name: Render Round 6 camera reel
+on:
+  workflow_dispatch:
+concurrency:
+  group: round-6-camera-reel
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: node scripts/render-round6-camera-reel.mjs
+      - name: Verify showcase resolution and full duration
+        run: |
+          ffprobe -v error -of json -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames out/round6-camera-reel.mp4 | jq -e '.streams[0] | .codec_name == "h264" and .width == 1920 and .height == 1080 and (.nb_frames|tonumber) == 720'
+          test -s out/round6-camera-whip.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: round6-camera-reel
+          path: out/round6-camera-*.*
+          if-no-files-found: error
+  release:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: round6-camera-reel
+          path: out
+      - name: Publish verified showcase
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "round6-camera-reel-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" out/round6-camera-*.* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false --title "Round 6 camera language reel" --notes "Whip pan, dolly zoom, rack focus, handheld, punch-in, push-in and zoom-focus, rendered from the real computeCamera(). Renderer fixture, not a proof lesson."

@@ -278,6 +278,74 @@ export function computeCamera({
     const panY = (height / 2 - targetY) * 0.25 * (1 - t);
     return { zoom, panX, panY };
   }
+  // ---- Round 6 camera language: roll (deg), blur (px, stage), bgZoom / bgBlur (background layers) ----
+  const easeOutBack = (x, c = 1.9) => 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2);
+  if (mode === 'whipPan') {
+    // Arrival whip: frame hurtles in from one side, overshoots, settles. Pair it with a scene_change.
+    const dir = cfg.dir === 'left' ? -1 : 1;
+    const dur = clamp(cfg.dur ?? 0.55, 0.3, 1.2);
+    const u = clamp(sec / dur);
+    const e = easeOutBack(u, 1.2);
+    const peak = Math.sin(Math.PI * Math.min(1, u * 1.15)); // motion-blur peaks mid-whip
+    return {
+      zoom: 1 + 0.05 * (1 - u),
+      panX: dir * width * 0.62 * (1 - e),
+      panY: 0,
+      roll: dir * 1.4 * (1 - u) * (1 - u),
+      blur: 16 * peak * (1 - u * 0.4),
+      bgZoom: 1, bgBlur: 0,
+    };
+  }
+  if (mode === 'dollyZoom') {
+    // Vertigo: subject framing holds while the background stretches away (foreground in, background out).
+    const amt = clamp(cfg.amount ?? 0.22, 0.08, 0.5);
+    const t = easeInOutCubic(clamp(progress / 0.85));
+    return {
+      zoom: 1 + amt * t,
+      panX: (width / 2 - targetX) * 0.18 * t,
+      panY: (height / 2 - targetY) * 0.1 * t,
+      roll: 0, blur: 0,
+      bgZoom: 1 - amt * 0.9 * t, // background recedes while the subject grows
+      bgBlur: 0,
+    };
+  }
+  if (mode === 'rackFocus') {
+    // Focus pull: stage starts soft and sharpens while the background layers soften and drift.
+    const dur = clamp(cfg.dur ?? 0.9, 0.4, 2.0);
+    const t = easeInOutCubic(clamp((sec - (cfg.fromSec ?? 0.1)) / dur));
+    return {
+      zoom: 1 + 0.035 * t, panX: 0, panY: 0, roll: 0,
+      blur: (cfg.fromBlur ?? 11) * (1 - t),
+      bgZoom: 1, bgBlur: 6 * t,
+    };
+  }
+  if (mode === 'handheld') {
+    // Handheld micro-drift: layered incommensurate sines, smooth (no jitter), slight roll.
+    const a = clamp(cfg.amount ?? 1, 0.2, 2.5), seed = cfg.seed ?? 0;
+    const n = (f1, f2, ph) => Math.sin(sec * f1 + ph + seed) * 0.65 + Math.sin(sec * f2 + ph * 1.7 + seed) * 0.35;
+    return {
+      zoom: 1.025,
+      panX: 7 * a * n(1.3, 2.9, 0.4),
+      panY: 5 * a * n(1.7, 3.3, 1.9),
+      roll: 0.28 * a * n(0.9, 2.3, 2.6),
+      blur: 0, bgZoom: 1, bgBlur: 0,
+    };
+  }
+  if (mode === 'punchIn') {
+    // Punch-in on a key word: fast overshoot to zoom, brief hold, slower ease back.
+    const at = cfg.at ?? 0.6, zoomTo = cfg.zoom ?? 1.32;
+    const inDur = 0.2, hold = cfg.hold ?? 0.7, outDur = 0.7;
+    let z = 0;
+    if (sec >= at && sec < at + inDur) z = easeOutBack((sec - at) / inDur, 1.6);
+    else if (sec >= at + inDur && sec < at + inDur + hold) z = 1;
+    else if (sec >= at + inDur + hold) z = 1 - easeInOutCubic(clamp((sec - at - inDur - hold) / outDur));
+    return {
+      zoom: 1 + (zoomTo - 1) * z,
+      panX: (width / 2 - targetX) * 0.5 * z * (1 - 1 / zoomTo),
+      panY: (height / 2 - targetY) * 0.35 * z * (1 - 1 / zoomTo),
+      roll: 0, blur: 0, bgZoom: 1, bgBlur: 0,
+    };
+  }
   // Default 'followActive': subtle push-in onto active row/step, gentle pull-back at end
   const push = easeInOutCubic(clamp(frame / Math.max(1, fps * 0.8)));
   const endPull = progress > 0.86 ? easeInOutCubic((progress - 0.86) / 0.14) : 0;

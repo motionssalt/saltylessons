@@ -51,3 +51,41 @@ test('camera modes pushIn, pan, pullBack and impact burst behave as expected', (
   assert.equal(easeNaturalStroke(0), 0);
   assert.equal(easeNaturalStroke(1), 1);
 });
+
+// ---- Round 6 camera language ----
+const camArgs = (camera, frame, extra = {}) => computeCamera({ camera, frame, fps: 30, durationInFrames: 150, width: 1920, height: 1080, focusX: 700, focusY: 400, ...extra });
+
+test('whipPan arrives from the side with motion blur and roll, then settles exactly', () => {
+  const s = camArgs({ mode: 'whipPan', dir: 'right' }, 0), m = camArgs({ mode: 'whipPan', dir: 'right' }, 8), e = camArgs({ mode: 'whipPan', dir: 'right' }, 60);
+  assert.ok(s.panX > 900, 'starts far off to the side');
+  assert.ok(m.blur > 6, 'motion blur peaks mid-whip');
+  assert.ok(Math.abs(e.panX) < 1 && e.blur < 0.5 && Math.abs(e.roll) < 0.01 && Math.abs(e.zoom - 1) < 0.001, 'settles to rest');
+  const l = camArgs({ mode: 'whipPan', dir: 'left' }, 0);
+  assert.ok(l.panX < -900 && l.roll < 0, 'left whip mirrors');
+});
+
+test('dollyZoom grows the subject while the background recedes', () => {
+  const a = camArgs({ mode: 'dollyZoom', amount: 0.3 }, 0), b = camArgs({ mode: 'dollyZoom', amount: 0.3 }, 120);
+  assert.ok(b.zoom > a.zoom + 0.25 && b.bgZoom < a.bgZoom - 0.2, 'opposing foreground/background scale');
+});
+
+test('rackFocus sharpens the stage while the background softens', () => {
+  const a = camArgs({ mode: 'rackFocus' }, 0), b = camArgs({ mode: 'rackFocus' }, 60);
+  assert.ok(a.blur > 8 && b.blur < 0.1 && b.bgBlur > 4);
+});
+
+test('handheld is smooth, bounded micro-drift with slight roll', () => {
+  const samples = Array.from({ length: 150 }, (_, f) => camArgs('handheld', f));
+  assert.ok(samples.every((c) => Math.abs(c.panX) < 12 && Math.abs(c.panY) < 9 && Math.abs(c.roll) < 0.5));
+  assert.ok(Math.max(...samples.map((c) => c.roll)) > 0.05, 'actually moves');
+  const stepMax = Math.max(...samples.slice(1).map((c, i) => Math.abs(c.panX - samples[i].panX)));
+  assert.ok(stepMax < 1.2, 'no jitter between frames');
+});
+
+test('punchIn overshoots on the key word, holds, and returns to rest', () => {
+  const cfg = { mode: 'punchIn', at: 1, zoom: 1.4 };
+  const peak = Math.max(...Array.from({ length: 60 }, (_, f) => camArgs(cfg, 30 + f).zoom));
+  assert.ok(peak > 1.4, 'overshoots target zoom');
+  assert.equal(camArgs(cfg, 0).zoom, 1);
+  assert.ok(Math.abs(camArgs(cfg, 140).zoom - 1) < 0.001, 'back to rest');
+});

@@ -262,11 +262,94 @@
       "zoomThrough",
       "carry",
       "matchCut",
-      "marginSweep", "reverseSweep", "skylight", "floorRise", "shutterSplit", "ledgerSplit", "diamondBloom", "originIris", "cornerIris", "cornerDrift", "graphOrigin", "focusPin", "slashForward", "slashBack", "chevronCarry", "chevronReturn", "gutterOpen", "offsetWindow", "lensStretch", "horizonStretch", "fade", "cut"
+      "marginSweep",
+      "reverseSweep",
+      "skylight",
+      "floorRise",
+      "shutterSplit",
+      "ledgerSplit",
+      "diamondBloom",
+      "originIris",
+      "cornerIris",
+      "cornerDrift",
+      "graphOrigin",
+      "focusPin",
+      "slashForward",
+      "slashBack",
+      "chevronCarry",
+      "chevronReturn",
+      "gutterOpen",
+      "offsetWindow",
+      "lensStretch",
+      "horizonStretch",
+      "fade",
+      "cut"
      ]
     },
-    "transitionIn": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut","none"] },
-    "transitionOut": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut","none"] },
+    "transitionIn": {
+     "enum": [
+      "marginSweep",
+      "reverseSweep",
+      "skylight",
+      "floorRise",
+      "shutterSplit",
+      "ledgerSplit",
+      "diamondBloom",
+      "originIris",
+      "cornerIris",
+      "cornerDrift",
+      "graphOrigin",
+      "focusPin",
+      "slashForward",
+      "slashBack",
+      "chevronCarry",
+      "chevronReturn",
+      "gutterOpen",
+      "offsetWindow",
+      "lensStretch",
+      "horizonStretch",
+      "slideLeft",
+      "wipe",
+      "zoomThrough",
+      "carry",
+      "matchCut",
+      "fade",
+      "cut",
+      "none"
+     ]
+    },
+    "transitionOut": {
+     "enum": [
+      "marginSweep",
+      "reverseSweep",
+      "skylight",
+      "floorRise",
+      "shutterSplit",
+      "ledgerSplit",
+      "diamondBloom",
+      "originIris",
+      "cornerIris",
+      "cornerDrift",
+      "graphOrigin",
+      "focusPin",
+      "slashForward",
+      "slashBack",
+      "chevronCarry",
+      "chevronReturn",
+      "gutterOpen",
+      "offsetWindow",
+      "lensStretch",
+      "horizonStretch",
+      "slideLeft",
+      "wipe",
+      "zoomThrough",
+      "carry",
+      "matchCut",
+      "fade",
+      "cut",
+      "none"
+     ]
+    },
     "focusMode": {
      "enum": [
       "active",
@@ -288,7 +371,12 @@
         "pushIn",
         "pan",
         "pullBack",
-        "zoomFocus"
+        "zoomFocus",
+        "whipPan",
+        "dollyZoom",
+        "rackFocus",
+        "handheld",
+        "punchIn"
        ]
       },
       {
@@ -305,7 +393,12 @@
           "pushIn",
           "pan",
           "pullBack",
-          "zoomFocus"
+          "zoomFocus",
+          "whipPan",
+          "dollyZoom",
+          "rackFocus",
+          "handheld",
+          "punchIn"
          ]
         },
         "zoom": {
@@ -348,6 +441,40 @@
          "type": "number",
          "minimum": 0,
          "maximum": 180
+        },
+        "dir": {
+         "enum": [
+          "left",
+          "right"
+         ]
+        },
+        "dur": {
+         "type": "number",
+         "minimum": 0.3,
+         "maximum": 2
+        },
+        "amount": {
+         "type": "number",
+         "minimum": 0.08,
+         "maximum": 2.5
+        },
+        "fromBlur": {
+         "type": "number",
+         "minimum": 2,
+         "maximum": 24
+        },
+        "seed": {
+         "type": "number"
+        },
+        "at": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 180
+        },
+        "hold": {
+         "type": "number",
+         "minimum": 0.2,
+         "maximum": 3
         }
        }
       }
@@ -605,7 +732,24 @@
       "stretch",
       "slideLeft",
       "slideRight",
-      "inkRise", "paperSlip", "counterSlide", "softFocus", "baselineLock", "railApproach", "arcingLift", "hingeUnfold", "rubberPull", "stampSnap", "foldedDrop", "orbitDock", "perspectiveRush", "buoyantLift", "letterpress", "ribbonSweep", "springPin", "softLanding"
+      "inkRise",
+      "paperSlip",
+      "counterSlide",
+      "softFocus",
+      "baselineLock",
+      "railApproach",
+      "arcingLift",
+      "hingeUnfold",
+      "rubberPull",
+      "stampSnap",
+      "foldedDrop",
+      "orbitDock",
+      "perspectiveRush",
+      "buoyantLift",
+      "letterpress",
+      "ribbonSweep",
+      "springPin",
+      "softLanding"
      ]
     },
     "exit": {
@@ -614,10 +758,36 @@
       "slideLeft",
       "dropOut",
       "none",
-      "inkLift", "paperReturn", "reverseRail", "softenAway", "baselineLower", "railDepart", "arcAway", "hingeShut", "rubberRelease", "stampRecoil", "foldedFall", "orbitRelease", "perspectiveRetreat", "buoyantDrift", "pressAway", "ribbonPeel", "pinRelease", "settleUnder"
+      "inkLift",
+      "paperReturn",
+      "reverseRail",
+      "softenAway",
+      "baselineLower",
+      "railDepart",
+      "arcAway",
+      "hingeShut",
+      "rubberRelease",
+      "stampRecoil",
+      "foldedFall",
+      "orbitRelease",
+      "perspectiveRetreat",
+      "buoyantDrift",
+      "pressAway",
+      "ribbonPeel",
+      "pinRelease",
+      "settleUnder"
      ]
     },
-    "accent": { "enum": ["breath","lean","nudge","tickShake","squashTap","arcEcho"] },
+    "accent": {
+     "enum": [
+      "breath",
+      "lean",
+      "nudge",
+      "tickShake",
+      "squashTap",
+      "arcEcho"
+     ]
+    },
     "impact": {
      "anyOf": [
       {
