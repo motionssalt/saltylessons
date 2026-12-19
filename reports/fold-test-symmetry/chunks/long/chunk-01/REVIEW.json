@@ -1,0 +1,40 @@
+{
+  "draftRun": "50427994815",
+  "sceneSha256": "907057033c7eceeed8d2729cf94e34ba482884f9e38603a632c61a2e02a8943f",
+  "blueprintSha256": "5541df4a149177763045c3d133a262aa40084358b9828b771c20ca18afe18206",
+  "previewSha256": "b6d81bc134af05aa10430aef79d7f4628b2eca1648c7e1a5d469bd051824ca0f",
+  "beats": {
+    "B001": {
+      "result": "matched",
+      "notes": "Kite stage is on screen with the crease drawing in; ink-rise entrance reads as written. The shape sits smaller than a bold storyboard would stage it, a weakness logged but not substituted."
+    },
+    "B002": {
+      "result": "matched",
+      "notes": "Blue wing turns about the fixed dashed hinge and the foreshortened mid-frame reads as rigid paper. The end frame shows a faint double edge from the overlapping translucent wing."
+    },
+    "B003": {
+      "result": "matched",
+      "notes": "Tip lands on tip with the small contact ring at closure only, as written. The contact ring is tiny at preview scale."
+    },
+    "B004": {
+      "result": "matched",
+      "notes": "Upper edge traces in terracotta over the folded wing; the edge draw is clear. No visible follow-through after the trace ends."
+    },
+    "B005": {
+      "result": "matched",
+      "notes": "Lower corner ring appears at closure after the edges meet, matching the plan. The corner dot is small but readable."
+    },
+    "B006": {
+      "result": "matched",
+      "notes": "Wing unfolds back to the full kite with the crease still dashed. The plan's arcing lift looks like a plain rotation, not an arc with overshoot."
+    },
+    "B007": {
+      "result": "fixed",
+      "notes": "The equal distance label sat on the red measure line over the blue fill and was hard to read. Fixed in cf770c1: the label drops below the line with a canvas halo. Now legible in the re-render."
+    },
+    "B008": {
+      "result": "fixed",
+      "notes": "The line of symmetry label now has a canvas halo; the terracotta outline traces the kite and the dashed axis stays visible. Final hold is calm and clear."
+    }
+  }
+}

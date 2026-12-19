@@ -1,0 +1,40 @@
+{
+  "draftRun": "50427996703",
+  "sceneSha256": "8a3c790d4065ef47de9293b7608b81e687b3e33d0fe3d34001151912ed68a4c7",
+  "blueprintSha256": "3a690cbfbb35add54404714d1481a1d8fded52d98475944d2755975c66d1c1b5",
+  "previewSha256": "e999e581d8af7b05e77ac0a00b670567b76cad873b992ada2f1c1e8107e01d3d",
+  "beats": {
+    "B001": {
+      "result": "fixed",
+      "notes": "First draft painted every tile black with unreadable text (undefined theme.bg). Fixed in f4d24ae; tiles now cream cards with ink text, visor tuck reveals all five words steadily. Weaker than written: the planned paper-slip entrance reads as a plain fade-up."
+    },
+    "B002": {
+      "result": "fixed",
+      "notes": "Black tiles and black NOUN badge fixed (same root cause). The dashed NOUN stamp now reads clearly under man and the five tiles never move. The stamp lands softly; no visible stamp impact."
+    },
+    "B003": {
+      "result": "fixed",
+      "notes": "Tile fill defect fixed. The cobalt bracket draws under the first three tiles while the rail holds still, as written. The ribbon-sweep entrance shows only a slide of clipped tiles at the start frame."
+    },
+    "B004": {
+      "result": "fixed",
+      "notes": "Tile fill fixed. PREDICTION tag attaches beside the bracket in readable terracotta. Tag motion is a simple fade; no paper-slip travel is visible, weaker than the written entrance."
+    },
+    "B005": {
+      "result": "fixed",
+      "notes": "Tiles and NO VERB badge fixed and legible. The dashed badge arrives low right, away from the words, matching the plan. The tick shake on arrival is subtle at preview scale."
+    },
+    "B006": {
+      "result": "fixed",
+      "notes": "Tile fill fixed. Five registration dots align under exactly five tiles, no punctuation added, as written. Counter slide reads clearly."
+    },
+    "B007": {
+      "result": "fixed",
+      "notes": "Tile fill fixed. The dotted boundary pin and ring land between man and the, with the bracket ending at it. The baseline lock is readable; the pin ring is small at 640 px."
+    },
+    "B008": {
+      "result": "fixed",
+      "notes": "Bracket previously swung upward through the word tiles; now it hinges downward about the fixed pin and the five words stay untouched. The hinge angle is only six degrees so the open reads as a tilt, not a swing; weaker than a full hinge unfold."
+    }
+  }
+}
