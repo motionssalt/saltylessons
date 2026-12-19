@@ -1,7 +1,7 @@
 {
   "slug": "factorization-from-scratch",
   "round": 5,
-  "status": "source_ready_for_draft",
+  "status": "approved_for_final",
   "voice": "sarah",
   "docs_read": {
     "docs/START_HERE.md": {
@@ -38,7 +38,7 @@
       "mapped": 26,
       "built": 26,
       "planned": 0,
-      "verified": 0,
+      "verified": 26,
       "substituted": 0
     },
     "teaser": {
@@ -71,15 +71,25 @@
     "rendered_review": "not run"
   },
   "approvals": {
+    "long": {
+      "lessonSha256": "15ebcec27604dafbb6220b7fe295ea057b179c5e69b5c0834470b477a75d03b2",
+      "draftRun": "50423663661",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "All 26 beats (B001-B026) inspected cold on draft-3; fixed B001 bag spill, B004 REWIND pos, B006 role spacing, B008 ribbon layer, B018 badge gap, and B026 card padding."
+    },
     "teaser": {
-      "lessonSha256": "c90f38b49e3ebce2ca50c04a49a399e9d81008d7eefc3e851c42763b244586d8",
+      "lessonSha256": "15ebcec27604dafbb6220b7fe295ea057b179c5e69b5c0834470b477a75d03b2",
       "draftRun": "50422318328",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
       "sync": true,
-      "notes": "All 5 vertical teaser beats (T001-T005) inspected cold across drafts 1 and 2; lid z-order, FOIL spacing, and area labels verified crisp."
+      "notes": "All 5 vertical teaser beats (T001-T005) inspected cold across drafts 1 and 2 and finalized in run 50424901268."
     }
   }
 }

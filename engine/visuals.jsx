@@ -1162,10 +1162,11 @@ function Bags({ s, a, w, h, t }) {
   const tag = clamp(s.tag ?? 0);
   const hl = Math.round(s.hl ?? -1);
   const slot = w / groups;
-  const bw = Math.min(slot * 0.62, 230), bh = bw * 0.86;
-  const r = Math.min(bw * 0.17, 34);
-  const bagY = h * 0.1;
   const colsN = Math.min(2, per), rowsN = Math.ceil(per / colsN);
+  const maxBh = h * 0.34;
+  const bw = Math.min(slot * 0.58, 210, maxBh / 0.84), bh = bw * 0.84;
+  const r = Math.min(bw * 0.16, (h * 0.36) / (rowsN * 2.5 + 0.5), 28);
+  const bagY = h * 0.08;
   return (
     <g>
       {Array.from({ length: groups }, (_, i) => {
@@ -1187,7 +1188,7 @@ function Bags({ s, a, w, h, t }) {
               if (k <= 0.01) return null;
               const c = j % colsN, rw = Math.floor(j / colsN);
               const tx = cx + (c - (colsN - 1) / 2) * r * 2.35;
-              const ty = bagY + bh + 34 + r + rw * r * 2.35;
+              const ty = bagY + bh + 24 + r + rw * r * 2.25;
               const ex = popIn(k);
               const x = lerp(cx + (j % 2 ? 10 : -10), tx, ex);
               const y = lerp(bagY + bh * 0.9, ty, ex) - Math.sin(Math.PI * Math.min(1, k)) * 26;
@@ -1200,7 +1201,7 @@ function Bags({ s, a, w, h, t }) {
             })}
             {tag > 0.02 && (
               <g opacity={tag} transform={`translate(0 ${(1 - tag) * 12})`}>
-                <T x={cx} y={bagY + bh + 34 + r * 2 + rowsN * r * 2.35 + 34} size={48} weight={700} fill={theme.goldText} font={FONTS.display}>{a.tag ?? String(per)}</T>
+                <T x={cx} y={Math.min(h - 14, bagY + bh + 28 + rowsN * r * 2.35 + 38)} size={42} weight={700} fill={theme.goldText} font={FONTS.display}>{a.tag ?? String(per)}</T>
               </g>
             )}
           </g>
@@ -1261,7 +1262,7 @@ function Rewind({ s, a, w, h, t }) {
           strokeWidth={5}
           strokeLinecap="round"
         />
-        <T x={cx + discR * 0.68} y={cy - discR * 0.86} size={36} weight={700} fill={theme.goldText} halo>REWIND</T>
+        <T x={cx + discR * 1.12} y={cy - discR * 0.42} size={36} weight={700} fill={theme.goldText} anchor="start" halo>REWIND</T>
       </g>
       {/* Reversing equation tiles arcing cleanly over the disc */}
       {tiles.map((lbl, i) => {
@@ -1298,12 +1299,12 @@ function LikeTerms({ s, a, w, h, t }) {
   const me = EASE_EDITORIAL(merge);
   const rp = EASE_EDITORIAL(repel);
   // Top row: 3x + 5 anatomy cards
-  const topY = h * 0.19;
+  const topY = h * 0.14;
   const parts = [
-    { txt: '3', role: 'coefficient', color: theme.gold, fill: theme.goldFill, dx: -190 },
-    { txt: 'x', role: 'variable', color: theme.teal, fill: theme.tealFill, dx: -52 },
-    { txt: '+', role: '', color: theme.muted, fill: theme.navy, dx: 64, op: true },
-    { txt: '5', role: 'constant', color: theme.ink, fill: theme.surface2, dx: 186 },
+    { txt: '3', role: 'coeff.', color: theme.gold, fill: theme.goldFill, dx: -210 },
+    { txt: 'x', role: 'variable', color: theme.teal, fill: theme.tealFill, dx: -44 },
+    { txt: '+', role: '', color: theme.muted, fill: theme.navy, dx: 74, op: true },
+    { txt: '5', role: 'constant', color: theme.ink, fill: theme.surface2, dx: 196 },
   ];
   const drawApple = (cx, cy, r, fill, stroke, lbl) => (
     <g transform={`translate(${cx} ${cy})`}>
@@ -1327,8 +1328,8 @@ function LikeTerms({ s, a, w, h, t }) {
     </g>
   );
   // Left arena: 2x + 3x -> 5x (like terms merge)
-  const lcx = w * 0.28, arenaY = h * 0.69;
-  const r2 = Math.min(54, w * 0.048);
+  const lcx = w * 0.28, arenaY = h * 0.72;
+  const r2 = Math.min(46, w * 0.040);
   const sepMerge = lerp(r2 * 1.65, 0, me);
   const bounceMerge = 1 + Math.sin(Math.PI * merge) * 0.12;
   // Right arena: 2x vs 3y (unlike terms bounce apart)
@@ -1348,8 +1349,8 @@ function LikeTerms({ s, a, w, h, t }) {
             <T x={0} y={19} size={58} weight={700} fill={p.op ? theme.muted : theme.ink} font={FONTS.display}>{p.txt}</T>
             {p.role && (
               <g opacity={Math.max(0.28, roles) * (lit ? 1 : 0.85)}>
-                <line x1={0} y1={52} x2={0} y2={78} stroke={p.color} strokeWidth={4} strokeLinecap="round" />
-                <T x={0} y={114} size={36} weight={700} fill={p.color === theme.gold ? theme.goldText : p.color}>{p.role}</T>
+                <line x1={0} y1={48} x2={0} y2={66} stroke={p.color} strokeWidth={4} strokeLinecap="round" />
+                <T x={0} y={98} size={36} weight={700} fill={p.color === theme.gold ? theme.goldText : p.color}>{p.role}</T>
               </g>
             )}
           </g>
@@ -1469,18 +1470,20 @@ function GiftWrap({ s, a, w, h, t }) {
         <line x1={rx + rightW} y1={py - 56} x2={rx + rightW} y2={py - 32} stroke={theme.ink} strokeWidth={SW} />
         <T x={cx} y={py - 58} size={42} weight={700} fill={theme.ink} halo>x + 3</T>
       </g>
-      {/* Right side height label */}
+      {/* Right side height label cleanly outside the bracket */}
       <g opacity={clamp((we - 0.3) * 1.5)}>
-        <T x={rx + rightW + 38} y={py + ph / 2 + 15} size={44} weight={700} fill={theme.goldText} anchor="start">2</T>
+        <T x={rx + rightW + 66} y={py + ph / 2 + 15} size={46} weight={700} fill={theme.goldText} anchor="start">2</T>
       </g>
-      {/* Two parcels */}
+      {/* Two parcels with silk ribbon band softly behind crisp labels */}
       <rect x={lx} y={py} width={leftW} height={ph} rx={14} fill={theme.tealFill} stroke={theme.teal} strokeWidth={5} />
-      <T x={lx + leftW / 2} y={py + ph / 2 + 19} size={54} weight={700} fill={theme.ink} font={FONTS.display}>2x</T>
       <rect x={rx} y={py} width={rightW} height={ph} rx={14} fill={theme.goldFill} stroke={theme.gold} strokeWidth={5} />
-      <T x={rx + rightW / 2} y={py + ph / 2 + 19} size={54} weight={700} fill={theme.ink} font={FONTS.display}>6</T>
-      {/* Silk ribbon wrapping both into a single bracketed parcel */}
       <g opacity={we}>
-        <rect x={lx - 8} y={py + ph / 2 - 14} width={(rx + rightW - lx) + 16} height={28} rx={6} fill={theme.gold} opacity={0.28 + 0.56 * we} />
+        <rect x={lx - 6} y={py + ph / 2 - 12} width={(rx + rightW - lx) + 12} height={24} rx={6} fill={theme.gold} opacity={0.28} />
+      </g>
+      <T x={lx + leftW / 2} y={py + ph / 2 + 19} size={54} weight={700} fill={theme.ink} font={FONTS.display} halo>2x</T>
+      <T x={rx + rightW / 2} y={py + ph / 2 + 19} size={54} weight={700} fill={theme.ink} font={FONTS.display} halo>6</T>
+      {/* Silk ribbon border wrapping both into a single bracketed parcel */}
+      <g opacity={we}>
         <rect x={lx - 10} y={py - 10} width={(rx + rightW - lx) + 20} height={ph + 20} rx={20} fill="none" stroke={theme.gold} strokeWidth={7} strokeDasharray={we < 0.9 ? '18 8' : undefined} />
         {/* Crisp decorative wrapping brackets */}
         <path d={`M${lx - 26} ${py - 8} Q${lx - 58} ${py + ph / 2} ${lx - 26} ${py + ph + 8}`} fill="none" stroke={theme.ink} strokeWidth={6} strokeLinecap="round" />
@@ -1502,7 +1505,7 @@ function TileSplit({ s, a, w, h, t }) {
   const factor = clamp(s.factor ?? 0, 0, 1);
   const sn = EASE_EDITORIAL(snip);
   const cx = w / 2;
-  const tileY = h * 0.34;
+  const tileY = h * 0.41;
   const th = Math.min(92, h * 0.28);
   const gap = lerp(12, 26, sn);
   const splitSep = sn * 34;
@@ -1658,7 +1661,7 @@ function ReverseReplay({ s, a, w, h, t }) {
   const replay = clamp(s.replay ?? 0, 0, 1);
   const re = EASE_EDITORIAL(replay);
   const cy = h * 0.50;
-  const cardW = Math.min(250, w * 0.25);
+  const cardW = Math.min(286, w * 0.285);
   const cardH = Math.min(130, h * 0.62);
   const xs = [w * 0.20, w * 0.50, w * 0.80];
   const cards = [
@@ -1679,7 +1682,7 @@ function ReverseReplay({ s, a, w, h, t }) {
           <g key={i} transform={`translate(${c.x} ${cy + lift}) scale(${0.94 + 0.10 * active})`}>
             <rect x={-cardW / 2 + 4} y={-cardH / 2 + 6} width={cardW} height={cardH} rx={16} fill={theme.shadowInk} opacity={0.28} />
             <rect x={-cardW / 2} y={-cardH / 2} width={cardW} height={cardH} rx={16} fill={c.fill} stroke={active > 0.3 ? theme.gold : c.color} strokeWidth={active > 0.3 ? 6 : SW} />
-            <T x={0} y={4} size={Math.min(40, cardW * 0.17)} weight={700} fill={theme.ink} font={FONTS.display}>{c.title}</T>
+            <T x={0} y={4} size={Math.max(39, Math.min(40, cardW * 0.155))} weight={700} fill={theme.ink} font={FONTS.display}>{c.title}</T>
             <T x={0} y={46} size={40} weight={600} fill={theme.muted}>{c.sub}</T>
           </g>
         );

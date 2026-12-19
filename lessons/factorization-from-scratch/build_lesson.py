@@ -67,7 +67,7 @@ def choreograph(s):
     b=s.b['id']
     if b=='B001':
         h('imagine','Factorization',sfx='pop',style='maskSlide')
-        v('bags','bags',dict(groups=3,per=4),dict(show=0,spill=0,tag=0),[k('bags',{'show':3}),k('four',{'spill':1,'tag':1},dur=1.3,sfx='tick')],'Three canvas bags tip and group twelve oranges into three sets of four.',(.15,.245,.70,.36))
+        v('bags','bags',dict(groups=3,per=4),dict(show=0,spill=0,tag=0),[k('bags',{'show':3}),k('four',{'spill':1,'tag':1},dur=1.3,sfx='tick')],'Three canvas bags tip and group twelve oranges into three sets of four.',(.14,.21,.72,.35))
         e('plus',r'4+4+4',4); e('twelve',r'3\times4=12',5,sfx='chime',carry='twelve')
     elif b=='B002':
         e(None,'12',0,carry='twelve')
@@ -87,7 +87,7 @@ def choreograph(s):
         t('letters',[{'t':'x','alt':'4'}],[k('letters',{'show':1},sfx='pop'),k('four',{'alt':1})],'The variable card flips to reveal its assigned value.',(.15,.12,.70,.21))
         e('twelve',r'3x=3\times4=12',3,sfx='tick'); e('sixteen',r'x^2=4\times4=16',5,sfx='chime')
     elif b=='B006':
-        v(None,'liketerms',{},dict(hl=-1,roles=0,merge=0,repel=0),[k('coefficient',{'hl':0,'roles':1},sfx='tick'),k('variable',{'hl':1}),k('constant',{'hl':3}),k('apples',{'merge':1},dur=.95,sfx='pop'),k('cannot',{'repel':1},dur=.9,sfx='wrong')],'Role labels appear beneath 3x + 5, then apple-shaped 2x and 3x merge into 5x while apple 2x and pear 3y bounce apart with a rose cross.',(.11,.095,.78,.465))
+        v(None,'liketerms',{},dict(hl=-1,roles=0,merge=0,repel=0),[k('coefficient',{'hl':0,'roles':1},sfx='tick'),k('variable',{'hl':1}),k('constant',{'hl':3}),k('apples',{'merge':1},dur=.95,sfx='pop'),k('cannot',{'repel':1},dur=.9,sfx='wrong')],'Role labels appear beneath 3x + 5, then apple-shaped 2x and 3x merge into 5x while apple 2x and pear 3y bounce apart with a rose cross.',(.11,.085,.78,.48))
         s.add('equation','apples',(.13,.575,.74,.11),'Writes 2x + 3x = 5x cleanly beneath the merging apple pair.','pop',tex=r'2x+3x=5x',steady=True,color='teal')
         s.add('equation','cannot',(.13,.695,.74,.11),'Writes 2x + 3y ≠ 5xy beneath the repelling unlike pair.','wrong',tex=r'2x+3y\ne5xy',steady=True,color='rose')
     elif b in ('B007','B008'):
