@@ -69,7 +69,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Complex numbers in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Complex numbers introduces compass quarter turn plane."
@@ -211,7 +211,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Complex numbers in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -318,7 +318,7 @@
         "intensity": 0.88
       },
       "visuals": {
-        "description": "Quarter-turn arrow spins from +1 to i to -1 proving i² = -1.",
+        "description": "Quarter-turn arrow spins from +1 to i to -1 proving i\u00b2 = -1.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -356,12 +356,12 @@
         {
           "word": "superpower",
           "rule": "punch",
-          "visual": "Quarter-turn arrow spins from +1 to i to -1 proving i² = -1."
+          "visual": "Quarter-turn arrow spins from +1 to i to -1 proving i\u00b2 = -1."
         }
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Complex numbers in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -378,7 +378,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Quarter-turn arrow spins from +1 to i to -1 proving i² = -1.",
+        "compositionEnd": "Quarter-turn arrow spins from +1 to i to -1 proving i\u00b2 = -1.",
         "elements": [
           {
             "id": "hero-b067",
@@ -503,7 +503,7 @@
       ],
       "wowFactor": "Physical mapArrival metaphor lets learners see Complex numbers in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Pin 3 + 2i on the complex plane and close the full 44-lesson course."
@@ -645,7 +645,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Complex numbers in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -787,7 +787,7 @@
       ],
       "wowFactor": "Physical cardFan metaphor lets learners see Complex numbers in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -929,7 +929,7 @@
       ],
       "wowFactor": "Physical cursorConfirm metaphor lets learners see Complex numbers in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1079,7 +1079,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Complex numbers in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."

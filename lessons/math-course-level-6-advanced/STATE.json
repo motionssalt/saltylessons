@@ -55,7 +55,28 @@
       "takeaway": "One continuous offline music bed verified by check-audio-continuity, never hard-muted."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "cbafa181159828b71305c46d45197e12c38dd83fffac82bdadb927e17a476ef6",
+      "draftRun": "50534639578",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50534639578 verified on 97671c2 (dur=510.733s, contrast min=84.0, edge=74.03, 0 blur fails, continuity ok=true, lufs=-14.13); visual inspection of 72-tile contact-sheet.png passed."
+    },
+    "teaser": {
+      "lessonSha256": "cbafa181159828b71305c46d45197e12c38dd83fffac82bdadb927e17a476ef6",
+      "draftRun": "50516545179",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50516545179 verified (dur=102.8s, contrast min=59.0, edge=110.03, 0 blur fails, continuity ok=true, lufs=-14.14); chunk REVIEW.json & contact sheet already committed."
+    }
+  },
   "stage": "script_done_blueprint_pending",
   "decisions": [
     "Voice set to adrian: Adrian provides calm, grounded authority ideally suited to calculus, matrices, vectors, complex numbers, and the complete course capstone.",

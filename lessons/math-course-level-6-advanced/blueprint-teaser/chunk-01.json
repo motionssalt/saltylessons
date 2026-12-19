@@ -69,7 +69,7 @@
       ],
       "wowFactor": "Physical fringedHook metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Teaser visual shift for LEVEL 6 ADVANCED."
@@ -211,7 +211,7 @@
       ],
       "wowFactor": "Physical radialConvergence metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Teaser visual shift for SET THEORY."
@@ -353,7 +353,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -495,7 +495,7 @@
       ],
       "wowFactor": "Physical metricCountUp metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -637,7 +637,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Teaser visual shift for LIMITS."
@@ -736,7 +736,7 @@
       "recipe": "routeTrace",
       "focusMoment": null,
       "visuals": {
-        "description": "Tangent bar glides along y = x³ showing 3x².",
+        "description": "Tangent bar glides along y = x\u00b3 showing 3x\u00b2.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -774,12 +774,12 @@
         {
           "word": "differentiation",
           "rule": "noun",
-          "visual": "Tangent bar glides along y = x³ showing 3x²."
+          "visual": "Tangent bar glides along y = x\u00b3 showing 3x\u00b2."
         }
       ],
       "wowFactor": "Physical routeTrace metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -796,7 +796,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Tangent bar glides along y = x³ showing 3x².",
+        "compositionEnd": "Tangent bar glides along y = x\u00b3 showing 3x\u00b2.",
         "elements": [
           {
             "id": "hero-t006",
@@ -886,7 +886,7 @@
         "intensity": 0.88
       },
       "visuals": {
-        "description": "Strips fill smoothly beneath curve revealing x³/3 + C.",
+        "description": "Strips fill smoothly beneath curve revealing x\u00b3/3 + C.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -924,12 +924,12 @@
         {
           "word": "integration",
           "rule": "punch",
-          "visual": "Strips fill smoothly beneath curve revealing x³/3 + C."
+          "visual": "Strips fill smoothly beneath curve revealing x\u00b3/3 + C."
         }
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -946,7 +946,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Strips fill smoothly beneath curve revealing x³/3 + C.",
+        "compositionEnd": "Strips fill smoothly beneath curve revealing x\u00b3/3 + C.",
         "elements": [
           {
             "id": "hero-t007",
@@ -1071,7 +1071,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Unlock advanced mathematics in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Teaser visual shift for MATRICES."

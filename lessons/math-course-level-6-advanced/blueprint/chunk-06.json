@@ -61,7 +61,7 @@
       ],
       "wowFactor": "Physical barReorientation metaphor lets learners see Integration in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Integration introduces ribbon strip area accumulator."
@@ -203,7 +203,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Integration in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -353,7 +353,7 @@
       ],
       "wowFactor": "Physical focusBrackets metaphor lets learners see Integration in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -495,7 +495,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Integration in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Step cleanly through raising the power and dividing by three."
@@ -637,7 +637,7 @@
       ],
       "wowFactor": "Physical barReorientation metaphor lets learners see Integration in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -779,7 +779,7 @@
       ],
       "wowFactor": "Physical apertureCallouts metaphor lets learners see Integration in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -886,7 +886,7 @@
         "intensity": 0.88
       },
       "visuals": {
-        "description": "Two-way round-trip arrow verifies ∫ and d/dx undo each other perfectly.",
+        "description": "Two-way round-trip arrow verifies \u222b and d/dx undo each other perfectly.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -924,12 +924,12 @@
         {
           "word": "check",
           "rule": "punch",
-          "visual": "Two-way round-trip arrow verifies ∫ and d/dx undo each other perfectly."
+          "visual": "Two-way round-trip arrow verifies \u222b and d/dx undo each other perfectly."
         }
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Integration in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -946,7 +946,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Two-way round-trip arrow verifies ∫ and d/dx undo each other perfectly.",
+        "compositionEnd": "Two-way round-trip arrow verifies \u222b and d/dx undo each other perfectly.",
         "elements": [
           {
             "id": "hero-b047",
@@ -1071,7 +1071,7 @@
       ],
       "wowFactor": "Physical splitLightDark metaphor lets learners see Integration in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
