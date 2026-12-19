@@ -8,6 +8,8 @@ import { glyphs, strokeTipAt } from './strokes.mjs';
 import { Visual } from './visuals.jsx';
 import { Scene3D } from './scene3d.jsx';
 import { KineticText } from './kinetic.jsx';
+import { DynamicBackground, FocusMomentOverlay, computeFocusState } from './backgrounds.jsx';
+import { DnyxRecipe } from './dnyx-recipes.jsx';
 import { stateAt } from './keys.mjs';
 import { Story, StoryNumberLine, StoryProp } from './stories.jsx';
 import {
@@ -346,6 +348,7 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
   if (a.kind === 'visual') return <Visual a={a} s={st ?? {}} w={w} h={h} t={tScene} />;
   if (a.kind === 'scene3d') return <Scene3D a={{ ...(a.props ?? {}), ...a }} s={st ?? {}} w={w} h={h} />;
   if (a.kind === 'kinetic') return <KineticText a={a} w={w} h={h} tScene={tScene} startSec={a.start ?? 0} />;
+  if (a.kind === 'recipe') return <DnyxRecipe recipe={a.recipe} params={{ ...(a.props ?? {}), ...a }} p={p} bounds={bounds} frame={frame} fps={fps} />;
   if (st && st.reveal != null) p = clamp(st.reveal);
   const carry = a.kind === 'equation' && a.carry && p < 1;
 
@@ -397,8 +400,8 @@ function verticalHeightClamp(h) {
   return Math.min(h, 170);
 }
 
-export function LessonBoard({ scene, prevScene = null, vertical, index, total, themeName = 'light', carryOutIds = new Set(), carryInIds = new Set(), continuesOut = false }) {
-  applyTheme(themeName);
+export function LessonBoard({ scene, prevScene = null, vertical, index, total, themeName = 'light', accentPreset = null, carryOutIds = new Set(), carryInIds = new Set(), continuesOut = false }) {
+  applyTheme(scene.theme ?? themeName, scene.accent ?? accentPreset);
   const f = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const heading = scene.heading;
@@ -520,6 +523,8 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
     }
   }
 
+  // Round 7 (D3): compute active focus moment (darkGlow, spotlightCone, vignetteClose, blurDesat, etc.)
+  const focus = computeFocusState({ scene, frame: f, fps, activeBounds, width, height });
   // Parallax offsets: far contour arcs (0.14x), mid dot grid (0.38x), foreground hero (1.0x)
   const camBgStyle = (cam.bgBlur ?? 0) > 0.05 ? { filter: `blur(${cam.bgBlur.toFixed(2)}px)` } : undefined;
   const camStageStyle = (cam.blur ?? 0) > 0.05 ? { filter: `blur(${cam.blur.toFixed(2)}px)` } : undefined;
@@ -548,14 +553,24 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
           </radialGradient>
         </defs>
 
-        <rect width={width} height={height} fill={theme.navy} />
-        <rect width={width} height={height} fill="url(#board-glow)" opacity={theme.isLight ? 0.9 : 0.65} />
-        {/* Far parallax editorial contour arcs (subtle spatial depth, zero clutter) */}
-        <g pointerEvents="none" data-role="accent" style={camBgStyle} transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)}) translate(${width / 2} ${height / 2}) scale(${(cam.bgZoom ?? 1).toFixed(4)}) translate(${-width / 2} ${-height / 2})`} opacity={theme.isLight ? 0.42 : 0.2}>
-          <circle cx={width * 0.88} cy={height * 0.18} r={Math.min(width, height) * 0.36} fill="none" stroke={theme.line} strokeWidth={2.5} />
-          <circle cx={width * 0.10} cy={height * 0.86} r={Math.min(width, height) * 0.30} fill="none" stroke={theme.line} strokeWidth={2.5} strokeDasharray="10 14" />
-        </g>
-        <g style={camBgStyle} transform={`translate(${width / 2} ${height / 2}) scale(${(cam.bgZoom ?? 1).toFixed(4)}) translate(${-width / 2} ${-height / 2})`}><rect x={-width * 0.3} y={-height * 0.3} width={width * 1.6} height={height * 1.6} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} /></g>
+        <DynamicBackground
+          bgSpec={scene.background ?? (theme.isLight ? 'paleDrift' : 'darkStage')}
+          width={width}
+          height={height}
+          frame={f}
+          fps={fps}
+          cam={cam}
+          focus={focus}
+          sceneIndex={index}
+        />
+        {/* Far parallax editorial contour arcs (kept subtle for depth) */}
+        {!scene.background?.hideArcs && (
+          <g pointerEvents="none" data-role="accent" style={camBgStyle} transform={`translate(${parFarX.toFixed(1)} ${parFarY.toFixed(1)}) translate(${width / 2} ${height / 2}) scale(${(cam.bgZoom ?? 1).toFixed(4)}) translate(${-width / 2} ${-height / 2})`} opacity={theme.isLight ? 0.28 : 0.16}>
+            <circle cx={width * 0.88} cy={height * 0.18} r={Math.min(width, height) * 0.36} fill="none" stroke={theme.line} strokeWidth={2.5} />
+            <circle cx={width * 0.10} cy={height * 0.86} r={Math.min(width, height) * 0.30} fill="none" stroke={theme.line} strokeWidth={2.5} strokeDasharray="10 14" />
+          </g>
+        )}
+        <FocusMomentOverlay focus={focus} width={width} height={height} />
 
         {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
         <g opacity={sceneOpacity} style={boundary?.clipPath ? {clipPath:boundary.clipPath,transformBox:'view-box'} : undefined}>
@@ -617,8 +632,13 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
               !isActive &&
               !a.keepBright &&
               i < activeIdx;
-            const focusOpacity = isDimmed ? 0.42 : 1;
-            const focusScale = isActive && !isWorking && scene.actions.length > 1 ? 1.02 : isDimmed ? 0.98 : 1;
+            const fmDim = focus && !isActive && !a.keepBright ? (1 - focus.dimNeighbors) : 1;
+            const focusOpacity = (isDimmed ? 0.42 : 1) * fmDim;
+            const fmScale = focus && isActive && !isWorking ? focus.heroScale : 1;
+            const focusScale = (isActive && !isWorking && scene.actions.length > 1 ? 1.02 : isDimmed ? 0.98 : 1) * fmScale;
+            const heroGlowFilter = focus && isActive && focus.heroGlow > 0.08
+              ? `drop-shadow(0 0 ${Math.round(14 + 20 * focus.heroGlow)}px ${focus.glowColor})`
+              : undefined;
 
             // Impact moment (only on reveal / mistake)
             const hasImpact = Boolean(a.impact || a.pop || a.color === 'rose') && !a.noShake;
@@ -646,6 +666,7 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
               <g
                 key={i}
                 opacity={totalOpacity}
+                style={heroGlowFilter ? { filter: heroGlowFilter } : undefined}
                 transform={`translate(${bounds.x + (accent?.tx ?? 0) + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + (accent?.ty ?? 0) + ent.ty + ext.ty + impact.shakeY + parkDy + secFloat}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate + (accent?.rotate ?? 0)}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
               >
 

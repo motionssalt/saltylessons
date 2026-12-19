@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T11:47:42Z",
+  "last_updated": "2026-12-19T11:50:45Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -695,20 +695,20 @@
       {
         "id": "D3",
         "title": "Dynamic backgrounds and focus moments",
-        "status": "in_progress",
-        "notes": ""
+        "status": "done",
+        "notes": "Built engine/backgrounds.jsx with 13 dynamic background types and 9 focus moment variants (including signature darkGlow, spotlightCone, vignetteClose, blurDesat, colorWash, lightSweep, pulseRing, depthPush, dimHold). Integrated into engine/board.jsx."
       },
       {
         "id": "D4",
         "title": "Palette from the researched style",
-        "status": "pending",
-        "notes": ""
+        "status": "done",
+        "notes": "Wrote docs/PALETTE.md with clean pale DNYX default #F4F5F7 (not warm cream #FAF7F2), dark stage #111114, ink #151517, orange #FF7038, clear blue #427BFF, mint #65D79D, accessible small-text overrides (goldText #B83E12 5.15:1, green #167449 5.31:1), and 6 per-lesson ACCENT_PRESETS."
       },
       {
         "id": "D5",
         "title": "Bring the DNYX style into the engine",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Implemented all 42 DNYX recipes in engine/dnyx-recipes.jsx and wired kind=\"recipe\" into Board; showcase reel workflow next."
       },
       {
         "id": "D6",
