@@ -137,11 +137,17 @@ for(const format of requested.formats){
     const plan={slug:requested.slug,format,fps:30,sfx:lesson.sfx??'foley',music:lesson.music??{},scenes:ready.map(({math,...r})=>r)};
     const base=`out/${requested.slug}-${format}`;
     await writeFile(`${base}-mix-plan.json`,JSON.stringify(plan));
-    execFileSync('python3',['scripts/mixer.py',`${base}-mix-plan.json`,`${base}-mix.wav`,`${base}-mix-report.json`],{stdio:'inherit'});
+    execFileSync('python3',['scripts/mixer.py',`${base}-mix-plan.json`,`${base}-mix.wav`,`${base}-mix-report.json`,'--music-stem',`${base}-music.wav`],{stdio:'inherit'});
+    outputs.push(`${requested.slug}-${format}-music.wav`);
     outputs.push(`${requested.slug}-${format}-mix-report.json`);
     if(!process.env.SALTY_SKIP_VIDEO){
       execFileSync('ffmpeg',['-nostdin','-v','error','-y','-i',silent,'-i',`${base}-mix.wav`,'-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',`out/${name}`]);
       await rm(silent,{force:true});
+    }
+    if(lesson.music?.enabled!==false){
+      const mixTarget=process.env.SALTY_SKIP_VIDEO?`${base}-mix.wav`:`out/${name}`;
+      execFileSync('python3',['scripts/check-audio-continuity.py','--music-stem',`${base}-music.wav`,'--mix',mixTarget,'--plan',`${base}-mix-plan.json`,'--out',`${base}-continuity-report.json`],{stdio:'inherit'});
+      outputs.push(`${requested.slug}-${format}-continuity-report.json`);
     }
   }
   if(ready){const srt=`${requested.slug}-${format}.srt`;await writeFile(`out/${srt}`,captions(ready));outputs.push(srt);}

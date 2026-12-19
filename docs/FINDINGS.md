@@ -686,3 +686,12 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
 - Prior round check: all `fix_round_6` items are `done` or `done_with_caveats`.
 - Saved redacted prompt to `docs/FIX_ROUND_7_PROMPT.md` (verified no credential values).
 - About to start D1: reproduce and diagnose the music dropout and restart bug by inspecting `scripts/mixer.py`, `scripts/audio-assets.py`, `scripts/render.mjs`, `engine/board.jsx`, `engine/index.jsx`, and recent rendered releases.
+
+### 2026-12-19T11:46:08Z — D1 Root Cause Confirmed & One-Continuous-Bed Fix Implemented
+- **Root cause proven** on `the-garden-path-parser` (`50472846389`) and `fold-test-symmetry` (`50476208797`) — full evidence in `reports/audio-bug/DIAGNOSIS.md`, `analysis.json`, and waveform PNGs:
+  1. Primary: `musicMute: true` (scenes 4 & 10 in garden-path, scene 2 in symmetry) slammed music gain to `-40.0 dB` (`-75.2` to `-78.5 dBFS` dead silence lasting `1.8–2.5 s`, spilling `0.3 s` into the next scene); `punch`/`mistake` dipped `-12 dB` (garden-path scene 7 dropped to `-51.5 dBFS`).
+  2. Secondary: `mixer.py` called `build_bed()` per mood segment (7 switches in garden-path, 6 in symmetry) with broken non-unity crossfade (`w[a-k:a]=sin`, `w[b:b+k]=cos` -> `+3.01 dB` bump at boundary).
+  3. Secondary: `public/music/*.mp3` are `72.036 s` at `32 kHz` (non-bar duration + MP3 padding; filters/delay ran after tail-folding), leaving seam clicks up to `0.1109 FS` (`calm-1.mp3`).
+  4. Secondary: linear `2.0 s` fade-in / `3.0 s` fade-out caused `0.30 s` head silence and `0.7–2.0 s` tail silence.
+- **Fix implemented**: `scripts/mixer.py` now builds one continuous bed by default, ignores rapid per-scene mood flicker (uses symmetric equal-power crossfades for explicit `music.sections`), trims encoder padding before looping, clamps gain >= `-9.0 dB` outside explicit `music.plannedSilences` (gentle `-6 dB` dip for `musicMute`/`countdown`, `-4.5 dB` for `punch`/`mistake`, `-3 dB` for `reveal`), uses `0.4 s`/`2.0 s` cosine fades, and emits `--music-stem`. `scripts/audio-assets.py` fixed for `48 kHz`, integer bar lengths, and filter-before-fold. Added `scripts/check-audio-continuity.py` (stdlib-only) wired into `scripts/render.mjs`, updated `tests/test_mixer.py`, added `tests/audio-continuity.test.mjs` (`2/2` pass).
+- Next: commit D1 fix, proceed to D2 (Limits Audit) while preparing a CI run to regenerate `public/music/*.mp3`, run `test_mixer.py`, and re-verify `the-garden-path-parser` audio continuity.

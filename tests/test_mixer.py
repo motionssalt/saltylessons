@@ -100,15 +100,39 @@ class MixBehaviour(unittest.TestCase):
                 onset = np.argmax(win > 0.2 * win.max()) - 2400
                 self.assertLessEqual(abs(onset / SR), 1 / 30, (t, onset))
 
-    def test_countdown_mutes_music_and_punchline_dips_it(self):
+    def test_countdown_and_musicMute_dip_without_dropping_out(self):
         with tempfile.TemporaryDirectory() as tmp:
             acts = [{"start": 3.0, "seconds": 3.0, "kind": "countdown"},
                     {"start": 8.0, "seconds": 0.5, "kind": "text", "cue": {"word": "x", "rule": "punch"}}]
             plan = make_plan(tmp, [(12.0, 0.2, 2.0, acts)])
+            plan["scenes"][0]["musicMute"] = True
             res = mixer.mix(plan, want_stems=True)
             c = res["curve"]
-            self.assertLess(c[450], -25)  # countdown window is (nearly) muted
-            self.assertLess(c[int(8.8 * 100)], -8)  # punchline dip
+            # Round 7: no unplanned hard silence; clamped >= MIN_BED_FLOOR_DB (-9.0 dB)
+            self.assertGreaterEqual(float(c.min()), mixer.MIN_BED_FLOOR_DB - 0.1)
+            self.assertLess(c[450], -4.5)  # gentle tension dip during countdown
+            self.assertLess(c[int(8.5 * 100)], -3.5)  # gentle punchline dip
+
+    def test_single_continuous_bed_ignores_per_scene_mood_flicker(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            scenes = [(6.0, 0.2, 5.0, []) for _ in range(12)]
+            plan = make_plan(tmp, scenes)
+            moods = ["curious", "tense", "curious", "resolve", "calm", "tense"] * 2
+            for s, m in zip(plan["scenes"], moods):
+                s["mood"] = m
+            res = mixer.mix(plan, want_stems=True)
+            self.assertEqual(len(res["report"]["music_tracks"]), 1)
+            self.assertEqual(res["report"]["music_architecture"], "continuous-single-bed")
+            self.assertEqual(res["report"]["music_crossfades"], [])
+
+    def test_explicit_planned_silence_is_honored(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = make_plan(tmp, [(12.0, 0.2, 2.0, [])])
+            plan["music"]["plannedSilences"] = [{"startSec": 4.0, "endSec": 6.0, "reason": "dramatic stop"}]
+            res = mixer.mix(plan, want_stems=True)
+            c = res["curve"]
+            self.assertLess(c[500], -25.0)
+            self.assertGreater(c[100], -10.0)
 
     def test_silent_effects_mode_and_music_off(self):
         with tempfile.TemporaryDirectory() as tmp:
