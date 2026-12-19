@@ -1,0 +1,5210 @@
+{
+  "title": "Factorization From Scratch: Multiplication Played Backwards",
+  "voice": "sarah",
+  "voice_choice_reason": "Sarah’s warm, curious delivery suits first-time algebra learners; her measured pace leaves room for worked examples and supports the same bright tone in the teaser.",
+  "ttsModel": "s3-pro-free",
+  "syncVersion": 3,
+  "blueprintVersion": 1,
+  "theme": "light",
+  "music": {
+    "enabled": true,
+    "mood": "curious"
+  },
+  "sfx": "foley",
+  "formats": {
+    "long": [
+      {
+        "heading": "Bags of Oranges",
+        "concept": "mult_backwards",
+        "beatIds": [
+          "B001"
+        ],
+        "seconds": 11.66,
+        "transition": "wipe",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Imagine three bags with four oranges in each. Four plus four plus four makes twelve, and we shorten that to three times four.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B001",
+            "cue": {
+              "word": "imagine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "maskSlide lands the words “Factorization” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "pop",
+            "text": "Factorization",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "Factorization"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B001",
+            "cue": {
+              "word": "bags",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.15,
+              "y": 0.245,
+              "w": 0.7,
+              "h": 0.36
+            },
+            "enacts": "Three canvas bags tip and group twelve oranges into three sets of four.",
+            "sfx": "none",
+            "gen": "bags",
+            "props": {
+              "groups": 3,
+              "per": 4
+            },
+            "init": {
+              "show": 0,
+              "spill": 0,
+              "tag": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "bags",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "four",
+                  "rule": "count"
+                },
+                "set": {
+                  "spill": 1,
+                  "tag": 1
+                },
+                "dur": 1.3,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B001",
+            "cue": {
+              "word": "plus",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 4+4+4 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "4+4+4",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B001",
+            "cue": {
+              "word": "twelve",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 3\\times4=12 in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "3\\times4=12",
+            "steady": true,
+            "color": "ink",
+            "carryId": "twelve"
+          }
+        ]
+      },
+      {
+        "heading": "Many Ways to Build Twelve",
+        "concept": "mult_backwards",
+        "beatIds": [
+          "B002"
+        ],
+        "seconds": 15.72,
+        "transition": "carry",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Twelve is also two times six, and one times twelve. It even breaks down further, into two times two times three. Each of these builds twelve out of pieces that multiply together.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B002"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B002",
+            "cue": {
+              "word": "twelve",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 12 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "12",
+            "steady": true,
+            "color": "ink",
+            "carryId": "twelve"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B002",
+            "cue": {
+              "word": "also",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.15,
+              "y": 0.24,
+              "w": 0.7,
+              "h": 0.32
+            },
+            "enacts": "Ink branches fan out from twelve and break six into its two prime factors.",
+            "sfx": "none",
+            "gen": "tree",
+            "props": {
+              "nodes": [
+                {
+                  "x": 0.5,
+                  "y": 0.1,
+                  "label": "12"
+                },
+                {
+                  "x": 0.21,
+                  "y": 0.39,
+                  "label": "2"
+                },
+                {
+                  "x": 0.72,
+                  "y": 0.39,
+                  "label": "6"
+                },
+                {
+                  "x": 0.59,
+                  "y": 0.82,
+                  "label": "2"
+                },
+                {
+                  "x": 0.85,
+                  "y": 0.82,
+                  "label": "3"
+                }
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ]
+            },
+            "init": {
+              "draw": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "six",
+                  "rule": "count"
+                },
+                "set": {
+                  "draw": 0.55
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "further",
+                  "rule": "count"
+                },
+                "set": {
+                  "draw": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "together",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B002",
+            "cue": {
+              "word": "also",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 12=2\\times6=1\\times12 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "12=2\\times6=1\\times12",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B002",
+            "cue": {
+              "word": "three",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 12=3\\times4 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "12=3\\times4",
+            "steady": true,
+            "color": "ink"
+          }
+        ]
+      },
+      {
+        "heading": "Factors and Multiples",
+        "concept": "mult_backwards",
+        "beatIds": [
+          "B003"
+        ],
+        "seconds": 20.68,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pan",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "fromX": -18,
+          "toX": 18,
+          "zoom": 1.035
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Those pieces are called factors. A factor divides a number exactly, with nothing left over. The factors of twelve are one, two, three, four, six, and twelve. Do not mix them up with multiples, which you get by counting upward: six, twelve, eighteen.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B003"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B003",
+            "cue": {
+              "word": "factors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "maskSlide lands the words “Factors stay” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "pop",
+            "text": "Factors stay",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "Factors"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B003",
+            "cue": {
+              "word": "one",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.22,
+              "w": 0.74,
+              "h": 0.17
+            },
+            "enacts": "Six divisor tiles settle onto a single shelf.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "6",
+                "12"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "one",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 6
+                },
+                "dur": 2,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "twelve",
+                  "rule": "count",
+                  "nth": 2
+                },
+                "set": {
+                  "hl": 5
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ]
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B003",
+            "cue": {
+              "word": "multiples",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "wave lands the words “Multiples keep going” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "none",
+            "text": "Multiples keep going",
+            "kineticStyle": "wave",
+            "emphasis": [
+              "Multiples"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B003",
+            "cue": {
+              "word": "counting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.18
+            },
+            "enacts": "The multiples spread outward toward an ellipsis.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "6",
+                "12",
+                "18",
+                "⋯"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "counting",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 1.4,
+                "ease": "editorial",
+                "sfx": "paper"
+              },
+              {
+                "cue": {
+                  "word": "upward",
+                  "rule": "count"
+                },
+                "set": {
+                  "gap": 44
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Played Backwards",
+        "concept": "mult_backwards",
+        "beatIds": [
+          "B004"
+        ],
+        "seconds": 15.72,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Now the big idea. Expanding joins factors together: three times four makes twelve. Factorization goes the other way, and takes twelve apart into three times four. Factorization is simply multiplication played backwards.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B004",
+            "cue": {
+              "word": "now",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "maskSlide lands the words “Expansion” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "none",
+            "text": "Expansion",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "Expansion"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B004",
+            "cue": {
+              "word": "joins",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.275,
+              "w": 0.74,
+              "h": 0.26
+            },
+            "enacts": "The arithmetic tiles travel in arcs and reverse their reading order.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "3",
+                "×",
+                "4",
+                "=",
+                "12"
+              ],
+              "swap": [
+                4,
+                3,
+                0,
+                1,
+                2
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "joins",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 5
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "takes",
+                  "rule": "count"
+                },
+                "set": {
+                  "swap": 1
+                },
+                "dur": 0.8,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "simply",
+                  "rule": "count"
+                },
+                "set": {
+                  "mark": "ok"
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ]
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B004",
+            "cue": {
+              "word": "backwards",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.63,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "slam lands the words “Multiplication played backwards” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "hit",
+            "text": "Multiplication played backwards",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "Multiplication"
+            ],
+            "align": "center",
+            "impact": "reveal"
+          }
+        ]
+      },
+      {
+        "heading": "Letters Stand for Numbers",
+        "concept": "letters_terms",
+        "beatIds": [
+          "B005"
+        ],
+        "seconds": 15.26,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Algebra uses letters to stand for numbers. If x is four, then three x means three times four, which is twelve, and x squared means x times x, which is sixteen.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B005"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B005",
+            "cue": {
+              "word": "letters",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.15,
+              "y": 0.12,
+              "w": 0.7,
+              "h": 0.21
+            },
+            "enacts": "The variable card flips to reveal its assigned value.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                {
+                  "t": "x",
+                  "alt": "4"
+                }
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "letters",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "four",
+                  "rule": "count"
+                },
+                "set": {
+                  "alt": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B005",
+            "cue": {
+              "word": "twelve",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 3x=3\\times4=12 in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "3x=3\\times4=12",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B005",
+            "cue": {
+              "word": "sixteen",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2=4\\times4=16 in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "x^2=4\\times4=16",
+            "steady": true,
+            "color": "ink"
+          }
+        ]
+      },
+      {
+        "heading": "Terms and Like Terms",
+        "concept": "letters_terms",
+        "beatIds": [
+          "B006"
+        ],
+        "seconds": 26.09,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "followActive",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "In three x plus five, the three is the coefficient, x is the variable, and five is the constant. Terms with the same letter and the same power are like terms, so two x plus three x is five x, just like two apples plus three apples. But two x plus three y cannot merge.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B006",
+            "cue": {
+              "word": "in",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.22,
+              "w": 0.74,
+              "h": 0.17
+            },
+            "enacts": "Highlighter moves among coefficient, variable and constant.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "3",
+                "x",
+                "+",
+                "5"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "in",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "coefficient",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 0
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "variable",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "constant",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B006",
+            "cue": {
+              "word": "coefficient",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes \\text{coefficient}\\quad\\text{variable}\\quad\\text{constant} in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "\\text{coefficient}\\quad\\text{variable}\\quad\\text{constant}",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B006",
+            "cue": {
+              "word": "apples",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x+3x=5x in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "2x+3x=5x",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B006",
+            "cue": {
+              "word": "cannot",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x+3y\\ne5xy in a fixed, readable row.",
+            "sfx": "wrong",
+            "tex": "2x+3y\\ne5xy",
+            "steady": true,
+            "color": "rose"
+          }
+        ]
+      },
+      {
+        "heading": "A Number Multiplies Everything Inside",
+        "concept": "bracket_rule",
+        "beatIds": [
+          "B007"
+        ],
+        "seconds": 19.33,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times the quantity x plus three expands to two x plus six. A negative outside flips every sign inside.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B007"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B007",
+            "cue": {
+              "word": "here",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.16,
+              "w": 0.74,
+              "h": 0.43
+            },
+            "enacts": "The area rectangle separates into two colored regions, two x and six.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 4,
+                    "h": 2
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 4,
+                    "h": 2
+                  },
+                  "label": "2x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.2,
+                    "y": 0,
+                    "w": 3,
+                    "h": 2
+                  },
+                  "b": {
+                    "x": 4,
+                    "y": 0,
+                    "w": 3,
+                    "h": 2
+                  },
+                  "label": "6",
+                  "color": "gold"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    7,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 3",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    7,
+                    2
+                  ],
+                  "side": "right",
+                  "text": "2",
+                  "from": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 2,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "bracket",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "paper"
+              },
+              {
+                "cue": {
+                  "word": "expands",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 0,
+                  "dims": 0
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "thud"
+              }
+            ],
+            "carryId": "distributive-area"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B007",
+            "cue": {
+              "word": "expands",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2(x+3)=2x+6 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2(x+3)=2x+6",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B007",
+            "cue": {
+              "word": "negative",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes -2(x+3)=-2x-6 in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "-2(x+3)=-2x-6",
+            "steady": true,
+            "color": "rose"
+          }
+        ]
+      },
+      {
+        "heading": "Wrapping and Unwrapping",
+        "concept": "bracket_rule",
+        "beatIds": [
+          "B008"
+        ],
+        "seconds": 15.72,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.025,
+          "toZoom": 1,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Now read that backwards. Two x plus six comes back to two times the quantity x plus three, and that is factorizing. Expansion unwraps the bracket. Factorization wraps the terms back together.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B008",
+            "cue": {
+              "word": "now",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.16,
+              "w": 0.74,
+              "h": 0.43
+            },
+            "enacts": "The disjoint areas reassemble, open on expansion, then close back into a single rectangle.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 4,
+                    "h": 2
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 4,
+                    "h": 2
+                  },
+                  "label": "2x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.2,
+                    "y": 0,
+                    "w": 3,
+                    "h": 2
+                  },
+                  "b": {
+                    "x": 4,
+                    "y": 0,
+                    "w": 3,
+                    "h": 2
+                  },
+                  "label": "6",
+                  "color": "gold"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    7,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 3",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    7,
+                    2
+                  ],
+                  "side": "right",
+                  "text": "2",
+                  "from": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 2,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "backwards",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "paper"
+              },
+              {
+                "cue": {
+                  "word": "unwraps",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 0,
+                  "dims": 0
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "hit"
+              },
+              {
+                "cue": {
+                  "word": "wraps",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ],
+            "carryId": "distributive-area"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B008",
+            "cue": {
+              "word": "factorizing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x+6=2(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2x+6=2(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B008",
+            "cue": {
+              "word": "wraps",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.71,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "slam lands the words “Factorization wraps” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "none",
+            "text": "Factorization wraps",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "Factorization"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "heading": "Greatest Common Factor",
+        "concept": "gcf",
+        "beatIds": [
+          "B009"
+        ],
+        "seconds": 21.58,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "The greatest common factor, or G C F, is the biggest number that divides every term. The factors of eight are one, two, four, and eight. The factors of twelve are one, two, three, four, six, and twelve. The biggest one they share is four.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B009"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "B009",
+            "cue": {
+              "word": "the",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "beatPop lands the words “Greatest common factor” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "none",
+            "text": "Greatest common factor",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "Greatest"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B009",
+            "cue": {
+              "word": "eight",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.25,
+              "w": 0.74,
+              "h": 0.17
+            },
+            "enacts": "One factor shelf lights up four in common with the other shelf.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "1",
+                "2",
+                "4",
+                "8"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "eight",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "biggest",
+                  "rule": "count",
+                  "nth": 2
+                },
+                "set": {
+                  "hl": 2
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "visual",
+            "beatId": "B009",
+            "cue": {
+              "word": "twelve",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.17
+            },
+            "enacts": "One factor shelf lights up four in common with the other shelf.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "6",
+                "12"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "twelve",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 6
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "biggest",
+                  "rule": "count",
+                  "nth": 2
+                },
+                "set": {
+                  "hl": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B009",
+            "cue": {
+              "word": "share",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes \\gcd(8,12)=4 in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "\\gcd(8,12)=4",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "Pull It Out Front",
+        "concept": "gcf",
+        "beatIds": [
+          "B010"
+        ],
+        "seconds": 17.97,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "followActive",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "To factorize, find that shared piece, take it outside a bracket, and divide every single term by it. Six x plus twelve has a G C F of six, so it becomes six times x plus two.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B010"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B010",
+            "cue": {
+              "word": "shared",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.22,
+              "w": 0.74,
+              "h": 0.17
+            },
+            "enacts": "Space opens up for the common factor while each term highlights.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "6x",
+                "+",
+                "12"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "shared",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "outside",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 0,
+                  "gap": 52
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "paper"
+              },
+              {
+                "cue": {
+                  "word": "divide",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 2
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B010",
+            "cue": {
+              "word": "six",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 6x+12 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "6x+12",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B010",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 6x/6=x\\quad 12/6=2 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "6x/6=x\\quad 12/6=2",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B010",
+            "cue": {
+              "word": "two",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 6(x+2) in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "6(x+2)",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "Step: 12x squared + 8x",
+        "concept": "gcf",
+        "beatIds": [
+          "B011"
+        ],
+        "seconds": 29.7,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times the quantity three x plus two.",
+            "actions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "delivery": "hard_step",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B011"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B011",
+            "cue": {
+              "word": "try",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 12x^2+8x in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "12x^2+8x",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B011",
+            "cue": {
+              "word": "common",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.23,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 4\\cdot x=4x in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "4\\cdot x=4x",
+            "steady": true,
+            "color": "gold"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B011",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 12x^2\\div4x=3x in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "12x^2\\div4x=3x",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B011",
+            "cue": {
+              "word": "over",
+              "rule": "noun",
+              "nth": 2
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 8x\\div4x=2 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "8x\\div4x=2",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B011",
+            "cue": {
+              "word": "answer",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 4x(3x+2) in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "4x(3x+2)",
+            "steady": true,
+            "color": "teal"
+          },
+          {
+            "kind": "underline",
+            "beatId": "B011",
+            "cue": {
+              "word": "answer",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.29,
+              "y": 0.765,
+              "w": 0.42,
+              "h": 0.05
+            },
+            "enacts": "Cobalt underline sweeps under the complete factorization.",
+            "sfx": "none",
+            "color": "teal"
+          }
+        ],
+        "step": true
+      },
+      {
+        "heading": "Four Terms, Two Pairs",
+        "concept": "grouping",
+        "beatIds": [
+          "B012"
+        ],
+        "seconds": 15.72,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pan",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "fromX": -18,
+          "toX": 18,
+          "zoom": 1.035
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Sometimes four terms share no single factor. Then we group them in pairs, factorize each pair, and hope the same bracket appears twice. When it does, that bracket becomes a factor itself.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B012"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B012",
+            "cue": {
+              "word": "four",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.22,
+              "w": 0.74,
+              "h": 0.17
+            },
+            "enacts": "Four algebra tiles separate to make the pair structure visible.",
+            "sfx": "none",
+            "gen": "tiles",
+            "props": {
+              "tiles": [
+                "ax",
+                "ay",
+                "bx",
+                "by"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "four",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "pairs",
+                  "rule": "count"
+                },
+                "set": {
+                  "gap": 56
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "twice",
+                  "rule": "count"
+                },
+                "set": {
+                  "mark": "ok"
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B012",
+            "cue": {
+              "word": "group",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (ax+ay)+(bx+by) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(ax+ay)+(bx+by)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B012",
+            "cue": {
+              "word": "bracket",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes a(x+y)+b(x+y) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "a(x+y)+b(x+y)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B012",
+            "cue": {
+              "word": "factor",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (a+b)(x+y) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(a+b)(x+y)",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "Step: xy + 3x + 2y + 6",
+        "concept": "grouping",
+        "beatIds": [
+          "B013"
+        ],
+        "seconds": 25.19,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Pair them up: x y plus three x, and two y plus six. The first pair gives x times y plus three. The second pair gives two times y plus three. Both halves contain y plus three, so take it out the front. The answer is y plus three times x plus two.",
+            "actions": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "delivery": "hard_step",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B013"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B013",
+            "cue": {
+              "word": "pair",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes xy+3x+2y+6 in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "xy+3x+2y+6",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B013",
+            "cue": {
+              "word": "first",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.23,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (xy+3x)+(2y+6) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(xy+3x)+(2y+6)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B013",
+            "cue": {
+              "word": "second",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x(y+3)+2(y+3) in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "x(y+3)+2(y+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "circle",
+            "beatId": "B013",
+            "cue": {
+              "word": "both",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.355,
+              "w": 0.66,
+              "h": 0.085
+            },
+            "enacts": "Terracotta ellipse isolates the two copies of the shared bracket.",
+            "sfx": "none",
+            "color": "gold"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B013",
+            "cue": {
+              "word": "answer",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (y+3)(x+2) in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "(y+3)(x+2)",
+            "steady": true,
+            "color": "teal"
+          }
+        ],
+        "step": true
+      },
+      {
+        "heading": "Multiply and Add",
+        "concept": "quadratics",
+        "beatIds": [
+          "B014"
+        ],
+        "seconds": 23.84,
+        "transition": "zoomThrough",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "A quadratic is an expression whose highest power is two. When the number in front of x squared is one, there is a lovely shortcut. Find two numbers that multiply to give the last number, and add to give the middle number. Multiply, and add. Never swap those two jobs.",
+            "actions": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B014"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B014",
+            "cue": {
+              "word": "quadratic",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.23,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes ax^2+bx+c\\quad(a\\ne0) in a fixed, readable row.",
+            "sfx": "hit",
+            "tex": "ax^2+bx+c\\quad(a\\ne0)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B014",
+            "cue": {
+              "word": "one",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+bx+c in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "x^2+bx+c",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B014",
+            "cue": {
+              "word": "multiply",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "slam lands the words “Multiply to get c” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "hit",
+            "text": "Multiply to get c",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "Multiply"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B014",
+            "cue": {
+              "word": "add",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.62,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "reveal lands the words “Add to get b” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "none",
+            "text": "Add to get b",
+            "kineticStyle": "reveal",
+            "emphasis": [
+              "Add"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "cross",
+            "beatId": "B014",
+            "cue": {
+              "word": "swap",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.76,
+              "y": 0.45,
+              "w": 0.08,
+              "h": 0.24
+            },
+            "enacts": "Rose cross rejects swapping the two tests.",
+            "sfx": "wrong",
+            "color": "rose"
+          }
+        ]
+      },
+      {
+        "heading": "Step: x squared + 5x + 6 as Area",
+        "concept": "quadratics",
+        "beatIds": [
+          "B015"
+        ],
+        "seconds": 27.45,
+        "transition": "zoomThrough",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "The pairs that multiply to six are one and six, or two and three. Only two and three add up to five. So the answer is x plus two times x plus three. Expand it to be sure: x squared, plus three x, plus two x, plus six. That is x squared plus five x plus six again.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "hard_step",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B015"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B015",
+            "cue": {
+              "word": "the",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.18,
+              "w": 0.74,
+              "h": 0.43
+            },
+            "enacts": "The four area pieces arc from the heap into one rectangle; rulers expose the x plus two and x plus three sides.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "x²",
+                  "color": "gold"
+                },
+                {
+                  "a": {
+                    "x": 5.5,
+                    "y": -0.4,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 0,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "label": "2x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": -0.65,
+                    "y": 5.6,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 5,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "label": "3x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.7,
+                    "y": 5.9,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 5,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "label": "6",
+                  "color": "ink"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    7,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 2",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    7,
+                    8
+                  ],
+                  "side": "right",
+                  "text": "x + 3",
+                  "from": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 4,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "six",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "three",
+                  "rule": "count",
+                  "nth": 2
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1,
+                  "hl": -1
+                },
+                "dur": 1.1,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ],
+            "carryId": "quadratic-area-B"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B015",
+            "cue": {
+              "word": "five",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2\\cdot 3=6\\quad 2+3=5 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2\\cdot 3=6\\quad 2+3=5",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B015",
+            "cue": {
+              "word": "expand",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (x+2)(x+3)=x^2+5x+6 in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "(x+2)(x+3)=x^2+5x+6",
+            "steady": true,
+            "color": "teal"
+          }
+        ],
+        "step": true
+      },
+      {
+        "heading": "Watch the Signs",
+        "concept": "quadratics",
+        "beatIds": [
+          "B016"
+        ],
+        "seconds": 18.42,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Watch the signs. For x squared minus five x plus six, the numbers must multiply to positive six but add to negative five. That means negative two and negative three, giving x minus two times x minus three.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B016",
+            "cue": {
+              "word": "watch",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2-5x+6 in a fixed, readable row.",
+            "sfx": "wrong",
+            "tex": "x^2-5x+6",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B016",
+            "cue": {
+              "word": "multiply",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (-2)(-3)=6 in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "(-2)(-3)=6",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B016",
+            "cue": {
+              "word": "add",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (-2)+(-3)=-5 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(-2)+(-3)=-5",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B016",
+            "cue": {
+              "word": "giving",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (x-2)(x-3) in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "(x-2)(x-3)",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "When x Squared Has a Number",
+        "concept": "ac_method",
+        "beatIds": [
+          "B017"
+        ],
+        "seconds": 23.84,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "What about two x squared plus seven x plus three? The shortcut fails, so we use the A C method. Multiply the first number by the last. Find two numbers that multiply to that product and add to the middle number. Split the middle term with them, group, and factorize.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B017"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B017",
+            "cue": {
+              "word": "what",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x^2+7x+3 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2x^2+7x+3",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "cross",
+            "beatId": "B017",
+            "cue": {
+              "word": "fails",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.79,
+              "y": 0.105,
+              "w": 0.06,
+              "h": 0.08
+            },
+            "enacts": "A rose X strikes through the shortcut method.",
+            "sfx": "wrong",
+            "color": "rose"
+          },
+          {
+            "kind": "visual",
+            "beatId": "B017",
+            "cue": {
+              "word": "method",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.25,
+              "w": 0.72,
+              "h": 0.53
+            },
+            "enacts": "The AC ladder proceeds upward in six stages.",
+            "sfx": "none",
+            "gen": "ladder",
+            "props": {
+              "rows": [
+                "Multiply a and c",
+                "Find the pair",
+                "Split bx",
+                "Group the terms",
+                "Factor each pair",
+                "Take the shared bracket"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "multiply",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 2
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "find",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "split",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "group",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 6
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Step: 2x squared + 7x + 3",
+        "concept": "ac_method",
+        "beatIds": [
+          "B018"
+        ],
+        "seconds": 31.51,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times the quantity x plus three, plus one times that same quantity. The answer is two x plus one times x plus three.",
+            "actions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "delivery": "hard_step",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B018"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B018",
+            "cue": {
+              "word": "two",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x^2+7x+3 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2x^2+7x+3",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B018",
+            "cue": {
+              "word": "six",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.23,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2\\times3=6,\\quad 6+1=7 in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "2\\times3=6,\\quad 6+1=7",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B018",
+            "cue": {
+              "word": "split",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x^2+6x+x+3 in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "2x^2+6x+x+3",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B018",
+            "cue": {
+              "word": "group",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (2x^2+6x)+(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(2x^2+6x)+(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B018",
+            "cue": {
+              "word": "gives",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x(x+3)+1(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2x(x+3)+1(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B018",
+            "cue": {
+              "word": "answer",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (2x+1)(x+3) in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "(2x+1)(x+3)",
+            "steady": true,
+            "color": "teal"
+          }
+        ],
+        "step": true
+      },
+      {
+        "heading": "Difference of Two Squares",
+        "concept": "special_patterns",
+        "beatIds": [
+          "B019"
+        ],
+        "seconds": 30.6,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.025,
+          "toZoom": 1,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Pattern one is the difference of two squares. A squared minus b squared becomes a minus b times a plus b. So x squared minus nine is x minus three times x plus three. And four x squared minus nine becomes two x minus three times two x plus three. But a sum of squares, like x squared plus sixteen, will not factorize this way.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B019"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B019",
+            "cue": {
+              "word": "squares",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.13,
+              "w": 0.74,
+              "h": 0.33
+            },
+            "enacts": "A cut L-shaped area rearranges into a rectangle with dimension rulers.",
+            "sfx": "thud",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 6,
+                    "h": 4
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 6,
+                    "h": 4
+                  },
+                  "label": "",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 4,
+                    "w": 4,
+                    "h": 2
+                  },
+                  "b": {
+                    "x": 6,
+                    "y": 0,
+                    "w": 2,
+                    "h": 4
+                  },
+                  "label": "",
+                  "color": "gold",
+                  "quarterTurn": 1
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    8,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "a + b",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    8,
+                    4
+                  ],
+                  "side": "right",
+                  "text": "a − b",
+                  "from": [
+                    8,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 2,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "becomes",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 1.1,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B019",
+            "cue": {
+              "word": "nine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.47,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2-9=(x-3)(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "x^2-9=(x-3)(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B019",
+            "cue": {
+              "word": "four",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 4x^2-9=(2x-3)(2x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "4x^2-9=(2x-3)(2x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B019",
+            "cue": {
+              "word": "not",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+16\\quad\\text{not a difference} in a fixed, readable row.",
+            "sfx": "wrong",
+            "tex": "x^2+16\\quad\\text{not a difference}",
+            "steady": true,
+            "color": "rose"
+          }
+        ]
+      },
+      {
+        "heading": "Perfect Square Trinomial",
+        "concept": "special_patterns",
+        "beatIds": [
+          "B020"
+        ],
+        "seconds": 29.25,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Pattern two is the perfect square trinomial. A squared plus two a b plus b squared is a plus b, all squared. So x squared plus ten x plus twenty-five is x plus five, squared, because the middle term is twice x times five. With a minus in the middle, x squared minus eight x plus sixteen becomes x minus four, squared.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B020"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B020",
+            "cue": {
+              "word": "square",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.16,
+              "w": 0.74,
+              "h": 0.4
+            },
+            "enacts": "A perfect square assembles from the x-squared tile, twin strips and a corner.",
+            "sfx": "pop",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "x²",
+                  "color": "gold"
+                },
+                {
+                  "a": {
+                    "x": 5.5,
+                    "y": -0.4,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "5x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": -0.65,
+                    "y": 5.6,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 5,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "5x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.7,
+                    "y": 5.9,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 5,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "25",
+                  "color": "ink"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    10,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 5",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    10,
+                    10
+                  ],
+                  "side": "right",
+                  "text": "x + 5",
+                  "from": [
+                    10,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 4,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "twice",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1,
+                  "hl": 1
+                },
+                "dur": 1,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "middle",
+                  "rule": "count",
+                  "nth": 2
+                },
+                "set": {
+                  "hl": 2
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B020",
+            "cue": {
+              "word": "twenty-five",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+10x+25=(x+5)^2 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "x^2+10x+25=(x+5)^2",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B020",
+            "cue": {
+              "word": "sixteen",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2-8x+16=(x-4)^2 in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "x^2-8x+16=(x-4)^2",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "Always Look for a Common Factor First",
+        "concept": "combining",
+        "beatIds": [
+          "B021"
+        ],
+        "seconds": 19.78,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Real questions often need more than one method, so always look for a common factor first. Two x squared minus eighteen has a common two, leaving two times x squared minus nine, and then a difference of squares finishes the job.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B021"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B021",
+            "cue": {
+              "word": "real",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x^2-18 in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "2x^2-18",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B021",
+            "cue": {
+              "word": "common",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2(x^2-9) in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "2(x^2-9)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B021",
+            "cue": {
+              "word": "job",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2(x-3)(x+3) in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "2(x-3)(x+3)",
+            "steady": true,
+            "color": "teal"
+          },
+          {
+            "kind": "arrow",
+            "beatId": "B021",
+            "cue": {
+              "word": "squares",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.38,
+              "y": 0.49,
+              "w": 0.24,
+              "h": 0.09
+            },
+            "enacts": "An animated terracotta arrow points from the inner pattern to the fully factored product.",
+            "sfx": "none",
+            "color": "gold"
+          }
+        ]
+      },
+      {
+        "heading": "Step: 3x squared + 15x + 18",
+        "concept": "combining",
+        "beatIds": [
+          "B022"
+        ],
+        "seconds": 20.23,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Three goes out first, leaving three times x squared plus five x plus six. Inside is our old friend, which splits into x plus two and x plus three. The full answer is three times x plus two times x plus three.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "hard_step",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B022"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B022",
+            "cue": {
+              "word": "three",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 3x^2+15x+18 in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "3x^2+15x+18",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B022",
+            "cue": {
+              "word": "leaving",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 3(x^2+5x+6) in a fixed, readable row.",
+            "sfx": "tick",
+            "tex": "3(x^2+5x+6)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B022",
+            "cue": {
+              "word": "answer",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 3(x+2)(x+3) in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "3(x+2)(x+3)",
+            "steady": true,
+            "color": "teal"
+          },
+          {
+            "kind": "arrow",
+            "beatId": "B022",
+            "cue": {
+              "word": "friend",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.38,
+              "y": 0.49,
+              "w": 0.24,
+              "h": 0.09
+            },
+            "enacts": "An animated terracotta arrow points from the inner pattern to the fully factored product.",
+            "sfx": "none",
+            "color": "gold"
+          }
+        ],
+        "step": true
+      },
+      {
+        "heading": "Check by Expanding",
+        "concept": "check_exam",
+        "beatIds": [
+          "B023"
+        ],
+        "seconds": 11.2,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.025,
+          "toZoom": 1,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Never trust an answer you have not checked. Expand your brackets, and if you get the original expression back, you are right.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B023"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B023",
+            "cue": {
+              "word": "never",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.22,
+              "y": 0.105,
+              "w": 0.56,
+              "h": 0.35
+            },
+            "enacts": "The brass beam tips as the product is expanded and settles level when the formulas match.",
+            "sfx": "pop",
+            "gen": "balance",
+            "props": {
+              "leftLabel": "Product",
+              "rightLabel": "Original"
+            },
+            "init": {
+              "tilt": -8
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "expand",
+                  "rule": "count"
+                },
+                "set": {
+                  "tilt": 6
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "right",
+                  "rule": "count"
+                },
+                "set": {
+                  "tilt": 0
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "correct"
+              }
+            ]
+          },
+          {
+            "kind": "equation",
+            "beatId": "B023",
+            "cue": {
+              "word": "expand",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (x+3)(x+4)=x^2+4x+3x+12 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(x+3)(x+4)=x^2+4x+3x+12",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B023",
+            "cue": {
+              "word": "original",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+7x+12 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "x^2+7x+12",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "Classic Traps",
+        "concept": "check_exam",
+        "beatIds": [
+          "B024"
+        ],
+        "seconds": 24.29,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pan",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "fromX": -18,
+          "toX": 18,
+          "zoom": 1.035
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Watch for the classic traps. The first trap is putting six inside the bracket: two times the quantity x plus six gives two x plus twelve. Divide every term, so the six becomes three. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B024",
+            "cue": {
+              "word": "trap",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2(x+6)=2x+12\\ne2x+6 in a fixed, readable row.",
+            "sfx": "wrong",
+            "tex": "2(x+6)=2x+12\\ne2x+6",
+            "steady": true,
+            "color": "rose"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B024",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x+6=2(x+3) in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "2x+6=2(x+3)",
+            "steady": true,
+            "color": "teal"
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B024",
+            "cue": {
+              "word": "swap",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.49,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "maskSlide lands the words “Product is not sum” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "none",
+            "text": "Product is not sum",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "Product"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B024",
+            "cue": {
+              "word": "negative",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.68,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "slam lands the words “Keep the negative sign” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "hit",
+            "text": "Keep the negative sign",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "negative"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "heading": "The Exam Decision Path",
+        "concept": "check_exam",
+        "beatIds": [
+          "B025"
+        ],
+        "seconds": 23.84,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "followActive",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "In an exam, ask yourself in order. Is there a common factor? Are there four terms to group? Is it x squared plus b x plus c? Does the x squared have a number in front? Is it a difference of squares or a perfect square? Then check by expanding.",
+            "actions": [
+              0
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B025"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "B025",
+            "cue": {
+              "word": "in",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.14,
+              "w": 0.72,
+              "h": 0.63
+            },
+            "enacts": "A step-by-step exam route lights up as each decision is narrated.",
+            "sfx": "none",
+            "gen": "ladder",
+            "props": {
+              "rows": [
+                "Common factor?",
+                "Four terms?",
+                "Monic quadratic?",
+                "Use the AC method?",
+                "Square pattern?",
+                "Expand to check"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "common",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "group",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 2
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "plus",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "number",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "difference",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 5
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "expanding",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 6,
+                  "hl": 5
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Working Backwards",
+        "concept": "check_exam",
+        "beatIds": [
+          "B026"
+        ],
+        "seconds": 16.17,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.025,
+          "toZoom": 1,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "The companion workbook ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.",
+            "actions": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "B026"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "B026",
+            "cue": {
+              "word": "the",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 3\\times4=12 in a fixed, readable row.",
+            "sfx": "paper",
+            "tex": "3\\times4=12",
+            "steady": true,
+            "color": "ink",
+            "carryId": "twelve"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B026",
+            "cue": {
+              "word": "worked",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.35,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2x+6=2(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2x+6=2(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "B026",
+            "cue": {
+              "word": "magic",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+5x+6=(x+2)(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "x^2+5x+6=(x+2)(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "B026",
+            "cue": {
+              "word": "backwards",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.71,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "reveal lands the words “Work backwards” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "chime",
+            "text": "Work backwards",
+            "kineticStyle": "reveal",
+            "emphasis": [
+              "backwards"
+            ],
+            "align": "center"
+          }
+        ]
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "The Secret",
+        "concept": "backwards_trick",
+        "beatIds": [
+          "T001"
+        ],
+        "seconds": 14.81,
+        "transition": "wipe",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Here is a secret about algebra. Factorizing is just multiplication played backwards. Wrapping the terms into brackets is factorization. Expanding unwraps the gift so you can see the terms again.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "T001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "beatId": "T001",
+            "cue": {
+              "word": "secret",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "maskSlide lands the words “Factorization” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "pop",
+            "text": "Factorization",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "Factorization"
+            ],
+            "align": "center"
+          },
+          {
+            "kind": "visual",
+            "beatId": "T001",
+            "cue": {
+              "word": "algebra",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.23,
+              "w": 0.74,
+              "h": 0.36
+            },
+            "enacts": "Two gift panels close like a wrapped package and open to reveal the individual terms.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 3,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 3,
+                    "h": 3
+                  },
+                  "label": "",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 4.3,
+                    "y": 0,
+                    "w": 3,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 3,
+                    "y": 0,
+                    "w": 3,
+                    "h": 3
+                  },
+                  "label": "",
+                  "color": "gold"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    6,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "One product",
+                  "from": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 2,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "wrapping",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "expanding",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 0,
+                  "dims": 0
+                },
+                "dur": 1,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "T001",
+            "cue": {
+              "word": "backwards",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.64,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "slam lands the words “Multiplication backwards” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "hit",
+            "text": "Multiplication backwards",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "Multiplication"
+            ],
+            "align": "center",
+            "impact": "reveal"
+          }
+        ]
+      },
+      {
+        "heading": "Expanding",
+        "concept": "backwards_trick",
+        "beatIds": [
+          "T002"
+        ],
+        "seconds": 13.91,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Multiply x plus two by x plus three, and out comes x squared plus five x plus six. Every term appears because every piece meets every other piece.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "T002"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "equation",
+            "beatId": "T002",
+            "cue": {
+              "word": "multiply",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (x+2)(x+3) in a fixed, readable row.",
+            "sfx": "pop",
+            "tex": "(x+2)(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "visual",
+            "beatId": "T002",
+            "cue": {
+              "word": "out",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.235,
+              "w": 0.74,
+              "h": 0.38
+            },
+            "enacts": "The product separates into four multiplication regions.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "x²",
+                  "color": "gold"
+                },
+                {
+                  "a": {
+                    "x": 5.5,
+                    "y": -0.4,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 0,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "label": "2x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": -0.65,
+                    "y": 5.6,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 5,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "label": "3x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.7,
+                    "y": 5.9,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 5,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "label": "6",
+                  "color": "ink"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    7,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 2",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    7,
+                    8
+                  ],
+                  "side": "right",
+                  "text": "x + 3",
+                  "from": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 4,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "squared",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "meets",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 0,
+                  "dims": 0
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "carryId": "quadratic-area-T"
+          },
+          {
+            "kind": "equation",
+            "beatId": "T002",
+            "cue": {
+              "word": "six",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+5x+6 in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "x^2+5x+6",
+            "steady": true,
+            "color": "ink"
+          }
+        ]
+      },
+      {
+        "heading": "Run the Film in Reverse",
+        "concept": "backwards_trick",
+        "beatIds": [
+          "T003"
+        ],
+        "seconds": 14.81,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "followActive",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "Now run the film in reverse. Start with x squared plus five x plus six. Which two numbers multiply to make six, and add to make five? Two and three.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "T003"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "T003",
+            "cue": {
+              "word": "now",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.18,
+              "w": 0.74,
+              "h": 0.43
+            },
+            "enacts": "The four area pieces arc from the heap into one rectangle; rulers expose the x plus two and x plus three sides.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "x²",
+                  "color": "gold"
+                },
+                {
+                  "a": {
+                    "x": 5.5,
+                    "y": -0.4,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 0,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "label": "2x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": -0.65,
+                    "y": 5.6,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 5,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "label": "3x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.7,
+                    "y": 5.9,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 5,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "label": "6",
+                  "color": "ink"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    7,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 2",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    7,
+                    8
+                  ],
+                  "side": "right",
+                  "text": "x + 3",
+                  "from": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 4,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "six",
+                  "rule": "count"
+                },
+                "set": {
+                  "hl": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "three",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1,
+                  "hl": -1
+                },
+                "dur": 1.1,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ],
+            "carryId": "quadratic-area-T"
+          },
+          {
+            "kind": "equation",
+            "beatId": "T003",
+            "cue": {
+              "word": "five",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.59,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes 2+3=5 in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "2+3=5",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "T003",
+            "cue": {
+              "word": "three",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (x+2)(x+3) in a fixed, readable row.",
+            "sfx": "correct",
+            "tex": "(x+2)(x+3)",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "The Answer",
+        "concept": "backwards_trick",
+        "beatIds": [
+          "T004"
+        ],
+        "seconds": 13.46,
+        "transition": "matchCut",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.025,
+          "toZoom": 1,
+          "focusX": 0.5,
+          "focusY": 0.42
+        },
+        "focusMode": "all",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "So x squared plus five x plus six is x plus two times x plus three. Expand it again, and you land right back where you started.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "T004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "T004",
+            "cue": {
+              "word": "so",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.25,
+              "w": 0.74,
+              "h": 0.35
+            },
+            "enacts": "The fitted rectangle reopens to show the four expanded terms.",
+            "sfx": "none",
+            "gen": "layoutmorph",
+            "props": {
+              "pieces": [
+                {
+                  "a": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 5,
+                    "h": 5
+                  },
+                  "label": "x²",
+                  "color": "gold"
+                },
+                {
+                  "a": {
+                    "x": 5.5,
+                    "y": -0.4,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 0,
+                    "w": 2,
+                    "h": 5
+                  },
+                  "label": "2x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": -0.65,
+                    "y": 5.6,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 0,
+                    "y": 5,
+                    "w": 5,
+                    "h": 3
+                  },
+                  "label": "3x",
+                  "color": "teal"
+                },
+                {
+                  "a": {
+                    "x": 5.7,
+                    "y": 5.9,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "b": {
+                    "x": 5,
+                    "y": 5,
+                    "w": 2,
+                    "h": 3
+                  },
+                  "label": "6",
+                  "color": "ink"
+                }
+              ],
+              "dims": [
+                {
+                  "to": [
+                    7,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x + 2",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    7,
+                    8
+                  ],
+                  "side": "right",
+                  "text": "x + 3",
+                  "from": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "init": {
+              "m": 0,
+              "show": 4,
+              "dims": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "times",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 1,
+                  "dims": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "again",
+                  "rule": "count"
+                },
+                "set": {
+                  "m": 0,
+                  "dims": 0
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "correct"
+              }
+            ],
+            "carryId": "quadratic-area-T"
+          },
+          {
+            "kind": "equation",
+            "beatId": "T004",
+            "cue": {
+              "word": "times",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.11,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes (x+2)(x+3) in a fixed, readable row.",
+            "sfx": "none",
+            "tex": "(x+2)(x+3)",
+            "steady": true,
+            "color": "ink"
+          },
+          {
+            "kind": "equation",
+            "beatId": "T004",
+            "cue": {
+              "word": "started",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.695,
+              "w": 0.74,
+              "h": 0.118
+            },
+            "enacts": "Writes x^2+5x+6 in a fixed, readable row.",
+            "sfx": "chime",
+            "tex": "x^2+5x+6",
+            "steady": true,
+            "color": "teal"
+          }
+        ]
+      },
+      {
+        "heading": "Join the Course",
+        "concept": "backwards_trick",
+        "beatIds": [
+          "T005"
+        ],
+        "seconds": 15.26,
+        "transition": "slideLeft",
+        "camera": {
+          "mode": "pushIn",
+          "fromZoom": 1,
+          "toZoom": 1.025,
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "zoom": 1.065
+        },
+        "focusMode": "all",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wrap-unwrap-and-area-tiles",
+          "why_this_visual": "Paper parcels and cut-area pieces make a reversible change of form tangible while preserving the same quantities."
+        },
+        "beats": [
+          {
+            "text": "That one idea powers common factors, grouping, the A C method, and every special pattern. Learn them step by step in the full course, and never be afraid of factorizing again.",
+            "actions": [
+              0,
+              1
+            ],
+            "delivery": "explain",
+            "prePause": 0.3,
+            "pause": 0.68,
+            "beatIds": [
+              "T005"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "beatId": "T005",
+            "cue": {
+              "word": "common",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.14,
+              "w": 0.74,
+              "h": 0.43
+            },
+            "enacts": "Four method labels settle on the vertical practice shelf.",
+            "sfx": "none",
+            "gen": "ladder",
+            "props": {
+              "rows": [
+                "Common factor",
+                "Grouping",
+                "AC method",
+                "Special patterns"
+              ]
+            },
+            "init": {
+              "show": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "common",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 1
+                },
+                "dur": 0.55,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "grouping",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 2
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "method",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 3
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "pattern",
+                  "rule": "count"
+                },
+                "set": {
+                  "show": 4
+                },
+                "dur": 0.55,
+                "ease": "editorial"
+              }
+            ]
+          },
+          {
+            "kind": "kinetic",
+            "beatId": "T005",
+            "cue": {
+              "word": "afraid",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.13,
+              "y": 0.63,
+              "w": 0.74,
+              "h": 0.105
+            },
+            "enacts": "slam lands the words “You can factorize” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "hit",
+            "text": "You can factorize",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "factorize"
+            ],
+            "align": "center",
+            "impact": "reveal"
+          }
+        ]
+      }
+    ]
+  }
+}

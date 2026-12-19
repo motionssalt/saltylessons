@@ -91,3 +91,24 @@ test('bags generator tips bags, spills groups of oranges and tags the group size
   assert.ok(spilled.includes('>4<'));
   for (const m of spilled.matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
 });
+
+test('numbered ladder checklists display spoken method labels, not undefined operands', () => {
+  const rows = ['Common factor?', 'Four terms?', 'Expand to check'];
+  const start = draw('ladder', {rows}, {show: 1});
+  assert.match(start, /Common factor\?/);
+  assert.doesNotMatch(start, /Four terms\?|undefined/);
+  const done = draw('ladder', {rows}, {show: 3, hl: 2});
+  assert.match(done, /Expand to check/);
+  assert.doesNotMatch(done, /undefined/);
+});
+
+test('layoutmorph quarter turns preserve physical tile dimensions throughout the move', () => {
+  const props = {pieces: [{a: {x: 0, y: 0, w: 4, h: 2}, b: {x: 5, y: 0, w: 2, h: 4}, quarterTurn: 1}]};
+  const dimensions = (markup) => markup.match(/<rect [^>]*width="([^"]+)" height="([^"]+)"/).slice(1);
+  const start = draw('layoutmorph', props, {m: 0});
+  const middle = draw('layoutmorph', props, {m: 0.5});
+  const end = draw('layoutmorph', props, {m: 1});
+  assert.deepEqual(dimensions(start), dimensions(middle));
+  assert.deepEqual(dimensions(start), dimensions(end));
+  assert.match(end, /rotate\(90\)/);
+});

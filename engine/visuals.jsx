@@ -132,7 +132,7 @@ function Tiles({ s, a, w, h, t }) {
   const maxLen = Math.max(1, ...list.map((it) => Math.max(String(typeof it === 'object' && it !== null ? it.t : it).length, String(typeof it === 'object' && it !== null && it.alt ? it.alt : '').length)));
   const maxTw = maxLen <= 2 ? 150 : maxLen <= 3 ? 220 : 260;
   const tw = Math.min(maxTw, (w - 40 - gap * Math.max(0, list.length - 1)) / Math.max(1, list.length)), th = 108;
-  const order = a.swap && (s.swap ?? 0) > 0.5 ? a.swap : list.map((_, i) => i);
+  const order = a.swap ?? list.map((_, i) => i);
   const tot = list.length * tw + Math.max(0, list.length - 1) * gap;
   const x0 = (w - tot) / 2, y0 = h * 0.5 - th / 2;
   const hl = Math.round(s.hl ?? -1);
@@ -499,6 +499,17 @@ function Ladder({ s, a, w, h, t }) {
         const u = popIn(clamp((s.show ?? rows.length) - i));
         if (u <= 0.01) return null;
         const y = y0 + rh * i + rh / 2;
+        if (typeof r === 'string') {
+          const labelSize = Math.max(36, Math.min(size, rh * 0.72));
+          const lit = Math.round(s.hl ?? -1) === i;
+          return (
+            <g key={i} transform={`translate(0 ${(1 - u) * 18})`} opacity={clamp(u * 1.6)}>
+              <circle cx={w * 0.16} cy={y} r={Math.min(24, rh * 0.37)} fill={lit ? theme.goldFill : theme.surface} stroke={lit ? theme.gold : theme.teal} strokeWidth={SW} />
+              <T x={w * 0.16} y={y + 13} size={36} weight={700} role="label">{i + 1}</T>
+              <T x={w * 0.24} y={y + labelSize * 0.34} size={labelSize} weight={600} anchor="start" role="label">{r}</T>
+            </g>
+          );
+        }
         const qi = r.q ? qn++ : -1;
         const open = r.q && (s.fill ?? 0) <= qi;
         const reveal = r.q ? popIn(clamp((s.fill ?? 0) - qi)) : 1;
@@ -1072,8 +1083,11 @@ function LayoutMorph({ s, a, w, h, t }) {
 
   const rect = (p, i) => {
     const A = p.a ?? p.b, B = p.b ?? p.a;
-    const x = lerp(A.x, B.x, me), y = lerp(A.y, B.y, me);
-    const ww = lerp(A.w, B.w, me), hh = lerp(A.h, B.h, me);
+    const turn = (p.quarterTurn === 1 || p.quarterTurn === -1) && A.w === B.h && A.h === B.w ? p.quarterTurn * 90 * me : 0;
+    const rigid = turn !== 0;
+    const ww = rigid ? A.w : lerp(A.w, B.w, me), hh = rigid ? A.h : lerp(A.h, B.h, me);
+    const x = lerp(A.x + A.w / 2, B.x + B.w / 2, me) - ww / 2;
+    const y = lerp(A.y + A.h / 2, B.y + B.h / 2, me) - hh / 2;
     const vis = i < shown ? 1 : 0;
     const k = vis ? popIn(clamp((shown - i) * 0.9 * pop + (pop >= 1 ? 1 : 0))) : 0;
     const [fill, stroke] = (FILLS[p.color] ?? FILLS.teal)();
@@ -1083,7 +1097,7 @@ function LayoutMorph({ s, a, w, h, t }) {
     const size = Math.max(36, Math.min(64, Math.min(pw, ph) * 0.46));
     const fits = Math.min(pw, ph) >= 44 || (String(p.label ?? '').length <= 2 && Math.min(pw, ph) >= 38);
     return (
-      <g key={i} opacity={k} transform={`translate(${px + 3 + pw / 2},${py + 3 + ph / 2}) scale(${0.82 + 0.18 * k}) translate(${-(px + 3 + pw / 2)},${-(py + 3 + ph / 2)})`}>
+      <g key={i} opacity={k} transform={`translate(${px + 3 + pw / 2},${py + 3 + ph / 2}) scale(${0.82 + 0.18 * k}) rotate(${turn}) translate(${-(px + 3 + pw / 2)},${-(py + 3 + ph / 2)})`}>
         <rect x={px + 3} y={py + 3} width={pw} height={ph} rx={8} fill={fill} stroke={stroke} strokeWidth={lit ? 8 : SW} />
         {fits && p.label != null && <T x={px + 3 + pw / 2} y={py + 3 + ph / 2 + size * 0.34} size={size} weight={700} fill={theme.ink} role="label">{p.label}</T>}
       </g>

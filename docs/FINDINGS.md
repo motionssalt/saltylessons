@@ -470,3 +470,14 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
   - `draft-3` (`50407155771`, `5.38` render min, 8/8 TTS cache hits): B007 `METAPHOR` fixed completely (zero strikethrough), but shrinking B006 `h=0.39` pushed `LIKE?`/`AS?` badges down near box tops. Restored B006 `h=0.44` at `y=0.29` with sentence at `y=0.08` (`2cfaeed`).
   - `draft-4` (`50408520342`, `6.93` render min, 8/8 TTS cache hits): all 8/8 beats verified crisp cold — clear gaps everywhere, zero overlap, `36/36` whisper sync passed, `24/24` crisp blur frames (`min_edge_p95: 81.74`), pure `fish:s3-pro-free:sarah` (`-14.03 LUFS`).
 - Wrote `reports/simile-metaphor-spark/BLUEPRINT_REPORT.md`, marked 8/8 verified, recorded `approvals.long` (`cfaa600120e393af645e86778052ecb7c9c7901267e5902bdff956d4dac578b7`), appended to `HISTORY.json`, passed `finalGate`, pushed `156d9ba`, and triggered FINAL 1080p render (`request: 55`, run `50409916812`, `in_progress` at ~3.6 min).
+
+
+## 2026-12-19 — Factorization From Scratch source checkpoint
+
+- Retain and correct the existing blueprint-first lesson slug; the corrected two-format blueprint was pushed before creating lesson.json.
+- Preserve all 20 chapters, exercises and the full 30-question exam in WORKBOOK.md. The existing guided video script samples the methods rather than narrating every workbook example.
+- Select Sarah for both formats because her measured 133 WPM and approachable tone suit beginner algebra.
+- Leave incomplete choreography planned and do not modify HISTORY.json, the render request, or approval state before a verified draft.
+- Repo-owned render primitives now support text-only numbered checklists and rigid quarter-turn area cuts; tile swaps start at the beginning of the arc. New tests exercise the checklist, the rigid turn, both scripts and word cues, and all workbook chapters and exam numbering. Layout review initially flagged low equation boxes and overlaps; sizing and portrait formula length were corrected.
+- Both formats have source scenes (26 landscape and 5 portrait, with 19 and 3 built respectively); nine beats have partial choreography and stay planned. The source build still has 9 incomplete visual beats. No draft or final render was triggered: Fish Audio s3-pro-free voice and video generation require explicit confirmation before starting. No render-based approval, metrics or release assets are available.
+- Configured only, not measured: long 550.76 s versus 537.28 s expected; teaser 72.25 s. No measured sync, frame quality, energy score, mix, or render-minute data is available.

@@ -1,7 +1,7 @@
 {
   "slug": "factorization-from-scratch",
   "round": 5,
-  "status": "in_progress",
+  "status": "source_build_incomplete",
   "voice": "sarah",
   "docs_read": {
     "docs/START_HERE.md": {
@@ -21,7 +21,7 @@
       "takeaway": "Directional easing, arc carry, one moving region at a time, contact-sheet review; Round 4/5 rules win on conflicts."
     },
     "docs/LIBRARY.md": {
-      "sha256": "d6604ee93b0587bcfd12618dd7754a9d32b10f756d9c50f124243ce58b383f75",
+      "sha256": "bb5530963d94d67e9561385363086a3db16edde2c80aa224176af89f43d961b7",
       "takeaway": "Action kinds and generators (tiles, tree, balance, ladder, kinetic, equation) with props and keys; new helpers must be documented."
     },
     "docs/VOICES.md": {
@@ -32,5 +32,52 @@
       "sha256": "51b9e86e29eac31e45ad409daad912fea9f18bce2584dccd16b3866dc47d4a13",
       "takeaway": "Schema, voice, docs, freshness, immersion, legibility, script, sync, blueprint and final gates must pass before final render."
     }
+  },
+  "beat_counts": {
+    "long": {
+      "mapped": 26,
+      "built": 19,
+      "planned": 7,
+      "verified": 0,
+      "substituted": 0
+    },
+    "teaser": {
+      "mapped": 5,
+      "built": 3,
+      "planned": 2,
+      "verified": 0,
+      "substituted": 0
+    }
+  },
+  "open_visuals": {
+    "B004": "Add the reverse-spinning vinyl layer behind the arithmetic tiles.",
+    "B006": "Animate the apple-shaped like-term pieces merging and unlike pieces repelling.",
+    "B008": "Add actual ribbon ties and unties, not just assembled and separated area pieces.",
+    "B018": "Animate the middle term as a tile splitting and highlight the duplicate brackets, not just sequential equation rows.",
+    "B019": "Show the smaller square being removed before the rigid quarter-turn rearrangement.",
+    "B020": "Demonstrate the negative square with the same moving cut pieces, not just its equation.",
+    "B026": "Add the continuous reverse replay connecting the earlier scene objects.",
+    "T001": "Animate a recognizable gift box and ribbon rather than two closing panels.",
+    "T002": "Draw the four pairwise multiplication arcs over the area pieces."
+  },
+  "decisions": [
+    "Retain and correct the existing blueprint-first lesson slug; the corrected two-format blueprint was pushed before creating lesson.json.",
+    "Preserve all 20 chapters, exercises and the full 30-question exam in WORKBOOK.md. The existing guided video script samples the methods rather than narrating every workbook example.",
+    "Select Sarah for both formats because her measured 133 WPM and approachable tone suit beginner algebra.",
+    "Leave incomplete choreography planned and do not modify HISTORY.json, the render request, or approval state before a verified draft."
+  ],
+  "planned_seconds": {
+    "long": 550.76,
+    "long_expected": 537.28,
+    "teaser": 72.25
+  },
+  "blocker": "The source build still has 9 incomplete visual beats. No draft or final render was triggered: Fish Audio s3-pro-free voice and video generation require explicit confirmation before starting. No render-based approval, metrics or release assets are available.",
+  "tests": {
+    "local_node": "98 passed",
+    "local_research": "4 passed",
+    "schema": "passed",
+    "layout": "passed",
+    "blueprint_plan": "passed",
+    "rendered_review": "not run"
   }
 }
