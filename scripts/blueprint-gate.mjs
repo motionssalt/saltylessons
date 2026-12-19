@@ -1,6 +1,7 @@
 // Fix Round 5 (B1-B3): Expressive Blueprint validation, no-excuses substitution budget,
 // git commit-order enforcement, blueprint-vs-lesson coverage checks, and BLUEPRINT_REPORT.md verification.
 import Ajv from 'ajv';
+import { assembleChunks, verifyChunkHistory } from './chunk-blueprint.mjs';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -463,7 +464,15 @@ export function blueprintGate(
       continue;
     }
     const mdText = readFileSync(p.md, 'utf8');
-    const bp = JSON.parse(readFileSync(p.json, 'utf8'));
+    const rawJson = readFileSync(p.json, 'utf8');
+    const bp = JSON.parse(rawJson);
+    if (bp.version === 2 || lesson?.blueprintVersion >= 2) {
+      try {
+        const result = assembleChunks(baseDir, slug, fmt);
+        if (result.md !== mdText || result.json !== rawJson) throw Error('assembled Markdown or JSON does not match the chunk sources and hashes');
+        if (!skipCommitOrder) verifyChunkHistory(repoRoot, result.folder, result.sources);
+      } catch (err) { errors.push(`${fmt} chunk gate: ${err.message}`); }
+    }
     const bpRes = validateBlueprint(bp, mdText, { format: fmt });
     errors.push(...bpRes.errors);
 

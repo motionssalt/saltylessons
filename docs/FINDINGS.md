@@ -485,3 +485,7 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 ### 2026-12-19T01:02:12Z — Round 6 kickoff
 
 Authenticated repository read returned HTTP 200; cloned the project. Starting chunk validation on a separate branch to protect main. Archived the brief without its credential section. The optional decisions file named by the brief is absent; decisions go in BUILD_STATE.json and here.
+
+### 2026-12-19T01:02:58Z — Round 6 chunk checkpoint
+
+Version 2 preserves existing v1 release contracts. Assembly consumes reviewed checkpoints and embeds SHA-256 provenance; history verifies ancestry and distinct chunk-add commits. Git cannot retrospectively prove separate network pushes, so agents must still push each review checkpoint as they go. `node scripts/chunk-blueprint.mjs <slug> long next` distinguishes written-but-unreviewed work from a new chunk.
