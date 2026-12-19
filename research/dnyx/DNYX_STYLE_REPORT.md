@@ -1,6 +1,6 @@
 # Dnyxstudios motion style report
 
-> **PROGRESS:** Chunks 0–14 documented; teardowns documented; next: synthesis. [described] Four standalone Shorts, nine studio films, and one caption-only TikTok showcase. Two mixed posts contribute only embedded edit segments.
+> **PROGRESS:** Inventory, Dimensions 1–14, nine deep teardowns and synthesis complete for the accessible corpus. No next chunk; reopen only when first-party social footage and reliable metadata are available. [described] Four standalone Shorts, nine studio films, and one caption-only TikTok showcase. Two mixed posts contribute only embedded edit segments.
 
 ## Contents
 
@@ -182,3 +182,87 @@ All intervals below are approximate `[seen]` audiovisual sampling ranges, not ve
 - **Z.** [seen] 0–3: pale typographic hook collapses to a pill, clicked and then rotated upright. 3–6: one white sleep dashboard expands, bars orient vertically. 6–8: alarm widget contracts, next becomes blue message. 8–11: cyan bed icon and luminous studio tag on dark. Trap pulse under the fast transitions. [inferred] Keep leading icon anchored over the same shape track to make the pill/dashboard and alarm state intelligible.
 - **O.** [seen] 0–3: Notes mark changes into small pale square then New pill; cursor confirms. 3–6: layered context menu moves above list. 6–9: checks advance, Undo appears, markup tray moves down. 9–12: blue sparkle and clean completion headline, then hard dark credit. Hip-hop bed continues; no separately verified SFX timeline.
 - **M.** [seen] 0–4: home-screen icon expands into dark mailbox sidebar and blue New Email pill clicks in. 4–7: message occupies front, then tilted image/meme card interrupts on bass accent. 7–11: replay of icon, sidebar and pill. 11–15: repeat message/tilt and land centered studio tag. [inferred] Match apparent perspective with a pivot, not independent camera drift.
+
+## Style bible
+
+[seen] Think of a rounded rectangular UI shell as the recurring protagonist, not as decoration. Its task changes, it changes shape, and the stage changes around it. See O 0–3, Z 0–8 and F 0–5. Keep layout contrast: a plain wall for the single object, a busier field for its results, then a simple dark credit. Direct focus by narrowing the crop, preserving a colored control, or holding one locator while the background changes. Maintain an audible groove through hard visual changes. Effects are punctuation, not the default treatment of every layer.
+
+| Rule | Operational reading |
+|---|---|
+| **Always** | [inferred] Assign each beat a dominant object and action verb. Anchor that object if continuity matters. Assign a contact frame and hold the payoff long enough to recognise it. |
+| **Often** | [seen] Toggle light/dark surfaces, shift from a hero to a related array, use one active accent, and finish with a high-contrast tag. [inferred] Briefly restrict motion to one layer after dense passages. |
+| **Rarely in the reviewed corpus** | [seen] Continuous complex orbit, full-screen shake, elaborate distortion, and constant cycling of type styles outside a statement or hook were not prominent across the sample. |
+| **Never as a remake rule** | [inferred] Do not animate every UI element on the same beat, blur held labels, scale text until glyphs deform, or claim an inferred curve as an observed keyframe. No creator-wide prohibition is asserted. |
+
+[inferred] **New design brief from scratch:** (1) write five states: single control → action → response → larger result → quiet punctuation; (2) make the control and response share a visual anchor, and draw them on static pose boards; (3) create one decisive jump in scale or value; (4) make supporting cards arrive from positions that tell the same story; (5) lock a music marker and accent contact rather than every entrance; (6) verify the sequence silent and with sound. For a short, reuse an output as the reset seam if replay is intentional. For a long sequence, chain several workflows but let each have its own distinct answer image.
+
+## Recipe book
+
+[inferred] All values and procedures are reproduction starting points, not recovered settings. W/H are comp width/height; f = frame at 30 fps (1 f ≈ 33 ms). `out` means fast entry with a slow landing unless otherwise stated. Source IDs tie the recipes to examples, not claims about implementation. Keep sound cues optional except where sound is the concept.
+
+| # | Recipe · look / best use | Layers → keyframes → sound | Build / reference |
+|---:|---|---|---|
+| 01 | Icon-to-pill · same object, new function | Keep icon center anchored; width 1→2.3× over 10–14 f, switch label after 45%; soft tick at lock. | SVG round-rect + clipped labels; O 0–3. |
+| 02 | Toolbar extension · commands revealed under one shell | Grow only trailing edge over 10–16 f; reveal icons independently at 2–3 f offsets; settle width before close-up. | SVG clip + timeline stagger; F 0–1.3. |
+| 03 | Cursor confirmation · physical contact | Ease 8–14 f into anchor, depress control to .94–.98× for 2–3 f, recover over 5–7 f; click on compression start. | SVG cursor + Remotion contact marker; T 1.7–4.2. |
+| 04 | Prompt typing · concise input effect | Reserve final text block; reveal grapheme groups at 1–3 f steps, blink caret at phrase breaks; use only a few type ticks. | DOM/SVG segmented text, fixed line breaks; B 2.1–4.8. |
+| 05 | Submit-to-loader · pass focus handoff | Keep clicked center; crossfade icon to dots in 4–6 f; cycle 3 dots at 2–3 f lag, hold 12–20 f. | SVG opacity and stagger; N 3.5–8.6. |
+| 06 | Card fan · preview several related items | Start overlapped; spread centers 5–10% W each and yaw/roll ±5–14° in 12–18 f; whoosh near fastest frames. | DOM or three.js planes; S ~3–6.5. |
+| 07 | Lateral cards · fast array changes | Put 3–6 clipped siblings on one strip; drive 25–65% W over 10–18 f; blur only above a speed threshold. | Canvas time-sampled strip; F 5.5–7.6. |
+| 08 | Grid expansion · turn a strip into a wall | Keep central row registered; reveal secondary rows at 2–4 f offsets; expand crop over 10–16 f; ding over first row. | Remotion layout + masks; S 13.6–16. |
+| 09 | Spotlight push · find one object in a board | Choose target UV; move and scale to 1.2–1.6× over 14–22 f; hold 6–10 f before hover state. | SVG viewBox or DOM camera null; P ~2–3.6. |
+| 10 | Focus brackets · lock to a local target | Expand corners from 80–90% to target bounds over 7–10 f; hold 12 f against movement behind. | SVG guides parented to target; C ~5.3–8.7. |
+| 11 | Contact sheet montage · brisk opening context | Align 4–7 photo plate replacement crops to a fixed central logo, 4–9 f each; emphasize first replacement rather than every swap. | Image Sequences + fixed overlay; S 0–2. |
+| 12 | Dark/bright reset · reset narrative emphasis | Cut background and hierarchy together on frame 0, leave ambient audio continuous; hold 18–30 f. | Adjacent Sequences; C ~8.7. |
+| 13 | Split light/dark · parallel inputs and outcomes | Reveal divider from 20% to ~50% W in 7–11 f; clip panes independently; start alternation 3 f after lock. | DOM clip or shader masks; A 4–8. |
+| 14 | Tray slide · secondary control revealed | Place tools behind bounded rectangle; shift tray 6–12% H in 8–13 f; stage a quiet 4 f settle. | SVG/DOM clip and translation; O 8–9. |
+| 15 | Existing text highlight · local emphasis | Keep words still; sweep colored block from left over token in 5–8 f, then release in 4 f. | Inline SVG box or CSS mask; A ~16–19. |
+| 16 | Context menu pop · create depth without camera | Anchor menu to item; scale .93→1, shift 8–18 px and fade over 7–12 f; tick at open. | DOM anchored with shadows; O ~3–6. |
+| 17 | Typed menu result · prompt to consequence | Prebuild 3–4 rows; scroll by one row in 6–9 f per step; cap blur to 2–4 px while scrolling. | Canvas or SVG clip/motion blur; C 2.6–5.3. |
+| 18 | Task highlight expansion · selected row becomes hero | Pin row Y; draw corners over 6–9 f, enlarge outer frame 1.05–1.20×, dim neighbors to 45–70%. | SVG group + independent row transforms; C 2.6–5.3. |
+| 19 | Map arrival · contextual metric cluster | Dot-grid silhouette, bracket, then 1–3 cards rise .02–.05H over 8–12 f; stagger 3 f and avoid chasing every card. | SVG base + DOM cards; C 5.3–8.7. |
+| 20 | Route trace · animated geographic story | Stroke path over 20–40 f; keep dash spacing fixed; offset camera target along curve; click or chime at arrival. | SVG reveal mask and path lookup; S 16–19.5. |
+| 21 | Node wiring · show branching logic | Open root over 8–12 f; grow connector for 8–16 f, then enter children at 3–5 f offsets. | SVG path-length + Remotion slots; C ~8.7–10.3. |
+| 22 | Metric count-up · lightweight dashboard movement | Count with ease out over 12–20 f; tabular numerals, chart marker lands 2 f before count stops. | SVG/DOM and graph samples; N 34.2–39.2. |
+| 23 | Bar reorientation · related data, new reading | Keep item IDs and matched pivots; rotate or lerp endpoints over 12–18 f; unrotate labels in own group. | SVG rect transforms; Z ~3–6. |
+| 24 | Donut wipe · reveal part-to-whole | Draw arc in 12–20 f using fixed start angle; pulse selected slice +3–6% scale; keep label outside clip. | SVG strokes and masks; N ~34.2–39.2. |
+| 25 | Chat-bubble cascade · staged conversation | Avatar fixed, bubbles from one side 6–10% W over 8–12 f; stagger 3–5 f; pop on arrival. | DOM text + position keyframes; Y 2.5–4.2. |
+| 26 | Collaborative cursors · multiple points of attention | Parent flags to each arrow; translate 10–25% W in 10–18 f; introduce successive labels 5–9 f apart. | SVG vectors + transform anchors; T ~4.2–8.9. |
+| 27 | Checkout drawer · hard foreground panel | Move panel 20–40% W across stage over 10–15 f, previous layer held; attach cursor only after drawer opens. | Nested DOM or SVG clip; T ~6–8.9. |
+| 28 | Aperture callouts · locate evidence inside video | Map normalized box to source crop; animate 8–12 f expansion, dangle label from edge; quiet tick in. | SVG box mapped through video cover transform; N ~18.3–23.8. |
+| 29 | Notification mosaic · small accents over busy field | Put 3–9 images in cells; animate banners 1.5–3% H over 8–12 f at irregular 2–5 f gaps; one audible ding. | DOM overlays + audio marker; S ~13.6–16, N ~29.5–34.2. |
+| 30 | Hover isolate · reveal target capabilities | Dim or soften adjacent tiles over 6–10 f, add small action icons above corner; subsequent cut to single asset. | CSS/SVG clip; P ~2–5.8. |
+| 31 | Emoji burst · reactions without moving the hero | Anchor 3 glyphs to the outer edges; scale .5→1.04→1 over 8–12 f, shift 2–5% W outward; suppress excess clicks. | SVG artwork or licensed rasters; P ~3.6–5.8. |
+| 32 | Ring-to-icon · matched-center symbol handoff | Draw dashed circle for 12–20 f; let ring contract and exchange mask/opacity with mark over 6–10 f; sync bass on identity swap. | SVG masks, optional matched paths; P 5.8–8. |
+| 33 | Radial photo convergence · many to one | Move 5–7 photos from radius .24–.34W into center over 12–20 f; trim their last 4 f under final shell; whoosh into contact. | Canvas/DOM transforms and SVG mask; T 0–1.7. |
+| 34 | Product plate pivot · playful physical insert | Lift cutout 3–8% H while yawing 6–14° past background; soft shadow trails by 2 f. | three.js plane or CSS tilt; B ~21.5–24.1. |
+| 35 | Perspective gag · flat footage as physical space | Fit UI image behind a windshield mask, adjust four corners over 10–18 f, keep foreground gauges still; bass at reveal. | Canvas/WebGL textured quad; U 6–8. |
+| 36 | Card flip interruption · turn an email into a punchline | Pivot about center or vertical hinge 25–75° in 8–14 f; exchange faces at low projected width, snap back or cut. | three.js or CSS perspective; M 6–7. |
+| 37 | Typographic shuffle · pulse a stable sentence | Swap glyph style/accessory on fixed baseline 2–4 times, 2–3 f per variant, hold final 14–24 f; place one main accent. | Preload fonts and bake text metrics; B ~24.1–28. |
+| 38 | Fragment title assembly · build a hook | Offset fragments by ±2–6% W and .03H, converge over 7–12 f; delay tiny squares 2 f; snap typography clean at lock. | SVG positioned words/graphemes; C ~0–1.6. |
+| 39 | Scan field behind fixed copy · retain hierarchy at speed | Move card strip 40–80% W in 14–24 f; keep center text and loader stable; whoosh only under peak motion. | Canvas/DOM background + SVG locator; Y ~4.2–6.5. |
+| 40 | Body replay · repeat with soundtrack continuity | Duplicate 7–10 s body, use same opening frame as seam; retain continuous music, reserve final 36–60 f for tag. | Remotion Sequence offsets + one global bed; T ~9–17.95, M ~7–15. |
+| 41 | Luminous studio tag · quiet high-contrast finish | Hard-cut to #111114; sharp white core above 8–24 px blur at .15–.40 alpha; hold 36–72 f, leave tail. | Canvas or SVG duplicate bloom layer; A ~19–end and corpus. |
+| 42 | Fringed hook · brief color punctuation | Duplicate title in red/blue channels ±1–3 px for 1–3 f; snap to zero offset before main hook holds. | Canvas or shader; P 0–0.6, RGB mechanism inferred. |
+
+## Code-driven build notes
+
+- [inferred] **One timing contract.** Declare `start`, `contact`, `release`, `settled` and `end` in seconds or integer source frames; convert once from production fps. Pure functions of frame render repeatably in Remotion. Use `interpolate` with clamped extrapolation for match-moving camera/object pairs and `spring` for individual settle states. Verify no pop from accumulated per-frame rounding when fps changes.
+- [inferred] **Shape identity and text.** For 01–05, 14–18, 23, 25 and 32, animate geometry and clip independent non-scaled typography. Match path winding, count and starting vertex before interpolating 32. If stable correspondence is impossible, crossfade masked shapes at their matched silhouette rather than introducing knot flips. Type graphemes, not code units, and measure text after fonts load. Pin counters to tabular figures.
+- [inferred] **2.5D versus actual 3D.** Start with shared flat world transforms for 06, 08–13 and 27–30; switch to `@remotion/three` when planes at different Z offsets cause meaningful occlusion or perspective (34–36). Set transforms from frame during rendering, not an independent animation loop. For a cockpit plate, four-point mesh alignment and a foreground alpha mask are usually simpler than building a model. Test crop and depth order at intermediate angles.
+- [inferred] **Fast surfaces.** For 07/17/39, time-sample 4–8 subframe positions while moving quickly and composite around the render frame; allow <1 f shutter window at rest; pre-render expensive stacks offline if browser budgets are exceeded. Restrict chromatic offset and bloom (41–42) to explicit masks; maintain straight vs premultiplied alpha consistency. Use a seeded noise tile for grain. For footage/compositor overlays in 28, store source-space coordinates, then apply crop and camera matrices in that order.
+- [inferred] **Paths and replays.** Precompute distance lookup for 20–24 so a tracked marker moves equal path length per frame; clip reveal by the same progress scalar. For 40 render a continuous music bed outside repeated Sequences. Place transients at contact frames; let editorial cuts and music subdivisions disagree intentionally when the object cadence calls for a hold.
+- [inferred] **Validation.** Snapshot first/contact/peak/final frames for each recipe. Assert state geometry matches shared anchors, no unsupported font fallback before render, media is present across subframe reads, final frames settle, audio starts only at declared cues, crop/alpha survives dark and light end cards. Watch dense mosaics and blurred slides rendered at full fps, not just as contact sheets.
+
+## Assets and references
+
+- [seen] The sample relies on neutral sans-serif labels, brand-specific marks, photographs and a small selection of repeated UI objects. [inferred] [Inter](https://github.com/rsms/inter) and [Manrope](https://fonts.google.com/specimen/Manrope) are neutral starting points; [IBM Plex Mono](https://www.ibm.com/plex/) is a candidate for numbers and technical labels. They are substitutes, not font identifications. Verify each project’s license files before redistribution.
+- [inferred] Use original geometric icons or inspect upstream terms for [Lucide](https://lucide.dev/license), and make new abstract product imagery with a consistent color treatment. The sample’s creator assets, client designs, songs and footage are references, not redistributable kit assets. Warm paper/black/orange/blue swatches in Dimension 8 are starting points; use scene-local brand colors rather than a global fixed palette.
+- [inferred] For sound, build or source a click, dry tick, soft notification chime, short tonal rise, low hit, and restrained whoosh. Search [Freesound](https://freesound.org/help/faq/#licenses) for CC0 or CC BY candidates and audit the specific license and vocal/sample provenance. Do not assume the soundtrack on a Shorts page grants any reuse rights.
+- [described] Implementation reference entry points: [Remotion `interpolate`](https://www.remotion.dev/docs/interpolate), [Remotion `spring`](https://www.remotion.dev/docs/spring), [Remotion ThreeCanvas](https://www.remotion.dev/docs/three-canvas), [three.js documentation](https://threejs.org/docs/).
+
+## Gaps and uncertainties
+
+- [described] Target was 30 qualifying edits if available. Recovered sample: 14 standalone works, 13 viewed, one caption only; 2 embedded edit segments viewed separately. Nine full teardowns, four shorter crossovers. The TikTok caption, not source frames, is the only direct target-profile edit evidence available; do not equate the portfolio compilation and Shorts with the whole feed.
+- [inferred] Next evidence step: capture original TikTok/Instagram motion exports with post date, duration, aspect, view-count snapshot and ID; deduplicate cross-posts against matching pictures. Stratify oldest/middle/newest and high/low view-count bins before drawing evolution or popularity conclusions. A 9:16-safe-area conclusion needs clean original 9:16 edits, not phone recordings of square ones.
+- [inferred] For finer measurement sample no fewer than five frames before and after each motion boundary at native fps, track corners in normalized coordinates, fit curves only to known single layers, sample background colors from decoded frames, and grade manual cut points against FFmpeg flags. Music/SFX attribution needs split stems or a manual waveform pass with paired events. Treat the report’s reproduction numbers as a designer’s starting ranges.

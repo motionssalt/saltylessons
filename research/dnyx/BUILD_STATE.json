@@ -1,0 +1,19 @@
+{
+  "status": "report_complete_for_accessible_corpus",
+  "scope": "research/dnyx only; no front-end, render, deployment, or root project state changes",
+  "standalone_inventoried": 14,
+  "standalone_media_inspected": 13,
+  "caption_only": 1,
+  "embedded_segments_inspected": 2,
+  "deep_teardowns": 9,
+  "recipes": 42,
+  "queue": {
+    "inventory": "complete_for_accessible_sources",
+    "dimensions_1_to_14": "complete",
+    "deep_teardowns": "complete",
+    "synthesis": "complete",
+    "social_coverage": "limited_source_access"
+  },
+  "blockers": ["TikTok profile exposed no iterable post catalogue and the individual showcase delivered HTML rather than playable video; a first-party portfolio and Shorts supply an alternative corpus, not a full social-era or popularity sample."],
+  "decisions": ["Studio portfolio pieces qualify as finished work, not how-to videos.", "Two carrier posts were used only for finished edit segments and excluded from standalone counts.", "Keep task-specific state and findings inside research/dnyx; leave shared workflow and root state untouched."]
+}

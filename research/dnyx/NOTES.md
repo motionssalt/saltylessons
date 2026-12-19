@@ -4,3 +4,4 @@
 - 2026-12-19 UTC — Nine studio MP4s inspected and probed; four standalone authored Shorts and two embedded segments inspected. Minecraft held out over attribution ambiguity. TikTok page was HTML to the media analyzer; caption evidence retained. Beat boundaries and local high-change frame positions are kept distinct.
 - 2026-12-19 UTC — Dimension analysis added; no style chronology claimed. Numeric recreation guidance is marked inferred, and frame-difference markers are not counted as editorial cuts.
 - 2026-12-19 UTC — Teardowns added for all nine media-probed portfolio clips plus compact format crossovers for four Shorts. No exact curve, lens, or isolated SFX track asserted.
+- 2026-12-19 UTC — Finished scoped report, state and findings. Added 42 proposed recipes and implementation/verification notes. Source coverage limits remain explicit.
