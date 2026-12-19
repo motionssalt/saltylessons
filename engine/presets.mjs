@@ -122,7 +122,7 @@ export function secondaryLag(t, delay = 0.065, dur = 0.30) {
 }
 
 // ---- impact shake: 4-8 px, 200-300 ms, exponential decay; max one per 20 s ----
-export const SHAKE = {minPx: 4, maxPx: 8, minMs: 200, maxMs: 300, minGapSec: 0}; // Round 7: no forced gap cap
+export const SHAKE = {minPx: 4, maxPx: 8, minMs: 200, maxMs: 300, minGapSec: 20};
 export function shake(t, kind = 'reveal') {
   const dur = (kind === 'mistake' ? SHAKE.maxMs : 240) / 1000, amp = kind === 'mistake' ? SHAKE.maxPx : 5;
   if (t < 0 || t > dur) return {x: 0, y: 0, active: false};
@@ -130,10 +130,10 @@ export function shake(t, kind = 'reveal') {
   return {x: amp * decay * Math.sin(t * 2 * Math.PI * 24), y: amp * 0.6 * decay * Math.cos(t * 2 * Math.PI * 19), active: true};
 }
 // events: [{t, kind}] in global seconds. Keeps the first and drops (downgrades) any impact closer than minGapSec.
-export function limitImpacts(events, minGapSec = SHAKE.minGapSec) {
+export function limitImpacts(events) {
   let last = -Infinity; const kept = [], dropped = [];
   for (const e of [...events].sort((a, b) => a.t - b.t)) {
-    if (e.t - last >= minGapSec) { kept.push(e); last = e.t; } else dropped.push(e);
+    if (e.t - last >= SHAKE.minGapSec) { kept.push(e); last = e.t; } else dropped.push(e);
   }
   return {kept, dropped};
 }

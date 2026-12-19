@@ -75,8 +75,7 @@ export function Board({ lesson, format }) {
   const frame = useCurrentFrame();
   const vertical = format === 'teaser';
   const themeName = lesson.theme ?? 'light';
-  const accentPreset = lesson.accent ?? null;
-  applyTheme(themeName, accentPreset);
+  applyTheme(themeName);
   const [width, height] = dimensions[format] ?? dimensions.long;
 
   if (lesson.scenes) {
@@ -110,7 +109,6 @@ export function Board({ lesson, format }) {
               continuesOut={placements[index + 1]?.scene.transitionIn === 'none'}
               vertical={vertical}
               themeName={themeName}
-              accentPreset={accentPreset}
               index={index}
               total={lesson.scenes.length}
               carryInIds={carrySets[index].carryInIds}
@@ -145,8 +143,8 @@ export function Board({ lesson, format }) {
   return (
     <AbsoluteFill
       style={{
-        background: '#F4F5F7',
-        color: '#151517',
+        background: '#FAF7F2',
+        color: '#1A1A1A',
         fontFamily: 'Georgia, serif',
         justifyContent: 'center',
         alignItems: 'center',
@@ -155,12 +153,12 @@ export function Board({ lesson, format }) {
       }}
     >
       <h1 style={{ fontSize: 72, margin: 0 }}>{lesson.title}</h1>
-      <div style={{ marginTop: 32, width: 360, height: 6, background: '#DCDEE4', borderRadius: 8 }}>
+      <div style={{ marginTop: 32, width: 360, height: 6, background: '#D8D3C8', borderRadius: 8 }}>
         <div
           style={{
             height: '100%',
             width: `${interpolate(frame, [0, 240], [0, 100], { extrapolateRight: 'clamp' })}%`,
-            background: '#FF7038',
+            background: '#E75E2E',
             borderRadius: 8,
           }}
         />

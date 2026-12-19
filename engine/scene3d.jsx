@@ -490,15 +490,15 @@ function WebGLScene({ a, s, w, h }) {
         const defaultVecs = [
           { from: [0, 0, 0], to: [1.35, 0, 0], col: resolveHex('teal', accentColor), w: 8 },
           { from: [1.35, 0, 0], to: [1.35, 1.5, 0], col: resolveHex('teal', accentColor), w: 8 },
-          { from: [0, 0, 0], to: [1.35, 1.5, 0], col: theme.gold ?? '#FF7038', w: 12 },
+          { from: [0, 0, 0], to: [1.35, 1.5, 0], col: theme.gold ?? '#E75E2E', w: 12 },
         ];
-        const cardStroke = theme.isLight ? '#151517' : '#FAFAFA';
-        const cardFill = theme.isLight ? '#FFFFFF' : '#111114';
+        const cardStroke = theme.isLight ? '#1A1A1A' : '#F4F6FB';
+        const cardFill = theme.isLight ? '#F3F0E8' : '#0c1223';
         return (
           <g>
             <rect x={16} y={16} width={w - 32} height={h3d - 32} rx={26} fill={cardFill} stroke={cardStroke} strokeWidth={5} />
             {axes2d.map((ax) => (
-              <line key={`vax-${ax.key}`} x1={ax.p0.x} y1={ax.p0.y} x2={ax.p1.x} y2={ax.p1.y} stroke={theme.isLight ? '#383C45' : '#D5D9E2'} strokeWidth={4} opacity={0.75} />
+              <line key={`vax-${ax.key}`} x1={ax.p0.x} y1={ax.p0.y} x2={ax.p1.x} y2={ax.p1.y} stroke={theme.isLight ? '#7A7873' : '#8FA2C2'} strokeWidth={4} opacity={0.75} />
             ))}
             {defaultVecs.map((vc, idx) => {
               const p0 = proj(new THREE.Vector3(...vc.from), true);
