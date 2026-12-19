@@ -158,7 +158,7 @@ test('syntax rail keeps all five word coordinates during prediction and latch mo
   const words = (svg)=>[...svg.matchAll(/<text[^>]*x="([^\"]+)"[^>]*>(the|old|man|boats)<\/text>/g)].map(([,x,word])=>[Number(x),word]);
   const first = words(sample(0,1));
   assert.deepEqual(first.map(([,word])=>word),['the','old','man','the','boats']);
-  for(const phase of [1,2,3,4,5,6,7]) {
+  for(const phase of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]) {
     assert.deepEqual(words(sample(phase,.25)),first);
     assert.deepEqual(words(sample(phase,1)),first);
   }
@@ -166,4 +166,13 @@ test('syntax rail keeps all five word coordinates during prediction and latch mo
   assert.match(sample(4,1),/>NO VERB</);
   assert.match(sample(7,1),/rotate\(-6 /);
   assert.match(sample(0,1),/fill="#F3F0E8"/, 'word tiles must use the surface card colour, not an undefined token');
+});
+
+test('syntax rail revision phases show the roles, numbers and paraphrase without moving a tile', () => {
+  const sample = (phase,progress) => draw('syntaxrail',{phase,enter:'baselineLock'},{progress});
+  assert.match(sample(9,1),/>SUBJECT</);
+  assert.match(sample(10,1),/>VERB</); assert.match(sample(10,0),/>NOUN</);
+  assert.match(sample(11,1),/>OBJECT</);
+  for (const n of ['1','2','3','4','5']) assert.match(sample(12,1),new RegExp(`>${n}<`));
+  assert.match(sample(14,1),/>the older people</); assert.match(sample(14,1),/>the boats</);
 });

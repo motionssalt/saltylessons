@@ -627,6 +627,620 @@
             "enacts": "The bracket lifts as a rigid hinged latch; its right end stays tethered to the pin; the sentence remains readable above it."
           }
         ]
+      },
+      {
+        "heading": "Back up one word",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B009"
+        ],
+        "seconds": 5.2,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pan",
+          "fromX": -18,
+          "toX": 4,
+          "zoom": 1.025
+        },
+        "transitionIn": "chevronReturn",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Back up one word and place the boundary after old.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B009",
+            "cue": {
+              "word": "Back",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 8,
+              "enter": "orbitDock"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "old",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "The pin lifts from its slot after MAN, arcs back over the tile and seats after OLD while the five tiles stay put."
+          }
+        ]
+      },
+      {
+        "heading": "The subject group",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B010"
+        ],
+        "seconds": 5.8,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.045,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "The old now means the older people, the subject.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B010",
+            "cue": {
+              "word": "The",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 9,
+              "enter": "inkRise"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "subject",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "stroke"
+              }
+            ],
+            "enacts": "A cobalt bracket inks in under THE OLD and SUBJECT appears at its centre."
+          }
+        ]
+      },
+      {
+        "heading": "Man becomes the verb",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B011"
+        ],
+        "seconds": 5.4,
+        "focusMode": "all",
+        "camera": {
+          "mode": "zoomFocus",
+          "focusX": 0.5,
+          "focusY": 0.42,
+          "toZoom": 1.055
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "tense",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Man is now the verb, meaning to crew.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B011"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B011",
+            "cue": {
+              "word": "Man",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 10,
+              "enter": "foldedDrop"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "verb",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "hit"
+              }
+            ],
+            "enacts": "A role token under MAN turns edge-on from NOUN to VERB and CREW appears beneath it; the MAN tile never moves."
+          }
+        ],
+        "musicMute": true
+      },
+      {
+        "heading": "The object group",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B012"
+        ],
+        "seconds": 5.6,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pan",
+          "fromX": -18,
+          "toX": 4,
+          "zoom": 1.025
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "chevronCarry",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "The boats becomes the object of that verb.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B012"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B012",
+            "cue": {
+              "word": "The",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 11,
+              "enter": "arcingLift"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "object",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "Two ends of a bracket curve up beneath THE BOATS and join; OBJECT sits right of the stationary VERB."
+          }
+        ]
+      },
+      {
+        "heading": "Same order, new owners",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B013"
+        ],
+        "seconds": 5.4,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.05
+        },
+        "transitionIn": "chevronCarry",
+        "transitionOut": "lensStretch",
+        "mood": "calm",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Notice that the spoken order hasn't changed at all.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B013",
+            "cue": {
+              "word": "Notice",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 12,
+              "enter": "railApproach"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "order",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "none"
+              }
+            ],
+            "enacts": "Five registration numbers settle under their original tiles in a quiet pause."
+          }
+        ]
+      },
+      {
+        "heading": "Who owns each word",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B014"
+        ],
+        "seconds": 5.2,
+        "focusMode": "all",
+        "camera": "static",
+        "transitionIn": "lensStretch",
+        "transitionOut": "horizonStretch",
+        "mood": "calm",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "What changed is which group owns each word.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B014"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B014",
+            "cue": {
+              "word": "What",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 13,
+              "enter": "softLanding"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "owns",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "Short dotted guides connect each tile to the bracket that owns it, with a gap clear of the letters."
+          }
+        ]
+      },
+      {
+        "heading": "Read it again",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B015"
+        ],
+        "seconds": 6.4,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.045,
+          "focusX": 0.5
+        },
+        "transitionIn": "horizonStretch",
+        "transitionOut": "originIris",
+        "mood": "resolve",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "Read it once more: the older people crew the boats.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "recap",
+            "beatIds": [
+              "B015"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B015",
+            "cue": {
+              "word": "Read",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 14,
+              "enter": "baselineLock"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "crew",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ],
+            "enacts": "The older people / crew / the boats lands on one baseline under the matching groups."
+          }
+        ]
+      },
+      {
+        "heading": "Test an earlier boundary",
+        "concept": "Revise the structure, not the words",
+        "beatIds": [
+          "B016"
+        ],
+        "seconds": 7.0,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.05
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "cornerDrift",
+        "mood": "calm",
+        "metaphor": {
+          "id": "fixed-word-rail-and-hinged-parse-latch",
+          "why_this_visual": "The printed sentence never moves relative to itself; only the parsing rail’s removable boundary and grouping brackets change."
+        },
+        "beats": [
+          {
+            "text": "When a sentence stalls, test an earlier boundary before blaming the final word.",
+            "actions": [
+              0
+            ],
+            "pause": 1.35,
+            "prePause": 0.08,
+            "delivery": "recap",
+            "beatIds": [
+              "B016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "visual",
+            "gen": "syntaxrail",
+            "beatId": "B016",
+            "cue": {
+              "word": "When",
+              "rule": "noun"
+            },
+            "props": {
+              "phase": 15,
+              "enter": "softFocus"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.07,
+              "w": 0.84,
+              "h": 0.78
+            },
+            "init": {
+              "progress": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "earlier",
+                  "rule": "noun"
+                },
+                "set": {
+                  "progress": 1
+                },
+                "dur": 0.3,
+                "ease": "editorial",
+                "sfx": "none"
+              }
+            ],
+            "enacts": "Both lines stay on screen as a ring pulses at the relocated pin and a ghost of the old pin fades in beside it."
+          }
+        ]
       }
     ]
   }

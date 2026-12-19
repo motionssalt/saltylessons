@@ -24,6 +24,46 @@ export function SyntaxRail({a={},s={},w,h}) {
   const motion=eq&&moveTransform(a.enter,p*30*eq[6],30,'enter');
   const [anchorX,anchorY]=phase===1?[x(2),h*.68]:phase===4?[w*.65,h*.80]:phase===6?[pinX,bracketY]:[(left+right)/2,bracketY];
   const active=(node)=><g opacity={motion?.opacity??p} transform={motion?`translate(${motion.tx} ${motion.ty}) translate(${anchorX} ${anchorY}) rotate(${motion.rotate}) scale(${motion.scaleX} ${motion.scaleY}) translate(${-anchorX} ${-anchorY})`:undefined}>{node}</g>;
+  // ---- chunk-02 (phases 8-15): revise the structure, never the words ----
+  const pin12=(x(1)+x(2))/2, tileBottom=y+54, roleY=h*.58, numY=h*.335;
+  const gA=(x(0)+x(1))/2, gC=(x(3)+x(4))/2, aL=x(0)-cell*.43, aR=x(1)+cell*.43, cL=x(3)-cell*.43, cR=x(4)+cell*.43, vL=x(2)-cell*.43, vR=x(2)+cell*.43;
+  const lerp=(a,b,t)=>a+(b-a)*t, pinAt=(px,lift=0)=><g>
+    <line x1={px} x2={px} y1={y-50} y2={bracketY+52} stroke={theme.gold} strokeWidth={5} strokeDasharray="9 7"/>
+    <circle cx={px} cy={bracketY-lift} r={13} fill={theme.bg} stroke={theme.gold} strokeWidth={6}/>
+  </g>;
+  const role=(label,cx,fill=theme.teal)=>text(label,cx,roleY,46,fill);
+  const verbToken=(flip)=>{const sx=Math.max(.04,Math.abs(Math.cos(Math.PI*flip))); return <g transform={`translate(${x(2)} ${roleY-20}) scale(${sx} 1) translate(${-x(2)} ${-(roleY-20)})`}>
+    <rect x={x(2)-138} y={roleY-68} width={276} height={76} rx={14} fill={theme.surface} stroke={theme.gold} strokeWidth={4} strokeDasharray={flip>=1?undefined:'9 8'}/>
+    {text(flip<.5?'NOUN':'VERB',x(2),roleY-8,48,flip<.5?theme.muted:theme.ink)}
+  </g>;};
+  const numbers=<g>{WORDS.map((word,i)=>text(String(i+1),x(i),numY,40,theme.muted))}</g>;
+  const guides=<g stroke={theme.muted} strokeWidth={4} strokeDasharray="4 8">{WORDS.map((word,i)=><line key={i} x1={x(i)} x2={x(i)} y1={numY+22} y2={bracketY-40}/>)}</g>;
+  const roleSet=(subj,verb,obj)=><g>
+    {subj&&<g>{bracket(aL,aR,bracketY)}{role('SUBJECT',gA)}</g>}
+    {verb&&<g>{bracket(vL,vR,bracketY)}{verbToken(1)}{text('crew',x(2),roleY+70,44,theme.muted)}</g>}
+    {obj&&<g>{bracket(cL,cR,bracketY)}{role('OBJECT',gC)}</g>}
+  </g>;
+  const para=(op=1)=><g opacity={op}>
+    {text('the older people',gA,h*.80,52,theme.teal)}{text('crew',x(2),h*.80,52,theme.ink)}{text('the boats',gC,h*.80,52,theme.teal)}
+  </g>;
+  const late=phase>=8&&<g>
+    {phase===8&&<g>
+      <g opacity={.5*(1-p)}>{bracket(left,right,bracketY)}</g>
+      <g opacity={.55}>{pinAt(pinX)}</g>
+      {active(pinAt(lerp(pinX,pin12,p),Math.sin(Math.PI*p)*70))}
+    </g>}
+    {phase===9&&<g>{pinAt(pin12)}{active(<g>{bracket(aL,aR,bracketY,p)}{role('SUBJECT',gA)}</g>)}</g>}
+    {phase===10&&<g>{pinAt(pin12)}{roleSet(true,false,false)}
+      <g opacity={p<.5?.55:1}>{bracket(vL,vR,bracketY,clamp((p-.45)*2))}</g>
+      {verbToken(p)}<g opacity={clamp((p-.55)*2.2)}>{text('crew',x(2),roleY+70,44,theme.muted)}</g></g>}
+    {phase===11&&<g>{pinAt(pin12)}{roleSet(true,true,false)}{active(<g>{bracket(cL,cR,bracketY,p)}{role('OBJECT',gC)}</g>)}</g>}
+    {phase===12&&<g>{pinAt(pin12)}{roleSet(true,true,true)}<g opacity={p}>{numbers}</g></g>}
+    {phase===13&&<g>{pinAt(pin12)}{roleSet(true,true,true)}{numbers}<g opacity={p}>{guides}</g></g>}
+    {phase===14&&<g>{pinAt(pin12)}{roleSet(true,true,true)}{numbers}{guides}{active(para())}</g>}
+    {phase===15&&<g>{pinAt(pin12)}{roleSet(true,true,true)}{numbers}{guides}{para()}
+      <circle cx={pin12} cy={bracketY} r={30+14*p} fill="none" stroke={theme.gold} strokeWidth={5} opacity={.9-.4*p}/>
+      <g opacity={.5*p}>{pinAt(pinX)}</g></g>}
+  </g>;
   return <g data-syntax-phase={phase}>
     <g data-word-rail="fixed" opacity={phase===0?p:1}>
       {WORDS.map((word,i)=><g key={i}>
@@ -41,6 +81,7 @@ export function SyntaxRail({a={},s={},w,h}) {
       {WORDS.map((word,i)=><circle key={i} cx={x(i)} cy={h*.78} r={8} fill={theme.teal}/>)}
     </g>}
     {phase===6&&active(pin)}
+    {late}
     {phase===7&&<g>
       {pin}
       <g transform={`rotate(${-p*6} ${pinX} ${bracketY})`}>
