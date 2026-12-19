@@ -42,14 +42,6 @@
       "sha256": "6f7efac12a0ee017f81bd368eb37810da2b4ee0feb3b930e4ad94ceb3c563da7",
       "takeaway": "Transitions only at real scene changes; continuation beats keep elements with no transition."
     },
-    "docs/LIMITS_AUDIT.md": {
-      "sha256": "7c19dcd93d2562b4e81dd4fa881abd3042f82387a56a34e2b03cc9e2696237c2",
-      "takeaway": "Motion caps removed; sync, length, readability and music continuity remain hard gates."
-    },
-    "docs/PALETTE.md": {
-      "sha256": "547b6c9904e5c4b0728cbf4eb9649b7187f582f1b394336fcdf28632104a73d5",
-      "takeaway": "Pale F4F5F7 base, ink 151517, orange/blue/mint accents, dark 111114 focus scenes."
-    },
     "docs/AUDIO_ARCHITECTURE.md": {
       "sha256": "97fc9c411ea14db9beecfb2024c81b68e48fc02bcc92b8e685cf4f705e8be5b8",
       "takeaway": "One continuous offline music bed, verified by check-audio-continuity, never hard-muted."
@@ -78,5 +70,7 @@
     }
   },
   "stage": "script_done_blueprint_pending",
-  "decisions": []
+  "decisions": [],
+  "archived_round7_style": true,
+  "archived_note": "Produced under the rejected Round 7 style (not reference material for new lessons). Releases remain intact for history."
 }

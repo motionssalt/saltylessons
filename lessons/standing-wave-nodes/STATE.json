@@ -42,14 +42,6 @@
       "sha256": "6f7efac12a0ee017f81bd368eb37810da2b4ee0feb3b930e4ad94ceb3c563da7",
       "takeaway": "Place named transitions strictly at real scene changes (<= 50% of boundaries) and match transitionOut to transitionIn."
     },
-    "docs/LIMITS_AUDIT.md": {
-      "sha256": "7c19dcd93d2562b4e81dd4fa881abd3042f82387a56a34e2b03cc9e2696237c2",
-      "takeaway": "Removed artificial motion/shake/variety caps while preserving sync, length, readability, safe-zone, and music continuity safeguards."
-    },
-    "docs/PALETTE.md": {
-      "sha256": "547b6c9904e5c4b0728cbf4eb9649b7187f582f1b394336fcdf28632104a73d5",
-      "takeaway": "Use pale #F4F5F7 default, dark #111114 focus stages, #151517 ink, #FF7038/#427BFF/#65D79D accents, and optional ACCENT_PRESETS."
-    },
     "docs/AUDIO_ARCHITECTURE.md": {
       "sha256": "97fc9c411ea14db9beecfb2024c81b68e48fc02bcc92b8e685cf4f705e8be5b8",
       "takeaway": "Single continuous 48 kHz integer-bar music bed mixed offline with equal-power fades and verified by check-audio-continuity.py."
@@ -66,5 +58,7 @@
       "sync": true,
       "notes": "Full draft 50488965780 passed all gates including 400px blur check, loudness (-14.14 LUFS), and continuous-bed audio continuity (0 dropouts, max_sample_jump_fs=0.0173). Weak: kineticWords=0, maxStill=8.97s."
     }
-  }
+  },
+  "archived_round7_style": true,
+  "archived_note": "Produced under the rejected Round 7 style (not reference material for new lessons). Releases remain intact for history."
 }
