@@ -1,0 +1,6352 @@
+{
+  "title": "Mathematics from zero: Level six, advanced mathematics",
+  "theme": "light",
+  "accent": "orangeBlue",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "adrian",
+  "voice_choice_reason": "Adrian provides calm, grounded authority ideally suited to calculus, matrices, vectors, complex numbers, and the complete course capstone.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 1
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Set theory",
+        "concept": "Set theory",
+        "beatIds": [
+          "B001",
+          "B002",
+          "B003",
+          "B004",
+          "B005"
+        ],
+        "seconds": 33.13,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "frosted-glass-venn-trays",
+          "why_this_visual": "Overlapping frosted glass trays let union, intersection, and difference glow cleanly as distinct regions."
+        },
+        "beats": [
+          {
+            "text": "A set is simply a well defined collection of distinct objects gathered together.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          },
+          {
+            "text": "Let set A hold one through five, and set B hold four through seven.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          },
+          {
+            "text": "Union merges every member from either set together, written A union B.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          },
+          {
+            "text": "Intersection keeps only the members sitting in both sets at once: four and five.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B004"
+            ]
+          },
+          {
+            "text": "Difference A minus B removes every member shared with B, leaving one, two, and three.",
+            "actions": [
+              8,
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B005"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Collections with clear rules",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "clear"
+            ],
+            "beatId": "B001",
+            "cue": {
+              "word": "collection",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights collection crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B001",
+            "cue": {
+              "word": "collection",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Crisp glowing number tokens gather neatly inside",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B001-l-s0-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Crisp glowing number tokens gather neatly inside bright glass boundaries.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "B002",
+            "cue": {
+              "word": "hold",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Two frosted glass trays display A and B side by ",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B002-l-s0-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two frosted glass trays display A and B side by side sharing four and five.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A=\\{1..5\\},\\;B=\\{4..7\\}",
+            "steady": true,
+            "beatId": "B002",
+            "cue": {
+              "word": "hold",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as hold is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B003",
+            "cue": {
+              "word": "union",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Both trays illuminate together reading one throu",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B003-l-s0-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Both trays illuminate together reading one through seven.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A\\cup B=\\{1,2,3,4,5,6,7\\}",
+            "steady": true,
+            "beatId": "B003",
+            "cue": {
+              "word": "union",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as union is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B004",
+            "cue": {
+              "word": "intersection",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Center overlap glows crisp blue isolating four a",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B004-l-s0-b3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Center overlap glows crisp blue isolating four and five.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A\\cap B=\\{4,5\\}",
+            "steady": true,
+            "beatId": "B004",
+            "cue": {
+              "word": "intersection",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as intersection is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B005",
+            "cue": {
+              "word": "difference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Set B fades aside leaving strictly the left cres",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B005-l-s0-b4",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Set B fades aside leaving strictly the left crescent {1, 2, 3}.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A-B=\\{1,2,3\\}",
+            "steady": true,
+            "beatId": "B005",
+            "cue": {
+              "word": "difference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as difference is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Reading Venn operations swiftly",
+        "concept": "Set theory",
+        "step": true,
+        "beatIds": [
+          "B006",
+          "B007",
+          "B008"
+        ],
+        "seconds": 16.29,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "frosted-glass-venn-trays",
+          "why_this_visual": "Overlapping frosted glass trays let union, intersection, and difference glow cleanly as distinct regions."
+        },
+        "beats": [
+          {
+            "text": "Union asks for either, intersection asks for both, and difference removes overlap.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B006"
+            ]
+          },
+          {
+            "text": "Those three set symbols appear across logic, probability, and computer science.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B007"
+            ]
+          },
+          {
+            "text": "Clean boundaries keep complex collections calm and easy to count.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Either, both, or minus",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "minus"
+            ],
+            "beatId": "B006",
+            "cue": {
+              "word": "removes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights removes crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "B006",
+            "cue": {
+              "word": "removes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Three clean operation pills light left to right ",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B006-l-s1-b0",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three clean operation pills light left to right beneath the Venn diagram.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "B007",
+            "cue": {
+              "word": "logic",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Clean connector wires link Venn trays to probabi",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B007-l-s1-b1",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean connector wires link Venn trays to probability and logic badges.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B008",
+            "cue": {
+              "word": "boundaries",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Crisp checkmark confirms all three set operation",
+              "items": [
+                "A ∪ B",
+                "A ∩ B",
+                "A - B",
+                "{4, 5}"
+              ]
+            },
+            "carryId": "B008-l-s1-b2",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Crisp checkmark confirms all three set operations mastered.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Functions",
+        "concept": "Functions",
+        "beatIds": [
+          "B009",
+          "B010"
+        ],
+        "seconds": 14.54,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "single-output-machining-press",
+          "why_this_visual": "A rule press stamping exactly one output per input makes function notation f(x) physical and memorable."
+        },
+        "beats": [
+          {
+            "text": "A function is a disciplined rule that assigns exactly one output to every input.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          },
+          {
+            "text": "Write the rule using function notation, such as f of x equals two x plus three.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "One input, one output",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "output"
+            ],
+            "beatId": "B009",
+            "cue": {
+              "word": "output",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights output crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B009",
+            "cue": {
+              "word": "output",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "A sleek input token glides through a rule press ",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B009-l-s2-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A sleek input token glides through a rule press into one crisp output slot.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B010",
+            "cue": {
+              "word": "notation",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Rule window highlights times two then add three ",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B010-l-s2-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Rule window highlights times two then add three inside crisp brackets.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "f(x) = 2x + 3",
+            "steady": true,
+            "beatId": "B010",
+            "cue": {
+              "word": "notation",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as notation is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Evaluating f of two",
+        "concept": "Functions",
+        "step": true,
+        "beatIds": [
+          "B011",
+          "B012",
+          "B013",
+          "B014",
+          "B015",
+          "B016"
+        ],
+        "seconds": 33.49,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "single-output-machining-press",
+          "why_this_visual": "A rule press stamping exactly one output per input makes function notation f(x) physical and memorable."
+        },
+        "beats": [
+          {
+            "text": "Drop x equals two directly into the input slot of the function.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B011"
+            ]
+          },
+          {
+            "text": "Multiply two by two to get four, then add three to land on seven.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B012"
+            ]
+          },
+          {
+            "text": "One input never splits into two conflicting outputs.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          },
+          {
+            "text": "Think of f as the machine name and x as the flexible placeholder inside.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B014"
+            ]
+          },
+          {
+            "text": "Functions let scientists model change smoothly from weather to rockets.",
+            "actions": [
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B015"
+            ]
+          },
+          {
+            "text": "So f of two equals seven cleanly every single time.",
+            "actions": [
+              8
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "f(2) = 7",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "f"
+            ],
+            "beatId": "B011",
+            "cue": {
+              "word": "input",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights input crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B011",
+            "cue": {
+              "word": "input",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Glowing input card 2 slides smoothly into every ",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B011-l-s3-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Glowing input card 2 slides smoothly into every x placeholder.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "f(2) = 2(2) + 3",
+            "steady": true,
+            "beatId": "B011",
+            "cue": {
+              "word": "input",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as input is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B012",
+            "cue": {
+              "word": "seven",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Stage one outputs 4 and stage two snaps brightly",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B012-l-s3-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Stage one outputs 4 and stage two snaps brightly to 7.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "f(2) = 4 + 3 = 7",
+            "steady": true,
+            "beatId": "B012",
+            "cue": {
+              "word": "seven",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as seven is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B013",
+            "cue": {
+              "word": "conflicting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Single clean output passes green while split for",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B013-l-s3-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Single clean output passes green while split fork marks invalid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B014",
+            "cue": {
+              "word": "placeholder",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Clear callout pins distinguish function name f f",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B014-l-s3-b3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clear callout pins distinguish function name f from input slot x.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B015",
+            "cue": {
+              "word": "rockets",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Input-output pairs plot cleanly into a rising st",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B015-l-s3-b4",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Input-output pairs plot cleanly into a rising straight line.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B016",
+            "cue": {
+              "word": "single",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Glowing output badge f(2) = 7 anchors cleanly on",
+              "items": [
+                "f(x) = 2x + 3",
+                "Input x = 2",
+                "2(2) + 3",
+                "Output 7"
+              ]
+            },
+            "carryId": "B016-l-s3-b5",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing output badge f(2) = 7 anchors cleanly on studio black.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 29.02,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Sequences and series",
+        "concept": "Sequences and series",
+        "beatIds": [
+          "B017",
+          "B018",
+          "B019"
+        ],
+        "seconds": 21.36,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "musical-staircase-step-rails",
+          "why_this_visual": "Equal step risers for arithmetic growth versus multiplying risers for geometric growth separate AP from GP instantly."
+        },
+        "beats": [
+          {
+            "text": "A sequence is an ordered list of numbers marching forward by a clear pattern.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B017"
+            ]
+          },
+          {
+            "text": "In an arithmetic progression, consecutive terms climb by a constant difference d.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B018"
+            ]
+          },
+          {
+            "text": "To jump straight to the nth term, start at a and add n minus one steps of d.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B019"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Follow the pattern rule",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "pattern"
+            ],
+            "beatId": "B017",
+            "cue": {
+              "word": "pattern",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights pattern crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B017",
+            "cue": {
+              "word": "pattern",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Evenly spaced number tiles roll smoothly rightwa",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B017-l-s4-b0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Evenly spaced number tiles roll smoothly rightward: 2, 4, 6, 8, 10.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B018",
+            "cue": {
+              "word": "difference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Matching +2 arches hop uniformly between every a",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B018-l-s4-b1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Matching +2 arches hop uniformly between every adjacent pair.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "2, 4, 6, 8, 10\\ldots",
+            "steady": true,
+            "beatId": "B018",
+            "cue": {
+              "word": "difference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as difference is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B019",
+            "cue": {
+              "word": "steps",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Formula ribbon locks cleanly beneath the arithme",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B019-l-s4-b2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Formula ribbon locks cleanly beneath the arithmetic staircase.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "T_n = a + (n-1)d",
+            "steady": true,
+            "beatId": "B019",
+            "cue": {
+              "word": "steps",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as steps is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Contrasting arithmetic and geometric steps",
+        "concept": "Sequences and series",
+        "step": true,
+        "beatIds": [
+          "B020",
+          "B021",
+          "B022",
+          "B023",
+          "B024"
+        ],
+        "seconds": 31.29,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "curious",
+        "metaphor": {
+          "id": "musical-staircase-step-rails",
+          "why_this_visual": "Equal step risers for arithmetic growth versus multiplying risers for geometric growth separate AP from GP instantly."
+        },
+        "beats": [
+          {
+            "text": "In a geometric progression, every new term multiplies by a constant ratio r.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B020"
+            ]
+          },
+          {
+            "text": "Arithmetic steps climb steadily like stairs; geometric steps compound like doubling waves.",
+            "actions": [
+              3
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B021"
+            ]
+          },
+          {
+            "text": "Check the difference first: if it stays constant, reach for the arithmetic formula.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B022"
+            ]
+          },
+          {
+            "text": "Check the ratio next: if multiplying stays constant, use the geometric rule.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B023"
+            ]
+          },
+          {
+            "text": "Both rules let you jump straight to term one hundred without counting by hand.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "AP vs GP",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "ap"
+            ],
+            "beatId": "B020",
+            "cue": {
+              "word": "multiplies",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights multiplies crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B020",
+            "cue": {
+              "word": "multiplies",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Bars double steeply upward contrasting against s",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B020-l-s5-b0",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Bars double steeply upward contrasting against steady stair steps.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "T_n = ar^{n-1}",
+            "steady": true,
+            "beatId": "B020",
+            "cue": {
+              "word": "multiplies",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as multiplies is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B021",
+            "cue": {
+              "word": "waves",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Straight linear ramp stands vividly against curv",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B021-l-s5-b1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Straight linear ramp stands vividly against curving exponential climb.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B022",
+            "cue": {
+              "word": "constant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Plus-diff check illuminates AP cleanly.",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B022-l-s5-b2",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Plus-diff check illuminates AP cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B023",
+            "cue": {
+              "word": "ratio",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Times-ratio check illuminates GP cleanly.",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B023-l-s5-b3",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Times-ratio check illuminates GP cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B024",
+            "cue": {
+              "word": "hundred",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "SEQUENCES AND SERIES",
+              "title": "Glowing skip arrow jumps cleanly from T1 straigh",
+              "items": [
+                "2, 4, 6, 8...",
+                "AP: a+(n-1)d",
+                "GP: arⁿ⁻¹",
+                "Common diff vs ratio"
+              ]
+            },
+            "carryId": "B024-l-s5-b4",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing skip arrow jumps cleanly from T1 straight out to T100.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 6.85,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Limits",
+        "concept": "Limits",
+        "beatIds": [
+          "B025",
+          "B026"
+        ],
+        "seconds": 13.63,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "zoomFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "originIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "closing-camera-rails-on-target",
+          "why_this_visual": "Twin markers gliding smoothly inward from left and right turn approaching a limit into visible convergence."
+        },
+        "beats": [
+          {
+            "text": "A limit describes the exact value a function approaches as its input gets closer to a target.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B025"
+            ]
+          },
+          {
+            "text": "Limits are the calm bridge connecting everyday algebra directly into calculus.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B026"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Close in on the target",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "target"
+            ],
+            "beatId": "B025",
+            "cue": {
+              "word": "approaches",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights approaches crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B025",
+            "cue": {
+              "word": "approaches",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Two glowing arrows glide inward along a smooth c",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B025-l-s6-b0",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two glowing arrows glide inward along a smooth curve toward x equals two.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B026",
+            "cue": {
+              "word": "bridge",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "A sleek curved bridge joins an Algebra node clea",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B026-l-s6-b1",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A sleek curved bridge joins an Algebra node cleanly onto Calculus.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Evaluating the limit as x approaches two",
+        "concept": "Limits",
+        "step": true,
+        "beatIds": [
+          "B027",
+          "B028",
+          "B029",
+          "B030",
+          "B031",
+          "B032"
+        ],
+        "seconds": 40.87,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "zoomFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "cornerIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "closing-camera-rails-on-target",
+          "why_this_visual": "Twin markers gliding smoothly inward from left and right turn approaching a limit into visible convergence."
+        },
+        "beats": [
+          {
+            "text": "Consider the limit as x approaches two of x plus three.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B027"
+            ]
+          },
+          {
+            "text": "Walk closer from the left: one point nine gives four point nine; one point nine nine gives four point nine nine.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B028"
+            ]
+          },
+          {
+            "text": "Walk closer from the right: two point zero one lands at five point zero one.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B029"
+            ]
+          },
+          {
+            "text": "Both sides converge smoothly toward the exact same height: five.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B030"
+            ]
+          },
+          {
+            "text": "Even when a function hides a tiny hole, limits still tell you where the curve heads.",
+            "actions": [
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B031"
+            ]
+          },
+          {
+            "text": "Once you trust approaching a point, derivatives and integrals follow effortlessly.",
+            "actions": [
+              8
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B032"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "lim x→2 (x + 3)",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "lim"
+            ],
+            "beatId": "B027",
+            "cue": {
+              "word": "consider",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights consider crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B027",
+            "cue": {
+              "word": "consider",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Curve y = x + 3 glows clearly with an open targe",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B027-l-s7-b0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Curve y = x + 3 glows clearly with an open target ring at x = 2.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\lim_{x\\to2}(x+3)",
+            "steady": true,
+            "beatId": "B027",
+            "cue": {
+              "word": "consider",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as consider is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B028",
+            "cue": {
+              "word": "left",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Left marker climbs neatly closer to height five.",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B028-l-s7-b1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Left marker climbs neatly closer to height five.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B029",
+            "cue": {
+              "word": "right",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Right marker glides down neatly meeting the left",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B029-l-s7-b2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Right marker glides down neatly meeting the left side at five.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B030",
+            "cue": {
+              "word": "converge",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Twin approaching dots meet cleanly inside a lumi",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B030-l-s7-b3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Twin approaching dots meet cleanly inside a luminous orange ring at 5.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\lim_{x\\to2}(x+3)=5",
+            "steady": true,
+            "beatId": "B030",
+            "cue": {
+              "word": "converge",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as converge is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B031",
+            "cue": {
+              "word": "heads",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Zoomed ring clearly shows curve aiming straight ",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B031-l-s7-b4",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Zoomed ring clearly shows curve aiming straight through the pin.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B032",
+            "cue": {
+              "word": "derivatives",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Limits card smoothly opens Differentiation and I",
+              "items": [
+                "x → 2",
+                "f(x) = x + 3",
+                "→ 5",
+                "Gateway to calculus"
+              ]
+            },
+            "carryId": "B032-l-s7-b5",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Limits card smoothly opens Differentiation and Integration cards right behind.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 23.24,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Differentiation",
+        "concept": "Differentiation",
+        "beatIds": [
+          "B033",
+          "B034",
+          "B035"
+        ],
+        "seconds": 20.43,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "cornerIris",
+        "transitionOut": "cornerDrift",
+        "mood": "curious",
+        "metaphor": {
+          "id": "tangent-ski-slope-gauge",
+          "why_this_visual": "A gliding tangent bar riding a curve shows differentiation reads exact instantaneous steepness."
+        },
+        "beats": [
+          {
+            "text": "Differentiation measures the exact rate at which a changing quantity shifts right now.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B033"
+            ]
+          },
+          {
+            "text": "Geometrically, the derivative dy by dx gives the steepness or gradient at any single point.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B034"
+            ]
+          },
+          {
+            "text": "The power rule makes differentiating powers effortless: bring the exponent down and subtract one.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B035"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Instant rate of change",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "rate"
+            ],
+            "beatId": "B033",
+            "cue": {
+              "word": "rate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights rate crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B033",
+            "cue": {
+              "word": "rate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "A glowing tangent rod rides smoothly along a cur",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B033-l-s8-b0",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A glowing tangent rod rides smoothly along a curving roller coaster line.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B034",
+            "cue": {
+              "word": "gradient",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "A gradient triangle shrinks cleanly down onto on",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B034-l-s8-b1",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A gradient triangle shrinks cleanly down onto one crisp tangent line.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{dy}{dx}",
+            "steady": true,
+            "beatId": "B034",
+            "cue": {
+              "word": "gradient",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as gradient is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B035",
+            "cue": {
+              "word": "exponent",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "Spotlight shows exponent n hopping down front wh",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B035-l-s8-b2",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Spotlight shows exponent n hopping down front while the top drops to n minus one.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{d}{dx}(x^n)=nx^{n-1}",
+            "steady": true,
+            "beatId": "B035",
+            "cue": {
+              "word": "exponent",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as exponent is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 14.12,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Differentiating y equals x cubed",
+        "concept": "Differentiation",
+        "step": true,
+        "beatIds": [
+          "B036",
+          "B037",
+          "B038",
+          "B039",
+          "B040"
+        ],
+        "seconds": 27.6,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "cornerDrift",
+        "transitionOut": "graphOrigin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "tangent-ski-slope-gauge",
+          "why_this_visual": "A gliding tangent bar riding a curve shows differentiation reads exact instantaneous steepness."
+        },
+        "beats": [
+          {
+            "text": "Apply that rule straight to y equals x cubed.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B036"
+            ]
+          },
+          {
+            "text": "Drop the exponent three straight in front as the new coefficient.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B037"
+            ]
+          },
+          {
+            "text": "Subtract one from three to leave two as the new exponent.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B038"
+            ]
+          },
+          {
+            "text": "At every x on the curve, three x squared predicts the exact slope instantly.",
+            "actions": [
+              7,
+              8
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B039"
+            ]
+          },
+          {
+            "text": "Speed, acceleration, and optimization all run on that single clean idea.",
+            "actions": [
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B040"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "y = x³ → 3x²",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "y"
+            ],
+            "beatId": "B036",
+            "cue": {
+              "word": "cubed",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights cubed crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "B036",
+            "cue": {
+              "word": "cubed",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "Equation card frames y = x³ with the 3 highlight",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B036-l-s9-b0",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Equation card frames y = x³ with the 3 highlighted warm orange.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "y = x^3",
+            "steady": true,
+            "beatId": "B036",
+            "cue": {
+              "word": "cubed",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cubed is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B037",
+            "cue": {
+              "word": "front",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "The bright 3 arcs smoothly down into the front p",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B037-l-s9-b1",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "The bright 3 arcs smoothly down into the front position.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "3x^{3-1}",
+            "steady": true,
+            "beatId": "B037",
+            "cue": {
+              "word": "front",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as front is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B038",
+            "cue": {
+              "word": "subtract",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "Top exponent clicks cleanly down from 3 to 2.",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B038-l-s9-b2",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Top exponent clicks cleanly down from 3 to 2.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{dy}{dx} = 3x^2",
+            "steady": true,
+            "beatId": "B038",
+            "cue": {
+              "word": "subtract",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as subtract is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B039",
+            "cue": {
+              "word": "predicts",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "Glowing derivative formula 3x² locks alongside t",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B039-l-s9-b3",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing derivative formula 3x² locks alongside the live tangent slope.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{dy}{dx}=3x^2",
+            "steady": true,
+            "beatId": "B039",
+            "cue": {
+              "word": "predicts",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as predicts is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "B040",
+            "cue": {
+              "word": "acceleration",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "Three real-world application badges light smooth",
+              "items": [
+                "dy/dx",
+                "nxⁿ⁻¹",
+                "y = x³",
+                "dy/dx = 3x²"
+              ]
+            },
+            "carryId": "B040-l-s9-b4",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three real-world application badges light smoothly side by side.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 15.86,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Integration",
+        "concept": "Integration",
+        "beatIds": [
+          "B041",
+          "B042",
+          "B043"
+        ],
+        "seconds": 21.82,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "graphOrigin",
+        "transitionOut": "focusPin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "ribbon-strip-area-accumulator",
+          "why_this_visual": "Thin vertical strips fusing smoothly beneath a curve turn integration into exact area accumulation."
+        },
+        "beats": [
+          {
+            "text": "Integration is simply the reverse engine of differentiation, adding tiny pieces back together.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B041"
+            ]
+          },
+          {
+            "text": "Visually, thin vertical strips pack tightly beneath a curve to capture total area.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B042"
+            ]
+          },
+          {
+            "text": "The power rule runs backwards too: raise the exponent by one, divide by the new exponent, and add C.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B043"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Reverse of differentiation",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "reverse"
+            ],
+            "beatId": "B041",
+            "cue": {
+              "word": "reverse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights reverse crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B041",
+            "cue": {
+              "word": "reverse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "A calm rewind arrow links derivative back cleanl",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B041-l-s10-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A calm rewind arrow links derivative back cleanly into integral.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B042",
+            "cue": {
+              "word": "area",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Crisp blue vertical bars narrow smoothly until t",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B042-l-s10-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Crisp blue vertical bars narrow smoothly until they fill the exact curved area.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B043",
+            "cue": {
+              "word": "exponent",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Exponent climbs to n+1 and copies cleanly undern",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B043-l-s10-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Exponent climbs to n+1 and copies cleanly underneath beside + C.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C",
+            "steady": true,
+            "beatId": "B043",
+            "cue": {
+              "word": "exponent",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as exponent is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 13.2,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Integrating x squared",
+        "concept": "Integration",
+        "step": true,
+        "beatIds": [
+          "B044",
+          "B045",
+          "B046",
+          "B047",
+          "B048"
+        ],
+        "seconds": 30.37,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "slashForward",
+        "mood": "curious",
+        "metaphor": {
+          "id": "ribbon-strip-area-accumulator",
+          "why_this_visual": "Thin vertical strips fusing smoothly beneath a curve turn integration into exact area accumulation."
+        },
+        "beats": [
+          {
+            "text": "Try the rule on the integral of x squared d x.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B044"
+            ]
+          },
+          {
+            "text": "Raise two by one to get three, and divide straight by three.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B045"
+            ]
+          },
+          {
+            "text": "Never forget the constant plus C, because differentiating any constant vanishes to zero.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B046"
+            ]
+          },
+          {
+            "text": "Check by differentiating x cubed over three plus C: you drop right back to x squared.",
+            "actions": [
+              7,
+              8
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B047"
+            ]
+          },
+          {
+            "text": "Together, differentiation and integration complete the twin pillars of calculus.",
+            "actions": [
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B048"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "∫ x² dx",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "x"
+            ],
+            "beatId": "B044",
+            "cue": {
+              "word": "squared",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights squared crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B044",
+            "cue": {
+              "word": "squared",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Target integral settles cleanly inside crisp fra",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B044-l-s11-b0",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Target integral settles cleanly inside crisp framing rules.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\int x^2\\,dx",
+            "steady": true,
+            "beatId": "B044",
+            "cue": {
+              "word": "squared",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as squared is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B045",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Exponent ticks up to 3 while matching denominato",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B045-l-s11-b1",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Exponent ticks up to 3 while matching denominator 3 slides underneath.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{x^3}{3}",
+            "steady": true,
+            "beatId": "B045",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as divide is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B046",
+            "cue": {
+              "word": "constant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Stacked parallel shifted curves show why + C pre",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B046-l-s11-b2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Stacked parallel shifted curves show why + C preserves every valid answer.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{x^3}{3} + C",
+            "steady": true,
+            "beatId": "B046",
+            "cue": {
+              "word": "constant",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as constant is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B047",
+            "cue": {
+              "word": "check",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Two-way round-trip arrow verifies ∫ and d/dx und",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B047-l-s11-b3",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Two-way round-trip arrow verifies ∫ and d/dx undo each other perfectly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{x^3}{3}+C",
+            "steady": true,
+            "beatId": "B047",
+            "cue": {
+              "word": "check",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as check is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B048",
+            "cue": {
+              "word": "pillars",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Paired Slope and Area pillars balance symmetrica",
+              "items": [
+                "∫ xⁿ dx",
+                "xⁿ⁺¹/(n+1) + C",
+                "∫ x² dx",
+                "x³/3 + C"
+              ]
+            },
+            "carryId": "B048-l-s11-b4",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Paired Slope and Area pillars balance symmetrically across the stage.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 18.17,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Matrices",
+        "concept": "Matrices",
+        "beatIds": [
+          "B049",
+          "B050",
+          "B051",
+          "B052"
+        ],
+        "seconds": 26.32,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "slashBack",
+        "mood": "curious",
+        "metaphor": {
+          "id": "steel-row-column-grid-ledger",
+          "why_this_visual": "A crisp rectangular ledger box turns rows, columns, and matrix operations into effortless visual organization."
+        },
+        "beats": [
+          {
+            "text": "A matrix is a crisp rectangular arrangement of numbers organized into rows and columns.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B049"
+            ]
+          },
+          {
+            "text": "Think of a steel ledger tray where every cell holds an exact row and column address.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B050"
+            ]
+          },
+          {
+            "text": "Matrices can be added and subtracted element by element whenever their shapes match.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B051"
+            ]
+          },
+          {
+            "text": "Matrix multiplication pairs rows against columns to transform vectors and space.",
+            "actions": [
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B052"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Rows and columns aligned",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "columns"
+            ],
+            "beatId": "B049",
+            "cue": {
+              "word": "rectangular",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights rectangular crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B049",
+            "cue": {
+              "word": "rectangular",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Square brackets close cleanly around a tidy two-",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B049-l-s12-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Square brackets close cleanly around a tidy two-by-two number grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}",
+            "steady": true,
+            "beatId": "B049",
+            "cue": {
+              "word": "rectangular",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as rectangular is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B050",
+            "cue": {
+              "word": "address",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Horizontal row highlight crosses vertical column",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B050-l-s12-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Horizontal row highlight crosses vertical column highlight on cell entry 2.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B051",
+            "cue": {
+              "word": "element",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Matching top-left and bottom-right entries glow ",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B051-l-s12-b2",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Matching top-left and bottom-right entries glow in synchronized pairs.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B052",
+            "cue": {
+              "word": "multiplication",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Row vector glides across column vector summing p",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B052-l-s12-b3",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Row vector glides across column vector summing pairwise products.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "lightSweep",
+          "start": 21.39,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Transpose and inverse operations",
+        "concept": "Matrices",
+        "step": true,
+        "beatIds": [
+          "B053",
+          "B054",
+          "B055",
+          "B056"
+        ],
+        "seconds": 25.4,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "slashBack",
+        "transitionOut": "chevronCarry",
+        "mood": "curious",
+        "metaphor": {
+          "id": "steel-row-column-grid-ledger",
+          "why_this_visual": "A crisp rectangular ledger box turns rows, columns, and matrix operations into effortless visual organization."
+        },
+        "beats": [
+          {
+            "text": "Transposing flips a matrix cleanly across its main diagonal, turning rows into columns.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B053"
+            ]
+          },
+          {
+            "text": "And when an inverse exists, multiplying A by A inverse returns the clean identity grid.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B054"
+            ]
+          },
+          {
+            "text": "Modern graphics, robotics, and machine learning run on millions of matrices per second.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B055"
+            ]
+          },
+          {
+            "text": "With matrices in hand, vectors give those numbers direction in space.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B056"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Transpose & invert",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "invert"
+            ],
+            "beatId": "B053",
+            "cue": {
+              "word": "diagonal",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights diagonal crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "B053",
+            "cue": {
+              "word": "diagonal",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Entries two and three swap diagonally cleanly ac",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B053-l-s13-b0",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Entries two and three swap diagonally cleanly across the box.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A^T=\\begin{bmatrix}1&3\\\\2&4\\end{bmatrix}",
+            "steady": true,
+            "beatId": "B053",
+            "cue": {
+              "word": "diagonal",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as diagonal is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B054",
+            "cue": {
+              "word": "inverse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "A and A inverse cancel softly into ones along th",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B054-l-s13-b1",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A and A inverse cancel softly into ones along the diagonal.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "AA^{-1}=I",
+            "steady": true,
+            "beatId": "B054",
+            "cue": {
+              "word": "inverse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as inverse is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "B055",
+            "cue": {
+              "word": "robotics",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Clean pills link matrices to 3D graphics, roboti",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B055-l-s13-b2",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean pills link matrices to 3D graphics, robotics, and data models.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B056",
+            "cue": {
+              "word": "direction",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Checkmark confirms matrix toolkit unlocked ready",
+              "items": [
+                "[1  2]",
+                "[3  4]",
+                "Add & Multiply",
+                "Transpose & Invert"
+              ]
+            },
+            "carryId": "B056-l-s13-b3",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Checkmark confirms matrix toolkit unlocked ready for vectors.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Vectors",
+        "concept": "Vectors",
+        "beatIds": [
+          "B057",
+          "B058",
+          "B059"
+        ],
+        "seconds": 20.43,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "chevronCarry",
+        "transitionOut": "chevronReturn",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wind-vane-arrow-in-3d-space",
+          "why_this_visual": "True 3D arrows anchored at origin make both magnitude (length) and direction visually unmistakable."
+        },
+        "beats": [
+          {
+            "text": "A vector is a quantity that carries both magnitude and direction at the same time.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B057"
+            ]
+          },
+          {
+            "text": "Velocity, displacement, and force are classic vectors you feel in everyday life.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B058"
+            ]
+          },
+          {
+            "text": "Write vector a as three comma four: three steps across and four steps straight up.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B059"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Length plus direction",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "direction"
+            ],
+            "beatId": "B057",
+            "cue": {
+              "word": "direction",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights direction crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "vectors",
+            "beatId": "B057",
+            "cue": {
+              "word": "direction",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "Translucent 3D vector arrows point boldly outward from origin inside depth fog.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B058",
+            "cue": {
+              "word": "velocity",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VECTORS",
+              "title": "Three clean real-world arrow cards display veloc",
+              "items": [
+                "a = (3, 4)",
+                "Magnitude |a|",
+                "Direction",
+                "|a| = 5"
+              ]
+            },
+            "carryId": "B058-l-s14-b1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three clean real-world arrow cards display velocity, displacement, and force.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "B059",
+            "cue": {
+              "word": "across",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VECTORS",
+              "title": "Vector arrow stretches from (0,0) right to (3,4)",
+              "items": [
+                "a = (3, 4)",
+                "Magnitude |a|",
+                "Direction",
+                "|a| = 5"
+              ]
+            },
+            "carryId": "B059-l-s14-b2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Vector arrow stretches from (0,0) right to (3,4) with dashed component legs.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\mathbf{a} = (3, 4)",
+            "steady": true,
+            "beatId": "B059",
+            "cue": {
+              "word": "across",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as across is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Finding vector magnitude",
+        "concept": "Vectors",
+        "step": true,
+        "beatIds": [
+          "B060",
+          "B061",
+          "B062",
+          "B063",
+          "B064"
+        ],
+        "seconds": 27.61,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "chevronReturn",
+        "transitionOut": "gutterOpen",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wind-vane-arrow-in-3d-space",
+          "why_this_visual": "True 3D arrows anchored at origin make both magnitude (length) and direction visually unmistakable."
+        },
+        "beats": [
+          {
+            "text": "Find its length, or magnitude, using Pythagoras directly on both components.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B060"
+            ]
+          },
+          {
+            "text": "Three squared plus four squared gives nine plus sixteen, which equals twenty five.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B061"
+            ]
+          },
+          {
+            "text": "The square root of twenty five lands cleanly on magnitude five.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B062"
+            ]
+          },
+          {
+            "text": "Notice how Level three geometry quietly powered Level six vectors.",
+            "actions": [
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B063"
+            ]
+          },
+          {
+            "text": "One more step remains: lifting numbers sideways onto the complex plane.",
+            "actions": [
+              8
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B064"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Magnitude |a| = 5",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "magnitude"
+            ],
+            "beatId": "B060",
+            "cue": {
+              "word": "magnitude",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights magnitude crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "vectors",
+            "beatId": "B060",
+            "cue": {
+              "word": "magnitude",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "chime",
+            "enacts": "3D vector arrow highlights right-triangle legs 3 and 4 beneath hypotenuse 5.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "|\\mathbf{a}|=\\sqrt{3^2+4^2}",
+            "steady": true,
+            "beatId": "B060",
+            "cue": {
+              "word": "magnitude",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as magnitude is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B061",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VECTORS",
+              "title": "Squared leg counts sum crisply inside the radica",
+              "items": [
+                "a = (3, 4)",
+                "Magnitude |a|",
+                "Direction",
+                "|a| = 5"
+              ]
+            },
+            "carryId": "B061-l-s15-b1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Squared leg counts sum crisply inside the radical sign to 25.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sqrt{9+16}=\\sqrt{25}",
+            "steady": true,
+            "beatId": "B061",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as twenty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B062",
+            "cue": {
+              "word": "five",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VECTORS",
+              "title": "Glowing length badge |a| = 5 anchors crisply rig",
+              "items": [
+                "a = (3, 4)",
+                "Magnitude |a|",
+                "Direction",
+                "|a| = 5"
+              ]
+            },
+            "carryId": "B062-l-s15-b2",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing length badge |a| = 5 anchors crisply right alongside the arrow.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "|\\mathbf{a}| = 5",
+            "steady": true,
+            "beatId": "B062",
+            "cue": {
+              "word": "five",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as five is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B063",
+            "cue": {
+              "word": "quietly",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VECTORS",
+              "title": "Connector line ties Level 3 Pythagoras straight ",
+              "items": [
+                "a = (3, 4)",
+                "Magnitude |a|",
+                "Direction",
+                "|a| = 5"
+              ]
+            },
+            "carryId": "B063-l-s15-b3",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Connector line ties Level 3 Pythagoras straight across to Level 6 vectors.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B064",
+            "cue": {
+              "word": "complex",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VECTORS",
+              "title": "A perpendicular dashed axis invites the imaginar",
+              "items": [
+                "a = (3, 4)",
+                "Magnitude |a|",
+                "Direction",
+                "|a| = 5"
+              ]
+            },
+            "carryId": "B064-l-s15-b4",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A perpendicular dashed axis invites the imaginary direction upward.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Complex numbers",
+        "concept": "Complex numbers",
+        "beatIds": [
+          "B065",
+          "B066",
+          "B067"
+        ],
+        "seconds": 22.74,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "gutterOpen",
+        "transitionOut": "offsetWindow",
+        "mood": "curious",
+        "metaphor": {
+          "id": "compass-quarter-turn-plane",
+          "why_this_visual": "Multiplying by i literally rotates ninety degrees sideways off the real line, turning √-1 into a clean direction."
+        },
+        "beats": [
+          {
+            "text": "A complex number combines a real part and an imaginary part into one clean pair.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B065"
+            ]
+          },
+          {
+            "text": "Its general form reads z equals a plus b i, where i equals the square root of minus one.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B066"
+            ]
+          },
+          {
+            "text": "Square i and you unlock its signature superpower: i squared equals minus one.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B067"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Real meets imaginary",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "imaginary"
+            ],
+            "beatId": "B065",
+            "cue": {
+              "word": "imaginary",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights imaginary crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B065",
+            "cue": {
+              "word": "imaginary",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Two glowing perpendicular axes cross sharply on ",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B065-l-s16-b0",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Two glowing perpendicular axes cross sharply on studio black: Real and Imaginary.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B066",
+            "cue": {
+              "word": "general",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Clear brackets label real part a and imaginary p",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B066-l-s16-b1",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clear brackets label real part a and imaginary part bi cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "z = a + bi,\\; i=\\sqrt{-1}",
+            "steady": true,
+            "beatId": "B066",
+            "cue": {
+              "word": "general",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as general is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B067",
+            "cue": {
+              "word": "superpower",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Quarter-turn arrow spins from +1 to i to -1 prov",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B067-l-s16-b2",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Quarter-turn arrow spins from +1 to i to -1 proving i² = -1.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "i^2 = -1",
+            "steady": true,
+            "beatId": "B067",
+            "cue": {
+              "word": "superpower",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as superpower is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Reading three plus two i",
+        "concept": "Complex numbers",
+        "step": true,
+        "beatIds": [
+          "B068",
+          "B069",
+          "B070",
+          "B071",
+          "B072"
+        ],
+        "seconds": 33.59,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "offsetWindow",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "compass-quarter-turn-plane",
+          "why_this_visual": "Multiplying by i literally rotates ninety degrees sideways off the real line, turning √-1 into a clean direction."
+        },
+        "beats": [
+          {
+            "text": "Take the example three plus two i: step three right and two straight up.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B068"
+            ]
+          },
+          {
+            "text": "The real part equals three, and the imaginary part equals two i.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B069"
+            ]
+          },
+          {
+            "text": "You have just walked all forty four lessons from counting numbers to complex planes.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B070"
+            ]
+          },
+          {
+            "text": "Now test yourself with daily practice, study worked examples, and build mastery step by step.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B071"
+            ]
+          },
+          {
+            "text": "Mathematics is cumulative, and you now hold the complete map from zero to advanced.",
+            "actions": [
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B072"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Plot 3 + 2i",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "plot"
+            ],
+            "beatId": "B068",
+            "cue": {
+              "word": "three",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights three crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "B068",
+            "cue": {
+              "word": "three",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Marker pins cleanly at real 3, imaginary 2i acro",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B068-l-s17-b0",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Marker pins cleanly at real 3, imaginary 2i across the complex plane.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "3 + 2i",
+            "steady": true,
+            "beatId": "B068",
+            "cue": {
+              "word": "three",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as three is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B069",
+            "cue": {
+              "word": "part",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Dual axis highlights tag 3 along horizontal and ",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B069-l-s17-b1",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Dual axis highlights tag 3 along horizontal and 2i along vertical.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B070",
+            "cue": {
+              "word": "walked",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Six vibrant level badges fan gracefully across t",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B070-l-s17-b2",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Six vibrant level badges fan gracefully across the full canvas.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B071",
+            "cue": {
+              "word": "practice",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Clean checklist ticks Start Level 1, Worked Exam",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B071-l-s17-b3",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean checklist ticks Start Level 1, Worked Examples, Daily Practice, No Rushing.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B072",
+            "cue": {
+              "word": "complete",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Luminous closing card crowns all six levels comp",
+              "items": [
+                "i = √-1",
+                "i² = -1",
+                "z = a + bi",
+                "3 + 2i"
+              ]
+            },
+            "carryId": "B072-l-s17-b4",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card crowns all six levels complete.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 27.28,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#65D79D",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "Unlock advanced mathematics",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T001"
+        ],
+        "seconds": 5.89,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s1",
+          "why_this_visual": "Glowing coordinate map illuminates all nine Level 6 topics."
+        },
+        "beats": [
+          {
+            "text": "This is the summit: nine advanced ideas connecting all of modern mathematics.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "T001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "The summit of maths",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "summit"
+            ],
+            "beatId": "T001",
+            "cue": {
+              "word": "summit",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights summit crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "fringedHook",
+            "beatId": "T001",
+            "cue": {
+              "word": "summit",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LEVEL 6 ADVANCED",
+              "title": "Glowing coordinate map illuminates all nine ",
+              "items": [
+                "LEVEL 6 ADVANCED"
+              ]
+            },
+            "carryId": "T001-t-s0-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing coordinate map illuminates all nine Level 6 topics.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Unlock advanced mathematics",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T002",
+          "T003",
+          "T004"
+        ],
+        "seconds": 15.83,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s2",
+          "why_this_visual": "Twin Venn trays highlight union and center intersection."
+        },
+        "beats": [
+          {
+            "text": "Sort overlapping collections swiftly with set union, intersection, and difference.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T002"
+            ]
+          },
+          {
+            "text": "Feed numbers through disciplined function rules where one input gives one output.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T003"
+            ]
+          },
+          {
+            "text": "Jump straight to distant terms using arithmetic and geometric progressions.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "T002",
+            "cue": {
+              "word": "intersection",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "SET THEORY",
+              "title": "Twin Venn trays highlight union and center i",
+              "items": [
+                "SET THEORY"
+              ]
+            },
+            "carryId": "T002-t-s1-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Twin Venn trays highlight union and center intersection.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A\\cap B=\\{4,5\\}",
+            "steady": true,
+            "beatId": "T002",
+            "cue": {
+              "word": "intersection",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as intersection is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "T003",
+            "cue": {
+              "word": "function",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "FUNCTIONS",
+              "title": "Function press stamps f(2) = 7 cleanly.",
+              "items": [
+                "FUNCTIONS"
+              ]
+            },
+            "carryId": "T003-t-s1-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Function press stamps f(2) = 7 cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "f(2)=7",
+            "steady": true,
+            "beatId": "T003",
+            "cue": {
+              "word": "function",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as function is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "T004",
+            "cue": {
+              "word": "progressions",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "SEQUENCES",
+              "title": "Stepping rails contrast AP linear vs GP geom",
+              "items": [
+                "SEQUENCES"
+              ]
+            },
+            "carryId": "T004-t-s1-b2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Stepping rails contrast AP linear vs GP geometric growth.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Unlock advanced mathematics",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T005",
+          "T006",
+          "T007"
+        ],
+        "seconds": 14.9,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s5",
+          "why_this_visual": "Twin dots converge cleanly at limit height 5."
+        },
+        "beats": [
+          {
+            "text": "Watch markers close smoothly toward a target to unlock limits.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T005"
+            ]
+          },
+          {
+            "text": "Differentiation turns steepness at one instant into the crisp power rule.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T006"
+            ]
+          },
+          {
+            "text": "Integration runs backwards, accumulating exact area plus constant C.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T007"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "T005",
+            "cue": {
+              "word": "limits",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LIMITS",
+              "title": "Twin dots converge cleanly at limit height 5",
+              "items": [
+                "LIMITS"
+              ]
+            },
+            "carryId": "T005-t-s2-b0",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Twin dots converge cleanly at limit height 5.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\lim_{x\\to2}(x+3)=5",
+            "steady": true,
+            "beatId": "T005",
+            "cue": {
+              "word": "limits",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as limits is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "T006",
+            "cue": {
+              "word": "differentiation",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "DIFFERENTIATION",
+              "title": "Tangent bar glides along y = x³ showing 3x².",
+              "items": [
+                "DIFFERENTIATION"
+              ]
+            },
+            "carryId": "T006-t-s2-b1",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Tangent bar glides along y = x³ showing 3x².",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{dy}{dx}=3x^2",
+            "steady": true,
+            "beatId": "T006",
+            "cue": {
+              "word": "differentiation",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as differentiation is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T007",
+            "cue": {
+              "word": "integration",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "INTEGRATION",
+              "title": "Strips fill smoothly beneath curve revealing",
+              "items": [
+                "INTEGRATION"
+              ]
+            },
+            "carryId": "T007-t-s2-b2",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Strips fill smoothly beneath curve revealing x³/3 + C.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\int x^2 dx=\\frac{x^3}{3}+C",
+            "steady": true,
+            "beatId": "T007",
+            "cue": {
+              "word": "integration",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as integration is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 10.9,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Unlock advanced mathematics",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T008",
+          "T009"
+        ],
+        "seconds": 10.86,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s8",
+          "why_this_visual": "Two-by-two bracket matrix transforms cleanly."
+        },
+        "beats": [
+          {
+            "text": "Pack entire systems cleanly inside rectangular matrices built of rows and columns.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T008"
+            ]
+          },
+          {
+            "text": "Transpose diagonally, multiply rows by columns, and invert when possible.",
+            "actions": [
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "T008",
+            "cue": {
+              "word": "matrices",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MATRICES",
+              "title": "Two-by-two bracket matrix transforms cleanly",
+              "items": [
+                "MATRICES"
+              ]
+            },
+            "carryId": "T008-t-s3-b0",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two-by-two bracket matrix transforms cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "T009",
+            "cue": {
+              "word": "transpose",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MATRIX OPS",
+              "title": "Matrix entries flip smoothly across main dia",
+              "items": [
+                "MATRIX OPS"
+              ]
+            },
+            "carryId": "T009-t-s3-b1",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Matrix entries flip smoothly across main diagonal.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Unlock advanced mathematics",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T010",
+          "T011"
+        ],
+        "seconds": 10.85,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s10",
+          "why_this_visual": "3D vector arrows gleam inside depth fog."
+        },
+        "beats": [
+          {
+            "text": "Launch three dimensional vectors carrying both magnitude and direction.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T010"
+            ]
+          },
+          {
+            "text": "Notice Pythagoras quietly measures the length of vector three comma four as five.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T011"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "vectors",
+            "beatId": "T010",
+            "cue": {
+              "word": "vectors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "3D vector arrows gleam inside depth fog.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "|\\mathbf{a}|=5",
+            "steady": true,
+            "beatId": "T010",
+            "cue": {
+              "word": "vectors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as vectors is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "T011",
+            "cue": {
+              "word": "length",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MAGNITUDE",
+              "title": "Legs 3 and 4 glow under hypotenuse 5.",
+              "items": [
+                "MAGNITUDE"
+              ]
+            },
+            "carryId": "T011-t-s4-b1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Legs 3 and 4 glow under hypotenuse 5.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Unlock advanced mathematics",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T012",
+          "T013",
+          "T014",
+          "T015",
+          "T016"
+        ],
+        "seconds": 26.69,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s12",
+          "why_this_visual": "Perpendicular real and imaginary axes glow brightly."
+        },
+        "beats": [
+          {
+            "text": "Then turn sideways off the real line to meet complex numbers.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "T012"
+            ]
+          },
+          {
+            "text": "Plot three plus two i effortlessly across real and imaginary axes.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T013"
+            ]
+          },
+          {
+            "text": "All forty four lessons connect together into one cumulative story.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T014"
+            ]
+          },
+          {
+            "text": "Start from Level one, practice daily, and never rush the foundation.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T015"
+            ]
+          },
+          {
+            "text": "Step inside Level six and complete mathematics from zero to advanced.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "T012",
+            "cue": {
+              "word": "complex",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "COMPLEX NUMBERS",
+              "title": "Perpendicular real and imaginary axes glow b",
+              "items": [
+                "COMPLEX NUMBERS"
+              ]
+            },
+            "carryId": "T012-t-s5-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Perpendicular real and imaginary axes glow brightly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "i^2=-1",
+            "steady": true,
+            "beatId": "T012",
+            "cue": {
+              "word": "complex",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as complex is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "T013",
+            "cue": {
+              "word": "axes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "z = a + bi",
+              "title": "Marker pins (3, 2i) crisply on the complex p",
+              "items": [
+                "z = a + bi"
+              ]
+            },
+            "carryId": "T013-t-s5-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Marker pins (3, 2i) crisply on the complex plane.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "3+2i",
+            "steady": true,
+            "beatId": "T013",
+            "cue": {
+              "word": "axes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as axes is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "T014",
+            "cue": {
+              "word": "cumulative",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "44 LESSONS",
+              "title": "All six level cards fan upward across the ve",
+              "items": [
+                "44 LESSONS"
+              ]
+            },
+            "carryId": "T014-t-s5-b2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "All six level cards fan upward across the vertical screen.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "T015",
+            "cue": {
+              "word": "practice",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "STUDY METHOD",
+              "title": "Study checklist highlights steady daily prac",
+              "items": [
+                "STUDY METHOD"
+              ]
+            },
+            "carryId": "T015-t-s5-b3",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Study checklist highlights steady daily practice.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Zero to advanced",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "advanced"
+            ],
+            "beatId": "T016",
+            "cue": {
+              "word": "advanced",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights advanced crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T016",
+            "cue": {
+              "word": "advanced",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "START LEVEL 6",
+              "title": "Luminous closing card crowns all six levels ",
+              "items": [
+                "START LEVEL 6"
+              ]
+            },
+            "carryId": "T016-t-s5-b4",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card crowns all six levels complete.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ]
+  }
+}
