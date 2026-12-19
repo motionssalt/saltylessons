@@ -736,5 +736,56 @@
       "standing_wave_nodes_final": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-standing-wave-nodes-50490205619-1",
       "rule_of_thirds_tension_final": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-rule-of-thirds-tension-50491402447-1"
     }
+  },
+  "math_course": {
+    "status": "in_progress",
+    "source": "saltylessons-complete-mathematics-course.md (44 lessons, 6 levels, teaser=true, level='Any level')",
+    "decisions": [
+      "Course is far too large for one video (44 lessons, hours of runtime). Split into six lesson units, one per level, each its own slug and release. Reason: length/gate limits and 20-60 s chunk planning make one monolithic video unbuildable.",
+      "Unit 1 slug math-course-level-1-foundations covers lessons 1-9; the outline is a breakdown, so a full spoken script was written (script.md + SCRIPT.md) and a teaser script.",
+      "Voice: sarah, because the unit is intuition-first beginner maths with a warm, approachable register.",
+      "Numerals are spelled out in narration for clean TTS alignment."
+    ],
+    "queue": [
+      {
+        "id": "M1",
+        "slug": "math-course-level-1-foundations",
+        "title": "Level 1 foundations (L1-9)",
+        "status": "script_done",
+        "next": "plan blueprint/CHUNKS.json, push, write chunks one at a time"
+      },
+      {
+        "id": "M2",
+        "slug": "math-course-level-2-algebra",
+        "title": "Level 2 pre-algebra and algebra (L10-19)",
+        "status": "pending"
+      },
+      {
+        "id": "M3",
+        "slug": "math-course-level-3-geometry",
+        "title": "Level 3 geometry and measurement (L20-26)",
+        "status": "pending"
+      },
+      {
+        "id": "M4",
+        "slug": "math-course-level-4-trigonometry",
+        "title": "Level 4 trigonometry (L27-29)",
+        "status": "pending"
+      },
+      {
+        "id": "M5",
+        "slug": "math-course-level-5-statistics-probability",
+        "title": "Level 5 statistics and probability (L30-35)",
+        "status": "pending"
+      },
+      {
+        "id": "M6",
+        "slug": "math-course-level-6-advanced",
+        "title": "Level 6 advanced mathematics (L36-44)",
+        "status": "pending"
+      }
+    ],
+    "blockers": [],
+    "last_updated": "2026-12-19T16:32:05.376039Z"
   }
 }

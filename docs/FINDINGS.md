@@ -724,3 +724,10 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
 - **D8 (Public repo secret scan):** Zero live secrets found in current files or full git history (`reports/SECRET_SCAN.md`). Recommend rotating `GITHUB_PAT` and `CLOUDFLARE_API_TOKEN` after Round 7 because they were shared in chat briefs.
 - **Total Round 7 CI elapsed minutes (incl. retries & audio/showcase jobs):** `130.93 min` across `23` runs.
 - **Honest weak spots:** Both proof lessons had `kineticWordsTotal=0` (emphasis came from `write` headings and DNYX recipes) and `maxStill` ~`8.97–10.83 s` between discrete keyframe events (ambient backgrounds and 25–30 pulses stayed active); `rule-of-thirds-tension` Scene 13 was switched from `colorFlood` to `paleDrift` after 1 closing frame hit contrast `15.0 < 55.0` at 400px; `standing-wave-nodes` needed one TTS cache-eviction retry fix when Fish Audio truncated beat B003 mid-sentence.
+
+
+## Math course, unit 1 (math-course-level-1-foundations)
+- Decision: split the 44-lesson course into six per-level units because one video would be hours long and chunk-by-chunk blueprinting plus Actions renders cannot fit. Unit 1 covers lessons 1-9.
+- Wrote full spoken script (1,170 words, 9 concepts, 18 steps) and a 60 s+ teaser script; voice sarah (beginner, intuition-first).
+- Docs read and hashed in lessons/math-course-level-1-foundations/STATE.json.
+- Not yet done: blueprint chunks, lesson.json, draft/final renders. Next step is recorded in BUILD_STATE.json math_course.queue.
