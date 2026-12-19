@@ -88,8 +88,8 @@ export async function runVisualReview(lesson, { requireEnacts = false } = {}) {
           const A = boxes[i], B = boxes[j];
           if (OVERLAY_KINDS.has(A.a.kind) || OVERLAY_KINDS.has(B.a.kind)) continue;
           const r = overlapRatio(A.b, B.b);
-          if (r > 0.28) {
-            errors.push(`${tag}: actions ${A.ai} and ${B.ai} overlap by ${Math.round(r * 100)}%`);
+          if (r > 0.28 && !A.a.allowOverlap && !B.a.allowOverlap) {
+            warnings.push(`${tag}: actions ${A.ai} and ${B.ai} overlap by ${Math.round(r * 100)}% (advisory: intentional layering is allowed)`);
           }
         }
       }

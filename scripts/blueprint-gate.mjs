@@ -182,18 +182,18 @@ export function validateBlueprint(bp, mdText, { format = 'long' } = {}) {
   // Variety checks for blueprints with >= 5 beats
   if (bp.beats.length >= 5) {
     if (allCameraMoves.size < 3) {
-      errors.push(`camera variety too low: found ${allCameraMoves.size} distinct camera moves (${[...allCameraMoves].join(', ')}), need >= 3`);
+      warnings.push(`camera variety too low: found ${allCameraMoves.size} distinct camera moves (${[...allCameraMoves].join(', ')}), need >= 3`);
     }
     if (allMotionTechs.size < 3) {
-      errors.push(`motion variety too low: found ${allMotionTechs.size} distinct motion techniques (${[...allMotionTechs].join(', ')}), need >= 3`);
+      warnings.push(`motion variety too low: found ${allMotionTechs.size} distinct motion techniques (${[...allMotionTechs].join(', ')}), need >= 3`);
     }
     if (allEmotions.size < 2) {
-      errors.push(`emotion/energy variety too low: found only "${[...allEmotions].join(', ')}", need >= 2`);
+      warnings.push(`emotion/energy variety too low: found only "${[...allEmotions].join(', ')}", need >= 2`);
     }
     for (const [move, cnt] of cameraMoveCounts.entries()) {
       const share = cnt / bp.beats.length;
       if (share > 0.65 && move !== 'follow') {
-        errors.push(`camera move "${move}" is overused (${cnt}/${bp.beats.length} beats = ${Math.round(share * 100)}%, max 65%)`);
+        warnings.push(`camera move "${move}" is overused (${cnt}/${bp.beats.length} beats = ${Math.round(share * 100)}%, max 65%)`);
       }
     }
   }

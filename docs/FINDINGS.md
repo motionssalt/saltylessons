@@ -695,3 +695,9 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
   4. Secondary: linear `2.0 s` fade-in / `3.0 s` fade-out caused `0.30 s` head silence and `0.7–2.0 s` tail silence.
 - **Fix implemented**: `scripts/mixer.py` now builds one continuous bed by default, ignores rapid per-scene mood flicker (uses symmetric equal-power crossfades for explicit `music.sections`), trims encoder padding before looping, clamps gain >= `-9.0 dB` outside explicit `music.plannedSilences` (gentle `-6 dB` dip for `musicMute`/`countdown`, `-4.5 dB` for `punch`/`mistake`, `-3 dB` for `reveal`), uses `0.4 s`/`2.0 s` cosine fades, and emits `--music-stem`. `scripts/audio-assets.py` fixed for `48 kHz`, integer bar lengths, and filter-before-fold. Added `scripts/check-audio-continuity.py` (stdlib-only) wired into `scripts/render.mjs`, updated `tests/test_mixer.py`, added `tests/audio-continuity.test.mjs` (`2/2` pass).
 - Next: commit D1 fix, proceed to D2 (Limits Audit) while preparing a CI run to regenerate `public/music/*.mp3`, run `test_mixer.py`, and re-verify `the-garden-path-parser` audio continuity.
+
+### 2026-12-19T11:47:42Z — D2 Limits Audit Complete (129/129 pass)
+- Wrote `docs/LIMITS_AUDIT.md` covering 26 rules/constants/code paths across Margin research and Rounds 3–6.
+- Removed/relaxed in code: `SHAKE.minGapSec` 20→0 (no forced `noShake` stripping), `groups > 6` → warning, `cadenceCheck` hold `> 4.5s` → warning, `blueprint-gate.mjs` camera/motion/emotion variety quotas and `>65%` share → warnings, `visual-review.mjs` sibling overlap `> 28%` → warning (with `allowOverlap: true`).
+- Kept strict gates for teaching safeguards: word-level sync, full-length script, phone legibility of working text, safe zone for copy, music continuity, signature voices, fresh metaphors, no recap cards, scene-change-only transitions.
+- About to start D3 (dynamic backgrounds & focus moments) and D4 (DNYX clean pale + dark palette).

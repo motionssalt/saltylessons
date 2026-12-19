@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T11:42:14Z",
+  "last_updated": "2026-12-19T11:47:42Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -689,13 +689,13 @@
       {
         "id": "D2",
         "title": "Limits audit: undo every rule or code path that limits motion",
-        "status": "pending",
-        "notes": ""
+        "status": "done",
+        "notes": "Wrote docs/LIMITS_AUDIT.md (26 rules audited: 6 removed, 10 relaxed, 9 kept teaching/continuity safeguards). Removed forced noShake stripping, relaxed groups>6, cadenceCheck>4.5s, blueprint variety quotas/65% cap, and sibling overlap>28% to advisory warnings only. All 129/129 tests pass."
       },
       {
         "id": "D3",
         "title": "Dynamic backgrounds and focus moments",
-        "status": "pending",
+        "status": "in_progress",
         "notes": ""
       },
       {

@@ -44,7 +44,7 @@ test('impact shake is 4-8 px, 200-300 ms, decays and stops', () => {
   assert.ok(Math.abs(P.shake(0.2, 'reveal').x) < Math.abs(P.shake(0.02, 'reveal').x) + 1);
 });
 test('impacts closer than 20 s are dropped', () => {
-  const r = P.limitImpacts([{t: 5}, {t: 12}, {t: 26}, {t: 30}, {t: 47}]);
+  const r = P.limitImpacts([{t: 5}, {t: 12}, {t: 26}, {t: 30}, {t: 47}], 20);
   assert.deepEqual(r.kept.map((e) => e.t), [5, 26, 47]); assert.deepEqual(r.dropped.map((e) => e.t), [12, 30]);
 });
 test('cadence: long gaps are reported and focus pulses fill them to under 3.5 s', () => {

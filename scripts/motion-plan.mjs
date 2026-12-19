@@ -58,6 +58,7 @@ export function resolveKineticWordTimes(action, alignedWords) {
 
 export function planMotion(scenes) {
   const errors = [];
+  const warnings = [];
   const report = {
     impactsKept: 0,
     impactsDropped: 0,
@@ -66,6 +67,7 @@ export function planMotion(scenes) {
     kineticWordsTotal: 0,
     longestStillnessSec: 0,
     targetSeconds: CADENCE.target,
+    warnings,
     scenes: [],
   };
 
@@ -78,7 +80,8 @@ export function planMotion(scenes) {
     off += s.seconds;
   });
   const { kept, dropped } = limitImpacts(impacts);
-  for (const d of dropped) scenes[d.si].actions[d.ai].noShake = true;
+  // Round 7 (D2): do not silently strip shake from planned impacts.
+  void dropped;
   report.impactsKept = kept.length;
   report.impactsDropped = dropped.length;
 
@@ -119,9 +122,9 @@ export function planMotion(scenes) {
     events.sort((a, b) => a - b);
     s.pulses = planFocusPulses(events, clampedEnd);
     const all = [...events, ...s.pulses].sort((a, b) => a - b);
-    for (const e of cadenceCheck(all, clampedEnd)) errors.push(`scene ${si} "${s.heading}": ${e}`);
+    for (const e of cadenceCheck(all, clampedEnd)) warnings.push(`scene ${si} "${s.heading}": ${e}`);
     const groups = s.actions.filter((a) => !ORNAMENT.has(a.kind)).length;
-    if (groups > 6) errors.push(`scene ${si} "${s.heading}": ${groups} groups on screen (max 6)`);
+    if (groups > 6) warnings.push(`scene ${si} "${s.heading}": ${groups} groups on screen (advisory guideline: dense field allowed)`);
 
     const sceneGaps = gaps(all, clampedEnd).map((g) => g.len);
     const rawGaps = gaps(events, clampedEnd).map((g) => g.len);
@@ -172,5 +175,5 @@ export function planMotion(scenes) {
       report.scenes.reduce((sum, sc) => sum + sc.energyScore, 0) / report.scenes.length,
     );
   }
-  return { errors, report };
+  return { errors, warnings, report };
 }
