@@ -45,7 +45,7 @@
       "mapped": 5,
       "built": 5,
       "planned": 0,
-      "verified": 0,
+      "verified": 5,
       "substituted": 0
     }
   },
@@ -69,5 +69,17 @@
     "layout": "passed",
     "blueprint_plan": "passed",
     "rendered_review": "not run"
+  },
+  "approvals": {
+    "teaser": {
+      "lessonSha256": "c90f38b49e3ebce2ca50c04a49a399e9d81008d7eefc3e851c42763b244586d8",
+      "draftRun": "50422318328",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "All 5 vertical teaser beats (T001-T005) inspected cold across drafts 1 and 2; lid z-order, FOIL spacing, and area labels verified crisp."
+    }
   }
 }
