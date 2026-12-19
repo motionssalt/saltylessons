@@ -60,7 +60,7 @@
       ],
       "wowFactor": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "Five printed rails wait behind a cream visor; no syntactic labels are visible.",
         "compositionEnd": "The visor tucks upward, revealing all five lowercase word tiles without a grouping cue.",
@@ -107,7 +107,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “once”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201conce\u201d; allow the unchanged words to be reread.",
             "secondary": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins.",
             "trigger": {
               "word": "once"
@@ -187,7 +187,7 @@
       ],
       "wowFactor": "The camera closes in just enough to reveal that the noun stamp is tentative, not an answer.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The uncluttered sentence is fully legible and MAN occupies its own tile.",
         "compositionEnd": "A tentative NOUN stamp locks directly beneath MAN; a thin dotted outline marks it as a prediction.",
@@ -234,7 +234,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “noun”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cnoun\u201d; allow the unchanged words to be reread.",
             "secondary": "The camera closes in just enough to reveal that the noun stamp is tentative, not an answer.",
             "trigger": {
               "word": "noun"
@@ -314,7 +314,7 @@
       ],
       "wowFactor": "Track the thread from the determiner to the noun so the group closes on man, not on old.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The tentative noun stamp persists; the first three word tiles stand ungrouped.",
         "compositionEnd": "A cobalt bracket threads beneath THE OLD MAN and cinches its ends into one noun phrase.",
@@ -361,7 +361,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “fit”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cfit\u201d; allow the unchanged words to be reread.",
             "secondary": "Track the thread from the determiner to the noun so the group closes on man, not on old.",
             "trigger": {
               "word": "fit"
@@ -441,7 +441,7 @@
       ],
       "wowFactor": "Pull back to keep the unassigned tiles in the same frame as the provisional label.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The bracket sits beneath the three already grouped words.",
         "compositionEnd": "A side-mounted PREDICTION tag attaches to the bracket while the remaining word tiles stay available.",
@@ -488,7 +488,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “before”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cbefore\u201d; allow the unchanged words to be reread.",
             "secondary": "Pull back to keep the unassigned tiles in the same frame as the provisional label.",
             "trigger": {
               "word": "before"
@@ -568,7 +568,7 @@
       ],
       "wowFactor": "Let the empty space be the reveal; arrest the camera before the viewer has to reread the sentence.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The first phrase is bracketed; two tiles remain with no available verb.",
         "compositionEnd": "A hinged verb socket opens empty beneath the join. One brief impact ripples through the outline, not the text.",
@@ -615,7 +615,7 @@
             "motion": "tickShake",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “verb”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cverb\u201d; allow the unchanged words to be reread.",
             "secondary": "Let the empty space be the reveal; arrest the camera before the viewer has to reread the sentence.",
             "trigger": {
               "word": "verb"
@@ -695,7 +695,7 @@
       ],
       "wowFactor": "Use the side glide along the five dots to draw attention to what did not change.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The empty verb socket occupies the otherwise steady reading rail.",
         "compositionEnd": "The socket retracts; five light registration dots align under exactly five tiles. No punctuation token enters.",
@@ -742,7 +742,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “added”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cadded\u201d; allow the unchanged words to be reread.",
             "secondary": "Use the side glide along the five dots to draw attention to what did not change.",
             "trigger": {
               "word": "added"
@@ -822,7 +822,7 @@
       ],
       "wowFactor": "Centre the gap, not the final word, and allow one small pin recoil before it settles.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The checksum persists as muted gray reference marks.",
         "compositionEnd": "A terracotta pin locks in the gap after MAN; the original closed bracket remains visible above its base.",
@@ -869,7 +869,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “boundary”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cboundary\u201d; allow the unchanged words to be reread.",
             "secondary": "Centre the gap, not the final word, and allow one small pin recoil before it settles.",
             "trigger": {
               "word": "boundary"
@@ -949,7 +949,7 @@
       ],
       "wowFactor": "The raised latch creates a real open question: which earlier gap can take the pin?",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The pin holds shut a bracket under THE OLD MAN.",
         "compositionEnd": "The bracket lifts as a rigid hinged latch; its right end stays tethered to the pin; the sentence remains readable above it.",
@@ -996,7 +996,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “overturn”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201coverturn\u201d; allow the unchanged words to be reread.",
             "secondary": "The raised latch creates a real open question: which earlier gap can take the pin?",
             "trigger": {
               "word": "overturn"

@@ -60,7 +60,7 @@
       ],
       "wowFactor": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The first bracket latch is raised and its pin remains after MAN.",
         "compositionEnd": "The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.",
@@ -107,7 +107,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “old”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cold\u201d; allow the unchanged words to be reread.",
             "secondary": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
             "trigger": {
               "word": "old"
@@ -187,7 +187,7 @@
       ],
       "wowFactor": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The reseated boundary pin separates THE OLD from MAN.",
         "compositionEnd": "A cobalt bracket under the first two tiles inks in with SUBJECT at its centre.",
@@ -234,7 +234,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “subject”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201csubject\u201d; allow the unchanged words to be reread.",
             "secondary": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
             "trigger": {
               "word": "subject"
@@ -314,7 +314,7 @@
       ],
       "wowFactor": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "An old NOUN impression sits faint below MAN beside the solid SUBJECT bracket.",
         "compositionEnd": "A double-sided role token hinges from NOUN to VERB; CREW sits beneath it as a gloss. The MAN tile does not move.",
@@ -361,7 +361,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “verb”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cverb\u201d; allow the unchanged words to be reread.",
             "secondary": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
             "trigger": {
               "word": "verb"
@@ -441,7 +441,7 @@
       ],
       "wowFactor": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "Solid SUBJECT and VERB annotations anchor the left half of the rail.",
         "compositionEnd": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
@@ -488,7 +488,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “object”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cobject\u201d; allow the unchanged words to be reread.",
             "secondary": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
             "trigger": {
               "word": "object"
@@ -530,13 +530,13 @@
           "pull"
         ],
         "when": "Start at order; settle before the reading hold.",
-        "why": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+        "why": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen."
       },
       "motion": {
         "techniques": [
           "editorial"
         ],
-        "feel": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+        "feel": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen."
       },
       "threeD": null,
       "transitions": {
@@ -560,9 +560,9 @@
           "visual": "numbered registration row"
         }
       ],
-      "wowFactor": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen.",
+      "wowFactor": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The three syntactic roles are legible beneath the same printed sentence.",
         "compositionEnd": "Five numbered registration marks settle below their original tiles. Give the viewer a quiet side-by-side mental comparison.",
@@ -609,15 +609,15 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “order”; allow the unchanged words to be reread.",
-            "secondary": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen.",
+            "timing": "Land the change on \u201corder\u201d; allow the unchanged words to be reread.",
+            "secondary": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen.",
             "trigger": {
               "word": "order"
             }
           }
         ],
         "sfx": [],
-        "silenceReason": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+        "silenceReason": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen."
       }
     },
     {
@@ -680,7 +680,7 @@
       ],
       "wowFactor": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The five numbered references remain low-contrast below the three syntax roles.",
         "compositionEnd": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
@@ -727,7 +727,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “owns”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cowns\u201d; allow the unchanged words to be reread.",
             "secondary": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
             "trigger": {
               "word": "owns"
@@ -807,7 +807,7 @@
       ],
       "wowFactor": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The reorganized roles remain above an empty comparison line.",
         "compositionEnd": "The older people / crew / the boats appears directly beneath the matching original groups in cobalt and ink.",
@@ -854,7 +854,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “crew”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201ccrew\u201d; allow the unchanged words to be reread.",
             "secondary": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
             "trigger": {
               "word": "crew"
@@ -928,7 +928,7 @@
       ],
       "wowFactor": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "Both readings are separated into a top sample and an aligned gloss.",
         "compositionEnd": "A single short halo fixes attention on the relocated boundary; all text is stable for the last reading hold.",
@@ -975,7 +975,7 @@
             "motion": "hold",
             "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
             "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on “earlier”; allow the unchanged words to be reread.",
+            "timing": "Land the change on \u201cearlier\u201d; allow the unchanged words to be reread.",
             "secondary": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
             "trigger": {
               "word": "earlier"
@@ -991,7 +991,7 @@
     "visualLanguage": "The original six-word line stays fixed while a gloss aligns under syntax groups.",
     "motifs": "The old provisional pin becomes the new evidence; numbers establish unchanged order.",
     "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-    "onScreen": "Original sentence, settled subject–verb–object labels, aligned gloss, and a faint halo over the new gap.",
+    "onScreen": "Original sentence, settled subject\u2013verb\u2013object labels, aligned gloss, and a faint halo over the new gap.",
     "handoff": "End only after a clean reread, then close through cornerDrift without introducing a new claim."
   }
 }

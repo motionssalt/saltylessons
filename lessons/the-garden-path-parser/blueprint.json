@@ -12,12 +12,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "385769d90d07a0be35e2e3887d25c6b44979a45c5ceaf0fc7dfdf85ec231ddb8",
-      "jsonSha256": "e86d8578082403f9257dded8e4a5eaf1344b3e7586c7352a9dde9fc537a154d9"
+      "jsonSha256": "0a903b61dd53fd4f65023294566626272b9c9977d24f34feec31456706e56c72"
     },
     {
       "id": "chunk-02",
       "mdSha256": "b79bb2643e0d1c7aca82c6f36ad68382a117d1355c90539777bb723fc37323e9",
-      "jsonSha256": "3401417b3aab4b719b4fda6426258e5c9c60b7d76a95488be336b0084b14b0de"
+      "jsonSha256": "b11d8a9bb382d71a8eaf5a2852b9fb5f855ac8a450819413d5dc8b5bc08d364a"
     }
   ],
   "beats": [
@@ -81,7 +81,7 @@
       ],
       "wowFactor": "The visor uncovers the rail on once, then stops moving before the quoted sentence begins.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "Five printed rails wait behind a cream visor; no syntactic labels are visible.",
         "compositionEnd": "The visor tucks upward, revealing all five lowercase word tiles without a grouping cue.",
@@ -208,7 +208,7 @@
       ],
       "wowFactor": "The camera closes in just enough to reveal that the noun stamp is tentative, not an answer.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The uncluttered sentence is fully legible and MAN occupies its own tile.",
         "compositionEnd": "A tentative NOUN stamp locks directly beneath MAN; a thin dotted outline marks it as a prediction.",
@@ -335,7 +335,7 @@
       ],
       "wowFactor": "Track the thread from the determiner to the noun so the group closes on man, not on old.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The tentative noun stamp persists; the first three word tiles stand ungrouped.",
         "compositionEnd": "A cobalt bracket threads beneath THE OLD MAN and cinches its ends into one noun phrase.",
@@ -462,7 +462,7 @@
       ],
       "wowFactor": "Pull back to keep the unassigned tiles in the same frame as the provisional label.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The bracket sits beneath the three already grouped words.",
         "compositionEnd": "A side-mounted PREDICTION tag attaches to the bracket while the remaining word tiles stay available.",
@@ -589,7 +589,7 @@
       ],
       "wowFactor": "Let the empty space be the reveal; arrest the camera before the viewer has to reread the sentence.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The first phrase is bracketed; two tiles remain with no available verb.",
         "compositionEnd": "A hinged verb socket opens empty beneath the join. One brief impact ripples through the outline, not the text.",
@@ -716,7 +716,7 @@
       ],
       "wowFactor": "Use the side glide along the five dots to draw attention to what did not change.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The empty verb socket occupies the otherwise steady reading rail.",
         "compositionEnd": "The socket retracts; five light registration dots align under exactly five tiles. No punctuation token enters.",
@@ -843,7 +843,7 @@
       ],
       "wowFactor": "Centre the gap, not the final word, and allow one small pin recoil before it settles.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The checksum persists as muted gray reference marks.",
         "compositionEnd": "A terracotta pin locks in the gap after MAN; the original closed bracket remains visible above its base.",
@@ -970,7 +970,7 @@
       ],
       "wowFactor": "The raised latch creates a real open question: which earlier gap can take the pin?",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The pin holds shut a bracket under THE OLD MAN.",
         "compositionEnd": "The bracket lifts as a rigid hinged latch; its right end stays tethered to the pin; the sentence remains readable above it.",
@@ -1097,7 +1097,7 @@
       ],
       "wowFactor": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The first bracket latch is raised and its pin remains after MAN.",
         "compositionEnd": "The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.",
@@ -1224,7 +1224,7 @@
       ],
       "wowFactor": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The reseated boundary pin separates THE OLD from MAN.",
         "compositionEnd": "A cobalt bracket under the first two tiles inks in with SUBJECT at its centre.",
@@ -1351,7 +1351,7 @@
       ],
       "wowFactor": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "An old NOUN impression sits faint below MAN beside the solid SUBJECT bracket.",
         "compositionEnd": "A double-sided role token hinges from NOUN to VERB; CREW sits beneath it as a gloss. The MAN tile does not move.",
@@ -1478,7 +1478,7 @@
       ],
       "wowFactor": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "Solid SUBJECT and VERB annotations anchor the left half of the rail.",
         "compositionEnd": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
@@ -1599,7 +1599,7 @@
       ],
       "wowFactor": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The three syntactic roles are legible beneath the same printed sentence.",
         "compositionEnd": "Five numbered registration marks settle below their original tiles. Give the viewer a quiet side-by-side mental comparison.",
@@ -1717,7 +1717,7 @@
       ],
       "wowFactor": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The five numbered references remain low-contrast below the three syntax roles.",
         "compositionEnd": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
@@ -1844,7 +1844,7 @@
       ],
       "wowFactor": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "The reorganized roles remain above an empty comparison line.",
         "compositionEnd": "The older people / crew / the boats appears directly beneath the matching original groups in cobalt and ink.",
@@ -1965,7 +1965,7 @@
       ],
       "wowFactor": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "plan": {
         "compositionStart": "Both readings are separated into a top sample and an aligned gloss.",
         "compositionEnd": "A single short halo fixes attention on the relocated boundary; all text is stable for the last reading hold.",
