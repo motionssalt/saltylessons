@@ -1,0 +1,1440 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.",
+    "motifs": "the tile tray, number line and overlapping circles keep their positions",
+    "palette": "Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.",
+    "onScreen": "A friendly frog on a number line hops in equal strides, leaving glowing landing pads.",
+    "handoff": "Hands off to: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on."
+  },
+  "beats": [
+    {
+      "concept": "Order of operations",
+      "narration": "Multiplication comes before addition, so do four times two first, which is eight.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "depthFog",
+      "focusMoment": "pulseRing",
+      "recipe": "focusBrackets",
+      "visuals": {
+        "description": "A bracket snaps around four times two and a one-line sign shows it equals eight.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On Multiplication.",
+        "why": "Shift focus onto the highlighted element."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "Multiplication",
+            "moment": "Soft foley touch as Multiplication arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "Multiplication",
+          "rule": "noun",
+          "visual": "The main visual change lands on Multiplication."
+        }
+      ],
+      "wowFactor": "The visual shows Multiplication acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B043",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the BODMAS ladder and kitchen counter stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the BODMAS ladder and kitchen counter stay on screen.",
+        "compositionEnd": "A bracket snaps around four times two and a one-line sign shows it equals eight.",
+        "elements": [
+          {
+            "id": "stage-b043",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrives on the word Multiplication.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "Multiplication"
+            }
+          },
+          {
+            "id": "eq-b043",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on Multiplication and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "Multiplication"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "Multiplication"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of Multiplication."
+          }
+        ],
+        "motifs": {
+          "perspectiveRush": "perspectiveRush is a recurring signature move that gives the whole level a shared rhythm.",
+          "perspectiveRetreat": "perspectiveRetreat is a recurring signature move that gives the whole level a shared rhythm.",
+          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      }
+    },
+    {
+      "concept": "Order of operations",
+      "narration": "Now add.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "The remaining plus sign pulses once, ready to act.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "On add.",
+        "why": "Quick push when the key word is spoken."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "add",
+            "moment": "Soft foley touch as add arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "add",
+          "rule": "noun",
+          "visual": "The main visual change lands on add."
+        }
+      ],
+      "wowFactor": "The visual shows add acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B044",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the BODMAS ladder and kitchen counter stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the BODMAS ladder and kitchen counter stay on screen.",
+        "compositionEnd": "The remaining plus sign pulses once, ready to act.",
+        "elements": [
+          {
+            "id": "stage-b044",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "buoyantLift",
+            "exit": "buoyantDrift",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrives on the word add.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "add"
+            }
+          },
+          {
+            "id": "eq-b044",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on add and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "add"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "add"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of add."
+          }
+        ],
+        "motifs": {
+          "buoyantLift": "buoyantLift is a recurring signature move that gives the whole level a shared rhythm.",
+          "buoyantDrift": "buoyantDrift is a recurring signature move that gives the whole level a shared rhythm.",
+          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
+          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Order of operations",
+      "narration": "Eight plus eight is sixteen.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": true,
+      "background": "colorFlood",
+      "focusMoment": "lightSweep",
+      "recipe": "luminousTag",
+      "visuals": {
+        "description": "Eight plus eight joins into a glowing sixteen and the colour floods mint.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On sixteen.",
+        "why": "Back away to show the full arrangement."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "arcCarry"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "sixteen",
+            "moment": "Soft foley touch as sixteen arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "sixteen",
+          "rule": "punch",
+          "visual": "The main visual change lands on sixteen."
+        }
+      ],
+      "wowFactor": "Eight and eight merge and a mint colour flood marks sixteen as the answer.",
+      "complexity": "high",
+      "status": "planned",
+      "id": "B045",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the BODMAS ladder and kitchen counter stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the BODMAS ladder and kitchen counter stay on screen.",
+        "compositionEnd": "Eight plus eight joins into a glowing sixteen and the colour floods mint.",
+        "elements": [
+          {
+            "id": "stage-b045",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrives on the word sixteen.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "sixteen"
+            }
+          },
+          {
+            "id": "eq-b045",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on sixteen and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "sixteen"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "sixteen"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of sixteen."
+          }
+        ],
+        "motifs": {
+          "letterpress": "letterpress is a recurring signature move that gives the whole level a shared rhythm.",
+          "pressAway": "pressAway is a recurring signature move that gives the whole level a shared rhythm.",
+          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
+          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
+          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      }
+    },
+    {
+      "concept": "Order of operations",
+      "narration": "The answer is sixteen, not twenty-four.",
+      "emotion": "surprising",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "splitContrast",
+      "recipe": "splitLightDark",
+      "visuals": {
+        "description": "The wrong answer twenty-four falls and cracks while sixteen stands tall beside it.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "On twenty-four.",
+        "why": "Tilt gently to follow the rising shape."
+      },
+      "motion": {
+        "techniques": [
+          "parallax",
+          "morph"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "twenty-four",
+            "moment": "Soft foley touch as twenty-four arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "twenty-four",
+          "rule": "punch",
+          "visual": "The main visual change lands on twenty-four."
+        }
+      ],
+      "wowFactor": "The visual shows twenty-four acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B046",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the BODMAS ladder and kitchen counter stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "chevronReturn",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the BODMAS ladder and kitchen counter stay on screen.",
+        "compositionEnd": "The wrong answer twenty-four falls and cracks while sixteen stands tall beside it.",
+        "elements": [
+          {
+            "id": "stage-b046",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrives on the word twenty-four.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "twenty-four"
+            }
+          },
+          {
+            "id": "eq-b046",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on twenty-four and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "twenty-four"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "twenty-four"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of twenty-four."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep is a recurring signature move that gives the whole level a shared rhythm.",
+          "ribbonPeel": "ribbonPeel is a recurring signature move that gives the whole level a shared rhythm.",
+          "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
+          "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Order of operations",
+      "narration": "One important detail.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "A small spotlight narrows onto the two shared rungs of the ladder.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On detail.",
+        "why": "Follow the moving object across the frame."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "squashStretch"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "detail",
+            "moment": "Soft foley touch as detail arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "detail",
+          "rule": "noun",
+          "visual": "The main visual change lands on detail."
+        }
+      ],
+      "wowFactor": "The visual shows detail acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B047",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "One last detail: zoom back to the ladder."
+      },
+      "transitions": {
+        "in": {
+          "type": "chevronReturn",
+          "motivation": "One last detail: zoom back to the ladder."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "A small spotlight narrows onto the two shared rungs of the ladder.",
+        "elements": [
+          {
+            "id": "stage-b047",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrives on the word detail.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "detail"
+            }
+          },
+          {
+            "id": "label-b047",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on detail and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "detail"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "detail"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of detail."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin is a recurring signature move that gives the whole level a shared rhythm.",
+          "pinRelease": "pinRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "squashTap": "squashTap is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLock": "baselineLock is a recurring signature move that gives the whole level a shared rhythm.",
+          "railDepart": "railDepart is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Order of operations",
+      "narration": "Multiplication and division have equal priority, and so do addition and subtraction.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "nodeWiring",
+      "visuals": {
+        "description": "Rails tie the multiply and divide tokens together and the add and subtract tokens together, equal in height.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "On equal.",
+        "why": "Slow zoom into the detail being named."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "parallax"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "equal",
+            "moment": "Soft foley touch as equal arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "equal",
+          "rule": "noun",
+          "visual": "The main visual change lands on equal."
+        }
+      ],
+      "wowFactor": "The visual shows equal acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B048",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the BODMAS ladder and kitchen counter stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the BODMAS ladder and kitchen counter stay on screen.",
+        "compositionEnd": "Rails tie the multiply and divide tokens together and the add and subtract tokens together, equal in height.",
+        "elements": [
+          {
+            "id": "stage-b048",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softLanding",
+            "exit": "settleUnder",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Arrives on the word equal.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "equal"
+            }
+          },
+          {
+            "id": "eq-b048",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on equal and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "equal"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "equal"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of equal."
+          }
+        ],
+        "motifs": {
+          "softLanding": "softLanding is a recurring signature move that gives the whole level a shared rhythm.",
+          "settleUnder": "settleUnder is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcEcho": "arcEcho is a recurring signature move that gives the whole level a shared rhythm.",
+          "railApproach": "railApproach is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkLift": "inkLift is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Order of operations",
+      "narration": "When they appear together, simply work from left to right.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "routeTrace",
+      "visuals": {
+        "description": "A pointer arrow glides left to right through a mixed row of operations.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On left.",
+        "why": "Ease toward the main object as the sentence lands."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "left",
+            "moment": "Soft foley touch as left arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "left",
+          "rule": "noun",
+          "visual": "The main visual change lands on left."
+        }
+      ],
+      "wowFactor": "The visual shows left acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B049",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the BODMAS ladder and kitchen counter stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "gutterOpen",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the BODMAS ladder and kitchen counter stay on screen.",
+        "compositionEnd": "A pointer arrow glides left to right through a mixed row of operations.",
+        "elements": [
+          {
+            "id": "stage-b049",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrives on the word left.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "left"
+            }
+          },
+          {
+            "id": "label-b049",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on left and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "left"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "left"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of left."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcAway": "arcAway is a recurring signature move that gives the whole level a shared rhythm.",
+          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Factors and multiples",
+      "narration": "A factor is a number that divides another number exactly.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "gridExpansion",
+      "visuals": {
+        "description": "Twelve tiles gather in a tray and try to arrange themselves into rectangles.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On factor.",
+        "why": "Glide sideways to follow the new item entering."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "factor",
+            "moment": "Soft foley touch as factor arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "factor",
+          "rule": "noun",
+          "visual": "The main visual change lands on factor."
+        }
+      ],
+      "wowFactor": "The visual shows factor acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B050",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New stage: a tile workshop where numbers are built from rectangles."
+      },
+      "transitions": {
+        "in": {
+          "type": "gutterOpen",
+          "motivation": "New stage: a tile workshop where numbers are built from rectangles."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Twelve tiles gather in a tray and try to arrange themselves into rectangles.",
+        "elements": [
+          {
+            "id": "stage-b050",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrives on the word factor.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "factor"
+            }
+          },
+          {
+            "id": "label-b050",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on factor and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "factor"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "factor"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of factor."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold is a recurring signature move that gives the whole level a shared rhythm.",
+          "hingeShut": "hingeShut is a recurring signature move that gives the whole level a shared rhythm.",
+          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
+          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Factors and multiples",
+      "narration": "The factors of twelve are one, two, three, four, six and twelve.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "cardFan",
+      "visuals": {
+        "description": "The rectangles one by twelve, two by six and three by four slide out and the side lengths light up as factors.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On twelve.",
+        "why": "Shift focus onto the highlighted element."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "twelve",
+            "moment": "Soft foley touch as twelve arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "twelve",
+          "rule": "noun",
+          "visual": "The main visual change lands on twelve."
+        }
+      ],
+      "wowFactor": "The visual shows twelve acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B051",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the tile tray, number line and overlapping circles keep their positions"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "offsetWindow",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the tile tray, number line and overlapping circles keep their positions.",
+        "compositionEnd": "The rectangles one by twelve, two by six and three by four slide out and the side lengths light up as factors.",
+        "elements": [
+          {
+            "id": "stage-b051",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrives on the word twelve.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "twelve"
+            }
+          },
+          {
+            "id": "eq-b051",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on twelve and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "twelve"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "twelve"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of twelve."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull is a recurring signature move that gives the whole level a shared rhythm.",
+          "rubberRelease": "rubberRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
+          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
+          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Factors and multiples",
+      "narration": "A multiple is what you get when you multiply a number by whole numbers.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "routeTrace",
+      "visuals": {
+        "description": "A friendly frog on a number line hops in equal strides, leaving glowing landing pads.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "On multiple.",
+        "why": "Quick push when the key word is spoken."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "multiple",
+            "moment": "Soft foley touch as multiple arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "multiple",
+          "rule": "noun",
+          "visual": "The main visual change lands on multiple."
+        }
+      ],
+      "wowFactor": "The visual shows multiple acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B052",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Switch from rectangles to hops: multiples are stepping stones."
+      },
+      "transitions": {
+        "in": {
+          "type": "offsetWindow",
+          "motivation": "Switch from rectangles to hops: multiples are stepping stones."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "A friendly frog on a number line hops in equal strides, leaving glowing landing pads.",
+        "elements": [
+          {
+            "id": "stage-b052",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrives on the word multiple.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "multiple"
+            }
+          },
+          {
+            "id": "label-b052",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on multiple and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "multiple"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "multiple"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of multiple."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap is a recurring signature move that gives the whole level a shared rhythm.",
+          "stampRecoil": "stampRecoil is a recurring signature move that gives the whole level a shared rhythm.",
+          "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
+          "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    }
+  ]
+}
