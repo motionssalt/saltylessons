@@ -1,0 +1,1059 @@
+{
+  "continuity": {
+    "visualLanguage": "Clean pale #F4F5F7 studio stage shifting into dark #111114 contrast for the cancellation surprise.",
+    "motifs": "Two brass end frets, glowing wave arch, and luminous mint cancellation markers.",
+    "palette": "Pale #F4F5F7 base, dark #111114 focus stage, ink #151517, electricMint accent preset.",
+    "onScreen": "Short crisp wave labels above the mid band, zero overlapping captions in bottom 18%.",
+    "handoff": "Ends with glowing stationary crossover dots ready to be isolated by a finger touch in chunk 2."
+  },
+  "beats": [
+    {
+      "id": "B001",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "Pluck a guitar string in the center and the whole span blurs into a smooth glowing arch.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "focusMoment": null,
+      "recipe": "nodeWiring",
+      "visuals": {
+        "description": "Glowing arched string spans between two clean brass fret posts over a drifting pale canvas.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Move smoothly around guitar and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to guitar."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "originIris",
+          "motivation": "Enter beat B001 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B001 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "guitar",
+            "moment": "Subtle foley cue landing softly under guitar while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "guitar",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on guitar."
+        }
+      ],
+      "wowFactor": "The opening pluck blooms immediately across the stretched string with crisp mint harmonic glow.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic paleDrift stage frames the opening anchor for B001.",
+        "compositionEnd": "Glowing arched string spans between two clean brass fret posts over a drifting pale canvas.",
+        "elements": [
+          {
+            "id": "stage-b001",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on guitar.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "guitar"
+            }
+          },
+          {
+            "id": "label-b001",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after guitar.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "guitar"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "guitar"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on guitar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B002",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "Look closer at the two brass frets holding the ends completely still.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "focusMoment": "spotlightCone",
+      "recipe": "focusBrackets",
+      "visuals": {
+        "description": "Corner focus brackets lock cleanly around both stationary brass end frets while the grid breathes.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "Move smoothly around frets and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to frets."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B002 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "slide",
+          "motivation": "Hand continuity cleanly out of beat B002 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "frets",
+            "moment": "Subtle foley cue landing softly under frets while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "frets",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on frets."
+        }
+      ],
+      "wowFactor": "Tight spotlight brackets contrast the dead-still endpoints against the vibrating span.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic reactiveGrid stage frames the opening anchor for B002.",
+        "compositionEnd": "Corner focus brackets lock cleanly around both stationary brass end frets while the grid breathes.",
+        "elements": [
+          {
+            "id": "stage-b002",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on frets.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "frets"
+            }
+          },
+          {
+            "id": "label-b002",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after frets.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "frets"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "frets"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on frets."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B003",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "Those locked ends act like mirrors, bouncing every traveling wave straight back.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "focusMoment": null,
+      "recipe": "routeTrace",
+      "visuals": {
+        "description": "Route trace pulse shoots to the right brass fret and reflects symmetrically back leftward.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "Move smoothly around mirrors and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to mirrors."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "wipe",
+          "motivation": "Enter beat B003 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B003 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "mirrors",
+            "moment": "Subtle foley cue landing softly under mirrors while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "mirrors",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on mirrors."
+        }
+      ],
+      "wowFactor": "The reflection reads instantaneously like a ball rebounding cleanly off an immovable mirror.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic parallaxPlanes stage frames the opening anchor for B003.",
+        "compositionEnd": "Route trace pulse shoots to the right brass fret and reflects symmetrically back leftward.",
+        "elements": [
+          {
+            "id": "stage-b003",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on mirrors.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "mirrors"
+            }
+          },
+          {
+            "id": "label-b003",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after mirrors.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "mirrors"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "mirrors"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on mirrors."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B004",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "A wave moving right and its reflected twin moving left now occupy the very same string.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "depthFog",
+      "focusMoment": null,
+      "recipe": "splitLightDark",
+      "visuals": {
+        "description": "Two opposing wave tracks converge from left and right over soft layered depth fog.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Move smoothly around reflected and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "parallax"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to reflected."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B004 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "iris",
+          "motivation": "Hand continuity cleanly out of beat B004 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "reflected",
+            "moment": "Subtle foley cue landing softly under reflected while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "reflected",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on reflected."
+        }
+      ],
+      "wowFactor": "Dual-track symmetry visually sets up the collision between forward and reflected waves.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic depthFog stage frames the opening anchor for B004.",
+        "compositionEnd": "Two opposing wave tracks converge from left and right over soft layered depth fog.",
+        "elements": [
+          {
+            "id": "stage-b004",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on reflected.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "reflected"
+            }
+          },
+          {
+            "id": "label-b004",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after reflected.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "reflected"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "reflected"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on reflected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B005",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "When two crests arrive at the middle together, they stack to twice the original height.",
+      "emotion": "surprising",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "lightLeaks",
+      "focusMoment": "pulseRing",
+      "recipe": "metricCountUp",
+      "visuals": {
+        "description": "Constructive crests merge into a tall 2x glowing arch punctuated by an expanding pulse ring.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "Move smoothly around crests and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "overshoot"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to crests."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "wipe",
+          "motivation": "Enter beat B005 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B005 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "crests",
+            "moment": "Subtle foley cue landing softly under crests while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "crests",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on crests."
+        }
+      ],
+      "wowFactor": "Instant 2x metric pop makes superposition physically tangible at a glance.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic lightLeaks stage frames the opening anchor for B005.",
+        "compositionEnd": "Constructive crests merge into a tall 2x glowing arch punctuated by an expanding pulse ring.",
+        "elements": [
+          {
+            "id": "stage-b005",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on crests.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "crests"
+            }
+          },
+          {
+            "id": "label-b005",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after crests.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "crests"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "crests"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on crests."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B006",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "When a crest meets an equal trough, they cancel cleanly into flat rest.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "grainField",
+      "focusMoment": "vignetteClose",
+      "recipe": "barReorientation",
+      "visuals": {
+        "description": "Opposing peak and valley flatten cleanly into a crisp horizontal line under subtle vignette.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "Move smoothly around cancel and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "morph"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to cancel."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B006 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "slide",
+          "motivation": "Hand continuity cleanly out of beat B006 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "cancel",
+            "moment": "Subtle foley cue landing softly under cancel while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "cancel",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on cancel."
+        }
+      ],
+      "wowFactor": "Watching two huge waves erase each other to dead zero delivers a quiet aha beat.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic grainField stage frames the opening anchor for B006.",
+        "compositionEnd": "Opposing peak and valley flatten cleanly into a crisp horizontal line under subtle vignette.",
+        "elements": [
+          {
+            "id": "stage-b006",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on cancel.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "cancel"
+            }
+          },
+          {
+            "id": "label-b006",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after cancel.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "cancel"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "cancel"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on cancel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B007",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "Wait a second: some points cancel on every single beat of the cycle.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "focusMoment": "darkGlow",
+      "recipe": "luminousTag",
+      "visuals": {
+        "description": "Canvas plunges into #111114 dark stage while glowing mint node dots blaze along the flat string.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "Move smoothly around every and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to every."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "mask",
+          "motivation": "Enter beat B007 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B007 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "every",
+            "moment": "Subtle foley cue landing softly under every while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "every",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on every."
+        }
+      ],
+      "wowFactor": "Signature darkGlow focus reveal freezes the exact spots that never move during the entire cycle.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic darkStage stage frames the opening anchor for B007.",
+        "compositionEnd": "Canvas plunges into #111114 dark stage while glowing mint node dots blaze along the flat string.",
+        "elements": [
+          {
+            "id": "stage-b007",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on every.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "every"
+            }
+          },
+          {
+            "id": "label-b007",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after every.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "every"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "every"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on every."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B008",
+      "concept": "Two waves meet on a fixed string",
+      "narration": "While their neighbors swing wildly, those exact spots refuse to budge.",
+      "emotion": "reflective",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "geometricField",
+      "focusMoment": null,
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "Isolated stationary beads hover motionless while soft geometric neighbors swing vigorously around them.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "static"
+        ],
+        "when": "Move smoothly around budge and settle gently for reading.",
+        "why": "Guide eye directly onto the two waves meet on a fixed string anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to budge."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B008 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "wipe",
+          "motivation": "Hand continuity cleanly out of beat B008 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "budge",
+            "moment": "Subtle foley cue landing softly under budge while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "budge",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on budge."
+        }
+      ],
+      "wowFactor": "Calm lingering hold lets the paradox of motionless knots inside a live wave sink in.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic geometricField stage frames the opening anchor for B008.",
+        "compositionEnd": "Isolated stationary beads hover motionless while soft geometric neighbors swing vigorously around them.",
+        "elements": [
+          {
+            "id": "stage-b008",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on budge.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "budge"
+            }
+          },
+          {
+            "id": "label-b008",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after budge.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "budge"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "budge"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on budge."
+          }
+        ]
+      }
+    }
+  ]
+}
