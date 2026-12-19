@@ -1,40 +1,40 @@
 {
-  "draftRun": "50448328485",
-  "sceneSha256": "f9137c572510f7df924e588b099efd9bd0cfb0e28b743dd4c2f0df7153fec459",
-  "blueprintSha256": "731a905bb2bd1fda5c33ad64fe91cb2cb6bfc352d17e02527494fe79e6ab0588",
-  "previewSha256": "85476f94fa680b62caeda1ace15f91a5c46e2efa1e75f0ed6107d05867342062",
+  "draftRun": "50457313508",
+  "sceneSha256": "d727e682daf49c0d3fe2c49be462b223b9751d41d7225667e3c7d35e29d20355",
+  "blueprintSha256": "bc9164c63497e2992b8e20b4a0d7ed42c53da1d10eab4e11f911ac4ad6cefcb6",
+  "previewSha256": "a85a373a9f5903f9954aff47e65b4d5f98c51def4b3424b51b1eae48e38ec44b",
   "beats": {
     "B009": {
       "result": "matched",
-      "notes": "Second kite folds about the crease and settles; the notch on the folded wing is visible and reads. Staging is modest: the shape is small against a mostly empty canvas."
+      "notes": "Second kite unfolds from a flat sliver, opens to the full kite and settles; the notch on the left wing reads. Weak: the kite is small against a mostly empty canvas, so staging is modest."
     },
     "B010": {
       "result": "matched",
-      "notes": "Tips meet with a contact ring at closure only; the paper is clearly foreshortened mid-fold. Mid and end frames are almost identical, so little follow-through shows."
+      "notes": "Continuation holds: the beat starts on B009's end pose, then the kite folds and the tips meet with the marker ring at the tip. Weak: right half of the canvas stays empty."
     },
     "B011": {
       "result": "matched",
-      "notes": "Freeze before closing shows the notch overhanging the partner edge, the intended mismatch. The overhang is small at phone size."
+      "notes": "Continuation: folded kite stays, the lower edge closes with a visible corner. Weak: the start and end differ only by a small sliver, so the beat reads as a hold."
     },
     "B012": {
       "result": "matched",
-      "notes": "Notch ring marks the unpaired corner on the unfolded kite and stays legible. Layout repeats the previous beats, so visual variety is low."
+      "notes": "Scene change (shutterSplit): narrow sliver opens to the kite while the kinetic key word NOTCH slams in above it. The word is legible and does not overlap the shape. Strongest beat of the chunk."
     },
     "B013": {
       "result": "matched",
-      "notes": "Red measure line shows equal distance to different edges; the caption 'same distance, different edge' is legible and clear of the line."
+      "notes": "Matching-distance measure line crosses the kite and the label 'same distance, different edge' sits clear underneath. The red line passes over the notch edge slightly but stays readable."
     },
     "B014": {
       "result": "matched",
-      "notes": "Unpaired patch is labelled 'paper with no partner' and the label sits clear of the shape. Motion is plain after the fold."
+      "notes": "Continuation: full kite folds to the half triangle and the caption 'paper with no partner' appears with the patch marker. Clear. Weak: caption is small for 1080p."
     },
     "B015": {
       "result": "matched",
-      "notes": "'not a line of symmetry' verdict appears in terracotta beside the half kite. Strong clear text, but the frame is static from mid to end."
+      "notes": "Folded half stays on screen and the red phrase 'not a line of symmetry' is added at left, as a continuation should. Weak: the shape is off-centre with empty space to the right."
     },
     "B016": {
       "result": "matched",
-      "notes": "Matching kite and unpaired patch sit side by side with 'matches when folded' and 'unpaired patch' labels. A clear closing comparison, though the lower canvas stays empty."
+      "notes": "Scene change: closing comparison with kinetic WHOLE, matching kite outlined next to the unpaired patch with two labels. Legible, no overlaps. Weak: the bottom half of the canvas is empty."
     }
   }
 }

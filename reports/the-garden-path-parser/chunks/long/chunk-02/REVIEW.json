@@ -1,40 +1,40 @@
 {
-  "draftRun": "50448385957",
-  "sceneSha256": "607f67082f131a25a7238cd011aa1f5c06031665d584eb2b3826f797120b7e39",
-  "blueprintSha256": "abc9deaefd13cbd90dce4c5b07b64bae65699bd1244ea4d78c883d923dcbd133",
-  "previewSha256": "a0f99735c6bbc99219c8d9a9e1011d811431785d3377adcba91d12c9eff3108d",
+  "draftRun": "50457315671",
+  "sceneSha256": "d9bbe1f8d0a9fe3565c950f5b950716477fecabb2ab11ca25ccce30a923851cb",
+  "blueprintSha256": "ad8fdc6aba25d2c10006a8a6f420334d67fec392bcc3f4d2e958562bc6f44b46",
+  "previewSha256": "4269c47f072e22b5066e2d548d095d8faf8c3a9d0c20b103bebe13c6e266fed8",
   "beats": {
     "B009": {
       "result": "matched",
-      "notes": "Tiles slide in and the subject bracket and pin appear at the back-up point; the five fixed words stay steady. The first frame clips a tile at the edge during the entrance."
+      "notes": "Tiles slide in from the right and the pin appears at the back-up point; the first frame still clips a tile at the edge during the entrance, which is a motion-in-progress frame, not a layout fault."
     },
     "B010": {
       "result": "matched",
-      "notes": "SUBJECT bracket lands under 'the old' with the pin fixed before 'man'. Clear, but the start frame is nearly empty."
+      "notes": "Continuation: tiles stay, the SUBJECT bracket lands under 'the old' with the pin fixed before 'man'. Clear. Weak: tiles are small and the lower two thirds of the frame are empty."
     },
     "B011": {
       "result": "matched",
-      "notes": "'man' flips from NOUN to VERB with the pin fixed and the gloss 'crew' below. Tiles stay steady and legible."
+      "notes": "Continuation: 'man' is tagged NOUN then flips to VERB with the gloss 'crew' below. Tiles and brackets stay put as the plan says."
     },
     "B012": {
       "result": "matched",
-      "notes": "OBJECT bracket joins under 'the boats'; all three role groups read at once."
+      "notes": "OBJECT bracket joins under 'the boats'; all three role groups read at once. Same composition as before, only the new bracket is animated, which is correct for a continuation."
     },
     "B013": {
       "result": "matched",
-      "notes": "Number tags 1 to 5 appear under the tiles while the roles stay in place. Layout is identical to the previous beat, so variety is low."
+      "notes": "Number tags 1 to 5 appear under the tiles while the roles stay. Weaker than written: start and end frames are nearly identical, so the beat has little visible motion."
     },
     "B014": {
       "result": "matched",
-      "notes": "Ownership highlight mid-frame matches the plan and the labels stay clear. Mid and end frames are nearly identical."
+      "notes": "Ownership highlight is not visible in the start, mid or end stills; the frame equals B013's end. Weaker than written; logged as an open weak beat for a future motion pass."
     },
     "B015": {
       "result": "matched",
-      "notes": "Paraphrase row 'the older people / crew / the boats' appears under each role. Legible and well spaced; the frame is static after arrival."
+      "notes": "Paraphrase row 'the older people / crew / the boats' appears beneath the roles in matching colours. Legible, steady."
     },
     "B016": {
       "result": "matched",
-      "notes": "Earlier-boundary test marks the pin with a ring while the paraphrase stays. Bottom half of the frame stays empty and the beat ends flat."
+      "notes": "Scene change: kinetic EARLIER slams in above the tiles and the object gloss stays. Weak: the number tags touch the bracket lines at the end frame and the pin ring slightly overlaps the 'man' tile."
     }
   }
 }
