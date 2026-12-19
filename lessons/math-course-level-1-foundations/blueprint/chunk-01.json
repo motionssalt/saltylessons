@@ -170,10 +170,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On already.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -313,10 +313,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "push"
         ],
         "when": "On onwards.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -456,10 +456,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "push"
         ],
         "when": "On natural.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -885,10 +885,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On Minus.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1029,10 +1029,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On integers.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [

@@ -170,10 +170,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On eight.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -313,10 +313,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "push"
         ],
         "when": "On Odd.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -456,10 +456,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "push"
         ],
         "when": "On seven.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -743,10 +743,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pull"
         ],
         "when": "On eleven.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -885,10 +885,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "pull"
         ],
         "when": "On composite.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1028,10 +1028,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "pull"
         ],
         "when": "On ten.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1313,10 +1313,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On decimal.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [

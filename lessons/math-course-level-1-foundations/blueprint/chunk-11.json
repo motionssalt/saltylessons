@@ -171,10 +171,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On percent.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -457,10 +457,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "punchIn"
         ],
         "when": "On class.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -600,10 +600,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "punchIn"
         ],
         "when": "On ten.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -744,10 +744,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "punchIn"
         ],
         "when": "On simplifies.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -886,10 +886,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "punchIn"
         ],
         "when": "On order.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1029,10 +1029,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "punchIn"
         ],
         "when": "On girls.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1314,10 +1314,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On half.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1457,10 +1457,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "pan"
         ],
         "when": "On recipes.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [

@@ -30,18 +30,18 @@ So every number you will ever meet belongs to a family, and knowing the family t
 
 There are four fundamental operations.
 Addition means combining quantities.
-### Step: Add five and three
+<!-- step: Add five and three -->
 Five plus three.
 Put five and three together and you get eight.
 Subtraction means taking away.
-### Step: Subtract four from nine
+<!-- step: Subtract four from nine -->
 Nine minus four.
 Take four away from nine and five are left.
 Multiplication is repeated addition.
 ### Step: Multiply four by three
 Four times three means four plus four plus four, and that makes twelve.
 Division means sharing or grouping equally.
-### Step: Divide twelve by three
+<!-- step: Divide twelve by three -->
 Twelve divided by three.
 Share twelve into three equal groups and each group holds four.
 Four operations, and every calculation in mathematics is built from them.
@@ -93,7 +93,7 @@ An improper fraction has a top bigger than the bottom, like seven quarters.
 A mixed fraction has a whole part and a fraction part, like one and three quarters.
 Equivalent fractions have the same value.
 One half equals two quarters equals three sixths.
-### Step: Add fractions with the same denominator
+<!-- step: Add fractions with the same denominator -->
 One quarter plus two quarters.
 The pieces are the same size, so just add the tops.
 The answer is three quarters.
@@ -103,7 +103,7 @@ The pieces are different sizes, so first make them match.
 The lowest common multiple of two and three is six.
 One half becomes three sixths, and one third becomes two sixths.
 Three sixths plus two sixths is five sixths.
-### Step: Subtract fractions
+<!-- step: Subtract fractions -->
 Three quarters minus one quarter is two quarters, which simplifies to one half.
 ### Step: Multiply fractions
 Two thirds times three quarters.
@@ -122,7 +122,7 @@ Decimals are another way to write parts of a whole, using a decimal point.
 Zero point five is one half.
 Zero point two five is one quarter.
 Zero point seven five is three quarters.
-### Step: Add and subtract decimals
+<!-- step: Add and subtract decimals -->
 Two point five plus one point three is three point eight.
 Five point eight minus two point three is three point five.
 ### Step: Multiply and divide decimals
@@ -140,7 +140,7 @@ Twenty percent means twenty over one hundred.
 Multiply that by two hundred and you get forty.
 So twenty percent of two hundred is forty.
 One hundred percent would be the whole two hundred, and twenty percent is one fifth of it.
-### Step: Convert fractions and decimals to percentages
+<!-- step: Convert fractions and decimals to percentages -->
 One half times one hundred is fifty percent.
 Zero point seven five times one hundred is seventy-five percent.
 

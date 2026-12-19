@@ -171,10 +171,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pull"
         ],
         "when": "On round.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -314,10 +314,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "pull"
         ],
         "when": "On below.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -600,10 +600,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "zoom"
         ],
         "when": "On forty.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -743,10 +743,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "zoom"
         ],
         "when": "On decimal.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -885,10 +885,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "zoom"
         ],
         "when": "On completes.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1028,10 +1028,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "zoom"
         ],
         "when": "On foundations.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [

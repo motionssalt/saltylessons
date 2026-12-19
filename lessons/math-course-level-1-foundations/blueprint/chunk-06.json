@@ -171,10 +171,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On call.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -314,10 +314,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On twelve.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -457,10 +457,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "tilt"
         ],
         "when": "On eighteen.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -600,10 +600,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "tilt"
         ],
         "when": "On six.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -885,10 +885,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "rackFocus"
         ],
         "when": "On call.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1028,10 +1028,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "rackFocus"
         ],
         "when": "On sixteen.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1171,10 +1171,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "rackFocus"
         ],
         "when": "On eighteen.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1315,10 +1315,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "rackFocus"
         ],
         "when": "On twelve.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [

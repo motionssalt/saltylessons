@@ -15,62 +15,62 @@
     {
       "id": "chunk-01",
       "mdSha256": "741586e07df72e2436f403616413be76da5ca48ed691a938a6c383330c52a337",
-      "jsonSha256": "993a6f015baea8a8f82e3c8af3aaabf529ab27900dd013a7c7ae65041ca79ebf"
+      "jsonSha256": "08d158fea878b1430e95c78681e45298b3b908566f179e89ac9ba18235c129f6"
     },
     {
       "id": "chunk-02",
       "mdSha256": "875151e8f6844501157ef6d1b245aed65350973eb7de27d3f0fc3c78a455941e",
-      "jsonSha256": "c730847809735287b350aeb4530e4c871ed9a7b7abd64ed7511bef09a1904e8a"
+      "jsonSha256": "c114fd376251db28fbba43211a9774bd46e47d99e1ba75e284ebb0332fe75562"
     },
     {
       "id": "chunk-03",
       "mdSha256": "adc37af3a0b3f28aa45aeb7aa59b890fcabc2a0b35963272847723b910d09335",
-      "jsonSha256": "ca9ce5535b1fff0d0e3a20f91c7b857f75327623ea8dc511a13a9a064af98883"
+      "jsonSha256": "f2d0120102fa195e11c8406ee049ad4f3604305528d504c7a6ca57e15214b0a2"
     },
     {
       "id": "chunk-04",
       "mdSha256": "34605d70140ba6929e0bc9e48dddd42eb3ef891ff1ed503551d1fc5eb2e18255",
-      "jsonSha256": "450ce975049e535433653cda174ab2aedefdc7c818960f3ba277ebafd51a12f5"
+      "jsonSha256": "c6cf40a532b813687e8ed080765a15ba1fe02330bb3415952fa28e9b01f60783"
     },
     {
       "id": "chunk-05",
       "mdSha256": "ba73b0f99ab57fed7303b2599a4cb82a814ec3db2f2a499daccc814c92c9a4cf",
-      "jsonSha256": "0eb37f484cbdf5ac89ca95668890d3161785a6f950ce88b78ce2c2c6d4858d24"
+      "jsonSha256": "d8a3f27f2c9e8cd3826400b6bd26eaf6d204e32a023119ccb98c8e5843572ad1"
     },
     {
       "id": "chunk-06",
       "mdSha256": "f2efee353eac28021ab8afd7313a436dee1736a592e68feaff2c0c46b349ee1e",
-      "jsonSha256": "b0b99e82804d149b8a4dcef03f6528fe5bfb3a9d9aa663fa282ab893a467274f"
+      "jsonSha256": "870a01956ced42006083f5d1edf61af86878d81841fd0266fdf1dc96237619a9"
     },
     {
       "id": "chunk-07",
       "mdSha256": "b772e301081dacd6370ab264fb8c6046f561280969488227fb66d1f7c714ce43",
-      "jsonSha256": "0564ff3f838477bbb620ef832b3355a637f78503dea440d80647e6f7a22e3ba4"
+      "jsonSha256": "f5cfa8aa66ec0ec053f715e8433141682ea8dc31273e8c30078dbcc5e7be4763"
     },
     {
       "id": "chunk-08",
       "mdSha256": "3ed81efb0edaa1333a2bd967dbfa249ed956f51288d7856d485a1890f343bc4e",
-      "jsonSha256": "8bf39416c7d938f850f75cdf1661baae6e71500c80e1f746fe9ba01ea71a430f"
+      "jsonSha256": "ad44a9c147538ed4fc69717c55bf64453a33aa7084d4ee14c3f03277517001c2"
     },
     {
       "id": "chunk-09",
       "mdSha256": "e4d0103146b924f2255f68aed230bf82ec8700cde3477526f083659c4b982e87",
-      "jsonSha256": "d6b30319444e3dc8fd10142671629a191c2d08832cc2798bb4ba156713aabc2f"
+      "jsonSha256": "6e0d1a27a8d9c44022e5f4e893b3228d536aec1738005915efccf8261f2412cf"
     },
     {
       "id": "chunk-10",
       "mdSha256": "174c14ef2e0a0397b899df95c674877f998ff5d1530786cf55f31ed6fef0dbf5",
-      "jsonSha256": "819ad20d5829f68a4ba87780f0acfe0d55f17511848f6031fd3a41392d309690"
+      "jsonSha256": "9a0e28ad793d50f759cb667999cc309dfd7d9242b18046fe499a5971042662fe"
     },
     {
       "id": "chunk-11",
       "mdSha256": "c87ce31e39d6cc78cccb9a3ea81e94818becc7448d6807f1c657c7ece6504a3d",
-      "jsonSha256": "118296bbb98796445057d654c55474b9d4625bee30166ec1976f857c3adadf7e"
+      "jsonSha256": "c540df81e6569d43a7f2b103f47a31c3b58dbb810c8a7306978e872868fa5250"
     },
     {
       "id": "chunk-12",
       "mdSha256": "e19a0e932fd2e3b90980033c1e5cc06385fba09f5fc6e3138308d7920ece5c90",
-      "jsonSha256": "2ff0c87b063e0b8d0ee2dbd81f34dcfd88d2534e2857e111c3c45f45a6aabc6e"
+      "jsonSha256": "c9db40af2c869ccde76c6c2f7cabf5665a6cfc31c0e0cd0c15d8b6641995f422"
     }
   ],
   "beats": [
@@ -237,10 +237,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On already.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -380,10 +380,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "push"
         ],
         "when": "On onwards.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -523,10 +523,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "push"
         ],
         "when": "On natural.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -952,10 +952,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On Minus.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1096,10 +1096,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On integers.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1380,10 +1380,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On eight.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1523,10 +1523,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "push"
         ],
         "when": "On Odd.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1666,10 +1666,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "push"
         ],
         "when": "On seven.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1953,10 +1953,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pull"
         ],
         "when": "On eleven.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -2095,10 +2095,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "pull"
         ],
         "when": "On composite.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -2238,10 +2238,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "pull"
         ],
         "when": "On ten.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -2523,10 +2523,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On decimal.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -2809,10 +2809,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "rackFocus"
         ],
         "when": "On halves.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -3096,10 +3096,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pull"
         ],
         "when": "On famous.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -3524,10 +3524,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "zoom"
         ],
         "when": "On combining.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -3666,10 +3666,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "zoom"
         ],
         "when": "On plus.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -3810,10 +3810,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "zoom"
         ],
         "when": "On eight.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -4095,10 +4095,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "punchIn"
         ],
         "when": "On minus.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -4238,10 +4238,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "punchIn"
         ],
         "when": "On five.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -4525,10 +4525,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "follow"
         ],
         "when": "On twelve.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -4809,10 +4809,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On divided.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -4953,10 +4953,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "push"
         ],
         "when": "On groups.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -5095,10 +5095,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "push"
         ],
         "when": "On calculation.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -5382,10 +5382,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pull"
         ],
         "when": "On BODMAS.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -5524,10 +5524,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "pull"
         ],
         "when": "On brackets.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -5667,10 +5667,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "pull"
         ],
         "when": "On orders.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -5810,10 +5810,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "pull"
         ],
         "when": "On subtraction.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -6096,10 +6096,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On Multiplication.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -6238,10 +6238,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "pan"
         ],
         "when": "On add.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -6382,10 +6382,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "pan"
         ],
         "when": "On sixteen.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -6524,10 +6524,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pan"
         ],
         "when": "On answer.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -6810,10 +6810,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "follow"
         ],
         "when": "On equal.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -6953,10 +6953,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "follow"
         ],
         "when": "On left.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -7238,10 +7238,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On twelve.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -7524,10 +7524,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "punchIn"
         ],
         "when": "On twenty.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -7810,10 +7810,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On call.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -7953,10 +7953,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On twelve.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -8096,10 +8096,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "tilt"
         ],
         "when": "On eighteen.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -8239,10 +8239,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "tilt"
         ],
         "when": "On six.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -8524,10 +8524,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "rackFocus"
         ],
         "when": "On call.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -8667,10 +8667,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "rackFocus"
         ],
         "when": "On sixteen.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -8810,10 +8810,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "rackFocus"
         ],
         "when": "On eighteen.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -8954,10 +8954,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "rackFocus"
         ],
         "when": "On twelve.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -9239,10 +9239,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "zoom"
         ],
         "when": "On quarters.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -9381,10 +9381,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "zoom"
         ],
         "when": "On numerator.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -9524,10 +9524,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "zoom"
         ],
         "when": "On denominator.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -9810,10 +9810,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "punchIn"
         ],
         "when": "On improper.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -9953,10 +9953,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "punchIn"
         ],
         "when": "On mixed.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -10096,10 +10096,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "punchIn"
         ],
         "when": "On Equivalent.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -10240,10 +10240,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "punchIn"
         ],
         "when": "On sixths.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -10524,10 +10524,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "push"
         ],
         "when": "On tops.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -10667,10 +10667,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "push"
         ],
         "when": "On three.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -10953,10 +10953,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "punchIn"
         ],
         "when": "On different.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -11096,10 +11096,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "punchIn"
         ],
         "when": "On six.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -11239,10 +11239,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "punchIn"
         ],
         "when": "On sixths.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -11383,10 +11383,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "punchIn"
         ],
         "when": "On five.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -11810,10 +11810,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On tops.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -11953,10 +11953,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "pan"
         ],
         "when": "On bottoms.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -12097,10 +12097,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "pan"
         ],
         "when": "On simplifies.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -12383,10 +12383,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On flip.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -12525,10 +12525,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On quarters.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -12668,10 +12668,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "tilt"
         ],
         "when": "On sixths.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -12953,10 +12953,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On five.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -13096,10 +13096,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "pan"
         ],
         "when": "On quarter.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -13239,10 +13239,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "pan"
         ],
         "when": "On three.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -13525,10 +13525,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On minus.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -13811,10 +13811,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "zoom"
         ],
         "when": "On divided.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -13954,10 +13954,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "zoom"
         ],
         "when": "On line.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -14239,10 +14239,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "rackFocus"
         ],
         "when": "On symbol.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -14382,10 +14382,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "rackFocus"
         ],
         "when": "On divide.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -14669,10 +14669,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On forty.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -14811,10 +14811,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On percent.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -14955,10 +14955,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "tilt"
         ],
         "when": "On fifth.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -15239,10 +15239,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On percent.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -15525,10 +15525,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "punchIn"
         ],
         "when": "On class.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -15668,10 +15668,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "punchIn"
         ],
         "when": "On ten.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -15812,10 +15812,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "punchIn"
         ],
         "when": "On simplifies.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -15954,10 +15954,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "punchIn"
         ],
         "when": "On order.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -16097,10 +16097,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "punchIn"
         ],
         "when": "On girls.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -16382,10 +16382,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "pan"
         ],
         "when": "On half.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -16525,10 +16525,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "pan"
         ],
         "when": "On recipes.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -16811,10 +16811,10 @@
       },
       "camera": {
         "moves": [
-          "tilt"
+          "pull"
         ],
         "when": "On round.",
-        "why": "Tilt gently to follow the rising shape."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -16954,10 +16954,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "pull"
         ],
         "when": "On below.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -17240,10 +17240,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "zoom"
         ],
         "when": "On forty.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -17383,10 +17383,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "zoom"
         ],
         "when": "On decimal.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -17525,10 +17525,10 @@
       },
       "camera": {
         "moves": [
-          "rackFocus"
+          "zoom"
         ],
         "when": "On completes.",
-        "why": "Shift focus onto the highlighted element."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -17668,10 +17668,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "zoom"
         ],
         "when": "On foundations.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [

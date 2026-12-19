@@ -171,10 +171,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "zoom"
         ],
         "when": "On divided.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -314,10 +314,10 @@
       },
       "camera": {
         "moves": [
-          "pan"
+          "zoom"
         ],
         "when": "On line.",
-        "why": "Glide sideways to follow the new item entering."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -599,10 +599,10 @@
       },
       "camera": {
         "moves": [
-          "punchIn"
+          "rackFocus"
         ],
         "when": "On symbol.",
-        "why": "Quick push when the key word is spoken."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -742,10 +742,10 @@
       },
       "camera": {
         "moves": [
-          "pull"
+          "rackFocus"
         ],
         "when": "On divide.",
-        "why": "Back away to show the full arrangement."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1029,10 +1029,10 @@
       },
       "camera": {
         "moves": [
-          "follow"
+          "tilt"
         ],
         "when": "On forty.",
-        "why": "Follow the moving object across the frame."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1171,10 +1171,10 @@
       },
       "camera": {
         "moves": [
-          "zoom"
+          "tilt"
         ],
         "when": "On percent.",
-        "why": "Slow zoom into the detail being named."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
@@ -1315,10 +1315,10 @@
       },
       "camera": {
         "moves": [
-          "push"
+          "tilt"
         ],
         "when": "On fifth.",
-        "why": "Ease toward the main object as the sentence lands."
+        "why": "Holds the scene camera move so the shot stays continuous across this continuation."
       },
       "motion": {
         "techniques": [
