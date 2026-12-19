@@ -27,7 +27,7 @@ export function SyntaxRail({a={},s={},w,h}) {
   return <g data-syntax-phase={phase}>
     <g data-word-rail="fixed" opacity={phase===0?p:1}>
       {WORDS.map((word,i)=><g key={i}>
-        <rect x={x(i)-cell/2} y={y-79} width={cell} height={133} rx={18} fill={theme.bg} stroke={theme.ink} strokeOpacity={.28} strokeWidth={4}/>
+        <rect x={x(i)-cell/2} y={y-79} width={cell} height={133} rx={18} fill={theme.surface} stroke={theme.ink} strokeOpacity={.28} strokeWidth={4}/>
         {text(word,x(i),y+11,wordSize)}
       </g>)}
     </g>
@@ -43,7 +43,7 @@ export function SyntaxRail({a={},s={},w,h}) {
     {phase===6&&active(pin)}
     {phase===7&&<g>
       {pin}
-      <g transform={`rotate(${p*8} ${pinX} ${bracketY})`}>
+      <g transform={`rotate(${-p*6} ${pinX} ${bracketY})`}>
         {bracket(left,pinX,bracketY)}
         <circle cx={pinX} cy={bracketY} r={8} fill={theme.teal}/>
       </g>

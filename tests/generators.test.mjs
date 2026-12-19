@@ -164,5 +164,6 @@ test('syntax rail keeps all five word coordinates during prediction and latch mo
   }
   assert.match(sample(1,1),/>NOUN</);
   assert.match(sample(4,1),/>NO VERB</);
-  assert.match(sample(7,1),/rotate\(8 /);
+  assert.match(sample(7,1),/rotate\(-6 /);
+  assert.match(sample(0,1),/fill="#F3F0E8"/, 'word tiles must use the surface card colour, not an undefined token');
 });

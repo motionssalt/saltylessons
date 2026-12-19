@@ -4,6 +4,7 @@ export const TOKENS = {
   light: {
     name: 'light',
     navy: '#FAF7F2',      // --bg-canvas  warm cream paper, never #FFFFFF
+    bg: '#FAF7F2',        // alias of navy (canvas) for halos and knock-out fills
     navyDeep: '#F4F0E8',  // vignette edge
     glow: '#FDFBF6',      // vignette centre
     dot: '#E2DFD7',       // --bg-grid-dot
@@ -19,17 +20,17 @@ export const TOKENS = {
     surface2: '#EAE6DC',
     shadowInk: '#B9B1A0',
     tealSoft: '#7F96F2', tealFill: '#DDE3FB', tealFillDark: '#CBD4F8',
-    goldFill: '#FADFD2', goldFillDark: '#F4C9B5',
+    goldFill: '#FADFD2', goldFillDark: '#F4C9B5', roseFill: '#F8D9D4',
     tint: 'rgba(231,94,46,0.14)',
     cardShadow: '#D8D3C8',
     isLight: true,
   },
   dark: {
     name: 'dark',
-    navy: '#0c1223', navyDeep: '#080d1a', glow: '#162242', dot: '#273756', ink: '#f6f8ff',
+    bg: '#0c1223', navy: '#0c1223', navyDeep: '#080d1a', glow: '#162242', dot: '#273756', ink: '#f6f8ff',
     teal: '#54e3cb', gold: '#ffd166', goldText: '#ffd166', rose: '#ff6b8b', green: '#54e3cb',
     line: '#273756', muted: '#8da2c9', surface: '#10182b', surface2: '#121b33', shadowInk: '#050812',
-    tealSoft: '#9ef7e8', tealFill: '#1e4d47', tealFillDark: '#173a36', goldFill: '#3a2f15', goldFillDark: '#2c2410',
+    tealSoft: '#9ef7e8', tealFill: '#1e4d47', tealFillDark: '#173a36', goldFill: '#3a2f15', goldFillDark: '#2c2410', roseFill: '#3a1c26',
     tint: 'rgba(255,209,102,0.14)', cardShadow: '#050812', isLight: false,
   },
 };

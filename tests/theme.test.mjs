@@ -28,3 +28,12 @@ test('applyTheme switches the shared object; light is the default', () => {
 test('phone floors', () => {
   assert.ok(FLOORS.minText >= 26 && FLOORS.minStroke >= 2.5 && FLOORS.safeBottom >= 0.18 && FLOORS.maxGroups <= 6);
 });
+
+test('every theme.<key> read by the engine exists in both themes (undefined fills render black)', async () => {
+  const {readdirSync, readFileSync} = await import('node:fs');
+  const used = new Set();
+  for (const f of readdirSync(new URL('../engine/', import.meta.url)).filter((n) => /\.(jsx|mjs)$/.test(n))) {
+    for (const m of readFileSync(new URL(`../engine/${f}`, import.meta.url), 'utf8').matchAll(/\btheme\.(?!mjs\b)([A-Za-z0-9_]+)/g)) used.add(m[1]);
+  }
+  for (const key of used) for (const name of ['light', 'dark']) assert.ok(key in TOKENS[name], `theme.${key} is used by the engine but missing from the ${name} theme`);
+});
