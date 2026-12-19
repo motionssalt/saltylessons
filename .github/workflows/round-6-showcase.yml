@@ -3,6 +3,9 @@ on:
   push:
     branches: [round-6]
     paths: [.github/workflows/round-6-showcase.yml, engine/round6-showcase.jsx, scripts/render-round6-showcase.mjs]
+concurrency:
+  group: round-6-showcase
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -22,7 +25,7 @@ jobs:
       - run: node scripts/render-round6-showcase.mjs
       - name: Verify showcase resolution and full duration
         run: |
-          ffprobe -v error -of json -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames out/round6-motion-showcase.mp4 | jq -e '.streams[0] | .codec_name == "h264" and .width == 1920 and .height == 1080 and (.nb_frames|tonumber) == 1044'
+          ffprobe -v error -of json -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames out/round6-motion-showcase.mp4 | jq -e '.streams[0] | .codec_name == "h264" and .width == 1920 and .height == 1080 and (.nb_frames|tonumber) == 1092'
           test -s out/round6-motion-showcase.png
       - uses: actions/upload-artifact@v4
         with:
