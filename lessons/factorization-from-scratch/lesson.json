@@ -617,7 +617,7 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.11,
+              "y": 0.09,
               "w": 0.74,
               "h": 0.105
             },
@@ -639,13 +639,13 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.275,
+              "y": 0.21,
               "w": 0.74,
-              "h": 0.26
+              "h": 0.39
             },
-            "enacts": "The arithmetic tiles travel in arcs and reverse their reading order.",
+            "enacts": "A matte vinyl disc spins backward behind the arithmetic tiles as they arc and reverse from 3 × 4 = 12 to 12 = 4 × 3.",
             "sfx": "none",
-            "gen": "tiles",
+            "gen": "rewind",
             "props": {
               "tiles": [
                 "3",
@@ -663,7 +663,9 @@
               ]
             },
             "init": {
-              "show": 0
+              "show": 0,
+              "swap": 0,
+              "spin": 0
             },
             "keys": [
               {
@@ -684,10 +686,12 @@
                   "rule": "count"
                 },
                 "set": {
-                  "swap": 1
+                  "swap": 1,
+                  "spin": -330
                 },
-                "dur": 0.8,
-                "ease": "editorial"
+                "dur": 0.95,
+                "ease": "editorial",
+                "sfx": "paper"
               },
               {
                 "cue": {
@@ -712,7 +716,7 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.63,
+              "y": 0.64,
               "w": 0.74,
               "h": 0.105
             },
@@ -886,8 +890,7 @@
             "actions": [
               0,
               1,
-              2,
-              3
+              2
             ],
             "delivery": "explain",
             "prePause": 0.3,
@@ -906,44 +909,30 @@
               "rule": "noun"
             },
             "pos": {
-              "x": 0.13,
-              "y": 0.22,
-              "w": 0.74,
-              "h": 0.17
+              "x": 0.11,
+              "y": 0.095,
+              "w": 0.78,
+              "h": 0.465
             },
-            "enacts": "Highlighter moves among coefficient, variable and constant.",
+            "enacts": "Role labels appear beneath 3x + 5, then apple-shaped 2x and 3x merge into 5x while apple 2x and pear 3y bounce apart with a rose cross.",
             "sfx": "none",
-            "gen": "tiles",
-            "props": {
-              "tiles": [
-                "3",
-                "x",
-                "+",
-                "5"
-              ]
-            },
+            "gen": "liketerms",
+            "props": {},
             "init": {
-              "show": 0
+              "hl": -1,
+              "roles": 0,
+              "merge": 0,
+              "repel": 0
             },
             "keys": [
-              {
-                "cue": {
-                  "word": "in",
-                  "rule": "count"
-                },
-                "set": {
-                  "show": 4
-                },
-                "dur": 0.55,
-                "ease": "editorial"
-              },
               {
                 "cue": {
                   "word": "coefficient",
                   "rule": "count"
                 },
                 "set": {
-                  "hl": 0
+                  "hl": 0,
+                  "roles": 1
                 },
                 "dur": 0.55,
                 "ease": "editorial",
@@ -970,27 +959,32 @@
                 },
                 "dur": 0.55,
                 "ease": "editorial"
+              },
+              {
+                "cue": {
+                  "word": "apples",
+                  "rule": "count"
+                },
+                "set": {
+                  "merge": 1
+                },
+                "dur": 0.95,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "cannot",
+                  "rule": "count"
+                },
+                "set": {
+                  "repel": 1
+                },
+                "dur": 0.9,
+                "ease": "editorial",
+                "sfx": "wrong"
               }
             ]
-          },
-          {
-            "kind": "equation",
-            "beatId": "B006",
-            "cue": {
-              "word": "coefficient",
-              "rule": "noun"
-            },
-            "pos": {
-              "x": 0.13,
-              "y": 0.47,
-              "w": 0.74,
-              "h": 0.118
-            },
-            "enacts": "Writes \\text{coefficient}\\quad\\text{variable}\\quad\\text{constant} in a fixed, readable row.",
-            "sfx": "none",
-            "tex": "\\text{coefficient}\\quad\\text{variable}\\quad\\text{constant}",
-            "steady": true,
-            "color": "ink"
           },
           {
             "kind": "equation",
@@ -1001,15 +995,15 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.59,
+              "y": 0.575,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.11
             },
-            "enacts": "Writes 2x+3x=5x in a fixed, readable row.",
+            "enacts": "Writes 2x + 3x = 5x cleanly beneath the merging apple pair.",
             "sfx": "pop",
             "tex": "2x+3x=5x",
             "steady": true,
-            "color": "ink"
+            "color": "teal"
           },
           {
             "kind": "equation",
@@ -1022,9 +1016,9 @@
               "x": 0.13,
               "y": 0.695,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.11
             },
-            "enacts": "Writes 2x+3y\\ne5xy in a fixed, readable row.",
+            "enacts": "Writes 2x + 3y ≠ 5xy beneath the repelling unlike pair.",
             "sfx": "wrong",
             "tex": "2x+3y\\ne5xy",
             "steady": true,
@@ -1271,79 +1265,18 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.16,
+              "y": 0.125,
               "w": 0.74,
-              "h": 0.43
+              "h": 0.4
             },
-            "enacts": "The disjoint areas reassemble, open on expansion, then close back into a single rectangle.",
+            "enacts": "A silk terracotta ribbon and bow wrap the 2x and 6 parcels together, untie to unwrap on expansion, and re-tie on factorization.",
             "sfx": "none",
-            "gen": "layoutmorph",
+            "gen": "giftwrap",
             "props": {
-              "pieces": [
-                {
-                  "a": {
-                    "x": 0,
-                    "y": 0,
-                    "w": 4,
-                    "h": 2
-                  },
-                  "b": {
-                    "x": 0,
-                    "y": 0,
-                    "w": 4,
-                    "h": 2
-                  },
-                  "label": "2x",
-                  "color": "teal"
-                },
-                {
-                  "a": {
-                    "x": 5.2,
-                    "y": 0,
-                    "w": 3,
-                    "h": 2
-                  },
-                  "b": {
-                    "x": 4,
-                    "y": 0,
-                    "w": 3,
-                    "h": 2
-                  },
-                  "label": "6",
-                  "color": "gold"
-                }
-              ],
-              "dims": [
-                {
-                  "to": [
-                    7,
-                    0
-                  ],
-                  "side": "top",
-                  "text": "x + 3",
-                  "from": [
-                    0,
-                    0
-                  ]
-                },
-                {
-                  "to": [
-                    7,
-                    2
-                  ],
-                  "side": "right",
-                  "text": "2",
-                  "from": [
-                    7,
-                    0
-                  ]
-                }
-              ]
+              "variant": "area"
             },
             "init": {
-              "m": 0,
-              "show": 2,
-              "dims": 0
+              "wrap": 0.25
             },
             "keys": [
               {
@@ -1352,10 +1285,9 @@
                   "rule": "count"
                 },
                 "set": {
-                  "m": 1,
-                  "dims": 1
+                  "wrap": 1
                 },
-                "dur": 0.55,
+                "dur": 0.85,
                 "ease": "editorial",
                 "sfx": "paper"
               },
@@ -1365,10 +1297,9 @@
                   "rule": "count"
                 },
                 "set": {
-                  "m": 0,
-                  "dims": 0
+                  "wrap": 0
                 },
-                "dur": 0.55,
+                "dur": 0.8,
                 "ease": "editorial",
                 "sfx": "hit"
               },
@@ -1378,10 +1309,9 @@
                   "rule": "count"
                 },
                 "set": {
-                  "m": 1,
-                  "dims": 1
+                  "wrap": 1
                 },
-                "dur": 0.55,
+                "dur": 0.85,
                 "ease": "editorial",
                 "sfx": "chime"
               }
@@ -1397,11 +1327,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.59,
+              "y": 0.555,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.11
             },
-            "enacts": "Writes 2x+6=2(x+3) in a fixed, readable row.",
+            "enacts": "Writes 2x + 6 = 2(x + 3) steady beneath the ribbon parcel.",
             "sfx": "none",
             "tex": "2x+6=2(x+3)",
             "steady": true,
@@ -1416,7 +1346,7 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.71,
+              "y": 0.69,
               "w": 0.74,
               "h": 0.105
             },
@@ -2916,9 +2846,7 @@
               0,
               1,
               2,
-              3,
-              4,
-              5
+              3
             ],
             "delivery": "hard_step",
             "prePause": 0.3,
@@ -2930,23 +2858,65 @@
         ],
         "actions": [
           {
-            "kind": "equation",
+            "kind": "visual",
             "beatId": "B018",
             "cue": {
               "word": "two",
               "rule": "noun"
             },
             "pos": {
-              "x": 0.13,
-              "y": 0.11,
-              "w": 0.74,
-              "h": 0.118
+              "x": 0.11,
+              "y": 0.085,
+              "w": 0.78,
+              "h": 0.335
             },
-            "enacts": "Writes 2x^2+7x+3 in a fixed, readable row.",
+            "enacts": "Scissors snip the 7x tile into 6x + x, brackets group the two pairs, and matching (x + 3) pills glow cobalt.",
             "sfx": "none",
-            "tex": "2x^2+7x+3",
-            "steady": true,
-            "color": "ink"
+            "gen": "tilesplit",
+            "props": {},
+            "init": {
+              "snip": 0,
+              "group": 0,
+              "factor": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "split",
+                  "rule": "count"
+                },
+                "set": {
+                  "snip": 1
+                },
+                "dur": 0.9,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "group",
+                  "rule": "count"
+                },
+                "set": {
+                  "group": 1
+                },
+                "dur": 0.7,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "gives",
+                  "rule": "count"
+                },
+                "set": {
+                  "factor": 1
+                },
+                "dur": 0.75,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ]
           },
           {
             "kind": "equation",
@@ -2957,51 +2927,13 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.23,
+              "y": 0.435,
               "w": 0.74,
               "h": 0.118
             },
-            "enacts": "Writes 2\\times3=6,\\quad 6+1=7 in a fixed, readable row.",
+            "enacts": "Writes the AC product and sum pair beneath the tiles.",
             "sfx": "tick",
             "tex": "2\\times3=6,\\quad 6+1=7",
-            "steady": true,
-            "color": "ink"
-          },
-          {
-            "kind": "equation",
-            "beatId": "B018",
-            "cue": {
-              "word": "split",
-              "rule": "noun"
-            },
-            "pos": {
-              "x": 0.13,
-              "y": 0.35,
-              "w": 0.74,
-              "h": 0.118
-            },
-            "enacts": "Writes 2x^2+6x+x+3 in a fixed, readable row.",
-            "sfx": "pop",
-            "tex": "2x^2+6x+x+3",
-            "steady": true,
-            "color": "ink"
-          },
-          {
-            "kind": "equation",
-            "beatId": "B018",
-            "cue": {
-              "word": "group",
-              "rule": "noun"
-            },
-            "pos": {
-              "x": 0.13,
-              "y": 0.47,
-              "w": 0.74,
-              "h": 0.118
-            },
-            "enacts": "Writes (2x^2+6x)+(x+3) in a fixed, readable row.",
-            "sfx": "none",
-            "tex": "(2x^2+6x)+(x+3)",
             "steady": true,
             "color": "ink"
           },
@@ -3014,11 +2946,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.59,
+              "y": 0.56,
               "w": 0.74,
               "h": 0.118
             },
-            "enacts": "Writes 2x(x+3)+1(x+3) in a fixed, readable row.",
+            "enacts": "Writes the factored pair with identical brackets.",
             "sfx": "none",
             "tex": "2x(x+3)+1(x+3)",
             "steady": true,
@@ -3033,11 +2965,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.695,
+              "y": 0.685,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.12
             },
-            "enacts": "Writes (2x+1)(x+3) in a fixed, readable row.",
+            "enacts": "Locks the final factorized product in cobalt.",
             "sfx": "chime",
             "tex": "(2x+1)(x+3)",
             "steady": true,
@@ -3094,11 +3026,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.13,
+              "y": 0.11,
               "w": 0.74,
-              "h": 0.33
+              "h": 0.345
             },
-            "enacts": "A cut L-shaped area rearranges into a rectangle with dimension rulers.",
+            "enacts": "The b-squared corner square lifts out to leave an L-shape, then the bottom strip rotates rigidly into an (a + b) by (a − b) rectangle.",
             "sfx": "thud",
             "gen": "layoutmorph",
             "props": {
@@ -3135,6 +3067,23 @@
                   "label": "",
                   "color": "gold",
                   "quarterTurn": 1
+                },
+                {
+                  "a": {
+                    "x": 4,
+                    "y": 4,
+                    "w": 2,
+                    "h": 2
+                  },
+                  "b": {
+                    "x": 4,
+                    "y": 4,
+                    "w": 2,
+                    "h": 2
+                  },
+                  "label": "b²",
+                  "color": "ink",
+                  "remove": true
                 }
               ],
               "dims": [
@@ -3166,10 +3115,23 @@
             },
             "init": {
               "m": 0,
-              "show": 2,
+              "cut": 0,
+              "show": 3,
               "dims": 0
             },
             "keys": [
+              {
+                "cue": {
+                  "word": "minus",
+                  "rule": "count"
+                },
+                "set": {
+                  "cut": 1
+                },
+                "dur": 0.75,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
               {
                 "cue": {
                   "word": "becomes",
@@ -3179,7 +3141,7 @@
                   "m": 1,
                   "dims": 1
                 },
-                "dur": 1.1,
+                "dur": 1.05,
                 "ease": "editorial",
                 "sfx": "paper"
               }
@@ -3292,11 +3254,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.16,
+              "y": 0.105,
               "w": 0.74,
-              "h": 0.4
+              "h": 0.415
             },
-            "enacts": "A perfect square assembles from the x-squared tile, twin strips and a corner.",
+            "enacts": "The four square pieces lock into (x + 5)², then the twin side strips peel back in rose to reveal the negative square (x − 4)².",
             "sfx": "pop",
             "gen": "layoutmorph",
             "props": {
@@ -3331,7 +3293,9 @@
                     "h": 5
                   },
                   "label": "5x",
-                  "color": "teal"
+                  "color": "teal",
+                  "fadeOnMinus": true,
+                  "minusDx": 18
                 },
                 {
                   "a": {
@@ -3347,7 +3311,9 @@
                     "h": 5
                   },
                   "label": "5x",
-                  "color": "teal"
+                  "color": "teal",
+                  "fadeOnMinus": true,
+                  "minusDy": 18
                 },
                 {
                   "a": {
@@ -3363,7 +3329,8 @@
                     "h": 5
                   },
                   "label": "25",
-                  "color": "ink"
+                  "color": "ink",
+                  "negLabel": "16"
                 }
               ],
               "dims": [
@@ -3391,12 +3358,39 @@
                     0
                   ]
                 }
+              ],
+              "dimsMinus": [
+                {
+                  "to": [
+                    5,
+                    0
+                  ],
+                  "side": "top",
+                  "text": "x − 4",
+                  "from": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "to": [
+                    5,
+                    5
+                  ],
+                  "side": "right",
+                  "text": "x − 4",
+                  "from": [
+                    5,
+                    0
+                  ]
+                }
               ]
             },
             "init": {
               "m": 0,
               "show": 4,
-              "dims": 0
+              "dims": 0,
+              "minus": 0
             },
             "keys": [
               {
@@ -3409,21 +3403,22 @@
                   "dims": 1,
                   "hl": 1
                 },
-                "dur": 1,
+                "dur": 0.9,
                 "ease": "editorial",
                 "sfx": "tick"
               },
               {
                 "cue": {
-                  "word": "middle",
-                  "rule": "count",
-                  "nth": 2
+                  "word": "minus",
+                  "rule": "count"
                 },
                 "set": {
-                  "hl": 2
+                  "minus": 1,
+                  "hl": -1
                 },
-                "dur": 0.55,
-                "ease": "editorial"
+                "dur": 0.9,
+                "ease": "editorial",
+                "sfx": "paper"
               }
             ]
           },
@@ -3436,11 +3431,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.59,
+              "y": 0.545,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.115
             },
-            "enacts": "Writes x^2+10x+25=(x+5)^2 in a fixed, readable row.",
+            "enacts": "Writes the positive perfect square identity.",
             "sfx": "none",
             "tex": "x^2+10x+25=(x+5)^2",
             "steady": true,
@@ -3455,11 +3450,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.695,
+              "y": 0.68,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.115
             },
-            "enacts": "Writes x^2-8x+16=(x-4)^2 in a fixed, readable row.",
+            "enacts": "Writes the negative perfect square identity in cobalt.",
             "sfx": "chime",
             "tex": "x^2-8x+16=(x-4)^2",
             "steady": true,
@@ -4120,8 +4115,7 @@
             "actions": [
               0,
               1,
-              2,
-              3
+              2
             ],
             "delivery": "explain",
             "prePause": 0.3,
@@ -4133,24 +4127,51 @@
         ],
         "actions": [
           {
-            "kind": "equation",
+            "kind": "visual",
             "beatId": "B026",
             "cue": {
               "word": "the",
               "rule": "noun"
             },
             "pos": {
-              "x": 0.13,
-              "y": 0.11,
-              "w": 0.74,
-              "h": 0.118
+              "x": 0.11,
+              "y": 0.13,
+              "w": 0.78,
+              "h": 0.33
             },
-            "enacts": "Writes 3\\times4=12 in a fixed, readable row.",
-            "sfx": "paper",
-            "tex": "3\\times4=12",
-            "steady": true,
-            "color": "ink",
-            "carryId": "twelve"
+            "enacts": "Three miniature callback cards sweep from the finished area box back through the ribbon parcel to the original 3 × 4 = 12 oranges.",
+            "sfx": "none",
+            "gen": "reversereplay",
+            "props": {},
+            "init": {
+              "replay": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "worked",
+                  "rule": "count"
+                },
+                "set": {
+                  "replay": 0.5
+                },
+                "dur": 1.1,
+                "ease": "editorial",
+                "sfx": "paper"
+              },
+              {
+                "cue": {
+                  "word": "backwards",
+                  "rule": "count"
+                },
+                "set": {
+                  "replay": 1
+                },
+                "dur": 1.1,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ]
           },
           {
             "kind": "equation",
@@ -4161,18 +4182,19 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.35,
+              "y": 0.49,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.115
             },
-            "enacts": "Writes 2x+6=2(x+3) in a fixed, readable row.",
+            "enacts": "Echoes the core factorization identity 2x + 6 = 2(x + 3).",
             "sfx": "none",
             "tex": "2x+6=2(x+3)",
             "steady": true,
-            "color": "ink"
+            "color": "teal",
+            "carryId": "twelve"
           },
           {
-            "kind": "equation",
+            "kind": "kinetic",
             "beatId": "B026",
             "cue": {
               "word": "magic",
@@ -4180,35 +4202,16 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.59,
-              "w": 0.74,
-              "h": 0.118
-            },
-            "enacts": "Writes x^2+5x+6=(x+2)(x+3) in a fixed, readable row.",
-            "sfx": "none",
-            "tex": "x^2+5x+6=(x+2)(x+3)",
-            "steady": true,
-            "color": "ink"
-          },
-          {
-            "kind": "kinetic",
-            "beatId": "B026",
-            "cue": {
-              "word": "backwards",
-              "rule": "noun"
-            },
-            "pos": {
-              "x": 0.13,
-              "y": 0.71,
+              "y": 0.645,
               "w": 0.74,
               "h": 0.105
             },
-            "enacts": "reveal lands the words “Work backwards” above the demonstration, with a terracotta emphasis sweep.",
-            "sfx": "chime",
-            "text": "Work backwards",
+            "enacts": "reveal lands the words “Factorization is not magic” above the demonstration, with a terracotta emphasis sweep.",
+            "sfx": "hit",
+            "text": "Factorization is not magic",
             "kineticStyle": "reveal",
             "emphasis": [
-              "backwards"
+              "Factorization"
             ],
             "align": "center"
           }
@@ -4264,7 +4267,7 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.11,
+              "y": 0.09,
               "w": 0.74,
               "h": 0.105
             },
@@ -4285,68 +4288,24 @@
               "rule": "noun"
             },
             "pos": {
-              "x": 0.13,
-              "y": 0.23,
-              "w": 0.74,
-              "h": 0.36
+              "x": 0.1,
+              "y": 0.205,
+              "w": 0.8,
+              "h": 0.41
             },
-            "enacts": "Two gift panels close like a wrapped package and open to reveal the individual terms.",
+            "enacts": "A vertical gift box wraps itself tightly in a terracotta silk ribbon and bow, then pops its lid to spill out x², 5x, and 6.",
             "sfx": "none",
-            "gen": "layoutmorph",
+            "gen": "giftwrap",
             "props": {
-              "pieces": [
-                {
-                  "a": {
-                    "x": 0,
-                    "y": 0,
-                    "w": 3,
-                    "h": 3
-                  },
-                  "b": {
-                    "x": 0,
-                    "y": 0,
-                    "w": 3,
-                    "h": 3
-                  },
-                  "label": "",
-                  "color": "teal"
-                },
-                {
-                  "a": {
-                    "x": 4.3,
-                    "y": 0,
-                    "w": 3,
-                    "h": 3
-                  },
-                  "b": {
-                    "x": 3,
-                    "y": 0,
-                    "w": 3,
-                    "h": 3
-                  },
-                  "label": "",
-                  "color": "gold"
-                }
-              ],
-              "dims": [
-                {
-                  "to": [
-                    6,
-                    0
-                  ],
-                  "side": "top",
-                  "text": "One product",
-                  "from": [
-                    0,
-                    0
-                  ]
-                }
+              "variant": "box",
+              "terms": [
+                "x²",
+                "5x",
+                "6"
               ]
             },
             "init": {
-              "m": 0,
-              "show": 2,
-              "dims": 0
+              "wrap": 0.15
             },
             "keys": [
               {
@@ -4355,11 +4314,11 @@
                   "rule": "count"
                 },
                 "set": {
-                  "m": 1,
-                  "dims": 1
+                  "wrap": 1
                 },
-                "dur": 0.55,
-                "ease": "editorial"
+                "dur": 0.85,
+                "ease": "editorial",
+                "sfx": "paper"
               },
               {
                 "cue": {
@@ -4367,11 +4326,11 @@
                   "rule": "count"
                 },
                 "set": {
-                  "m": 0,
-                  "dims": 0
+                  "wrap": 0
                 },
-                "dur": 1,
-                "ease": "editorial"
+                "dur": 0.9,
+                "ease": "editorial",
+                "sfx": "pop"
               }
             ]
           },
@@ -4439,23 +4398,67 @@
         ],
         "actions": [
           {
-            "kind": "equation",
+            "kind": "visual",
             "beatId": "T002",
             "cue": {
               "word": "multiply",
               "rule": "noun"
             },
             "pos": {
-              "x": 0.13,
-              "y": 0.11,
-              "w": 0.74,
-              "h": 0.118
+              "x": 0.1,
+              "y": 0.1,
+              "w": 0.8,
+              "h": 0.33
             },
-            "enacts": "Writes (x+2)(x+3) in a fixed, readable row.",
-            "sfx": "pop",
-            "tex": "(x+2)(x+3)",
-            "steady": true,
-            "color": "ink"
+            "enacts": "Four curved arcs connect every term in (x + 2)(x + 3) and merge 3x and 2x into 5x.",
+            "sfx": "none",
+            "gen": "foilarcs",
+            "props": {},
+            "init": {
+              "arcs": 0,
+              "terms": 0,
+              "merge": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "multiply",
+                  "rule": "count"
+                },
+                "set": {
+                  "arcs": 2,
+                  "terms": 2
+                },
+                "dur": 0.85,
+                "ease": "editorial",
+                "sfx": "pop"
+              },
+              {
+                "cue": {
+                  "word": "every",
+                  "rule": "count"
+                },
+                "set": {
+                  "arcs": 4,
+                  "terms": 4
+                },
+                "dur": 0.85,
+                "ease": "editorial",
+                "sfx": "tick"
+              },
+              {
+                "cue": {
+                  "word": "five",
+                  "rule": "count"
+                },
+                "set": {
+                  "merge": 1
+                },
+                "dur": 0.75,
+                "ease": "editorial",
+                "sfx": "chime"
+              }
+            ]
           },
           {
             "kind": "visual",
@@ -4466,11 +4469,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.235,
+              "y": 0.445,
               "w": 0.74,
-              "h": 0.38
+              "h": 0.25
             },
-            "enacts": "The product separates into four multiplication regions.",
+            "enacts": "The product separates into four multiplication regions directly below the arcs.",
             "sfx": "none",
             "gen": "layoutmorph",
             "props": {
@@ -4610,15 +4613,15 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.695,
+              "y": 0.705,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.1
             },
-            "enacts": "Writes x^2+5x+6 in a fixed, readable row.",
+            "enacts": "Locks the expanded trinomial x² + 5x + 6 cleanly above the safe zone.",
             "sfx": "chime",
             "tex": "x^2+5x+6",
             "steady": true,
-            "color": "ink"
+            "color": "teal"
           }
         ]
       },

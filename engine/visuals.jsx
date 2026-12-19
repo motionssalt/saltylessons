@@ -1067,6 +1067,9 @@ function LayoutMorph({ s, a, w, h, t }) {
   const dimA = clamp(s.dims ?? 0, 0, 1);
   const caption = s.label ?? a.label;
   const pop = clamp(s.pop ?? 1, 0, 1);
+  const cut = clamp(s.cut ?? 0, 0, 1);
+  const minus = clamp(s.minus ?? 0, 0, 1);
+  const dimsMinusList = Array.isArray(a.dimsMinus) ? a.dimsMinus : [];
 
   // bounding box over both layouts and the dimension rulers, so nothing leaves the frame in either state
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
@@ -1090,16 +1093,27 @@ function LayoutMorph({ s, a, w, h, t }) {
     const y = lerp(A.y + A.h / 2, B.y + B.h / 2, me) - hh / 2;
     const vis = i < shown ? 1 : 0;
     const k = vis ? popIn(clamp((shown - i) * 0.9 * pop + (pop >= 1 ? 1 : 0))) : 0;
-    const [fill, stroke] = (FILLS[p.color] ?? FILLS.teal)();
-    const px = ox + x * unit, py = oy + y * unit - arc * (i % 2 ? 1 : -1);
+    const rmFade = p.remove ? clamp(1 - cut) : 1;
+    const rmLift = p.remove ? -EASE_EDITORIAL(cut) * 46 : 0;
+    const rmShiftX = p.remove ? EASE_EDITORIAL(cut) * 38 : 0;
+    const minPeel = p.fadeOnMinus ? clamp(1 - minus * 0.88) : 1;
+    const minColor = p.fadeOnMinus && minus > 0.15 ? 'rose' : p.color;
+    const minShift = p.fadeOnMinus ? EASE_EDITORIAL(minus) * (p.minusDx ?? 0) : 0;
+    const minShiftY = p.fadeOnMinus ? EASE_EDITORIAL(minus) * (p.minusDy ?? 0) : 0;
+    const displayLabel = minus > 0.5 && p.negLabel != null ? p.negLabel : p.label;
+    const op = k * rmFade * minPeel;
+    if (op <= 0.01) return null;
+    const [fill, stroke] = (FILLS[minColor] ?? FILLS.teal)();
+    const px = ox + x * unit + rmShiftX + minShift, py = oy + y * unit - arc * (i % 2 ? 1 : -1) + rmLift + minShiftY;
     const pw = Math.max(2, ww * unit - 6), ph = Math.max(2, hh * unit - 6);
     const lit = i === hl;
     const size = Math.max(36, Math.min(64, Math.min(pw, ph) * 0.46));
-    const fits = Math.min(pw, ph) >= 44 || (String(p.label ?? '').length <= 2 && Math.min(pw, ph) >= 38);
+    const fits = Math.min(pw, ph) >= 44 || (String(displayLabel ?? '').length <= 2 && Math.min(pw, ph) >= 38);
+    const dash = p.remove && cut > 0.05 ? '10 8' : p.fadeOnMinus && minus > 0.15 ? '10 7' : undefined;
     return (
-      <g key={i} opacity={k} transform={`translate(${px + 3 + pw / 2},${py + 3 + ph / 2}) scale(${0.82 + 0.18 * k}) rotate(${turn}) translate(${-(px + 3 + pw / 2)},${-(py + 3 + ph / 2)})`}>
-        <rect x={px + 3} y={py + 3} width={pw} height={ph} rx={8} fill={fill} stroke={stroke} strokeWidth={lit ? 8 : SW} />
-        {fits && p.label != null && <T x={px + 3 + pw / 2} y={py + 3 + ph / 2 + size * 0.34} size={size} weight={700} fill={theme.ink} role="label">{p.label}</T>}
+      <g key={i} opacity={op} transform={`translate(${px + 3 + pw / 2},${py + 3 + ph / 2}) scale(${(0.82 + 0.18 * k) * (p.remove ? 1 - 0.1 * cut : 1)}) rotate(${turn + (p.remove ? cut * 10 : 0)}) translate(${-(px + 3 + pw / 2)},${-(py + 3 + ph / 2)})`}>
+        <rect x={px + 3} y={py + 3} width={pw} height={ph} rx={8} fill={fill} stroke={stroke} strokeWidth={lit ? 8 : SW} strokeDasharray={dash} />
+        {fits && displayLabel != null && <T x={px + 3 + pw / 2} y={py + 3 + ph / 2 + size * 0.34} size={size} weight={700} fill={theme.ink} role="label">{displayLabel}</T>}
       </g>
     );
   };
@@ -1127,7 +1141,12 @@ function LayoutMorph({ s, a, w, h, t }) {
     <g>
       {caption && <T x={w / 2} y={48} size={42} weight={700} fill={theme.ink}>{caption}</T>}
       {pieces.map(rect)}
-      {dimsList.map(ruler)}
+      {dimsList.map((d, i) => (
+        <g key={`dp${i}`} opacity={dimsMinusList.length ? clamp(1 - minus * 1.4) : 1}>{ruler(d, i)}</g>
+      ))}
+      {dimsMinusList.map((d, i) => (
+        <g key={`dm${i}`} opacity={clamp((minus - 0.3) * 1.6)}>{ruler(d, `m${i}`)}</g>
+      ))}
     </g>
   );
 }
@@ -1191,7 +1210,489 @@ function Bags({ s, a, w, h, t }) {
   );
 }
 
+
+// ---------- rewind: matte vinyl disc spinning backwards behind arcing reversed equation tiles ----------
+function Rewind({ s, a, w, h, t }) {
+  const tiles = Array.isArray(a.tiles) && a.tiles.length ? a.tiles : ['3', '×', '4', '=', '12'];
+  const order = Array.isArray(a.swap) && a.swap.length === tiles.length ? a.swap : tiles.map((_, i) => tiles.length - 1 - i);
+  const show = s.show ?? tiles.length;
+  const rev = clamp(s.swap ?? 0, 0, 1);
+  const spin = s.spin ?? (-rev * 300);
+  const mark = s.mark;
+  const cx = w / 2, cy = h * 0.50;
+  const discR = Math.min(w * 0.28, h * 0.44);
+  const n = tiles.length;
+  const tileW = Math.min(138, (w * 0.80) / n - 14);
+  const tileH = Math.min(118, h * 0.36);
+  const gap = 18;
+  const totalW = n * tileW + (n - 1) * gap;
+  const x0 = cx - totalW / 2;
+  const re = EASE_EDITORIAL(rev);
+  return (
+    <g>
+      {/* Matte vinyl disc spinning backwards */}
+      <g transform={`translate(${cx} ${cy}) rotate(${spin})`}>
+        <circle r={discR} fill={theme.ink} opacity={0.11} />
+        <circle r={discR * 0.96} fill="#252320" stroke={theme.ink} strokeWidth={SW} />
+        {[0.84, 0.72, 0.60, 0.48].map((f, i) => (
+          <circle key={i} r={discR * f} fill="none" stroke="#3D3A36" strokeWidth={3} strokeDasharray={i % 2 ? '36 14' : '52 12'} />
+        ))}
+        {/* Subtle vinyl light wedge */}
+        <path d={`M0 0 L${discR * 0.9} ${-discR * 0.28} A${discR * 0.94} ${discR * 0.94} 0 0 0 ${discR * 0.3} ${-discR * 0.89} Z`} fill={theme.navy} opacity={0.12} />
+        {/* Terracotta center label */}
+        <circle r={discR * 0.31} fill={theme.gold} stroke={theme.navy} strokeWidth={3} />
+        <circle r={discR * 0.14} fill={theme.navy} stroke={theme.ink} strokeWidth={3} />
+        <rect x={-discR * 0.04} y={-discR * 0.27} width={discR * 0.08} height={discR * 0.10} rx={3} fill={theme.navy} opacity={0.8} />
+      </g>
+      {/* Counter-clockwise rewind ring arrow */}
+      <g opacity={0.75 + 0.25 * Math.sin(rev * Math.PI)}>
+        <path
+          d={`M${cx - discR * 0.98} ${cy - discR * 0.50} A${discR * 1.11} ${discR * 1.11} 0 0 1 ${cx + discR * 0.88} ${cy - discR * 0.67}`}
+          fill="none"
+          stroke={theme.gold}
+          strokeWidth={5}
+          strokeLinecap="round"
+        />
+        <path
+          d={`M${cx - discR * 0.98} ${cy - discR * 0.50} l-16 -24 M${cx - discR * 0.98} ${cy - discR * 0.50} l25 -9`}
+          fill="none"
+          stroke={theme.gold}
+          strokeWidth={5}
+          strokeLinecap="round"
+        />
+        <T x={cx + discR * 0.68} y={cy - discR * 0.86} size={36} weight={700} fill={theme.goldText} halo>REWIND</T>
+      </g>
+      {/* Reversing equation tiles arcing cleanly over the disc */}
+      {tiles.map((lbl, i) => {
+        const u = popIn(clamp(show - i));
+        if (u <= 0.01) return null;
+        const targetIdx = order[i];
+        const sx = x0 + i * (tileW + gap) + tileW / 2;
+        const tx = x0 + targetIdx * (tileW + gap) + tileW / 2;
+        const x = lerp(sx, tx, re);
+        const lift = Math.sin(Math.PI * rev) * (i % 2 === 0 ? -48 : 48);
+        const y = cy + lift;
+        const isNum = /^\d+$/.test(String(lbl));
+        const fill = mark === 'ok' ? theme.tealFill : isNum ? theme.navy : theme.goldFill;
+        const stroke = mark === 'ok' ? theme.teal : isNum ? theme.ink : theme.gold;
+        return (
+          <g key={i} opacity={u} transform={`translate(${x} ${y}) scale(${0.86 + 0.14 * u})`}>
+            <rect x={-tileW / 2 + 4} y={-tileH / 2 + 7} width={tileW} height={tileH} rx={16} fill={theme.shadowInk} opacity={0.35} />
+            <rect x={-tileW / 2} y={-tileH / 2} width={tileW} height={tileH} rx={16} fill={fill} stroke={stroke} strokeWidth={5} />
+            <T x={0} y={20} size={Math.min(58, tileH * 0.56)} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
+          </g>
+        );
+      })}
+      {a.label && <T x={cx} y={h - 14} size={36} weight={600} fill={theme.muted}>{a.label}</T>}
+    </g>
+  );
+}
+
+// ---------- liketerms: expression anatomy (3x + 5) + apple-shaped like-term merge + unlike repel ----------
+function LikeTerms({ s, a, w, h, t }) {
+  const hl = Math.round(s.hl ?? -1);
+  const roles = clamp(s.roles ?? 0, 0, 1);
+  const merge = clamp(s.merge ?? 0, 0, 1);
+  const repel = clamp(s.repel ?? 0, 0, 1);
+  const me = EASE_EDITORIAL(merge);
+  const rp = EASE_EDITORIAL(repel);
+  // Top row: 3x + 5 anatomy cards
+  const topY = h * 0.19;
+  const parts = [
+    { txt: '3', role: 'coefficient', color: theme.gold, fill: theme.goldFill, dx: -190 },
+    { txt: 'x', role: 'variable', color: theme.teal, fill: theme.tealFill, dx: -52 },
+    { txt: '+', role: '', color: theme.muted, fill: theme.navy, dx: 64, op: true },
+    { txt: '5', role: 'constant', color: theme.ink, fill: theme.surface2, dx: 186 },
+  ];
+  const drawApple = (cx, cy, r, fill, stroke, lbl) => (
+    <g transform={`translate(${cx} ${cy})`}>
+      <path d={`M0 ${-r * 0.85} C${r * 0.12} ${-r * 1.32}, ${r * 0.35} ${-r * 1.34}, ${r * 0.42} ${-r * 1.15}`} fill="none" stroke={theme.ink} strokeWidth={4} strokeLinecap="round" />
+      <path d={`M${r * 0.06} ${-r * 1.05} Q${r * 0.56} ${-r * 1.34} ${r * 0.68} ${-r * 0.82} Q${r * 0.25} ${-r * 0.72} ${r * 0.06} ${-r * 1.05} Z`} fill={theme.green} stroke={theme.ink} strokeWidth={3} />
+      <path
+        d={`M0 ${-r * 0.72} C${r * 0.52} ${-r * 1.08}, ${r * 1.05} ${-r * 0.44}, ${r * 0.94} ${r * 0.22} C${r * 0.84} ${r * 0.86}, ${r * 0.34} ${r * 1.04}, 0 ${r * 0.82} C${-r * 0.34} ${r * 1.04}, ${-r * 0.84} ${r * 0.86}, ${-r * 0.94} ${r * 0.22} C${-r * 1.05} ${-r * 0.44}, ${-r * 0.52} ${-r * 1.08}, 0 ${-r * 0.72} Z`}
+        fill={fill} stroke={stroke} strokeWidth={5}
+      />
+      <T x={0} y={14} size={40} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
+    </g>
+  );
+  const drawPear = (cx, cy, r, fill, stroke, lbl) => (
+    <g transform={`translate(${cx} ${cy})`}>
+      <path d={`M0 ${-r * 1.0} L${r * 0.14} ${-r * 1.36}`} fill="none" stroke={theme.ink} strokeWidth={4} strokeLinecap="round" />
+      <path
+        d={`M0 ${-r * 1.0} C${r * 0.36} ${-r * 0.96}, ${r * 0.46} ${-r * 0.40}, ${r * 0.78} ${r * 0.06} C${r * 1.02} ${r * 0.46}, ${r * 0.74} ${r * 0.98}, 0 ${r * 0.98} C${-r * 0.74} ${r * 0.98}, ${-r * 1.02} ${r * 0.46}, ${-r * 0.78} ${r * 0.06} C${-r * 0.46} ${-r * 0.40}, ${-r * 0.36} ${-r * 0.96}, 0 ${-r * 1.0} Z`}
+        fill={fill} stroke={stroke} strokeWidth={5}
+      />
+      <T x={0} y={24} size={40} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
+    </g>
+  );
+  // Left arena: 2x + 3x -> 5x (like terms merge)
+  const lcx = w * 0.28, arenaY = h * 0.69;
+  const r2 = Math.min(54, w * 0.048);
+  const sepMerge = lerp(r2 * 1.65, 0, me);
+  const bounceMerge = 1 + Math.sin(Math.PI * merge) * 0.12;
+  // Right arena: 2x vs 3y (unlike terms bounce apart)
+  const rcx = w * 0.72;
+  const bounceRepel = Math.sin(Math.PI * Math.min(1, rp * 1.4));
+  const sepRepel = r2 * (1.28 + 0.72 * rp - 0.38 * bounceRepel);
+  return (
+    <g>
+      {/* Anatomy bar */}
+      {parts.map((p, i) => {
+        const cx = w / 2 + p.dx * Math.min(1.18, w / 920);
+        const lit = i === hl || (i === 3 && hl === 3);
+        const bw = p.op ? 60 : 108;
+        return (
+          <g key={i} transform={`translate(${cx} ${topY}) scale(${lit ? 1.09 : 1})`}>
+            {!p.op && <rect x={-bw / 2} y={-50} width={bw} height={100} rx={16} fill={p.fill} stroke={lit ? p.color : theme.ink} strokeWidth={lit ? 6 : SW} />}
+            <T x={0} y={19} size={58} weight={700} fill={p.op ? theme.muted : theme.ink} font={FONTS.display}>{p.txt}</T>
+            {p.role && (
+              <g opacity={Math.max(0.28, roles) * (lit ? 1 : 0.85)}>
+                <line x1={0} y1={52} x2={0} y2={78} stroke={p.color} strokeWidth={4} strokeLinecap="round" />
+                <T x={0} y={114} size={36} weight={700} fill={p.color === theme.gold ? theme.goldText : p.color}>{p.role}</T>
+              </g>
+            )}
+          </g>
+        );
+      })}
+      {/* Soft divider between merge and repel */}
+      <line x1={w / 2} y1={h * 0.45} x2={w / 2} y2={h * 0.90} stroke={theme.line} strokeWidth={3} strokeDasharray="8 10" opacity={Math.max(merge, repel, 0.25)} />
+      {/* Left: Like terms merge */}
+      <g opacity={clamp(0.35 + merge * 0.95)}>
+        {merge < 0.72 ? (
+          <>
+            {drawApple(lcx - sepMerge, arenaY, r2, theme.goldFill, theme.gold, '2x')}
+            {merge < 0.35 && <T x={lcx} y={arenaY + 14} size={46} weight={700} fill={theme.ink}>+</T>}
+            {drawApple(lcx + sepMerge, arenaY, r2, theme.goldFill, theme.gold, '3x')}
+          </>
+        ) : (
+          <g transform={`translate(${lcx} ${arenaY}) scale(${bounceMerge})`}>
+            {drawApple(0, 0, r2 * 1.18, theme.goldFill, theme.gold, '5x')}
+          </g>
+        )}
+        <T x={lcx} y={arenaY + r2 * 1.85} size={36} weight={700} fill={theme.green}>Like terms merge</T>
+      </g>
+      {/* Right: Unlike terms repel */}
+      <g opacity={clamp(0.35 + repel * 0.95)}>
+        {drawApple(rcx - sepRepel, arenaY, r2, theme.goldFill, theme.gold, '2x')}
+        {drawPear(rcx + sepRepel, arenaY, r2, theme.tealFill, theme.teal, '3y')}
+        {repel > 0.25 && (
+          <g opacity={clamp((repel - 0.2) * 1.5)} transform={`translate(${rcx} ${arenaY}) scale(${popIn(clamp((repel - 0.2) * 1.6))})`}>
+            <circle r={30} fill={theme.navy} stroke={theme.rose} strokeWidth={5} />
+            <path d="M-13 -13 L13 13 M13 -13 L-13 13" stroke={theme.rose} strokeWidth={6} strokeLinecap="round" />
+          </g>
+        )}
+        <T x={rcx} y={arenaY + r2 * 1.85} size={36} weight={700} fill={theme.rose}>Unlike repel</T>
+      </g>
+    </g>
+  );
+}
+
+// ---------- giftwrap: ribbon wraps & unties around area parcels (B008) or a vertical gift box (T001) ----------
+function GiftWrap({ s, a, w, h, t }) {
+  const wrap = clamp(s.wrap ?? 0, 0, 1);
+  const we = EASE_EDITORIAL(wrap);
+  const variant = a.variant === 'box' ? 'box' : 'area';
+  const cx = w / 2, cy = h * 0.52;
+  const drawBow = (bx, by, scale, op) => {
+    const k = Math.max(0.45, scale);
+    const sw = Math.max(4, Math.ceil(4 / k));
+    return (
+      <g opacity={op} transform={`translate(${bx} ${by}) scale(${scale})`}>
+        <path d="M0 0 C-30 -44, -84 -32, -74 0 C-66 26, -24 14, 0 0 Z" fill={theme.gold} stroke={theme.ink} strokeWidth={sw} strokeLinejoin="round" />
+        <path d="M0 0 C30 -44, 84 -32, 74 0 C66 26, 24 14, 0 0 Z" fill={theme.gold} stroke={theme.ink} strokeWidth={sw} strokeLinejoin="round" />
+        <path d="M-8 6 L-34 44 L-12 36 L-2 10 Z" fill={theme.goldFillDark} stroke={theme.ink} strokeWidth={sw} strokeLinejoin="round" />
+        <path d="M8 6 L34 44 L12 36 L2 10 Z" fill={theme.goldFillDark} stroke={theme.ink} strokeWidth={sw} strokeLinejoin="round" />
+        <circle r={13} fill={theme.goldFill} stroke={theme.ink} strokeWidth={sw} />
+      </g>
+    );
+  };
+  if (variant === 'box') {
+    const bw = Math.min(w * 0.54, 420);
+    const bh = Math.min(h * 0.48, 300);
+    const bx = cx - bw / 2, by = h * 0.42;
+    const lidLift = (1 - we) * 76;
+    const lidRot = (1 - we) * -10;
+    const ribOp = clamp(we * 1.15);
+    const termLift = (1 - we) * 58;
+    const terms = Array.isArray(a.terms) ? a.terms : ['x²', '5x', '6'];
+    return (
+      <g>
+        {/* Inside terms peeking out when unwrapped */}
+        <g opacity={clamp((1 - we) * 1.5)}>
+          {terms.map((lbl, i) => {
+            const tx = cx + (i - (terms.length - 1) / 2) * (bw * 0.34);
+            const ty = by + 18 - termLift - (i === 1 ? 16 : 0);
+            return (
+              <g key={i} transform={`translate(${tx} ${ty})`}>
+                <rect x={-50} y={-36} width={100} height={72} rx={12} fill={i === 0 ? theme.goldFill : theme.tealFill} stroke={i === 0 ? theme.gold : theme.teal} strokeWidth={4} />
+                <T x={0} y={14} size={40} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
+              </g>
+            );
+          })}
+        </g>
+        {/* Parcel body */}
+        <rect x={bx + 8} y={by + 10} width={bw} height={bh} rx={18} fill={theme.shadowInk} opacity={0.3} />
+        <rect x={bx} y={by} width={bw} height={bh} rx={18} fill={theme.tealFill} stroke={theme.teal} strokeWidth={5} />
+        {/* Vertical silk ribbon */}
+        <rect x={cx - 20} y={by} width={40} height={bh} fill={theme.gold} stroke={theme.ink} strokeWidth={3} opacity={0.28 + 0.72 * ribOp} />
+        {/* Horizontal silk ribbon */}
+        <rect x={bx} y={by + bh * 0.44} width={bw} height={34} fill={theme.gold} stroke={theme.ink} strokeWidth={3} opacity={ribOp} />
+        {/* Box lid lifting on expand */}
+        <g transform={`translate(${cx} ${by - lidLift}) rotate(${lidRot}) translate(${-cx} ${-by})`}>
+          <rect x={bx - 16} y={by - 32} width={bw + 32} height={54} rx={12} fill={theme.goldFill} stroke={theme.ink} strokeWidth={5} />
+          <rect x={cx - 20} y={by - 32} width={40} height={54} fill={theme.gold} stroke={theme.ink} strokeWidth={3} opacity={0.28 + 0.72 * ribOp} />
+          {drawBow(cx, by - 36, 0.7 + 0.35 * we, 0.25 + 0.75 * ribOp)}
+        </g>
+        <T x={cx} y={by + bh + 54} size={38} weight={700} fill={we > 0.5 ? theme.teal : theme.goldText}>
+          {we > 0.5 ? 'Factorize = wrap it up' : 'Expand = unwrap the gift'}
+        </T>
+      </g>
+    );
+  }
+  // area variant (B008): 2x and 6 parcels slide together and tie with a silk ribbon + bow + brackets
+  const leftW = Math.min(w * 0.33, 300);
+  const rightW = Math.min(w * 0.23, 210);
+  const ph = Math.min(h * 0.44, 195);
+  const sep = (1 - we) * 76;
+  const totalW = leftW + rightW;
+  const lx = cx - totalW / 2 - sep / 2;
+  const rx = lx + leftW + sep;
+  const py = cy - ph / 2 + 8;
+  return (
+    <g>
+      {/* Top dimension label when wrapped */}
+      <g opacity={clamp((we - 0.3) * 1.5)}>
+        <line x1={lx} y1={py - 44} x2={rx + rightW} y2={py - 44} stroke={theme.ink} strokeWidth={SW} strokeLinecap="round" />
+        <line x1={lx} y1={py - 56} x2={lx} y2={py - 32} stroke={theme.ink} strokeWidth={SW} />
+        <line x1={rx + rightW} y1={py - 56} x2={rx + rightW} y2={py - 32} stroke={theme.ink} strokeWidth={SW} />
+        <T x={cx} y={py - 58} size={42} weight={700} fill={theme.ink} halo>x + 3</T>
+      </g>
+      {/* Right side height label */}
+      <g opacity={clamp((we - 0.3) * 1.5)}>
+        <T x={rx + rightW + 38} y={py + ph / 2 + 15} size={44} weight={700} fill={theme.goldText} anchor="start">2</T>
+      </g>
+      {/* Two parcels */}
+      <rect x={lx} y={py} width={leftW} height={ph} rx={14} fill={theme.tealFill} stroke={theme.teal} strokeWidth={5} />
+      <T x={lx + leftW / 2} y={py + ph / 2 + 19} size={54} weight={700} fill={theme.ink} font={FONTS.display}>2x</T>
+      <rect x={rx} y={py} width={rightW} height={ph} rx={14} fill={theme.goldFill} stroke={theme.gold} strokeWidth={5} />
+      <T x={rx + rightW / 2} y={py + ph / 2 + 19} size={54} weight={700} fill={theme.ink} font={FONTS.display}>6</T>
+      {/* Silk ribbon wrapping both into a single bracketed parcel */}
+      <g opacity={we}>
+        <rect x={lx - 8} y={py + ph / 2 - 14} width={(rx + rightW - lx) + 16} height={28} rx={6} fill={theme.gold} opacity={0.28 + 0.56 * we} />
+        <rect x={lx - 10} y={py - 10} width={(rx + rightW - lx) + 20} height={ph + 20} rx={20} fill="none" stroke={theme.gold} strokeWidth={7} strokeDasharray={we < 0.9 ? '18 8' : undefined} />
+        {/* Crisp decorative wrapping brackets */}
+        <path d={`M${lx - 26} ${py - 8} Q${lx - 58} ${py + ph / 2} ${lx - 26} ${py + ph + 8}`} fill="none" stroke={theme.ink} strokeWidth={6} strokeLinecap="round" />
+        <path d={`M${rx + rightW + 26} ${py - 8} Q${rx + rightW + 58} ${py + ph / 2} ${rx + rightW + 26} ${py + ph + 8}`} fill="none" stroke={theme.ink} strokeWidth={6} strokeLinecap="round" />
+        {we > 0.12 && drawBow(cx, py - 12, 0.72 * we, we)}
+      </g>
+      {/* Unwrapped ribbon tails flying outward */}
+      <g opacity={clamp((1 - we) * 1.1)}>
+        <path d={`M${lx + leftW + 10} ${py + ph / 2} Q${cx} ${py + ph + 44} ${rx - 10} ${py + ph / 2}`} fill="none" stroke={theme.gold} strokeWidth={5} strokeDasharray="10 8" strokeLinecap="round" />
+      </g>
+    </g>
+  );
+}
+
+// ---------- tilesplit: middle-term scissor snip + group brackets + matching bracket glow (AC method B018) ----------
+function TileSplit({ s, a, w, h, t }) {
+  const snip = clamp(s.snip ?? 0, 0, 1);
+  const group = clamp(s.group ?? 0, 0, 1);
+  const factor = clamp(s.factor ?? 0, 0, 1);
+  const sn = EASE_EDITORIAL(snip);
+  const cx = w / 2;
+  const tileY = h * 0.34;
+  const th = Math.min(92, h * 0.28);
+  const gap = lerp(12, 26, sn);
+  const splitSep = sn * 34;
+  const tw = Math.min(148, (w * 0.84) / 4.4);
+  const xLeft = cx - tw * 1.65 - splitSep * 0.4;
+  const xMidL = cx - tw * 0.56 - splitSep * 0.25;
+  const xMidR = cx + tw * 0.42 + splitSep * 0.25;
+  const xRight = cx + tw * 1.48 + splitSep * 0.4;
+  const midCenter = (xMidL + xMidR) / 2;
+  const bladeAngle = Math.sin(Math.PI * Math.min(1, snip * 1.5)) * 24;
+  return (
+    <g>
+      {/* Small AC chip */}
+      <g opacity={clamp(0.4 + sn)}>
+        <rect x={cx - 148} y={4} width={296} height={46} rx={23} fill={theme.goldFill} stroke={theme.gold} strokeWidth={3} />
+        <T x={cx} y={39} size={36} weight={700} fill={theme.goldText}>a·c = 2·3 = 6</T>
+      </g>
+      {/* Left tile 2x² */}
+      <g transform={`translate(${xLeft} ${tileY})`}>
+        <rect x={-tw / 2} y={-th / 2} width={tw} height={th} rx={14} fill={theme.surface2} stroke={theme.ink} strokeWidth={SW} />
+        <T x={0} y={16} size={46} weight={700} fill={theme.ink} font={FONTS.display}>2x²</T>
+      </g>
+      {/* Middle tile: 7x before snip -> 6x and x after snip */}
+      {snip < 0.28 ? (
+        <g transform={`translate(${midCenter} ${tileY})`}>
+          <rect x={-tw * 0.92} y={-th / 2} width={tw * 1.84} height={th} rx={14} fill={theme.goldFill} stroke={theme.gold} strokeWidth={5} />
+          <T x={0} y={16} size={48} weight={700} fill={theme.ink} font={FONTS.display}>7x</T>
+        </g>
+      ) : (
+        <>
+          <g transform={`translate(${xMidL} ${tileY})`}>
+            <rect x={-tw / 2} y={-th / 2} width={tw} height={th} rx={14} fill={theme.goldFill} stroke={theme.gold} strokeWidth={5} />
+            <T x={0} y={16} size={46} weight={700} fill={theme.ink} font={FONTS.display}>6x</T>
+          </g>
+          <g transform={`translate(${xMidR} ${tileY})`}>
+            <rect x={-tw * 0.44} y={-th / 2} width={tw * 0.88} height={th} rx={14} fill={theme.goldFill} stroke={theme.gold} strokeWidth={5} />
+            <T x={0} y={16} size={46} weight={700} fill={theme.ink} font={FONTS.display}>x</T>
+          </g>
+        </>
+      )}
+      {/* Right tile 3 */}
+      <g transform={`translate(${xRight} ${tileY})`}>
+        <rect x={-tw * 0.44} y={-th / 2} width={tw * 0.88} height={th} rx={14} fill={theme.surface2} stroke={theme.ink} strokeWidth={SW} />
+        <T x={0} y={16} size={46} weight={700} fill={theme.ink} font={FONTS.display}>3</T>
+      </g>
+      {/* Animated scissors snipping the middle term */}
+      {snip > 0.04 && snip < 0.95 && (
+        <g transform={`translate(${midCenter} ${tileY - th * 0.62})`} opacity={clamp(Math.sin(Math.PI * snip) * 1.4)}>
+          <line x1={0} y1={0} x2={0} y2={th * 1.4} stroke={theme.rose} strokeWidth={4} strokeDasharray="8 6" />
+          <g transform={`rotate(${bladeAngle})`}>
+            <line x1={-34} y1={-32} x2={14} y2={16} stroke={theme.ink} strokeWidth={6} strokeLinecap="round" />
+            <circle cx={-38} cy={-36} r={11} fill="none" stroke={theme.gold} strokeWidth={5} />
+          </g>
+          <g transform={`rotate(${-bladeAngle})`}>
+            <line x1={34} y1={-32} x2={-14} y2={16} stroke={theme.ink} strokeWidth={6} strokeLinecap="round" />
+            <circle cx={38} cy={-36} r={11} fill="none" stroke={theme.gold} strokeWidth={5} />
+          </g>
+        </g>
+      )}
+      {/* Under-brackets for grouping */}
+      <g opacity={group}>
+        <path d={`M${xLeft - tw * 0.46} ${tileY + th / 2 + 12} L${xLeft - tw * 0.46} ${tileY + th / 2 + 28} L${xMidL + tw * 0.46} ${tileY + th / 2 + 28} L${xMidL + tw * 0.46} ${tileY + th / 2 + 12}`} fill="none" stroke={theme.teal} strokeWidth={5} strokeLinecap="round" />
+        <path d={`M${xMidR - tw * 0.42} ${tileY + th / 2 + 12} L${xMidR - tw * 0.42} ${tileY + th / 2 + 28} L${xRight + tw * 0.42} ${tileY + th / 2 + 28} L${xRight + tw * 0.42} ${tileY + th / 2 + 12}`} fill="none" stroke={theme.teal} strokeWidth={5} strokeLinecap="round" />
+      </g>
+      {/* Matching identical (x + 3) glowing pills */}
+      <g opacity={factor}>
+        <rect x={(xLeft + xMidL) / 2 - 118} y={tileY + th / 2 + 44} width={236} height={58} rx={14} fill={theme.tealFill} stroke={theme.teal} strokeWidth={5} />
+        <T x={(xLeft + xMidL) / 2} y={tileY + th / 2 + 86} size={40} weight={700} fill={theme.ink} font={FONTS.display}>2x(x + 3)</T>
+        <rect x={(xMidR + xRight) / 2 - 118} y={tileY + th / 2 + 44} width={236} height={58} rx={14} fill={theme.tealFill} stroke={theme.teal} strokeWidth={5} />
+        <T x={(xMidR + xRight) / 2} y={tileY + th / 2 + 86} size={40} weight={700} fill={theme.ink} font={FONTS.display}>1(x + 3)</T>
+      </g>
+    </g>
+  );
+}
+
+// ---------- foilarcs: four curved pairwise multiplication arcs connecting (x + 2)(x + 3) -> x² + 5x + 6 ----------
+function FoilArcs({ s, a, w, h, t }) {
+  const arcsN = clamp(s.arcs ?? 0, 0, 4);
+  const termsN = clamp(s.terms ?? 0, 0, 4);
+  const merge = clamp(s.merge ?? 0, 0, 1);
+  const me = EASE_EDITORIAL(merge);
+  const cx = w / 2;
+  const topY = h * 0.40;
+  const leftLabels = ['(x', '+ 2)'];
+  const rightLabels = ['(x', '+ 3)'];
+  const span = Math.min(w * 0.21, 165);
+  const xs = [cx - span * 1.48, cx - span * 0.44, cx + span * 0.44, cx + span * 1.48];
+  const pairs = [
+    { from: 0, to: 2, yOff: -98, color: theme.gold, lbl: 'x²' },
+    { from: 0, to: 3, yOff: -144, color: theme.gold, lbl: '3x' },
+    { from: 1, to: 2, yOff: 92, color: theme.teal, lbl: '2x' },
+    { from: 1, to: 3, yOff: 138, color: theme.teal, lbl: '6' },
+  ];
+  const botY = h * 0.80;
+  const outXs = [cx - span * 1.45, cx - span * 0.48, cx + span * 0.48, cx + span * 1.45];
+  return (
+    <g>
+      {/* Top factor brackets */}
+      {[...leftLabels, ...rightLabels].map((lbl, i) => (
+        <g key={i} transform={`translate(${xs[i]} ${topY})`}>
+          <T x={0} y={20} size={58} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
+        </g>
+      ))}
+      {/* Four curved pairwise arcs */}
+      {pairs.map((p, i) => {
+        const u = clamp(arcsN - i);
+        if (u <= 0.01) return null;
+        const x1 = xs[p.from], x2 = xs[p.to];
+        const mx = (x1 + x2) / 2;
+        const cyArc = topY + (p.yOff < 0 ? -36 : 36);
+        const d = `M${x1} ${cyArc} Q${mx} ${topY + p.yOff} ${x2} ${cyArc}`;
+        return (
+          <g key={i} opacity={u}>
+            <path d={d} fill="none" stroke={p.color} strokeWidth={5} strokeLinecap="round" strokeDasharray={u < 1 ? '400' : undefined} strokeDashoffset={u < 1 ? (1 - u) * 400 : 0} />
+            <circle cx={x1} cy={cyArc} r={6} fill={p.color} />
+            <circle cx={x2} cy={cyArc} r={6} fill={p.color} />
+          </g>
+        );
+      })}
+      {/* Resulting terms merging 3x + 2x into 5x */}
+      {merge < 0.72 ? (
+        pairs.map((p, i) => {
+          const u = popIn(clamp(termsN - i));
+          if (u <= 0.01) return null;
+          const x = i === 1 ? lerp(outXs[1], cx, me) : i === 2 ? lerp(outXs[2], cx, me) : outXs[i];
+          return (
+            <g key={`o${i}`} opacity={u} transform={`translate(${x} ${botY}) scale(${0.86 + 0.14 * u})`}>
+              <rect x={-52} y={-36} width={104} height={72} rx={14} fill={i === 1 || i === 2 ? theme.goldFill : theme.tealFill} stroke={i === 1 || i === 2 ? theme.gold : theme.teal} strokeWidth={4} />
+              <T x={0} y={14} size={42} weight={700} fill={theme.ink} font={FONTS.display}>{p.lbl}</T>
+            </g>
+          );
+        })
+      ) : (
+        <g>
+          {[
+            { x: cx - span * 1.15, lbl: 'x²', bg: theme.tealFill, st: theme.teal },
+            { x: cx, lbl: '5x', bg: theme.goldFill, st: theme.gold },
+            { x: cx + span * 1.15, lbl: '6', bg: theme.tealFill, st: theme.teal },
+          ].map((item, i) => (
+            <g key={i} transform={`translate(${item.x} ${botY}) scale(${1 + (i === 1 ? Math.sin(Math.PI * merge) * 0.12 : 0)})`}>
+              <rect x={-58} y={-38} width={116} height={76} rx={14} fill={item.bg} stroke={item.st} strokeWidth={5} />
+              <T x={0} y={15} size={46} weight={700} fill={theme.ink} font={FONTS.display}>{item.lbl}</T>
+            </g>
+          ))}
+        </g>
+      )}
+    </g>
+  );
+}
+
+// ---------- reversereplay: closing callback strip gliding backwards across the course metaphors (B026) ----------
+function ReverseReplay({ s, a, w, h, t }) {
+  const replay = clamp(s.replay ?? 0, 0, 1);
+  const re = EASE_EDITORIAL(replay);
+  const cy = h * 0.50;
+  const cardW = Math.min(250, w * 0.25);
+  const cardH = Math.min(130, h * 0.62);
+  const xs = [w * 0.20, w * 0.50, w * 0.80];
+  const cards = [
+    { x: xs[0], title: '3 × 4 = 12', sub: 'Oranges', color: theme.gold, fill: theme.goldFill, stage: 0.9 },
+    { x: xs[1], title: '2(x + 3)', sub: 'Ribbon', color: theme.teal, fill: theme.tealFill, stage: 0.5 },
+    { x: xs[2], title: '(x+2)(x+3)', sub: 'Area box', color: theme.ink, fill: theme.surface2, stage: 0.1 },
+  ];
+  return (
+    <g>
+      {/* Rewind arrow gliding right -> left behind cards */}
+      <path d={`M${xs[2]} ${cy - cardH * 0.66} Q${w / 2} ${cy - cardH * 1.02} ${xs[0]} ${cy - cardH * 0.66}`} fill="none" stroke={theme.gold} strokeWidth={5} strokeLinecap="round" strokeDasharray="14 10" />
+      <path d={`M${xs[0]} ${cy - cardH * 0.66} l18 -14 M${xs[0]} ${cy - cardH * 0.66} l20 12`} fill="none" stroke={theme.gold} strokeWidth={5} strokeLinecap="round" />
+      {/* Three miniature course callback cards */}
+      {cards.map((c, i) => {
+        const active = 1 - Math.min(1, Math.abs(re - c.stage) * 2.6);
+        const lift = -active * 22;
+        return (
+          <g key={i} transform={`translate(${c.x} ${cy + lift}) scale(${0.94 + 0.10 * active})`}>
+            <rect x={-cardW / 2 + 4} y={-cardH / 2 + 6} width={cardW} height={cardH} rx={16} fill={theme.shadowInk} opacity={0.28} />
+            <rect x={-cardW / 2} y={-cardH / 2} width={cardW} height={cardH} rx={16} fill={c.fill} stroke={active > 0.3 ? theme.gold : c.color} strokeWidth={active > 0.3 ? 6 : SW} />
+            <T x={0} y={4} size={Math.min(40, cardW * 0.17)} weight={700} fill={theme.ink} font={FONTS.display}>{c.title}</T>
+            <T x={0} y={46} size={40} weight={600} fill={theme.muted}>{c.sub}</T>
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
 export const GENERATORS = {
+  rewind: Rewind,
+  liketerms: LikeTerms,
+  giftwrap: GiftWrap,
+  tilesplit: TileSplit,
+  foilarcs: FoilArcs,
+  reversereplay: ReverseReplay,
   chips: Chips,
   meter: Meter,
   tiles: Tiles,

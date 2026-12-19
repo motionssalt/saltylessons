@@ -1,2328 +1,2328 @@
 {
- "version": 1,
- "slug": "factorization-from-scratch",
- "format": "long",
- "aspect": "1920x1080",
- "title": "Factorization From Scratch: Multiplication Played Backwards",
- "level": "Any level (absolute beginner)",
- "voice": "sarah",
- "imaginationRuleAcknowledged": true,
- "summary": "Absolute-beginner factorization: multiplication played backwards, from factors and the bracket rule through common factors, grouping, quadratics, the AC method, special patterns, checking and exam routine.",
- "beats": [
-  {
-   "id": "B001",
-   "sceneHeading": "Bags of Oranges",
-   "sceneIndex": 0,
-   "concept": "mult_backwards",
-   "narration": "Imagine three bags with four oranges in each. Four plus four plus four makes twelve, and we shorten that to three times four.",
-   "emotion": "curious",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "Three woven bags tip open on cream paper and twelve terracotta oranges roll out in three groups of four. The sum 4 + 4 + 4 draws beneath, then folds like a paper fan into 3 x 4 = 12.",
-    "drawOrder": [
-     "kinetic headline FACTORIZATION sweeps in",
-     "three bags drop with squash-and-stretch",
-     "oranges roll out in groups of four",
-     "4 + 4 + 4 tiles line up",
-     "tiles fold into 3 x 4 = 12"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push"
-    ],
-    "when": "as the oranges spill",
-    "why": "Pushes toward the groups so the counting feels intimate."
-   },
-   "motion": {
-    "techniques": [
-     "kineticType",
-     "squashStretch",
-     "bounce",
-     "stagger"
-    ],
-    "feel": "Weighted fruit bouncing out of canvas bags onto thick paper."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "fadePaper",
-     "motivation": "A fresh sheet opens the course."
+  "version": 1,
+  "slug": "factorization-from-scratch",
+  "format": "long",
+  "aspect": "1920x1080",
+  "title": "Factorization From Scratch: Multiplication Played Backwards",
+  "level": "Any level (absolute beginner)",
+  "voice": "sarah",
+  "imaginationRuleAcknowledged": true,
+  "summary": "Absolute-beginner factorization: multiplication played backwards, from factors and the bracket rule through common factors, grouping, quadratics, the AC method, special patterns, checking and exam routine.",
+  "beats": [
+    {
+      "id": "B001",
+      "sceneHeading": "Bags of Oranges",
+      "sceneIndex": 0,
+      "concept": "mult_backwards",
+      "narration": "Imagine three bags with four oranges in each. Four plus four plus four makes twelve, and we shorten that to three times four.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Three woven bags tip open on cream paper and twelve terracotta oranges roll out in three groups of four. The sum 4 + 4 + 4 draws beneath, then folds like a paper fan into 3 x 4 = 12.",
+        "drawOrder": [
+          "kinetic headline FACTORIZATION sweeps in",
+          "three bags drop with squash-and-stretch",
+          "oranges roll out in groups of four",
+          "4 + 4 + 4 tiles line up",
+          "tiles fold into 3 x 4 = 12"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "as the oranges spill",
+        "why": "Pushes toward the groups so the counting feels intimate."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "squashStretch",
+          "bounce",
+          "stagger"
+        ],
+        "feel": "Weighted fruit bouncing out of canvas bags onto thick paper."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "fadePaper",
+          "motivation": "A fresh sheet opens the course."
+        },
+        "out": {
+          "type": "arcCarry",
+          "motivation": "The 12 tile arcs onward into the factor tree."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "Imagine",
+            "moment": "Bag lands"
+          },
+          {
+            "cue": "tick",
+            "word": "four",
+            "moment": "Orange count tick"
+          },
+          {
+            "cue": "chime",
+            "word": "twelve",
+            "moment": "Total lands"
+          }
+        ],
+        "music": "Curious bed enters at -24 dB."
+      },
+      "sync": [
+        {
+          "word": "bags",
+          "rule": "noun",
+          "visual": "bags tip open"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "oranges settle in fours"
+        },
+        {
+          "word": "twelve",
+          "rule": "punch",
+          "visual": "12 tile lands, tiles fold to 3 x 4"
+        }
+      ],
+      "wowFactor": "Bags of oranges fold into a single multiplication sign right on the beat of the word twelve.",
+      "complexity": "medium",
+      "status": "built"
     },
-    "out": {
-     "type": "arcCarry",
-     "motivation": "The 12 tile arcs onward into the factor tree."
+    {
+      "id": "B002",
+      "sceneHeading": "Many Ways to Build Twelve",
+      "sceneIndex": 1,
+      "concept": "mult_backwards",
+      "narration": "Twelve is also two times six, and one times twelve. It even breaks down further, into two times two times three. Each of these builds twelve out of pieces that multiply together.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The 12 tile hangs at the top of a hand-drawn factor tree. Branches grow in three growth spurts: 12 splits to 2 and 6, then to 3 and 4, then the 6 splits again until only 2 x 2 x 3 remain as glowing leaves.",
+        "drawOrder": [
+          "12 node pops at top",
+          "branches draw downward live",
+          "2 and 6 leaves pop",
+          "3 and 4 variant ghosts in",
+          "2 x 2 x 3 leaves glow terracotta"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "as the leaves split",
+        "why": "Pulls attention to the leaves where twelve is finally built from primes."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "stagger",
+          "overshoot",
+          "secondaryMotion"
+        ],
+        "feel": "A living tree sprouting branch by branch on cream paper."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "arcCarry",
+          "motivation": "12 tile arrives from B001."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Leaf row aligns with the factor chips of B003."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "two",
+            "moment": "Leaf pops"
+          },
+          {
+            "cue": "tick",
+            "word": "three",
+            "moment": "Leaf tick"
+          },
+          {
+            "cue": "paper",
+            "word": "Each",
+            "moment": "Branch draw"
+          }
+        ],
+        "music": "Music stays under, tiny lift at the last leaf."
+      },
+      "sync": [
+        {
+          "word": "six",
+          "rule": "noun",
+          "visual": "2 and 6 leaves appear"
+        },
+        {
+          "word": "three",
+          "rule": "count",
+          "visual": "3 and 4 variant"
+        },
+        {
+          "word": "together",
+          "rule": "punch",
+          "visual": "all leaves glow"
+        }
+      ],
+      "wowFactor": "Twelve visibly grows a tree whose leaves multiply back into exactly twelve.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B003",
+      "sceneHeading": "Factors and Multiples",
+      "sceneIndex": 2,
+      "concept": "mult_backwards",
+      "narration": "Those pieces are called factors. A factor divides a number exactly, with nothing left over. The factors of twelve are one, two, three, four, six, and twelve. Do not mix them up with multiples, which you get by counting upward: six, twelve, eighteen.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Six factor chips (1 2 3 4 6 12) pop in a neat row labelled FACTORS in cobalt; a second row of runaway multiples (6 12 18) marches off the right edge of the paper in terracotta, labelled MULTIPLES, with a rose cross between the two ideas.",
+        "drawOrder": [
+          "FACTORS label slides in",
+          "six factor chips pop one by one",
+          "MULTIPLES label slides in",
+          "6 12 18 chips march rightward",
+          "rose divider cross-out confusion flashes"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "as the multiples march off",
+        "why": "Pans right with the marching multiples so you feel them going on forever."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "bounce",
+          "kineticType",
+          "secondaryMotion"
+        ],
+        "feel": "A tidy shelf of factors beside a conveyor belt of multiples."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Leaf row becomes the factor row."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Belt carries the eye to the reversal."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "one",
+            "moment": "chip pop"
+          },
+          {
+            "cue": "tick",
+            "word": "twelve",
+            "moment": "last chip"
+          },
+          {
+            "cue": "paper",
+            "word": "counting",
+            "moment": "belt slides"
+          }
+        ],
+        "music": "Light playful bed."
+      },
+      "sync": [
+        {
+          "word": "factors",
+          "rule": "noun",
+          "visual": "chip row pops"
+        },
+        {
+          "word": "multiples",
+          "rule": "noun",
+          "visual": "belt starts"
+        },
+        {
+          "word": "upward",
+          "rule": "punch",
+          "visual": "arrow tilts upward"
+        }
+      ],
+      "wowFactor": "Multiples escape off-screen while factors stay home on a tidy shelf.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B004",
+      "sceneHeading": "Played Backwards",
+      "sceneIndex": 3,
+      "concept": "mult_backwards",
+      "narration": "Now the big idea. Expanding joins factors together: three times four makes twelve. Factorization goes the other way, and takes twelve apart into three times four. Factorization is simply multiplication played backwards.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The equation tiles 3 x 4 = 12 sit centre stage. As the voice says played backwards the whole row physically reverses into 12 = 4 x 3 with each tile arcing past the others, while a vinyl-record disc spins backward behind it and a kinetic banner slams MULTIPLICATION PLAYED BACKWARDS.",
+        "drawOrder": [
+          "EXPANDING label with 3 x 4 = 12",
+          "tiles join with magnetic snap",
+          "FACTORIZATION label",
+          "row swaps into reverse order with arcs",
+          "kinetic banner slams in"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push",
+          "pull"
+        ],
+        "when": "push on joins, pull when the row reverses",
+        "why": "Pushing in makes the joining magnetic; pulling out shows the whole reversed row."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "arcCarry",
+          "bounce",
+          "impactShake",
+          "kineticType"
+        ],
+        "feel": "Like running a film in reverse and watching the pieces fly back to where they started."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Leaves become tiles."
+        },
+        "out": {
+          "type": "zoomThrough",
+          "motivation": "Dive into the letters of algebra."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "joins",
+            "moment": "magnetic snap"
+          },
+          {
+            "cue": "hit",
+            "word": "backwards",
+            "moment": "banner slam"
+          },
+          {
+            "cue": "chime",
+            "word": "simply",
+            "moment": "resolve"
+          }
+        ],
+        "music": "Music swells +3 dB then resolves."
+      },
+      "sync": [
+        {
+          "word": "Expanding",
+          "rule": "noun",
+          "visual": "join label"
+        },
+        {
+          "word": "takes",
+          "rule": "count",
+          "visual": "12 begins to split"
+        },
+        {
+          "word": "backwards",
+          "rule": "punch",
+          "visual": "row reverses and banner slams"
+        }
+      ],
+      "wowFactor": "The multiplication row physically plays itself in reverse, tiles flying past each other.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B005",
+      "sceneHeading": "Letters Stand for Numbers",
+      "sceneIndex": 4,
+      "concept": "letters_terms",
+      "narration": "Algebra uses letters to stand for numbers. If x is four, then three x means three times four, which is twelve, and x squared means x times x, which is sixteen.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A big terracotta letter x sits on cream paper; it flips like a card to reveal 4. 3x unfolds into 3 x 4 = 12 and x squared into x times x = 16 in steady equations.",
+        "drawOrder": [
+          "x card appears",
+          "card flips to 4",
+          "3x = 3 x 4 = 12 writes steadily",
+          "x squared = 4 x 4 = 16 writes steadily"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "as x flips",
+        "why": "Zooms into the card flip to make the substitution feel physical."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "overshoot",
+          "editorial",
+          "snap"
+        ],
+        "feel": "A magician flipping a playing card to show its hidden number."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "New chapter, new letters."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Moves to the anatomy of an expression."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "x",
+            "moment": "card pops"
+          },
+          {
+            "cue": "tick",
+            "word": "twelve",
+            "moment": "answer tick"
+          },
+          {
+            "cue": "chime",
+            "word": "sixteen",
+            "moment": "answer chime"
+          }
+        ],
+        "music": "Calm curious bed continues."
+      },
+      "sync": [
+        {
+          "word": "x",
+          "rule": "noun",
+          "visual": "x card appears"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "card flips to 4"
+        },
+        {
+          "word": "sixteen",
+          "rule": "punch",
+          "visual": "16 lands"
+        }
+      ],
+      "wowFactor": "The letter x is a playing card that flips to reveal its hidden number.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B006",
+      "sceneHeading": "Terms and Like Terms",
+      "sceneIndex": 5,
+      "concept": "letters_terms",
+      "narration": "In three x plus five, the three is the coefficient, x is the variable, and five is the constant. Terms with the same letter and the same power are like terms, so two x plus three x is five x, just like two apples plus three apples. But two x plus three y cannot merge.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The expression 3x + 5 splits into labelled labels: coefficient 3 in terracotta, variable x in cobalt, constant 5 in ink. Then pairs of apple-shaped 2x and 3x merge into one 5x while 2x and 3y bounce apart and a rose cross forbids the merge.",
+        "drawOrder": [
+          "3x + 5 tiles pop",
+          "coefficient / variable / constant highlight in turn",
+          "2x + 3x tiles slide together",
+          "merge into 5x with a pop",
+          "2x and 3y bounce apart under rose cross"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "following the merging tiles",
+        "why": "Follows the tiles so the merge feels like a handshake."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "squashStretch",
+          "snap",
+          "overshoot"
+        ],
+        "feel": "Magnet-like tiles that click together when alike and repel when different."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "Arrives from the card flip."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Leads to the bracket rule."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "three",
+            "moment": "part highlight"
+          },
+          {
+            "cue": "pop",
+            "word": "five",
+            "moment": "merge pop"
+          },
+          {
+            "cue": "wrong",
+            "word": "cannot",
+            "moment": "repel buzz"
+          }
+        ],
+        "music": "Soft music dip on the repel."
+      },
+      "sync": [
+        {
+          "word": "coefficient",
+          "rule": "noun",
+          "visual": "3 highlights"
+        },
+        {
+          "word": "five",
+          "rule": "count",
+          "visual": "tiles merge into 5x"
+        },
+        {
+          "word": "cannot",
+          "rule": "punch",
+          "visual": "rose cross and repel"
+        }
+      ],
+      "wowFactor": "Like terms click together like magnets while unlike terms bounce apart.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B007",
+      "sceneHeading": "A Number Multiplies Everything Inside",
+      "sceneIndex": 6,
+      "concept": "bracket_rule",
+      "narration": "Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times the quantity x plus three expands to two x plus six. A negative outside flips every sign inside.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A rectangle of height 2 and width x + 3 appears as an area picture; a bracket label (x + 3) arcs over the top. A terracotta 2 sweeps across and the rectangle splits into two parts, 2x and 6, which write out beneath as 2x + 6. A rose arrow shows negatives flipping signs.",
+        "drawOrder": [
+          "rectangle outline draws with height 2",
+          "width label x + 3 arcs overhead",
+          "2 sweeps across",
+          "rectangle splits into 2x and 6",
+          "2(x + 3) = 2x + 6 writes steadily",
+          "rose arrow flips signs for a negative"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "as the rectangle splits",
+        "why": "Pushes in on the split so each part is clear."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "morph",
+          "snap",
+          "editorial"
+        ],
+        "feel": "A tabletop rectangle sliced by a chef knife into two clean parts."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "From terms to brackets."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "The split rectangle stays on stage for the reversal."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "outside",
+            "moment": "rectangle draw"
+          },
+          {
+            "cue": "thud",
+            "word": "two",
+            "moment": "split thud"
+          },
+          {
+            "cue": "tick",
+            "word": "flips",
+            "moment": "sign flip tick"
+          }
+        ],
+        "music": "Slight swell on the split."
+      },
+      "sync": [
+        {
+          "word": "bracket",
+          "rule": "noun",
+          "visual": "width label arcs"
+        },
+        {
+          "word": "expands",
+          "rule": "punch",
+          "visual": "rectangle splits and equation writes"
+        },
+        {
+          "word": "negative",
+          "rule": "noun",
+          "visual": "rose arrow"
+        }
+      ],
+      "wowFactor": "A rectangle is sliced so the area picture proves the bracket rule.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B008",
+      "sceneHeading": "Wrapping and Unwrapping",
+      "sceneIndex": 7,
+      "concept": "bracket_rule",
+      "narration": "Now read that backwards. Two x plus six comes back to two times the quantity x plus three, and that is factorizing. Expansion unwraps the bracket. Factorization wraps the terms back together.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The two parts of the rectangle slide back together and the bracket wraps around them like ribbon, then the ribbon unties on expansion and re-wraps on factorization, and the equation 2x + 6 = 2(x + 3) morphs with a spring between its two forms while a kinetic banner stamps EXPANSION UNWRAPS, FACTORIZATION WRAPS.",
+        "drawOrder": [
+          "parts slide together",
+          "bracket ribbon wraps around",
+          "ribbon unties in reverse",
+          "equation morphs between forms",
+          "kinetic banner stamps in"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "pull",
+          "tilt"
+        ],
+        "when": "pull back on the unwrap, slight tilt on the banner",
+        "why": "Pulling back reveals the full before and after, the tilt adds a stamped-on feel."
+      },
+      "motion": {
+        "techniques": [
+          "morph",
+          "arcCarry",
+          "impactShake",
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "A silk ribbon being tied and untied around a gift."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Rectangle parts are the continuing objects."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Leads into the greatest common factor."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "unwraps",
+            "moment": "ribbon slide"
+          },
+          {
+            "cue": "hit",
+            "word": "wraps",
+            "moment": "stamp"
+          },
+          {
+            "cue": "chime",
+            "word": "factorization",
+            "moment": "resolve chime"
+          }
+        ],
+        "music": "Music resolves with a harmonic lift."
+      },
+      "sync": [
+        {
+          "word": "backwards",
+          "rule": "noun",
+          "visual": "film reverses"
+        },
+        {
+          "word": "factorizing",
+          "rule": "punch",
+          "visual": "banner stamps"
+        },
+        {
+          "word": "Factorization",
+          "rule": "noun",
+          "visual": "equation morph begins"
+        }
+      ],
+      "wowFactor": "The bracket is a ribbon that ties and then untied itself on screen.",
+      "complexity": "extreme",
+      "status": "built"
+    },
+    {
+      "id": "B009",
+      "sceneHeading": "Greatest Common Factor",
+      "sceneIndex": 8,
+      "concept": "gcf",
+      "narration": "The greatest common factor, or G C F, is the biggest number that divides every term. The factors of eight are one, two, four, and eight. The factors of twelve are one, two, three, four, six, and twelve. The biggest one they share is four.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Two shelves of factor chips: 1 2 4 8 on top and 1 2 3 4 6 12 below. Shared chips glow cobalt and drop into a spotlight cone; the biggest shared chip, 4, flares terracotta and gets a crown outline.",
+        "drawOrder": [
+          "top shelf chips pop",
+          "bottom shelf chips pop",
+          "shared chips glow cobalt",
+          "4 flares terracotta with a crown ring"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "as the shared chips glow",
+        "why": "Pushes in on the shared chips so the overlap reads instantly."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "bounce",
+          "overshoot",
+          "secondaryMotion"
+        ],
+        "feel": "Two market stalls with the overlapping goods lit by a single lamp."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "Sets up the factoring tool."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Moves to using the GCF."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "eight",
+            "moment": "chip pops"
+          },
+          {
+            "cue": "tick",
+            "word": "twelve",
+            "moment": "chip ticks"
+          },
+          {
+            "cue": "chime",
+            "word": "four",
+            "moment": "crown chime"
+          }
+        ],
+        "music": "Bed stays calm."
+      },
+      "sync": [
+        {
+          "word": "eight",
+          "rule": "noun",
+          "visual": "top shelf pops"
+        },
+        {
+          "word": "twelve",
+          "rule": "noun",
+          "visual": "bottom shelf pops"
+        },
+        {
+          "word": "four",
+          "rule": "punch",
+          "visual": "4 flares"
+        }
+      ],
+      "wowFactor": "The one biggest shared chip lights up under a crown.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B010",
+      "sceneHeading": "Pull It Out Front",
+      "sceneIndex": 9,
+      "concept": "gcf",
+      "narration": "To factorize, find that shared piece, take it outside a bracket, and divide every single term by it. Six x plus twelve has a G C F of six, so it becomes six times x plus two.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The expression 6x + 12 sits on a ruled tray; a terracotta 6 lifts out of both terms like a splinter extracted by tweezers, flies to the front, a bracket draws around the remainders, and the result 6(x + 2) writes steadily.",
+        "drawOrder": [
+          "6x + 12 writes steadily",
+          "6 highlights in both terms",
+          "6 lifts and arcs to the front",
+          "bracket draws and remainders x and 2 settle",
+          "6(x + 2) locks in"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "follows the lifting six",
+        "why": "Follows the 6 as it travels to the front."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "snap",
+          "drawLive",
+          "secondaryMotion"
+        ],
+        "feel": "Tweezers pulling a shared splinter out of two planks."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "Arrives from the crown."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "The result carries into the step."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "shared",
+            "moment": "6 highlights"
+          },
+          {
+            "cue": "paper",
+            "word": "outside",
+            "moment": "arc travel"
+          },
+          {
+            "cue": "tick",
+            "word": "twelve",
+            "moment": "bracket settles"
+          }
+        ],
+        "music": "Quiet bed."
+      },
+      "sync": [
+        {
+          "word": "shared",
+          "rule": "noun",
+          "visual": "6 highlights"
+        },
+        {
+          "word": "outside",
+          "rule": "count",
+          "visual": "6 arcs forward"
+        },
+        {
+          "word": "two",
+          "rule": "punch",
+          "visual": "6(x + 2) locks"
+        }
+      ],
+      "wowFactor": "The shared six physically lifts out of both terms and lands in front.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B011",
+      "sceneHeading": "Step: 12x squared + 8x",
+      "sceneIndex": 10,
+      "concept": "gcf",
+      "narration": "Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times the quantity three x plus two.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Steady equation 12x^2 + 8x. A cobalt 4 and a terracotta x glow across both terms, merging into the badge 4x. Each term divides live with strike-through remainders: 3x and 2 appear, ending in 4x(3x + 2) with a satisfied cobalt underline.",
+        "drawOrder": [
+          "12x^2 + 8x writes steadily",
+          "4 and x highlight in both terms",
+          "badge 4x forms",
+          "12x^2/4x = 3x and 8x/4x = 2 write",
+          "4x(3x + 2) locks with underline"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "as the 4x badge forms",
+        "why": "Zooms to the badge so full common factor is felt."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "snap",
+          "morph",
+          "drawLive"
+        ],
+        "feel": "Quiet and precise: pencil work on cream with sharp snaps."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Continues from 6(x + 2)."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Shift to four terms."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "four",
+            "moment": "badge tick"
+          },
+          {
+            "cue": "pop",
+            "word": "three",
+            "moment": "answer pop"
+          },
+          {
+            "cue": "correct",
+            "word": "answer",
+            "moment": "underline correct"
+          }
+        ],
+        "music": "Slight lift on the answer."
+      },
+      "sync": [
+        {
+          "word": "four",
+          "rule": "noun",
+          "visual": "4 highlights"
+        },
+        {
+          "word": "Divide",
+          "rule": "count",
+          "visual": "divisions start"
+        },
+        {
+          "word": "answer",
+          "rule": "punch",
+          "visual": "4x(3x + 2) locks"
+        }
+      ],
+      "wowFactor": "The full common factor, number and letter together, condenses into one badge.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B012",
+      "sceneHeading": "Four Terms, Two Pairs",
+      "sceneIndex": 11,
+      "concept": "grouping",
+      "narration": "Sometimes four terms share no single factor. Then we group them in pairs, factorize each pair, and hope the same bracket appears twice. When it does, that bracket becomes a factor itself.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Four term tiles drift apart across the paper, then two soft cobalt brackets snap around the pairs. A question flicker asks whether the same bracket will appear twice.",
+        "drawOrder": [
+          "four tiles drift apart",
+          "pair brackets draw",
+          "pair labels light up",
+          "question mark pulses"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "as the pairs separate",
+        "why": "Pans across the two pairs so each pair is its own world."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "drawLive",
+          "bounce",
+          "parallax"
+        ],
+        "feel": "Dancers pairing up before a dance."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "New method, new stage."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Into the worked example."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "four",
+            "moment": "tiles pop"
+          },
+          {
+            "cue": "tick",
+            "word": "pairs",
+            "moment": "bracket snap"
+          },
+          {
+            "cue": "paper",
+            "word": "hope",
+            "moment": "question pulse"
+          }
+        ],
+        "music": "Light tension bed."
+      },
+      "sync": [
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "tiles appear"
+        },
+        {
+          "word": "group",
+          "rule": "noun",
+          "visual": "brackets snap"
+        },
+        {
+          "word": "twice",
+          "rule": "punch",
+          "visual": "question pulses twice"
+        }
+      ],
+      "wowFactor": "Four loose tiles pair off like dancers, hoping for a matching bracket.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B013",
+      "sceneHeading": "Step: xy + 3x + 2y + 6",
+      "sceneIndex": 12,
+      "concept": "grouping",
+      "narration": "Pair them up: x y plus three x, and two y plus six. The first pair gives x times y plus three. The second pair gives two times y plus three. Both halves contain y plus three, so take it out the front. The answer is y plus three times x plus two.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Steady equation xy + 3x + 2y + 6. Pairs bracket; x(y + 3) and 2(y + 3) write; the two identical (y + 3) brackets glow cobalt and slide together into one terracotta (y + 3) in front, leaving (x + 2) behind: (y + 3)(x + 2).",
+        "drawOrder": [
+          "equation writes steadily",
+          "pairs bracket",
+          "x(y + 3) and 2(y + 3) write",
+          "matching brackets glow and slide together",
+          "(y + 3)(x + 2) locks"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push",
+          "pull"
+        ],
+        "when": "push when the brackets match, pull on the answer",
+        "why": "Push stresses the match; pull lets the answer breathe."
+      },
+      "motion": {
+        "techniques": [
+          "morph",
+          "arcCarry",
+          "snap",
+          "editorial"
+        ],
+        "feel": "Two identical keys that open the same lock."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Pairs carry over."
+        },
+        "out": {
+          "type": "zoomThrough",
+          "motivation": "Dive into quadratics."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "pair",
+            "moment": "bracket tick"
+          },
+          {
+            "cue": "pop",
+            "word": "both",
+            "moment": "match pop"
+          },
+          {
+            "cue": "chime",
+            "word": "answer",
+            "moment": "resolve"
+          }
+        ],
+        "music": "Swell on the match."
+      },
+      "sync": [
+        {
+          "word": "Pair",
+          "rule": "noun",
+          "visual": "pairs bracket"
+        },
+        {
+          "word": "Both",
+          "rule": "count",
+          "visual": "brackets glow"
+        },
+        {
+          "word": "answer",
+          "rule": "punch",
+          "visual": "final lock"
+        }
+      ],
+      "wowFactor": "The two matching brackets slide together and become one shared factor.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B014",
+      "sceneHeading": "Multiply and Add",
+      "sceneIndex": 13,
+      "concept": "quadratics",
+      "narration": "A quadratic is an expression whose highest power is two. When the number in front of x squared is one, there is a lovely shortcut. Find two numbers that multiply to give the last number, and add to give the middle number. Multiply, and add. Never swap those two jobs.",
+      "emotion": "curious",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A big terracotta x squared pops in and the general form ax squared + bx + c writes; two giant cobalt kinetic words MULTIPLY and ADD slam beneath with arrows pointing at c and b.",
+        "drawOrder": [
+          "x^2 pops",
+          "general form writes",
+          "MULTIPLY slams with arrow to c",
+          "ADD slams with arrow to b",
+          "swap warning flickers rose"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "on the slam",
+        "why": "A push on each slam lands the two jobs."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "impactShake",
+          "bounce",
+          "overshoot"
+        ],
+        "feel": "Two heavy stamps pressed onto paper."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "zoomThrough",
+          "motivation": "Dive from grouping into quadratics."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Moves into the worked example."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "multiply",
+            "moment": "stamp"
+          },
+          {
+            "cue": "hit",
+            "word": "add",
+            "moment": "stamp"
+          },
+          {
+            "cue": "wrong",
+            "word": "swap",
+            "moment": "rose flicker"
+          }
+        ],
+        "music": "Brief dip on stamps."
+      },
+      "sync": [
+        {
+          "word": "quadratic",
+          "rule": "noun",
+          "visual": "x^2 pops"
+        },
+        {
+          "word": "multiply",
+          "rule": "count",
+          "visual": "MULTIPLY slams"
+        },
+        {
+          "word": "swap",
+          "rule": "punch",
+          "visual": "rose flicker"
+        }
+      ],
+      "wowFactor": "The two jobs are stamped like official rubber stamps.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B015",
+      "sceneHeading": "Step: x squared + 5x + 6 as Area",
+      "sceneIndex": 14,
+      "concept": "quadratics",
+      "narration": "The pairs that multiply to six are one and six, or two and three. Only two and three add up to five. So the answer is x plus two times x plus three. Expand it to be sure: x squared, plus three x, plus two x, plus six. That is x squared plus five x plus six again.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "A heap of algebra tiles lies scattered: one big terracotta x squared square, five long cobalt x strips, six small ink unit squares. As the voice finds two and three, the tiles fly into a perfect rectangle with sides x + 2 and x + 3; dimension brackets draw on the sides and the product (x + 2)(x + 3) writes steadily. A final expand re-counts the same tiles.",
+        "drawOrder": [
+          "tile heap tumbles in",
+          "pair table: 1 and 6 fails, 2 and 3 passes",
+          "tiles fly into rectangle",
+          "side brackets x + 2 and x + 3 draw",
+          "(x + 2)(x + 3) writes",
+          "re-count recheck pass"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push",
+          "follow"
+        ],
+        "when": "push at the assembly, follow the flying tiles",
+        "why": "Follows tiles to feel the assembly; push confirms the closed rectangle."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "morph",
+          "stagger",
+          "snap",
+          "impactShake"
+        ],
+        "feel": "A jigsaw of wooden tiles finding its frame."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "zoomThrough",
+          "motivation": "Enter the tile heap."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Rectangle holds for sign discussion."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "two",
+            "moment": "tile lock"
+          },
+          {
+            "cue": "chime",
+            "word": "three",
+            "moment": "rectangle closes"
+          },
+          {
+            "cue": "correct",
+            "word": "again",
+            "moment": "re-count passes"
+          }
+        ],
+        "music": "Music blooms as the rectangle closes."
+      },
+      "sync": [
+        {
+          "word": "six",
+          "rule": "noun",
+          "visual": "pair check"
+        },
+        {
+          "word": "five",
+          "rule": "count",
+          "visual": "tiles begin flying"
+        },
+        {
+          "word": "again",
+          "rule": "punch",
+          "visual": "recount passes"
+        }
+      ],
+      "wowFactor": "A scattered heap of loose tiles snaps itself into a perfect rectangle whose sides are the answer.",
+      "complexity": "extreme",
+      "status": "built"
+    },
+    {
+      "id": "B016",
+      "sceneHeading": "Watch the Signs",
+      "sceneIndex": 15,
+      "concept": "quadratics",
+      "narration": "Watch the signs. For x squared minus five x plus six, the numbers must multiply to positive six but add to negative five. That means negative two and negative three, giving x minus two times x minus three.",
+      "emotion": "tense",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The rectangle drains of colour. The expression x^2 - 5x + 6 appears with a rose warning ring; a number-pair table shows -2 and -3 turning positive when multiplied and negative when added, ending in (x - 2)(x - 3).",
+        "drawOrder": [
+          "colour drains from rectangle",
+          "x^2 - 5x + 6 writes",
+          "rose ring pulses",
+          "-2 and -3 chips pop",
+          "(x - 2)(x - 3) writes"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "when the ring pulses",
+        "why": "Racks focus onto the signs so they cannot be missed."
+      },
+      "motion": {
+        "techniques": [
+          "impactShake",
+          "overshoot",
+          "editorial",
+          "bounce"
+        ],
+        "feel": "A traffic light turning from warning amber to green."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Rectangle drains to the sign problem."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Leads to the AC method."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "wrong",
+            "word": "negative",
+            "moment": "rose tick"
+          },
+          {
+            "cue": "tick",
+            "word": "negative",
+            "moment": "chip tick"
+          },
+          {
+            "cue": "correct",
+            "word": "minus",
+            "moment": "answer correct"
+          }
+        ],
+        "music": "Dip then lift."
+      },
+      "sync": [
+        {
+          "word": "negative",
+          "rule": "noun",
+          "visual": "rose ring pulses"
+        },
+        {
+          "word": "multiply",
+          "rule": "count",
+          "visual": "chips pop"
+        },
+        {
+          "word": "minus",
+          "rule": "punch",
+          "visual": "answer writes"
+        }
+      ],
+      "wowFactor": "The warning ring pulses until the negative chips resolve it.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B017",
+      "sceneHeading": "When x Squared Has a Number",
+      "sceneIndex": 16,
+      "concept": "ac_method",
+      "narration": "What about two x squared plus seven x plus three? The shortcut fails, so we use the A C method. Multiply the first number by the last. Find two numbers that multiply to that product and add to the middle number. Split the middle term with them, group, and factorize.",
+      "emotion": "tense",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The expression 2x^2 + 7x + 3 appears; the shortcut tile stamps a rose X over itself. Then a six-step AC ladder climbs the screen one rung at a time: Multiply, Find pair, Split, Group, Factor, Done.",
+        "drawOrder": [
+          "2x^2 + 7x + 3 writes",
+          "shortcut tile cross-out",
+          "ladder rung one pops",
+          "rungs climb one by one"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "as the ladder climbs",
+        "why": "A gentle upward tilt echoes climbing."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "bounce",
+          "drawLive",
+          "overshoot"
+        ],
+        "feel": "A ladder being climbed rung by rung."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "New challenge, new method."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Ladder holds into step."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "wrong",
+            "word": "fails",
+            "moment": "cross-out"
+          },
+          {
+            "cue": "pop",
+            "word": "Multiply",
+            "moment": "rung pop"
+          },
+          {
+            "cue": "tick",
+            "word": "factorize",
+            "moment": "last rung tick"
+          }
+        ],
+        "music": "Tension then ease."
+      },
+      "sync": [
+        {
+          "word": "fails",
+          "rule": "punch",
+          "visual": "cross-out"
+        },
+        {
+          "word": "Multiply",
+          "rule": "noun",
+          "visual": "rung one"
+        },
+        {
+          "word": "group",
+          "rule": "count",
+          "visual": "rung four"
+        }
+      ],
+      "wowFactor": "A ladder of method steps climbs up the screen rung by rung.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B018",
+      "sceneHeading": "Step: 2x squared + 7x + 3",
+      "sceneIndex": 17,
+      "concept": "ac_method",
+      "narration": "Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times the quantity x plus three, plus one times that same quantity. The answer is two x plus one times x plus three.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Steady 2x^2 + 7x + 3. The product 2 x 3 = 6 flips; chips 6 and 1 pop; the 7x tile splits into 6x and x with a scissor snip; groups (2x^2 + 6x) and (x + 3) bracket; 2x(x + 3) + 1(x + 3) glow identical brackets; (2x + 1)(x + 3) locks in cobalt.",
+        "drawOrder": [
+          "expression writes",
+          "6 flip and 6 & 1 chips pop",
+          "7x splits into 6x and x",
+          "groups bracket and factorize",
+          "matching (x + 3) glow",
+          "(2x + 1)(x + 3) locks"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "zoom",
+          "follow"
+        ],
+        "when": "zoom on the split, follow the pieces",
+        "why": "Zoom on the scissor snip, follow pieces to the grouping."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "morph",
+          "arcCarry",
+          "editorial",
+          "squashStretch"
+        ],
+        "feel": "A tailor snipping one thread in two and stitching it into a neat seam."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Ladder lands on the expression."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "To special patterns."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "six",
+            "moment": "flip tick"
+          },
+          {
+            "cue": "pop",
+            "word": "split",
+            "moment": "snip"
+          },
+          {
+            "cue": "chime",
+            "word": "answer",
+            "moment": "resolve"
+          }
+        ],
+        "music": "Swell on the answer."
+      },
+      "sync": [
+        {
+          "word": "six",
+          "rule": "count",
+          "visual": "6 flips"
+        },
+        {
+          "word": "split",
+          "rule": "noun",
+          "visual": "7x splits"
+        },
+        {
+          "word": "answer",
+          "rule": "punch",
+          "visual": "answer locks"
+        }
+      ],
+      "wowFactor": "The middle term is snipped in two and stitched back into matching brackets.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B019",
+      "sceneHeading": "Difference of Two Squares",
+      "sceneIndex": 18,
+      "concept": "special_patterns",
+      "narration": "Pattern one is the difference of two squares. A squared minus b squared becomes a minus b times a plus b. So x squared minus nine is x minus three times x plus three. And four x squared minus nine becomes two x minus three times two x plus three. But a sum of squares, like x squared plus sixteen, will not factorize this way.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "A big terracotta square of side a with a smaller cobalt square of side b carved from its corner, leaving an L-shape. The L cuts along a diagonal and rotates into a rectangle with sides (a - b) and (a + b) while x^2 - 9 becomes (x - 3)(x + 3). A rose flash shows x^2 + 16 failing.",
+        "drawOrder": [
+          "big square draws",
+          "small square carved from corner",
+          "L-shape cuts and rotates",
+          "rectangle (a - b) by (a + b) forms",
+          "x^2 - 9 = (x - 3)(x + 3) writes",
+          "x^2 + 16 rose flash"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "pull",
+          "follow"
+        ],
+        "when": "pull as L rotates, follow the L",
+        "why": "Pulling back reveals the rotation; following keeps the pieces readable."
+      },
+      "motion": {
+        "techniques": [
+          "morph",
+          "arcCarry",
+          "drawLive",
+          "snap",
+          "impactShake"
+        ],
+        "feel": "A carpenter cutting an L-shaped board and re-laying it as a rectangle."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "New chapter, new shape."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Leads to the second pattern."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "minus",
+            "moment": "square draw"
+          },
+          {
+            "cue": "thud",
+            "word": "becomes",
+            "moment": "L rotates"
+          },
+          {
+            "cue": "wrong",
+            "word": "sum",
+            "moment": "rose flash"
+          }
+        ],
+        "music": "Music bloom as the rectangle forms."
+      },
+      "sync": [
+        {
+          "word": "squares",
+          "rule": "noun",
+          "visual": "squares draw"
+        },
+        {
+          "word": "becomes",
+          "rule": "count",
+          "visual": "L rotates"
+        },
+        {
+          "word": "not",
+          "rule": "punch",
+          "visual": "x^2 + 16 rose flash"
+        }
+      ],
+      "wowFactor": "An L-shaped leftover rotates into a clean rectangle that proves the formula.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B020",
+      "sceneHeading": "Perfect Square Trinomial",
+      "sceneIndex": 19,
+      "concept": "special_patterns",
+      "narration": "Pattern two is the perfect square trinomial. A squared plus two a b plus b squared is a plus b, all squared. So x squared plus ten x plus twenty-five is x plus five, squared, because the middle term is twice x times five. With a minus in the middle, x squared minus eight x plus sixteen becomes x minus four, squared.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A large square of side x + 5 splits into x^2, two 5x strips, and a 25 corner; the pieces glow in turn, the equation x^2 + 10x + 25 = (x + 5)^2 writes, then the same square with a minus sign, x - 4, loses strips.",
+        "drawOrder": [
+          "square of side x + 5 draws",
+          "four regions fill in turn",
+          "equation writes",
+          "minus version dims strips"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "as the regions fill",
+        "why": "Pushes in so each fill registers."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "drawLive",
+          "snap",
+          "morph"
+        ],
+        "feel": "A tiled courtyard laid in four sections."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Square carries from the last pattern."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "To combining methods."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "square",
+            "moment": "region pop"
+          },
+          {
+            "cue": "tick",
+            "word": "twice",
+            "moment": "strip tick"
+          },
+          {
+            "cue": "chime",
+            "word": "squared",
+            "moment": "resolve"
+          }
+        ],
+        "music": "Calm."
+      },
+      "sync": [
+        {
+          "word": "Pattern",
+          "rule": "noun",
+          "visual": "square draws"
+        },
+        {
+          "word": "twice",
+          "rule": "count",
+          "visual": "strips glow"
+        },
+        {
+          "word": "squared",
+          "rule": "punch",
+          "visual": "equation lands"
+        }
+      ],
+      "wowFactor": "A square tiles itself into exactly the four pieces of the perfect square formula.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B021",
+      "sceneHeading": "Always Look for a Common Factor First",
+      "sceneIndex": 20,
+      "concept": "combining",
+      "narration": "Real questions often need more than one method, so always look for a common factor first. Two x squared minus eighteen has a common two, leaving two times x squared minus nine, and then a difference of squares finishes the job.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The expression 2x^2 - 18 appears; a 2 lifts out, a bracket draws, and x^2 - 9 sits inside; the difference-of-squares rectangle from B019 echoes and the result 2(x - 3)(x + 3) writes.",
+        "drawOrder": [
+          "2x^2 - 18 writes",
+          "2 lifts",
+          "x^2 - 9 inside bracket",
+          "squares echo",
+          "2(x - 3)(x + 3) writes"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "when 2 lifts",
+        "why": "Pushes in on the lift."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "morph",
+          "editorial",
+          "snap"
+        ],
+        "feel": "Peeling a coat before looking at the shirt."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "Combines earlier tools."
+        },
+        "out": {
+          "type": "matchCut",
+          "motivation": "Leads into the worked example."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "two",
+            "moment": "lift pop"
+          },
+          {
+            "cue": "tick",
+            "word": "squares",
+            "moment": "echo tick"
+          },
+          {
+            "cue": "correct",
+            "word": "job",
+            "moment": "answer"
+          }
+        ],
+        "music": "Quiet."
+      },
+      "sync": [
+        {
+          "word": "common",
+          "rule": "noun",
+          "visual": "2 lifts"
+        },
+        {
+          "word": "squares",
+          "rule": "count",
+          "visual": "echo"
+        },
+        {
+          "word": "job",
+          "rule": "punch",
+          "visual": "answer"
+        }
+      ],
+      "wowFactor": "The outer coat comes off first, then the inner pattern is revealed.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B022",
+      "sceneHeading": "Step: 3x squared + 15x + 18",
+      "sceneIndex": 21,
+      "concept": "combining",
+      "narration": "Three goes out first, leaving three times x squared plus five x plus six. Inside is our old friend, which splits into x plus two and x plus three. The full answer is three times x plus two times x plus three.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Steady 3x^2 + 15x + 18. A 3 lifts out; x^2 + 5x + 6 sits inside; the tile heap from B015 echoes faintly; (x + 2)(x + 3) forms and the full answer 3(x + 2)(x + 3) locks with a cobalt underline.",
+        "drawOrder": [
+          "expression writes",
+          "3 lifts",
+          "inner quadratic",
+          "tile echo",
+          "3(x + 2)(x + 3) locks"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "on the lift",
+        "why": "Zoom on the 3 as it lifts out."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "morph",
+          "snap",
+          "editorial"
+        ],
+        "feel": "Old friend waving from the heap."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "From the 2x^2 - 18 example."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Moves to checking."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "three",
+            "moment": "lift"
+          },
+          {
+            "cue": "tick",
+            "word": "friend",
+            "moment": "echo tick"
+          },
+          {
+            "cue": "correct",
+            "word": "answer",
+            "moment": "underline"
+          }
+        ],
+        "music": "Gentle lift."
+      },
+      "sync": [
+        {
+          "word": "Three",
+          "rule": "noun",
+          "visual": "3 lifts"
+        },
+        {
+          "word": "friend",
+          "rule": "count",
+          "visual": "echo"
+        },
+        {
+          "word": "answer",
+          "rule": "punch",
+          "visual": "lock"
+        }
+      ],
+      "wowFactor": "The old quadratic from earlier returns as a tile-heap echo inside the bracket.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B023",
+      "sceneHeading": "Check by Expanding",
+      "sceneIndex": 22,
+      "concept": "check_exam",
+      "narration": "Never trust an answer you have not checked. Expand your brackets, and if you get the original expression back, you are right.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "A brass balance scale: on the left pan the factorized answer (x + 3)(x + 4), on the right pan the original x^2 + 7x + 12. The beam tips as the left pan expands, then settles perfectly level with a satisfied chime.",
+        "drawOrder": [
+          "scale draws",
+          "left pan label (x + 3)(x + 4)",
+          "right pan label x^2 + 7x + 12",
+          "beam tips and settles level",
+          "cobalt tick"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "as the beam settles",
+        "why": "Pulling back shows the whole scale in balance."
+      },
+      "motion": {
+        "techniques": [
+          "overshoot",
+          "morph",
+          "secondaryMotion",
+          "editorial"
+        ],
+        "feel": "A shop scale settling after a weight is placed."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "From the worked steps."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "Moves to the traps."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "Expand",
+            "moment": "pan swing"
+          },
+          {
+            "cue": "tick",
+            "word": "original",
+            "moment": "beam settle"
+          },
+          {
+            "cue": "correct",
+            "word": "right",
+            "moment": "balance chime"
+          }
+        ],
+        "music": "Swell then rest."
+      },
+      "sync": [
+        {
+          "word": "Expand",
+          "rule": "noun",
+          "visual": "beam tips"
+        },
+        {
+          "word": "original",
+          "rule": "count",
+          "visual": "beam settles"
+        },
+        {
+          "word": "right",
+          "rule": "punch",
+          "visual": "tick"
+        }
+      ],
+      "wowFactor": "A balance scale proves the answer by settling perfectly level.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B024",
+      "sceneHeading": "Classic Traps",
+      "sceneIndex": 23,
+      "concept": "check_exam",
+      "narration": "Watch for the classic traps. The first trap is putting six inside the bracket: two times the quantity x plus six gives two x plus twelve. Divide every term, so the six becomes three. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.",
+      "emotion": "tense",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Four rose trap tiles pop in turn: 2x + 6 = 2(x + 6) is crossed out; \"divide every term\" arrows; a rose swap of multiply and add; a lost minus sign tile. Each is crossed out then corrected in cobalt.",
+        "drawOrder": [
+          "trap tile one with cross",
+          "correction writes",
+          "three more trap tiles with crosses and fixes"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "whipPan"
+        ],
+        "when": "between traps",
+        "why": "A quick whip between traps gives urgency."
+      },
+      "motion": {
+        "techniques": [
+          "impactShake",
+          "bounce",
+          "overshoot",
+          "stagger"
+        ],
+        "feel": "Warning signs flashing one by one then turning to green ticks."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "Moves from the scale to traps."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "To the exam routine."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "wrong",
+            "word": "trap",
+            "moment": "cross"
+          },
+          {
+            "cue": "correct",
+            "word": "right",
+            "moment": "fix tick"
+          },
+          {
+            "cue": "hit",
+            "word": "negative",
+            "moment": "rose stamp"
+          }
+        ],
+        "music": "Tension bed."
+      },
+      "sync": [
+        {
+          "word": "trap",
+          "rule": "noun",
+          "visual": "tile pops"
+        },
+        {
+          "word": "every",
+          "rule": "count",
+          "visual": "arrows"
+        },
+        {
+          "word": "negative",
+          "rule": "punch",
+          "visual": "minus tile flashes"
+        }
+      ],
+      "wowFactor": "Each trap flashes rose, gets crossed out, and is fixed in cobalt on the spot.",
+      "complexity": "medium",
+      "status": "built"
+    },
+    {
+      "id": "B025",
+      "sceneHeading": "The Exam Decision Path",
+      "sceneIndex": 24,
+      "concept": "check_exam",
+      "narration": "In an exam, ask yourself in order. Is there a common factor? Are there four terms to group? Is it x squared plus b x plus c? Does the x squared have a number in front? Is it a difference of squares or a perfect square? Then check by expanding.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A winding path of six question stones — Common factor? Four terms? x^2 + bx + c? Number in front? Squares? Check! — lights up one by one as a terracotta marker hops along the stones.",
+        "drawOrder": [
+          "path stones pop",
+          "marker hops stone to stone",
+          "each question lights",
+          "finish flag"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "follows the marker",
+        "why": "Follows the marker along the path."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "arcCarry",
+          "bounce",
+          "drawLive"
+        ],
+        "feel": "Hopping across stepping stones in a stream."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slideLeft",
+          "motivation": "From the traps."
+        },
+        "out": {
+          "type": "slideLeft",
+          "motivation": "To the finale."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "Is",
+            "moment": "stone pop"
+          },
+          {
+            "cue": "tick",
+            "word": "check",
+            "moment": "finish tick"
+          },
+          {
+            "cue": "chime",
+            "word": "expanding",
+            "moment": "flag chime"
+          }
+        ],
+        "music": "Playful."
+      },
+      "sync": [
+        {
+          "word": "common",
+          "rule": "noun",
+          "visual": "stone 1"
+        },
+        {
+          "word": "group",
+          "rule": "count",
+          "visual": "stone 2"
+        },
+        {
+          "word": "expanding",
+          "rule": "punch",
+          "visual": "flag"
+        }
+      ],
+      "wowFactor": "A hopping marker walks the whole decision path stone by stone.",
+      "complexity": "high",
+      "status": "built"
+    },
+    {
+      "id": "B026",
+      "sceneHeading": "Working Backwards",
+      "sceneIndex": 25,
+      "concept": "check_exam",
+      "narration": "The companion workbook ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.",
+      "emotion": "reflective",
+      "energy": "low",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Slowly the whole course replays in reverse across the paper: the 3 x 4 = 12 tiles, the 2x + 6 ribbon and the finished rectangle glide back while a kinetic banner FACTORIZATION IS NOT MAGIC settles gently over paper.",
+        "drawOrder": [
+          "thirty practice questions chip appears",
+          "replay glides in reverse",
+          "banner settles"
+        ],
+        "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
+        "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
+      },
+      "camera": {
+        "moves": [
+          "pull",
+          "pan"
+        ],
+        "when": "on the final line",
+        "why": "A last slow pull-back closes the course with perspective."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "parallax",
+          "morph",
+          "secondaryMotion"
+        ],
+        "feel": "Closing a book as the credits drift across cream paper."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "matchCut",
+          "motivation": "Echoes the first tiles."
+        },
+        "out": {
+          "type": "fadePaper",
+          "motivation": "Fade to paper."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "return",
+            "moment": "soft slide"
+          },
+          {
+            "cue": "chime",
+            "word": "backwards",
+            "moment": "final chime"
+          }
+        ],
+        "music": "Music fades out gently."
+      },
+      "sync": [
+        {
+          "word": "thirty",
+          "rule": "count",
+          "visual": "chip appears"
+        },
+        {
+          "word": "magic",
+          "rule": "noun",
+          "visual": "banner appears"
+        },
+        {
+          "word": "backwards",
+          "rule": "punch",
+          "visual": "replay reverses"
+        }
+      ],
+      "wowFactor": "The whole course replays itself in reverse as a closing gesture.",
+      "complexity": "high",
+      "status": "built"
     }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "Imagine",
-      "moment": "Bag lands"
-     },
-     {
-      "cue": "tick",
-      "word": "four",
-      "moment": "Orange count tick"
-     },
-     {
-      "cue": "chime",
-      "word": "twelve",
-      "moment": "Total lands"
-     }
-    ],
-    "music": "Curious bed enters at -24 dB."
-   },
-   "sync": [
-    {
-     "word": "bags",
-     "rule": "noun",
-     "visual": "bags tip open"
-    },
-    {
-     "word": "four",
-     "rule": "count",
-     "visual": "oranges settle in fours"
-    },
-    {
-     "word": "twelve",
-     "rule": "punch",
-     "visual": "12 tile lands, tiles fold to 3 x 4"
-    }
-   ],
-   "wowFactor": "Bags of oranges fold into a single multiplication sign right on the beat of the word twelve.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B002",
-   "sceneHeading": "Many Ways to Build Twelve",
-   "sceneIndex": 1,
-   "concept": "mult_backwards",
-   "narration": "Twelve is also two times six, and one times twelve. It even breaks down further, into two times two times three. Each of these builds twelve out of pieces that multiply together.",
-   "emotion": "building",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "The 12 tile hangs at the top of a hand-drawn factor tree. Branches grow in three growth spurts: 12 splits to 2 and 6, then to 3 and 4, then the 6 splits again until only 2 x 2 x 3 remain as glowing leaves.",
-    "drawOrder": [
-     "12 node pops at top",
-     "branches draw downward live",
-     "2 and 6 leaves pop",
-     "3 and 4 variant ghosts in",
-     "2 x 2 x 3 leaves glow terracotta"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "zoom"
-    ],
-    "when": "as the leaves split",
-    "why": "Pulls attention to the leaves where twelve is finally built from primes."
-   },
-   "motion": {
-    "techniques": [
-     "drawLive",
-     "stagger",
-     "overshoot",
-     "secondaryMotion"
-    ],
-    "feel": "A living tree sprouting branch by branch on cream paper."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "arcCarry",
-     "motivation": "12 tile arrives from B001."
-    },
-    "out": {
-     "type": "matchCut",
-     "motivation": "Leaf row aligns with the factor chips of B003."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "two",
-      "moment": "Leaf pops"
-     },
-     {
-      "cue": "tick",
-      "word": "three",
-      "moment": "Leaf tick"
-     },
-     {
-      "cue": "paper",
-      "word": "Each",
-      "moment": "Branch draw"
-     }
-    ],
-    "music": "Music stays under, tiny lift at the last leaf."
-   },
-   "sync": [
-    {
-     "word": "six",
-     "rule": "noun",
-     "visual": "2 and 6 leaves appear"
-    },
-    {
-     "word": "three",
-     "rule": "count",
-     "visual": "3 and 4 variant"
-    },
-    {
-     "word": "together",
-     "rule": "punch",
-     "visual": "all leaves glow"
-    }
-   ],
-   "wowFactor": "Twelve visibly grows a tree whose leaves multiply back into exactly twelve.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B003",
-   "sceneHeading": "Factors and Multiples",
-   "sceneIndex": 2,
-   "concept": "mult_backwards",
-   "narration": "Those pieces are called factors. A factor divides a number exactly, with nothing left over. The factors of twelve are one, two, three, four, six, and twelve. Do not mix them up with multiples, which you get by counting upward: six, twelve, eighteen.",
-   "emotion": "playful",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "Six factor chips (1 2 3 4 6 12) pop in a neat row labelled FACTORS in cobalt; a second row of runaway multiples (6 12 18) marches off the right edge of the paper in terracotta, labelled MULTIPLES, with a rose cross between the two ideas.",
-    "drawOrder": [
-     "FACTORS label slides in",
-     "six factor chips pop one by one",
-     "MULTIPLES label slides in",
-     "6 12 18 chips march rightward",
-     "rose divider cross-out confusion flashes"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "pan"
-    ],
-    "when": "as the multiples march off",
-    "why": "Pans right with the marching multiples so you feel them going on forever."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "bounce",
-     "kineticType",
-     "secondaryMotion"
-    ],
-    "feel": "A tidy shelf of factors beside a conveyor belt of multiples."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Leaf row becomes the factor row."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Belt carries the eye to the reversal."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "one",
-      "moment": "chip pop"
-     },
-     {
-      "cue": "tick",
-      "word": "twelve",
-      "moment": "last chip"
-     },
-     {
-      "cue": "paper",
-      "word": "counting",
-      "moment": "belt slides"
-     }
-    ],
-    "music": "Light playful bed."
-   },
-   "sync": [
-    {
-     "word": "factors",
-     "rule": "noun",
-     "visual": "chip row pops"
-    },
-    {
-     "word": "multiples",
-     "rule": "noun",
-     "visual": "belt starts"
-    },
-    {
-     "word": "upward",
-     "rule": "punch",
-     "visual": "arrow tilts upward"
-    }
-   ],
-   "wowFactor": "Multiples escape off-screen while factors stay home on a tidy shelf.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B004",
-   "sceneHeading": "Played Backwards",
-   "sceneIndex": 3,
-   "concept": "mult_backwards",
-   "narration": "Now the big idea. Expanding joins factors together: three times four makes twelve. Factorization goes the other way, and takes twelve apart into three times four. Factorization is simply multiplication played backwards.",
-   "emotion": "surprising",
-   "energy": "peak",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "The equation tiles 3 x 4 = 12 sit centre stage. As the voice says played backwards the whole row physically reverses into 12 = 4 x 3 with each tile arcing past the others, while a vinyl-record disc spins backward behind it and a kinetic banner slams MULTIPLICATION PLAYED BACKWARDS.",
-    "drawOrder": [
-     "EXPANDING label with 3 x 4 = 12",
-     "tiles join with magnetic snap",
-     "FACTORIZATION label",
-     "row swaps into reverse order with arcs",
-     "kinetic banner slams in"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push",
-     "pull"
-    ],
-    "when": "push on joins, pull when the row reverses",
-    "why": "Pushing in makes the joining magnetic; pulling out shows the whole reversed row."
-   },
-   "motion": {
-    "techniques": [
-     "snap",
-     "arcCarry",
-     "bounce",
-     "impactShake",
-     "kineticType"
-    ],
-    "feel": "Like running a film in reverse and watching the pieces fly back to where they started."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Leaves become tiles."
-    },
-    "out": {
-     "type": "zoomThrough",
-     "motivation": "Dive into the letters of algebra."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "tick",
-      "word": "joins",
-      "moment": "magnetic snap"
-     },
-     {
-      "cue": "hit",
-      "word": "backwards",
-      "moment": "banner slam"
-     },
-     {
-      "cue": "chime",
-      "word": "simply",
-      "moment": "resolve"
-     }
-    ],
-    "music": "Music swells +3 dB then resolves."
-   },
-   "sync": [
-    {
-     "word": "Expanding",
-     "rule": "noun",
-     "visual": "join label"
-    },
-    {
-     "word": "takes",
-     "rule": "count",
-     "visual": "12 begins to split"
-    },
-    {
-     "word": "backwards",
-     "rule": "punch",
-     "visual": "row reverses and banner slams"
-    }
-   ],
-   "wowFactor": "The multiplication row physically plays itself in reverse, tiles flying past each other.",
-   "complexity": "high",
-   "status": "planned"
-  },
-  {
-   "id": "B005",
-   "sceneHeading": "Letters Stand for Numbers",
-   "sceneIndex": 4,
-   "concept": "letters_terms",
-   "narration": "Algebra uses letters to stand for numbers. If x is four, then three x means three times four, which is twelve, and x squared means x times x, which is sixteen.",
-   "emotion": "curious",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "A big terracotta letter x sits on cream paper; it flips like a card to reveal 4. 3x unfolds into 3 x 4 = 12 and x squared into x times x = 16 in steady equations.",
-    "drawOrder": [
-     "x card appears",
-     "card flips to 4",
-     "3x = 3 x 4 = 12 writes steadily",
-     "x squared = 4 x 4 = 16 writes steadily"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "zoom"
-    ],
-    "when": "as x flips",
-    "why": "Zooms into the card flip to make the substitution feel physical."
-   },
-   "motion": {
-    "techniques": [
-     "bounce",
-     "overshoot",
-     "editorial",
-     "snap"
-    ],
-    "feel": "A magician flipping a playing card to show its hidden number."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "New chapter, new letters."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Moves to the anatomy of an expression."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "x",
-      "moment": "card pops"
-     },
-     {
-      "cue": "tick",
-      "word": "twelve",
-      "moment": "answer tick"
-     },
-     {
-      "cue": "chime",
-      "word": "sixteen",
-      "moment": "answer chime"
-     }
-    ],
-    "music": "Calm curious bed continues."
-   },
-   "sync": [
-    {
-     "word": "x",
-     "rule": "noun",
-     "visual": "x card appears"
-    },
-    {
-     "word": "four",
-     "rule": "count",
-     "visual": "card flips to 4"
-    },
-    {
-     "word": "sixteen",
-     "rule": "punch",
-     "visual": "16 lands"
-    }
-   ],
-   "wowFactor": "The letter x is a playing card that flips to reveal its hidden number.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B006",
-   "sceneHeading": "Terms and Like Terms",
-   "sceneIndex": 5,
-   "concept": "letters_terms",
-   "narration": "In three x plus five, the three is the coefficient, x is the variable, and five is the constant. Terms with the same letter and the same power are like terms, so two x plus three x is five x, just like two apples plus three apples. But two x plus three y cannot merge.",
-   "emotion": "building",
-   "energy": "high",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "The expression 3x + 5 splits into labelled labels: coefficient 3 in terracotta, variable x in cobalt, constant 5 in ink. Then pairs of apple-shaped 2x and 3x merge into one 5x while 2x and 3y bounce apart and a rose cross forbids the merge.",
-    "drawOrder": [
-     "3x + 5 tiles pop",
-     "coefficient / variable / constant highlight in turn",
-     "2x + 3x tiles slide together",
-     "merge into 5x with a pop",
-     "2x and 3y bounce apart under rose cross"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "follow"
-    ],
-    "when": "following the merging tiles",
-    "why": "Follows the tiles so the merge feels like a handshake."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "squashStretch",
-     "snap",
-     "overshoot"
-    ],
-    "feel": "Magnet-like tiles that click together when alike and repel when different."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "Arrives from the card flip."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Leads to the bracket rule."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "tick",
-      "word": "three",
-      "moment": "part highlight"
-     },
-     {
-      "cue": "pop",
-      "word": "five",
-      "moment": "merge pop"
-     },
-     {
-      "cue": "wrong",
-      "word": "cannot",
-      "moment": "repel buzz"
-     }
-    ],
-    "music": "Soft music dip on the repel."
-   },
-   "sync": [
-    {
-     "word": "coefficient",
-     "rule": "noun",
-     "visual": "3 highlights"
-    },
-    {
-     "word": "five",
-     "rule": "count",
-     "visual": "tiles merge into 5x"
-    },
-    {
-     "word": "cannot",
-     "rule": "punch",
-     "visual": "rose cross and repel"
-    }
-   ],
-   "wowFactor": "Like terms click together like magnets while unlike terms bounce apart.",
-   "complexity": "high",
-   "status": "planned"
-  },
-  {
-   "id": "B007",
-   "sceneHeading": "A Number Multiplies Everything Inside",
-   "sceneIndex": 6,
-   "concept": "bracket_rule",
-   "narration": "Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times the quantity x plus three expands to two x plus six. A negative outside flips every sign inside.",
-   "emotion": "building",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "A rectangle of height 2 and width x + 3 appears as an area picture; a bracket label (x + 3) arcs over the top. A terracotta 2 sweeps across and the rectangle splits into two parts, 2x and 6, which write out beneath as 2x + 6. A rose arrow shows negatives flipping signs.",
-    "drawOrder": [
-     "rectangle outline draws with height 2",
-     "width label x + 3 arcs overhead",
-     "2 sweeps across",
-     "rectangle splits into 2x and 6",
-     "2(x + 3) = 2x + 6 writes steadily",
-     "rose arrow flips signs for a negative"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push"
-    ],
-    "when": "as the rectangle splits",
-    "why": "Pushes in on the split so each part is clear."
-   },
-   "motion": {
-    "techniques": [
-     "drawLive",
-     "morph",
-     "snap",
-     "editorial"
-    ],
-    "feel": "A tabletop rectangle sliced by a chef knife into two clean parts."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "From terms to brackets."
-    },
-    "out": {
-     "type": "matchCut",
-     "motivation": "The split rectangle stays on stage for the reversal."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "paper",
-      "word": "outside",
-      "moment": "rectangle draw"
-     },
-     {
-      "cue": "thud",
-      "word": "two",
-      "moment": "split thud"
-     },
-     {
-      "cue": "tick",
-      "word": "flips",
-      "moment": "sign flip tick"
-     }
-    ],
-    "music": "Slight swell on the split."
-   },
-   "sync": [
-    {
-     "word": "bracket",
-     "rule": "noun",
-     "visual": "width label arcs"
-    },
-    {
-     "word": "expands",
-     "rule": "punch",
-     "visual": "rectangle splits and equation writes"
-    },
-    {
-     "word": "negative",
-     "rule": "noun",
-     "visual": "rose arrow"
-    }
-   ],
-   "wowFactor": "A rectangle is sliced so the area picture proves the bracket rule.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B008",
-   "sceneHeading": "Wrapping and Unwrapping",
-   "sceneIndex": 7,
-   "concept": "bracket_rule",
-   "narration": "Now read that backwards. Two x plus six comes back to two times the quantity x plus three, and that is factorizing. Expansion unwraps the bracket. Factorization wraps the terms back together.",
-   "emotion": "triumphant",
-   "energy": "peak",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "The two parts of the rectangle slide back together and the bracket wraps around them like ribbon, then the ribbon unties on expansion and re-wraps on factorization, and the equation 2x + 6 = 2(x + 3) morphs with a spring between its two forms while a kinetic banner stamps EXPANSION UNWRAPS, FACTORIZATION WRAPS.",
-    "drawOrder": [
-     "parts slide together",
-     "bracket ribbon wraps around",
-     "ribbon unties in reverse",
-     "equation morphs between forms",
-     "kinetic banner stamps in"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "pull",
-     "tilt"
-    ],
-    "when": "pull back on the unwrap, slight tilt on the banner",
-    "why": "Pulling back reveals the full before and after, the tilt adds a stamped-on feel."
-   },
-   "motion": {
-    "techniques": [
-     "morph",
-     "arcCarry",
-     "impactShake",
-     "kineticType",
-     "overshoot"
-    ],
-    "feel": "A silk ribbon being tied and untied around a gift."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Rectangle parts are the continuing objects."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Leads into the greatest common factor."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "paper",
-      "word": "unwraps",
-      "moment": "ribbon slide"
-     },
-     {
-      "cue": "hit",
-      "word": "wraps",
-      "moment": "stamp"
-     },
-     {
-      "cue": "chime",
-      "word": "factorization",
-      "moment": "resolve chime"
-     }
-    ],
-    "music": "Music resolves with a harmonic lift."
-   },
-   "sync": [
-    {
-     "word": "backwards",
-     "rule": "noun",
-     "visual": "film reverses"
-    },
-    {
-     "word": "factorizing",
-     "rule": "punch",
-     "visual": "banner stamps"
-    },
-    {
-     "word": "Factorization",
-     "rule": "noun",
-     "visual": "equation morph begins"
-    }
-   ],
-   "wowFactor": "The bracket is a ribbon that ties and then untied itself on screen.",
-   "complexity": "extreme",
-   "status": "planned"
-  },
-  {
-   "id": "B009",
-   "sceneHeading": "Greatest Common Factor",
-   "sceneIndex": 8,
-   "concept": "gcf",
-   "narration": "The greatest common factor, or G C F, is the biggest number that divides every term. The factors of eight are one, two, four, and eight. The factors of twelve are one, two, three, four, six, and twelve. The biggest one they share is four.",
-   "emotion": "curious",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "Two shelves of factor chips: 1 2 4 8 on top and 1 2 3 4 6 12 below. Shared chips glow cobalt and drop into a spotlight cone; the biggest shared chip, 4, flares terracotta and gets a crown outline.",
-    "drawOrder": [
-     "top shelf chips pop",
-     "bottom shelf chips pop",
-     "shared chips glow cobalt",
-     "4 flares terracotta with a crown ring"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push"
-    ],
-    "when": "as the shared chips glow",
-    "why": "Pushes in on the shared chips so the overlap reads instantly."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "bounce",
-     "overshoot",
-     "secondaryMotion"
-    ],
-    "feel": "Two market stalls with the overlapping goods lit by a single lamp."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "Sets up the factoring tool."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Moves to using the GCF."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "eight",
-      "moment": "chip pops"
-     },
-     {
-      "cue": "tick",
-      "word": "twelve",
-      "moment": "chip ticks"
-     },
-     {
-      "cue": "chime",
-      "word": "four",
-      "moment": "crown chime"
-     }
-    ],
-    "music": "Bed stays calm."
-   },
-   "sync": [
-    {
-     "word": "eight",
-     "rule": "noun",
-     "visual": "top shelf pops"
-    },
-    {
-     "word": "twelve",
-     "rule": "noun",
-     "visual": "bottom shelf pops"
-    },
-    {
-     "word": "four",
-     "rule": "punch",
-     "visual": "4 flares"
-    }
-   ],
-   "wowFactor": "The one biggest shared chip lights up under a crown.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B010",
-   "sceneHeading": "Pull It Out Front",
-   "sceneIndex": 9,
-   "concept": "gcf",
-   "narration": "To factorize, find that shared piece, take it outside a bracket, and divide every single term by it. Six x plus twelve has a G C F of six, so it becomes six times x plus two.",
-   "emotion": "building",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "The expression 6x + 12 sits on a ruled tray; a terracotta 6 lifts out of both terms like a splinter extracted by tweezers, flies to the front, a bracket draws around the remainders, and the result 6(x + 2) writes steadily.",
-    "drawOrder": [
-     "6x + 12 writes steadily",
-     "6 highlights in both terms",
-     "6 lifts and arcs to the front",
-     "bracket draws and remainders x and 2 settle",
-     "6(x + 2) locks in"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "follow"
-    ],
-    "when": "follows the lifting six",
-    "why": "Follows the 6 as it travels to the front."
-   },
-   "motion": {
-    "techniques": [
-     "arcCarry",
-     "snap",
-     "drawLive",
-     "secondaryMotion"
-    ],
-    "feel": "Tweezers pulling a shared splinter out of two planks."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "Arrives from the crown."
-    },
-    "out": {
-     "type": "matchCut",
-     "motivation": "The result carries into the step."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "shared",
-      "moment": "6 highlights"
-     },
-     {
-      "cue": "paper",
-      "word": "outside",
-      "moment": "arc travel"
-     },
-     {
-      "cue": "tick",
-      "word": "twelve",
-      "moment": "bracket settles"
-     }
-    ],
-    "music": "Quiet bed."
-   },
-   "sync": [
-    {
-     "word": "shared",
-     "rule": "noun",
-     "visual": "6 highlights"
-    },
-    {
-     "word": "outside",
-     "rule": "count",
-     "visual": "6 arcs forward"
-    },
-    {
-     "word": "two",
-     "rule": "punch",
-     "visual": "6(x + 2) locks"
-    }
-   ],
-   "wowFactor": "The shared six physically lifts out of both terms and lands in front.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B011",
-   "sceneHeading": "Step: 12x squared + 8x",
-   "sceneIndex": 10,
-   "concept": "gcf",
-   "narration": "Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times the quantity three x plus two.",
-   "emotion": "triumphant",
-   "energy": "high",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "Steady equation 12x^2 + 8x. A cobalt 4 and a terracotta x glow across both terms, merging into the badge 4x. Each term divides live with strike-through remainders: 3x and 2 appear, ending in 4x(3x + 2) with a satisfied cobalt underline.",
-    "drawOrder": [
-     "12x^2 + 8x writes steadily",
-     "4 and x highlight in both terms",
-     "badge 4x forms",
-     "12x^2/4x = 3x and 8x/4x = 2 write",
-     "4x(3x + 2) locks with underline"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "zoom"
-    ],
-    "when": "as the 4x badge forms",
-    "why": "Zooms to the badge so full common factor is felt."
-   },
-   "motion": {
-    "techniques": [
-     "editorial",
-     "snap",
-     "morph",
-     "drawLive"
-    ],
-    "feel": "Quiet and precise: pencil work on cream with sharp snaps."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Continues from 6(x + 2)."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Shift to four terms."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "tick",
-      "word": "four",
-      "moment": "badge tick"
-     },
-     {
-      "cue": "pop",
-      "word": "three",
-      "moment": "answer pop"
-     },
-     {
-      "cue": "correct",
-      "word": "answer",
-      "moment": "underline correct"
-     }
-    ],
-    "music": "Slight lift on the answer."
-   },
-   "sync": [
-    {
-     "word": "four",
-     "rule": "noun",
-     "visual": "4 highlights"
-    },
-    {
-     "word": "Divide",
-     "rule": "count",
-     "visual": "divisions start"
-    },
-    {
-     "word": "answer",
-     "rule": "punch",
-     "visual": "4x(3x + 2) locks"
-    }
-   ],
-   "wowFactor": "The full common factor, number and letter together, condenses into one badge.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B012",
-   "sceneHeading": "Four Terms, Two Pairs",
-   "sceneIndex": 11,
-   "concept": "grouping",
-   "narration": "Sometimes four terms share no single factor. Then we group them in pairs, factorize each pair, and hope the same bracket appears twice. When it does, that bracket becomes a factor itself.",
-   "emotion": "curious",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "Four term tiles drift apart across the paper, then two soft cobalt brackets snap around the pairs. A question flicker asks whether the same bracket will appear twice.",
-    "drawOrder": [
-     "four tiles drift apart",
-     "pair brackets draw",
-     "pair labels light up",
-     "question mark pulses"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "pan"
-    ],
-    "when": "as the pairs separate",
-    "why": "Pans across the two pairs so each pair is its own world."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "drawLive",
-     "bounce",
-     "parallax"
-    ],
-    "feel": "Dancers pairing up before a dance."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "New method, new stage."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Into the worked example."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "four",
-      "moment": "tiles pop"
-     },
-     {
-      "cue": "tick",
-      "word": "pairs",
-      "moment": "bracket snap"
-     },
-     {
-      "cue": "paper",
-      "word": "hope",
-      "moment": "question pulse"
-     }
-    ],
-    "music": "Light tension bed."
-   },
-   "sync": [
-    {
-     "word": "four",
-     "rule": "count",
-     "visual": "tiles appear"
-    },
-    {
-     "word": "group",
-     "rule": "noun",
-     "visual": "brackets snap"
-    },
-    {
-     "word": "twice",
-     "rule": "punch",
-     "visual": "question pulses twice"
-    }
-   ],
-   "wowFactor": "Four loose tiles pair off like dancers, hoping for a matching bracket.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B013",
-   "sceneHeading": "Step: xy + 3x + 2y + 6",
-   "sceneIndex": 12,
-   "concept": "grouping",
-   "narration": "Pair them up: x y plus three x, and two y plus six. The first pair gives x times y plus three. The second pair gives two times y plus three. Both halves contain y plus three, so take it out the front. The answer is y plus three times x plus two.",
-   "emotion": "triumphant",
-   "energy": "peak",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "Steady equation xy + 3x + 2y + 6. Pairs bracket; x(y + 3) and 2(y + 3) write; the two identical (y + 3) brackets glow cobalt and slide together into one terracotta (y + 3) in front, leaving (x + 2) behind: (y + 3)(x + 2).",
-    "drawOrder": [
-     "equation writes steadily",
-     "pairs bracket",
-     "x(y + 3) and 2(y + 3) write",
-     "matching brackets glow and slide together",
-     "(y + 3)(x + 2) locks"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push",
-     "pull"
-    ],
-    "when": "push when the brackets match, pull on the answer",
-    "why": "Push stresses the match; pull lets the answer breathe."
-   },
-   "motion": {
-    "techniques": [
-     "morph",
-     "arcCarry",
-     "snap",
-     "editorial"
-    ],
-    "feel": "Two identical keys that open the same lock."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Pairs carry over."
-    },
-    "out": {
-     "type": "zoomThrough",
-     "motivation": "Dive into quadratics."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "tick",
-      "word": "pair",
-      "moment": "bracket tick"
-     },
-     {
-      "cue": "pop",
-      "word": "both",
-      "moment": "match pop"
-     },
-     {
-      "cue": "chime",
-      "word": "answer",
-      "moment": "resolve"
-     }
-    ],
-    "music": "Swell on the match."
-   },
-   "sync": [
-    {
-     "word": "Pair",
-     "rule": "noun",
-     "visual": "pairs bracket"
-    },
-    {
-     "word": "Both",
-     "rule": "count",
-     "visual": "brackets glow"
-    },
-    {
-     "word": "answer",
-     "rule": "punch",
-     "visual": "final lock"
-    }
-   ],
-   "wowFactor": "The two matching brackets slide together and become one shared factor.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B014",
-   "sceneHeading": "Multiply and Add",
-   "sceneIndex": 13,
-   "concept": "quadratics",
-   "narration": "A quadratic is an expression whose highest power is two. When the number in front of x squared is one, there is a lovely shortcut. Find two numbers that multiply to give the last number, and add to give the middle number. Multiply, and add. Never swap those two jobs.",
-   "emotion": "curious",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "A big terracotta x squared pops in and the general form ax squared + bx + c writes; two giant cobalt kinetic words MULTIPLY and ADD slam beneath with arrows pointing at c and b.",
-    "drawOrder": [
-     "x^2 pops",
-     "general form writes",
-     "MULTIPLY slams with arrow to c",
-     "ADD slams with arrow to b",
-     "swap warning flickers rose"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push"
-    ],
-    "when": "on the slam",
-    "why": "A push on each slam lands the two jobs."
-   },
-   "motion": {
-    "techniques": [
-     "kineticType",
-     "impactShake",
-     "bounce",
-     "overshoot"
-    ],
-    "feel": "Two heavy stamps pressed onto paper."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "zoomThrough",
-     "motivation": "Dive from grouping into quadratics."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Moves into the worked example."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "hit",
-      "word": "multiply",
-      "moment": "stamp"
-     },
-     {
-      "cue": "hit",
-      "word": "add",
-      "moment": "stamp"
-     },
-     {
-      "cue": "wrong",
-      "word": "swap",
-      "moment": "rose flicker"
-     }
-    ],
-    "music": "Brief dip on stamps."
-   },
-   "sync": [
-    {
-     "word": "quadratic",
-     "rule": "noun",
-     "visual": "x^2 pops"
-    },
-    {
-     "word": "multiply",
-     "rule": "count",
-     "visual": "MULTIPLY slams"
-    },
-    {
-     "word": "swap",
-     "rule": "punch",
-     "visual": "rose flicker"
-    }
-   ],
-   "wowFactor": "The two jobs are stamped like official rubber stamps.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B015",
-   "sceneHeading": "Step: x squared + 5x + 6 as Area",
-   "sceneIndex": 14,
-   "concept": "quadratics",
-   "narration": "The pairs that multiply to six are one and six, or two and three. Only two and three add up to five. So the answer is x plus two times x plus three. Expand it to be sure: x squared, plus three x, plus two x, plus six. That is x squared plus five x plus six again.",
-   "emotion": "surprising",
-   "energy": "peak",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "A heap of algebra tiles lies scattered: one big terracotta x squared square, five long cobalt x strips, six small ink unit squares. As the voice finds two and three, the tiles fly into a perfect rectangle with sides x + 2 and x + 3; dimension brackets draw on the sides and the product (x + 2)(x + 3) writes steadily. A final expand re-counts the same tiles.",
-    "drawOrder": [
-     "tile heap tumbles in",
-     "pair table: 1 and 6 fails, 2 and 3 passes",
-     "tiles fly into rectangle",
-     "side brackets x + 2 and x + 3 draw",
-     "(x + 2)(x + 3) writes",
-     "re-count recheck pass"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push",
-     "follow"
-    ],
-    "when": "push at the assembly, follow the flying tiles",
-    "why": "Follows tiles to feel the assembly; push confirms the closed rectangle."
-   },
-   "motion": {
-    "techniques": [
-     "arcCarry",
-     "morph",
-     "stagger",
-     "snap",
-     "impactShake"
-    ],
-    "feel": "A jigsaw of wooden tiles finding its frame."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "zoomThrough",
-     "motivation": "Enter the tile heap."
-    },
-    "out": {
-     "type": "matchCut",
-     "motivation": "Rectangle holds for sign discussion."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "tick",
-      "word": "two",
-      "moment": "tile lock"
-     },
-     {
-      "cue": "chime",
-      "word": "three",
-      "moment": "rectangle closes"
-     },
-     {
-      "cue": "correct",
-      "word": "again",
-      "moment": "re-count passes"
-     }
-    ],
-    "music": "Music blooms as the rectangle closes."
-   },
-   "sync": [
-    {
-     "word": "six",
-     "rule": "noun",
-     "visual": "pair check"
-    },
-    {
-     "word": "five",
-     "rule": "count",
-     "visual": "tiles begin flying"
-    },
-    {
-     "word": "again",
-     "rule": "punch",
-     "visual": "recount passes"
-    }
-   ],
-   "wowFactor": "A scattered heap of loose tiles snaps itself into a perfect rectangle whose sides are the answer.",
-   "complexity": "extreme",
-   "status": "built"
-  },
-  {
-   "id": "B016",
-   "sceneHeading": "Watch the Signs",
-   "sceneIndex": 15,
-   "concept": "quadratics",
-   "narration": "Watch the signs. For x squared minus five x plus six, the numbers must multiply to positive six but add to negative five. That means negative two and negative three, giving x minus two times x minus three.",
-   "emotion": "tense",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "The rectangle drains of colour. The expression x^2 - 5x + 6 appears with a rose warning ring; a number-pair table shows -2 and -3 turning positive when multiplied and negative when added, ending in (x - 2)(x - 3).",
-    "drawOrder": [
-     "colour drains from rectangle",
-     "x^2 - 5x + 6 writes",
-     "rose ring pulses",
-     "-2 and -3 chips pop",
-     "(x - 2)(x - 3) writes"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "rackFocus"
-    ],
-    "when": "when the ring pulses",
-    "why": "Racks focus onto the signs so they cannot be missed."
-   },
-   "motion": {
-    "techniques": [
-     "impactShake",
-     "overshoot",
-     "editorial",
-     "bounce"
-    ],
-    "feel": "A traffic light turning from warning amber to green."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Rectangle drains to the sign problem."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Leads to the AC method."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "wrong",
-      "word": "negative",
-      "moment": "rose tick"
-     },
-     {
-      "cue": "tick",
-      "word": "negative",
-      "moment": "chip tick"
-     },
-     {
-      "cue": "correct",
-      "word": "minus",
-      "moment": "answer correct"
-     }
-    ],
-    "music": "Dip then lift."
-   },
-   "sync": [
-    {
-     "word": "negative",
-     "rule": "noun",
-     "visual": "rose ring pulses"
-    },
-    {
-     "word": "multiply",
-     "rule": "count",
-     "visual": "chips pop"
-    },
-    {
-     "word": "minus",
-     "rule": "punch",
-     "visual": "answer writes"
-    }
-   ],
-   "wowFactor": "The warning ring pulses until the negative chips resolve it.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B017",
-   "sceneHeading": "When x Squared Has a Number",
-   "sceneIndex": 16,
-   "concept": "ac_method",
-   "narration": "What about two x squared plus seven x plus three? The shortcut fails, so we use the A C method. Multiply the first number by the last. Find two numbers that multiply to that product and add to the middle number. Split the middle term with them, group, and factorize.",
-   "emotion": "tense",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "The expression 2x^2 + 7x + 3 appears; the shortcut tile stamps a rose X over itself. Then a six-step AC ladder climbs the screen one rung at a time: Multiply, Find pair, Split, Group, Factor, Done.",
-    "drawOrder": [
-     "2x^2 + 7x + 3 writes",
-     "shortcut tile cross-out",
-     "ladder rung one pops",
-     "rungs climb one by one"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "tilt"
-    ],
-    "when": "as the ladder climbs",
-    "why": "A gentle upward tilt echoes climbing."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "bounce",
-     "drawLive",
-     "overshoot"
-    ],
-    "feel": "A ladder being climbed rung by rung."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "New challenge, new method."
-    },
-    "out": {
-     "type": "matchCut",
-     "motivation": "Ladder holds into step."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "wrong",
-      "word": "fails",
-      "moment": "cross-out"
-     },
-     {
-      "cue": "pop",
-      "word": "Multiply",
-      "moment": "rung pop"
-     },
-     {
-      "cue": "tick",
-      "word": "factorize",
-      "moment": "last rung tick"
-     }
-    ],
-    "music": "Tension then ease."
-   },
-   "sync": [
-    {
-     "word": "fails",
-     "rule": "punch",
-     "visual": "cross-out"
-    },
-    {
-     "word": "Multiply",
-     "rule": "noun",
-     "visual": "rung one"
-    },
-    {
-     "word": "group",
-     "rule": "count",
-     "visual": "rung four"
-    }
-   ],
-   "wowFactor": "A ladder of method steps climbs up the screen rung by rung.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B018",
-   "sceneHeading": "Step: 2x squared + 7x + 3",
-   "sceneIndex": 17,
-   "concept": "ac_method",
-   "narration": "Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times the quantity x plus three, plus one times that same quantity. The answer is two x plus one times x plus three.",
-   "emotion": "triumphant",
-   "energy": "peak",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "Steady 2x^2 + 7x + 3. The product 2 x 3 = 6 flips; chips 6 and 1 pop; the 7x tile splits into 6x and x with a scissor snip; groups (2x^2 + 6x) and (x + 3) bracket; 2x(x + 3) + 1(x + 3) glow identical brackets; (2x + 1)(x + 3) locks in cobalt.",
-    "drawOrder": [
-     "expression writes",
-     "6 flip and 6 & 1 chips pop",
-     "7x splits into 6x and x",
-     "groups bracket and factorize",
-     "matching (x + 3) glow",
-     "(2x + 1)(x + 3) locks"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "zoom",
-     "follow"
-    ],
-    "when": "zoom on the split, follow the pieces",
-    "why": "Zoom on the scissor snip, follow pieces to the grouping."
-   },
-   "motion": {
-    "techniques": [
-     "snap",
-     "morph",
-     "arcCarry",
-     "editorial",
-     "squashStretch"
-    ],
-    "feel": "A tailor snipping one thread in two and stitching it into a neat seam."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Ladder lands on the expression."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "To special patterns."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "tick",
-      "word": "six",
-      "moment": "flip tick"
-     },
-     {
-      "cue": "pop",
-      "word": "split",
-      "moment": "snip"
-     },
-     {
-      "cue": "chime",
-      "word": "answer",
-      "moment": "resolve"
-     }
-    ],
-    "music": "Swell on the answer."
-   },
-   "sync": [
-    {
-     "word": "six",
-     "rule": "count",
-     "visual": "6 flips"
-    },
-    {
-     "word": "split",
-     "rule": "noun",
-     "visual": "7x splits"
-    },
-    {
-     "word": "answer",
-     "rule": "punch",
-     "visual": "answer locks"
-    }
-   ],
-   "wowFactor": "The middle term is snipped in two and stitched back into matching brackets.",
-   "complexity": "high",
-   "status": "planned"
-  },
-  {
-   "id": "B019",
-   "sceneHeading": "Difference of Two Squares",
-   "sceneIndex": 18,
-   "concept": "special_patterns",
-   "narration": "Pattern one is the difference of two squares. A squared minus b squared becomes a minus b times a plus b. So x squared minus nine is x minus three times x plus three. And four x squared minus nine becomes two x minus three times two x plus three. But a sum of squares, like x squared plus sixteen, will not factorize this way.",
-   "emotion": "surprising",
-   "energy": "peak",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "A big terracotta square of side a with a smaller cobalt square of side b carved from its corner, leaving an L-shape. The L cuts along a diagonal and rotates into a rectangle with sides (a - b) and (a + b) while x^2 - 9 becomes (x - 3)(x + 3). A rose flash shows x^2 + 16 failing.",
-    "drawOrder": [
-     "big square draws",
-     "small square carved from corner",
-     "L-shape cuts and rotates",
-     "rectangle (a - b) by (a + b) forms",
-     "x^2 - 9 = (x - 3)(x + 3) writes",
-     "x^2 + 16 rose flash"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "pull",
-     "follow"
-    ],
-    "when": "pull as L rotates, follow the L",
-    "why": "Pulling back reveals the rotation; following keeps the pieces readable."
-   },
-   "motion": {
-    "techniques": [
-     "morph",
-     "arcCarry",
-     "drawLive",
-     "snap",
-     "impactShake"
-    ],
-    "feel": "A carpenter cutting an L-shaped board and re-laying it as a rectangle."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "New chapter, new shape."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Leads to the second pattern."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "paper",
-      "word": "minus",
-      "moment": "square draw"
-     },
-     {
-      "cue": "thud",
-      "word": "becomes",
-      "moment": "L rotates"
-     },
-     {
-      "cue": "wrong",
-      "word": "sum",
-      "moment": "rose flash"
-     }
-    ],
-    "music": "Music bloom as the rectangle forms."
-   },
-   "sync": [
-    {
-     "word": "squares",
-     "rule": "noun",
-     "visual": "squares draw"
-    },
-    {
-     "word": "becomes",
-     "rule": "count",
-     "visual": "L rotates"
-    },
-    {
-     "word": "not",
-     "rule": "punch",
-     "visual": "x^2 + 16 rose flash"
-    }
-   ],
-   "wowFactor": "An L-shaped leftover rotates into a clean rectangle that proves the formula.",
-   "complexity": "high",
-   "status": "planned"
-  },
-  {
-   "id": "B020",
-   "sceneHeading": "Perfect Square Trinomial",
-   "sceneIndex": 19,
-   "concept": "special_patterns",
-   "narration": "Pattern two is the perfect square trinomial. A squared plus two a b plus b squared is a plus b, all squared. So x squared plus ten x plus twenty-five is x plus five, squared, because the middle term is twice x times five. With a minus in the middle, x squared minus eight x plus sixteen becomes x minus four, squared.",
-   "emotion": "building",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "A large square of side x + 5 splits into x^2, two 5x strips, and a 25 corner; the pieces glow in turn, the equation x^2 + 10x + 25 = (x + 5)^2 writes, then the same square with a minus sign, x - 4, loses strips.",
-    "drawOrder": [
-     "square of side x + 5 draws",
-     "four regions fill in turn",
-     "equation writes",
-     "minus version dims strips"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push"
-    ],
-    "when": "as the regions fill",
-    "why": "Pushes in so each fill registers."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "drawLive",
-     "snap",
-     "morph"
-    ],
-    "feel": "A tiled courtyard laid in four sections."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Square carries from the last pattern."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "To combining methods."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "square",
-      "moment": "region pop"
-     },
-     {
-      "cue": "tick",
-      "word": "twice",
-      "moment": "strip tick"
-     },
-     {
-      "cue": "chime",
-      "word": "squared",
-      "moment": "resolve"
-     }
-    ],
-    "music": "Calm."
-   },
-   "sync": [
-    {
-     "word": "Pattern",
-     "rule": "noun",
-     "visual": "square draws"
-    },
-    {
-     "word": "twice",
-     "rule": "count",
-     "visual": "strips glow"
-    },
-    {
-     "word": "squared",
-     "rule": "punch",
-     "visual": "equation lands"
-    }
-   ],
-   "wowFactor": "A square tiles itself into exactly the four pieces of the perfect square formula.",
-   "complexity": "high",
-   "status": "planned"
-  },
-  {
-   "id": "B021",
-   "sceneHeading": "Always Look for a Common Factor First",
-   "sceneIndex": 20,
-   "concept": "combining",
-   "narration": "Real questions often need more than one method, so always look for a common factor first. Two x squared minus eighteen has a common two, leaving two times x squared minus nine, and then a difference of squares finishes the job.",
-   "emotion": "curious",
-   "energy": "medium",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "The expression 2x^2 - 18 appears; a 2 lifts out, a bracket draws, and x^2 - 9 sits inside; the difference-of-squares rectangle from B019 echoes and the result 2(x - 3)(x + 3) writes.",
-    "drawOrder": [
-     "2x^2 - 18 writes",
-     "2 lifts",
-     "x^2 - 9 inside bracket",
-     "squares echo",
-     "2(x - 3)(x + 3) writes"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "push"
-    ],
-    "when": "when 2 lifts",
-    "why": "Pushes in on the lift."
-   },
-   "motion": {
-    "techniques": [
-     "arcCarry",
-     "morph",
-     "editorial",
-     "snap"
-    ],
-    "feel": "Peeling a coat before looking at the shirt."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "Combines earlier tools."
-    },
-    "out": {
-     "type": "matchCut",
-     "motivation": "Leads into the worked example."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "two",
-      "moment": "lift pop"
-     },
-     {
-      "cue": "tick",
-      "word": "squares",
-      "moment": "echo tick"
-     },
-     {
-      "cue": "correct",
-      "word": "job",
-      "moment": "answer"
-     }
-    ],
-    "music": "Quiet."
-   },
-   "sync": [
-    {
-     "word": "common",
-     "rule": "noun",
-     "visual": "2 lifts"
-    },
-    {
-     "word": "squares",
-     "rule": "count",
-     "visual": "echo"
-    },
-    {
-     "word": "job",
-     "rule": "punch",
-     "visual": "answer"
-    }
-   ],
-   "wowFactor": "The outer coat comes off first, then the inner pattern is revealed.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B022",
-   "sceneHeading": "Step: 3x squared + 15x + 18",
-   "sceneIndex": 21,
-   "concept": "combining",
-   "narration": "Three goes out first, leaving three times x squared plus five x plus six. Inside is our old friend, which splits into x plus two and x plus three. The full answer is three times x plus two times x plus three.",
-   "emotion": "triumphant",
-   "energy": "high",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "Steady 3x^2 + 15x + 18. A 3 lifts out; x^2 + 5x + 6 sits inside; the tile heap from B015 echoes faintly; (x + 2)(x + 3) forms and the full answer 3(x + 2)(x + 3) locks with a cobalt underline.",
-    "drawOrder": [
-     "expression writes",
-     "3 lifts",
-     "inner quadratic",
-     "tile echo",
-     "3(x + 2)(x + 3) locks"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "zoom"
-    ],
-    "when": "on the lift",
-    "why": "Zoom on the 3 as it lifts out."
-   },
-   "motion": {
-    "techniques": [
-     "arcCarry",
-     "morph",
-     "snap",
-     "editorial"
-    ],
-    "feel": "Old friend waving from the heap."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "From the 2x^2 - 18 example."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Moves to checking."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "three",
-      "moment": "lift"
-     },
-     {
-      "cue": "tick",
-      "word": "friend",
-      "moment": "echo tick"
-     },
-     {
-      "cue": "correct",
-      "word": "answer",
-      "moment": "underline"
-     }
-    ],
-    "music": "Gentle lift."
-   },
-   "sync": [
-    {
-     "word": "Three",
-     "rule": "noun",
-     "visual": "3 lifts"
-    },
-    {
-     "word": "friend",
-     "rule": "count",
-     "visual": "echo"
-    },
-    {
-     "word": "answer",
-     "rule": "punch",
-     "visual": "lock"
-    }
-   ],
-   "wowFactor": "The old quadratic from earlier returns as a tile-heap echo inside the bracket.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B023",
-   "sceneHeading": "Check by Expanding",
-   "sceneIndex": 22,
-   "concept": "check_exam",
-   "narration": "Never trust an answer you have not checked. Expand your brackets, and if you get the original expression back, you are right.",
-   "emotion": "calm",
-   "energy": "medium",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "A brass balance scale: on the left pan the factorized answer (x + 3)(x + 4), on the right pan the original x^2 + 7x + 12. The beam tips as the left pan expands, then settles perfectly level with a satisfied chime.",
-    "drawOrder": [
-     "scale draws",
-     "left pan label (x + 3)(x + 4)",
-     "right pan label x^2 + 7x + 12",
-     "beam tips and settles level",
-     "cobalt tick"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "pull"
-    ],
-    "when": "as the beam settles",
-    "why": "Pulling back shows the whole scale in balance."
-   },
-   "motion": {
-    "techniques": [
-     "overshoot",
-     "morph",
-     "secondaryMotion",
-     "editorial"
-    ],
-    "feel": "A shop scale settling after a weight is placed."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "From the worked steps."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "Moves to the traps."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "Expand",
-      "moment": "pan swing"
-     },
-     {
-      "cue": "tick",
-      "word": "original",
-      "moment": "beam settle"
-     },
-     {
-      "cue": "correct",
-      "word": "right",
-      "moment": "balance chime"
-     }
-    ],
-    "music": "Swell then rest."
-   },
-   "sync": [
-    {
-     "word": "Expand",
-     "rule": "noun",
-     "visual": "beam tips"
-    },
-    {
-     "word": "original",
-     "rule": "count",
-     "visual": "beam settles"
-    },
-    {
-     "word": "right",
-     "rule": "punch",
-     "visual": "tick"
-    }
-   ],
-   "wowFactor": "A balance scale proves the answer by settling perfectly level.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B024",
-   "sceneHeading": "Classic Traps",
-   "sceneIndex": 23,
-   "concept": "check_exam",
-   "narration": "Watch for the classic traps. The first trap is putting six inside the bracket: two times the quantity x plus six gives two x plus twelve. Divide every term, so the six becomes three. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.",
-   "emotion": "tense",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "Four rose trap tiles pop in turn: 2x + 6 = 2(x + 6) is crossed out; \"divide every term\" arrows; a rose swap of multiply and add; a lost minus sign tile. Each is crossed out then corrected in cobalt.",
-    "drawOrder": [
-     "trap tile one with cross",
-     "correction writes",
-     "three more trap tiles with crosses and fixes"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "whipPan"
-    ],
-    "when": "between traps",
-    "why": "A quick whip between traps gives urgency."
-   },
-   "motion": {
-    "techniques": [
-     "impactShake",
-     "bounce",
-     "overshoot",
-     "stagger"
-    ],
-    "feel": "Warning signs flashing one by one then turning to green ticks."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "Moves from the scale to traps."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "To the exam routine."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "wrong",
-      "word": "trap",
-      "moment": "cross"
-     },
-     {
-      "cue": "correct",
-      "word": "right",
-      "moment": "fix tick"
-     },
-     {
-      "cue": "hit",
-      "word": "negative",
-      "moment": "rose stamp"
-     }
-    ],
-    "music": "Tension bed."
-   },
-   "sync": [
-    {
-     "word": "trap",
-     "rule": "noun",
-     "visual": "tile pops"
-    },
-    {
-     "word": "every",
-     "rule": "count",
-     "visual": "arrows"
-    },
-    {
-     "word": "negative",
-     "rule": "punch",
-     "visual": "minus tile flashes"
-    }
-   ],
-   "wowFactor": "Each trap flashes rose, gets crossed out, and is fixed in cobalt on the spot.",
-   "complexity": "medium",
-   "status": "built"
-  },
-  {
-   "id": "B025",
-   "sceneHeading": "The Exam Decision Path",
-   "sceneIndex": 24,
-   "concept": "check_exam",
-   "narration": "In an exam, ask yourself in order. Is there a common factor? Are there four terms to group? Is it x squared plus b x plus c? Does the x squared have a number in front? Is it a difference of squares or a perfect square? Then check by expanding.",
-   "emotion": "building",
-   "energy": "high",
-   "signatureMoment": false,
-   "visuals": {
-    "description": "A winding path of six question stones — Common factor? Four terms? x^2 + bx + c? Number in front? Squares? Check! — lights up one by one as a terracotta marker hops along the stones.",
-    "drawOrder": [
-     "path stones pop",
-     "marker hops stone to stone",
-     "each question lights",
-     "finish flag"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "follow"
-    ],
-    "when": "follows the marker",
-    "why": "Follows the marker along the path."
-   },
-   "motion": {
-    "techniques": [
-     "stagger",
-     "arcCarry",
-     "bounce",
-     "drawLive"
-    ],
-    "feel": "Hopping across stepping stones in a stream."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "slideLeft",
-     "motivation": "From the traps."
-    },
-    "out": {
-     "type": "slideLeft",
-     "motivation": "To the finale."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "pop",
-      "word": "Is",
-      "moment": "stone pop"
-     },
-     {
-      "cue": "tick",
-      "word": "check",
-      "moment": "finish tick"
-     },
-     {
-      "cue": "chime",
-      "word": "expanding",
-      "moment": "flag chime"
-     }
-    ],
-    "music": "Playful."
-   },
-   "sync": [
-    {
-     "word": "common",
-     "rule": "noun",
-     "visual": "stone 1"
-    },
-    {
-     "word": "group",
-     "rule": "count",
-     "visual": "stone 2"
-    },
-    {
-     "word": "expanding",
-     "rule": "punch",
-     "visual": "flag"
-    }
-   ],
-   "wowFactor": "A hopping marker walks the whole decision path stone by stone.",
-   "complexity": "high",
-   "status": "built"
-  },
-  {
-   "id": "B026",
-   "sceneHeading": "Working Backwards",
-   "sceneIndex": 25,
-   "concept": "check_exam",
-   "narration": "The companion workbook ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.",
-   "emotion": "reflective",
-   "energy": "low",
-   "signatureMoment": true,
-   "visuals": {
-    "description": "Slowly the whole course replays in reverse across the paper: the 3 x 4 = 12 tiles, the 2x + 6 ribbon and the finished rectangle glide back while a kinetic banner FACTORIZATION IS NOT MAGIC settles gently over paper.",
-    "drawOrder": [
-     "thirty practice questions chip appears",
-     "replay glides in reverse",
-     "banner settles"
-    ],
-    "palette": "cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes",
-    "sizes": "equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear"
-   },
-   "camera": {
-    "moves": [
-     "pull",
-     "pan"
-    ],
-    "when": "on the final line",
-    "why": "A last slow pull-back closes the course with perspective."
-   },
-   "motion": {
-    "techniques": [
-     "kineticType",
-     "parallax",
-     "morph",
-     "secondaryMotion"
-    ],
-    "feel": "Closing a book as the credits drift across cream paper."
-   },
-   "threeD": null,
-   "transitions": {
-    "in": {
-     "type": "matchCut",
-     "motivation": "Echoes the first tiles."
-    },
-    "out": {
-     "type": "fadePaper",
-     "motivation": "Fade to paper."
-    }
-   },
-   "sound": {
-    "sfx": [
-     {
-      "cue": "paper",
-      "word": "return",
-      "moment": "soft slide"
-     },
-     {
-      "cue": "chime",
-      "word": "backwards",
-      "moment": "final chime"
-     }
-    ],
-    "music": "Music fades out gently."
-   },
-   "sync": [
-    {
-     "word": "thirty",
-     "rule": "count",
-     "visual": "chip appears"
-    },
-    {
-     "word": "magic",
-     "rule": "noun",
-     "visual": "banner appears"
-    },
-    {
-     "word": "backwards",
-     "rule": "punch",
-     "visual": "replay reverses"
-    }
-   ],
-   "wowFactor": "The whole course replays itself in reverse as a closing gesture.",
-   "complexity": "high",
-   "status": "planned"
-  }
- ]
+  ]
 }

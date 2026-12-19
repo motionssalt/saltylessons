@@ -80,24 +80,25 @@ def choreograph(s):
         h('multiples','Multiples keep going',y=.47,style='wave')
         t('counting',['6','12','18','⋯'],[k('counting',{'show':4},dur=1.4,sfx='paper'),k('upward',{'gap':44})],'The multiples spread outward toward an ellipsis.',(.13,.59,.74,.18))
     elif b=='B004':
-        h(None,'Expansion',style='maskSlide')
-        t('joins',['3','×','4','=','12'],[k('joins',{'show':5},sfx='tick'),k('takes',{'swap':1},dur=.8),k('simply',{'mark':'ok'},sfx='chime')],'The arithmetic tiles travel in arcs and reverse their reading order.',(.13,.275,.74,.26),swap=[4,3,0,1,2])
-        h('backwards','Multiplication played backwards',y=.63,sfx='hit',style='slam',impact='reveal')
+        h(None,'Expansion',y=.09,style='maskSlide')
+        v('joins','rewind',dict(tiles=['3','×','4','=','12'],swap=[4,3,0,1,2]),dict(show=0,swap=0,spin=0),[k('joins',{'show':5},sfx='tick'),k('takes',{'swap':1,'spin':-330},dur=.95,sfx='paper'),k('simply',{'mark':'ok'},sfx='chime')],'A matte vinyl disc spins backward behind the arithmetic tiles as they arc and reverse from 3 × 4 = 12 to 12 = 4 × 3.',(.13,.21,.74,.39))
+        h('backwards','Multiplication played backwards',y=.64,sfx='hit',style='slam',impact='reveal')
     elif b=='B005':
         t('letters',[{'t':'x','alt':'4'}],[k('letters',{'show':1},sfx='pop'),k('four',{'alt':1})],'The variable card flips to reveal its assigned value.',(.15,.12,.70,.21))
         e('twelve',r'3x=3\times4=12',3,sfx='tick'); e('sixteen',r'x^2=4\times4=16',5,sfx='chime')
     elif b=='B006':
-        t(None,['3','x','+','5'],[k(None,{'show':4}),k('coefficient',{'hl':0},sfx='tick'),k('variable',{'hl':1}),k('constant',{'hl':3})],'Highlighter moves among coefficient, variable and constant.')
-        e('coefficient',r'\text{coefficient}\quad\text{variable}\quad\text{constant}',3)
-        e('apples',r'2x+3x=5x',4,sfx='pop'); e('cannot',r'2x+3y\ne5xy',5,sfx='wrong',color='rose')
+        v(None,'liketerms',{},dict(hl=-1,roles=0,merge=0,repel=0),[k('coefficient',{'hl':0,'roles':1},sfx='tick'),k('variable',{'hl':1}),k('constant',{'hl':3}),k('apples',{'merge':1},dur=.95,sfx='pop'),k('cannot',{'repel':1},dur=.9,sfx='wrong')],'Role labels appear beneath 3x + 5, then apple-shaped 2x and 3x merge into 5x while apple 2x and pear 3y bounce apart with a rose cross.',(.11,.095,.78,.465))
+        s.add('equation','apples',(.13,.575,.74,.11),'Writes 2x + 3x = 5x cleanly beneath the merging apple pair.','pop',tex=r'2x+3x=5x',steady=True,color='teal')
+        s.add('equation','cannot',(.13,.695,.74,.11),'Writes 2x + 3y ≠ 5xy beneath the repelling unlike pair.','wrong',tex=r'2x+3y\ne5xy',steady=True,color='rose')
     elif b in ('B007','B008'):
         p=morph([((0,0,4,2),(0,0,4,2),'2x','teal'),((5.2,0,3,2),(4,0,3,2),'6','gold')],[([0,0],[7,0],'top','x + 3'),([7,0],[7,2],'right','2')])
         if b=='B007':
             l(None,p,[k('bracket',{'m':1,'dims':1},sfx='paper'),k('expands',{'m':0,'dims':0},sfx='thud')],'The area rectangle separates into two colored regions, two x and six.',carryId='distributive-area')
             e('expands',r'2(x+3)=2x+6',4); e('negative',r'-2(x+3)=-2x-6',5,sfx='tick',color='rose')
         else:
-            l(None,p,[k('backwards',{'m':1,'dims':1},sfx='paper'),k('unwraps',{'m':0,'dims':0},sfx='hit'),k('wraps',{'m':1,'dims':1},sfx='chime')],'The disjoint areas reassemble, open on expansion, then close back into a single rectangle.',carryId='distributive-area')
-            e('factorizing',r'2x+6=2(x+3)',4); h('wraps','Factorization wraps',y=.71,style='slam')
+            v(None,'giftwrap',dict(variant='area'),dict(wrap=.25),[k('backwards',{'wrap':1},dur=.85,sfx='paper'),k('unwraps',{'wrap':0},dur=.8,sfx='hit'),k('wraps',{'wrap':1},dur=.85,sfx='chime')],'A silk terracotta ribbon and bow wrap the 2x and 6 parcels together, untie to unwrap on expansion, and re-tie on factorization.',(.13,.125,.74,.40),carryId='distributive-area')
+            s.add('equation','factorizing',(.13,.555,.74,.11),'Writes 2x + 6 = 2(x + 3) steady beneath the ribbon parcel.','none',tex=r'2x+6=2(x+3)',steady=True,color='ink')
+            h('wraps','Factorization wraps',y=.69,style='slam')
     elif b=='B009':
         h(None,'Greatest common factor')
         for y,word,vals,i in [(.25,'eight',['1','2','4','8'],2),(.47,'twelve',['1','2','3','4','6','12'],3)]:
@@ -127,17 +128,31 @@ def choreograph(s):
         e(None,r'2x^2+7x+3',0); m('fails','cross','A rose X strikes through the shortcut method.',(.79,.105,.06,.08),sfx='wrong',color='rose')
         v('method','ladder',dict(rows=['Multiply a and c','Find the pair','Split bx','Group the terms','Factor each pair','Take the shared bracket']),dict(show=0),[k('multiply',{'show':2},sfx='pop'),k('find',{'show':3}),k('split',{'show':4}),k('group',{'show':6},sfx='tick')],'The AC ladder proceeds upward in six stages.',(.14,.25,.72,.53))
     elif b=='B018':
-        for row,word,tex,fx in [(0,None,r'2x^2+7x+3','none'),(1,'six',r'2\times3=6,\quad 6+1=7','tick'),(2,'split',r'2x^2+6x+x+3','pop'),(3,'group',r'(2x^2+6x)+(x+3)','none'),(4,'gives',r'2x(x+3)+1(x+3)','none'),(5,'answer',r'(2x+1)(x+3)','chime')]:
-            e(word,tex,row,sfx=fx,color='teal' if row==5 else 'ink')
+        v(None,'tilesplit',{},dict(snip=0,group=0,factor=0),[k('split',{'snip':1},dur=.9,sfx='pop'),k('group',{'group':1},dur=.7,sfx='tick'),k('gives',{'factor':1},dur=.75,sfx='paper')],'Scissors snip the 7x tile into 6x + x, brackets group the two pairs, and matching (x + 3) pills glow cobalt.',(.11,.085,.78,.335))
+        s.add('equation','six',(.13,.435,.74,.118),'Writes the AC product and sum pair beneath the tiles.','tick',tex=r'2\times3=6,\quad 6+1=7',steady=True,color='ink')
+        s.add('equation','gives',(.13,.56,.74,.118),'Writes the factored pair with identical brackets.','none',tex=r'2x(x+3)+1(x+3)',steady=True,color='ink')
+        s.add('equation','answer',(.13,.685,.74,.12),'Locks the final factorized product in cobalt.','chime',tex=r'(2x+1)(x+3)',steady=True,color='teal')
     elif b=='B019':
-        # a=6, b=2 illustration: move the 4-by-2 strip through a half-circle orientation change into a 2-by-4 column.
-        p=morph([((0,0,6,4),(0,0,6,4),'','teal'),((0,4,4,2),(6,0,2,4),'','gold')],[([0,0],[8,0],'top','a + b'),([8,0],[8,4],'right','a − b')])
+        # a=6, b=2: first remove the cobalt b² corner square (cut=1), then quarter-turn the 4×2 strip into a 2×4 column.
+        p=morph([((0,0,6,4),(0,0,6,4),'','teal'),((0,4,4,2),(6,0,2,4),'','gold'),((4,4,2,2),(4,4,2,2),'b²','ink')],[([0,0],[8,0],'top','a + b'),([8,0],[8,4],'right','a − b')])
         p["pieces"][1]["quarterTurn"]=1
-        l('squares',p,[k('becomes',{'m':1,'dims':1},dur=1.1,sfx='paper')],'A cut L-shaped area rearranges into a rectangle with dimension rulers.',pos=(.13,.13,.74,.33),sfx='thud')
+        p["pieces"][2]["remove"]=True
+        for d in p["dims"]:
+            if "from_" in d: d["from"]=d.pop("from_")
+        v('squares','layoutmorph',p,dict(m=0,cut=0,show=3,dims=0),[k('minus',{'cut':1},dur=.75,sfx='pop'),k('becomes',{'m':1,'dims':1},dur=1.05,sfx='paper')],'The b-squared corner square lifts out to leave an L-shape, then the bottom strip rotates rigidly into an (a + b) by (a − b) rectangle.',pos=(.13,.11,.74,.345),sfx='thud')
         e('nine',r'x^2-9=(x-3)(x+3)',3); e('four',r'4x^2-9=(2x-3)(2x+3)',4); e('not',r'x^2+16\quad\text{not a difference}',5,sfx='wrong',color='rose')
     elif b=='B020':
-        l('square',area(5),[k('twice',{'m':1,'dims':1,'hl':1},dur=1,sfx='tick'),k('middle',{'hl':2},nth=2)],'A perfect square assembles from the x-squared tile, twin strips and a corner.',pos=(.13,.16,.74,.40),sfx='pop')
-        e('twenty-five',r'x^2+10x+25=(x+5)^2',4); e('sixteen',r'x^2-8x+16=(x-4)^2',5,sfx='chime',color='teal')
+        ps=area(5)
+        ps['pieces'][1]['fadeOnMinus']=True; ps['pieces'][1]['minusDx']=18
+        ps['pieces'][2]['fadeOnMinus']=True; ps['pieces'][2]['minusDy']=18
+        ps['pieces'][3]['negLabel']='16'
+        ps['dimsMinus']=[dict(from_=[0,0],to=[5,0],side='top',text='x − 4'),dict(from_=[5,0],to=[5,5],side='right',text='x − 4')]
+        for d in ps['dimsMinus']: d['from']=d.pop('from_')
+        for d in ps['dims']:
+            if 'from_' in d: d['from']=d.pop('from_')
+        v('square','layoutmorph',ps,dict(m=0,show=4,dims=0,minus=0),[k('twice',{'m':1,'dims':1,'hl':1},dur=.9,sfx='tick'),k('minus',{'minus':1,'hl':-1},dur=.9,sfx='paper')],'The four square pieces lock into (x + 5)², then the twin side strips peel back in rose to reveal the negative square (x − 4)².',pos=(.13,.105,.74,.415),sfx='pop')
+        s.add('equation','twenty-five',(.13,.545,.74,.115),'Writes the positive perfect square identity.','none',tex=r'x^2+10x+25=(x+5)^2',steady=True,color='ink')
+        s.add('equation','sixteen',(.13,.68,.74,.115),'Writes the negative perfect square identity in cobalt.','chime',tex=r'x^2-8x+16=(x-4)^2',steady=True,color='teal')
     elif b in ('B021','B022'):
         if b=='B021':
             a=[(None,r'2x^2-18'),('common',r'2(x^2-9)'),('job',r'2(x-3)(x+3)')]
@@ -153,15 +168,17 @@ def choreograph(s):
     elif b=='B025':
         v(None,'ladder',dict(rows=['Common factor?','Four terms?','Monic quadratic?','Use the AC method?','Square pattern?','Expand to check']),dict(show=0),[k('common',{'show':1},sfx='pop'),k('group',{'show':2}),k('plus',{'show':3}),k('number',{'show':4}),k('difference',{'show':5},sfx='tick'),k('expanding',{'show':6,'hl':5},sfx='chime')],'A step-by-step exam route lights up as each decision is narrated.',(.14,.14,.72,.63))
     elif b=='B026':
-        e(None,r'3\times4=12',0,sfx='paper',carry='twelve'); e('worked',r'2x+6=2(x+3)',2); e('magic',r'x^2+5x+6=(x+2)(x+3)',4); h('backwards','Work backwards',y=.71,sfx='chime',style='reveal')
+        v(None,'reversereplay',{},dict(replay=0),[k('worked',{'replay':.5},dur=1.1,sfx='paper'),k('backwards',{'replay':1},dur=1.1,sfx='chime')],'Three miniature callback cards sweep from the finished area box back through the ribbon parcel to the original 3 × 4 = 12 oranges.',(.11,.13,.78,.33))
+        s.add('equation','worked',(.13,.49,.74,.115),'Echoes the core factorization identity 2x + 6 = 2(x + 3).','none',tex=r'2x+6=2(x+3)',steady=True,color='teal',carryId='twelve')
+        h('magic','Factorization is not magic',y=.645,sfx='hit',style='reveal')
     elif b=='T001':
-        h('secret','Factorization',sfx='pop',style='maskSlide')
-        p=morph([((0,0,3,3),(0,0,3,3),'','teal'),((4.3,0,3,3),(3,0,3,3),'','gold')],[([0,0],[6,0],'top','One product')])
-        l('algebra',p,[k('wrapping',{'m':1,'dims':1}),k('expanding',{'m':0,'dims':0},dur=1)],'Two gift panels close like a wrapped package and open to reveal the individual terms.',pos=(.13,.23,.74,.36))
+        h('secret','Factorization',y=.09,sfx='pop',style='maskSlide')
+        v('algebra','giftwrap',dict(variant='box',terms=['x²','5x','6']),dict(wrap=.15),[k('wrapping',{'wrap':1},dur=.85,sfx='paper'),k('expanding',{'wrap':0},dur=.9,sfx='pop')],'A vertical gift box wraps itself tightly in a terracotta silk ribbon and bow, then pops its lid to spill out x², 5x, and 6.',pos=(.10,.205,.80,.41))
         h('backwards','Multiplication backwards',y=.64,sfx='hit',style='slam',impact='reveal')
     elif b=='T002':
-        e('multiply',r'(x+2)(x+3)',0,sfx='pop'); l('out',area(2),[k('squared',{'m':1,'dims':1}),k('meets',{'m':0,'dims':0},sfx='tick')],'The product separates into four multiplication regions.',pos=(.13,.235,.74,.38),carryId='quadratic-area-T')
-        e('six',r'x^2+5x+6',5,sfx='chime')
+        v('multiply','foilarcs',{},dict(arcs=0,terms=0,merge=0),[k('multiply',{'arcs':2,'terms':2},dur=.85,sfx='pop'),k('every',{'arcs':4,'terms':4},dur=.85,sfx='tick'),k('five',{'merge':1},dur=.75,sfx='chime')],'Four curved arcs connect every term in (x + 2)(x + 3) and merge 3x and 2x into 5x.',pos=(.10,.10,.80,.33))
+        l('out',area(2),[k('squared',{'m':1,'dims':1}),k('meets',{'m':0,'dims':0},sfx='tick')],'The product separates into four multiplication regions directly below the arcs.',pos=(.13,.445,.74,.25),carryId='quadratic-area-T')
+        s.add('equation','six',(.13,.705,.74,.10),'Locks the expanded trinomial x² + 5x + 6 cleanly above the safe zone.','chime',tex=r'x^2+5x+6',steady=True,color='teal')
     elif b=='T004':
         l(None,area(2),[k('times',{'m':1,'dims':1}),k('again',{'m':0,'dims':0},sfx='correct')],'The fitted rectangle reopens to show the four expanded terms.',pos=(.13,.25,.74,.35),carryId='quadratic-area-T')
         e('times',r'(x+2)(x+3)',0); e('started',r'x^2+5x+6',5,sfx='chime',color='teal')

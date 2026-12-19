@@ -112,3 +112,43 @@ test('layoutmorph quarter turns preserve physical tile dimensions throughout the
   assert.deepEqual(dimensions(start), dimensions(end));
   assert.match(end, /rotate\(90\)/);
 });
+
+test('rewind, liketerms, giftwrap, tilesplit, foilarcs, and reversereplay generators render >= 26px', () => {
+  for (const name of ['rewind', 'liketerms', 'giftwrap', 'tilesplit', 'foilarcs', 'reversereplay']) {
+    assert.ok(GEN_NAMES.includes(name), `missing ${name}`);
+  }
+  const outputs = [
+    draw('rewind', { tiles: ['3', '×', '4', '=', '12'], swap: [4, 3, 0, 1, 2] }, { show: 5, swap: 1, spin: -300, mark: 'ok' }),
+    draw('liketerms', {}, { hl: 0, roles: 1, merge: 1, repel: 1 }),
+    draw('giftwrap', { variant: 'area' }, { wrap: 1 }),
+    draw('giftwrap', { variant: 'box', terms: ['x²', '5x', '6'] }, { wrap: 0 }),
+    draw('tilesplit', {}, { snip: 1, group: 1, factor: 1 }),
+    draw('foilarcs', {}, { arcs: 4, terms: 4, merge: 1 }),
+    draw('reversereplay', {}, { replay: 0.9 }),
+  ];
+  assert.ok(outputs[0].includes('REWIND'));
+  assert.ok(outputs[1].includes('5x') && outputs[1].includes('Unlike repel'));
+  assert.ok(outputs[2].includes('2x') && outputs[3].includes('x²'));
+  assert.ok(outputs[4].includes('2x(x + 3)') && outputs[4].includes('1(x + 3)'));
+  assert.ok(outputs[5].includes('5x'));
+  assert.ok(outputs[6].includes('3 × 4 = 12'));
+  for (const html of outputs) {
+    for (const m of html.matchAll(/font-size="(\d+(?:\.\d+)?)"/g)) assert.ok(Number(m[1]) >= 26, `font ${m[1]}`);
+  }
+});
+
+test('layoutmorph cut removes corner piece and minus switches dimensions', () => {
+  const props = {
+    pieces: [
+      { a: { x: 0, y: 0, w: 6, h: 4 }, b: { x: 0, y: 0, w: 6, h: 4 }, label: 'a²', color: 'teal' },
+      { a: { x: 4, y: 4, w: 2, h: 2 }, b: { x: 4, y: 4, w: 2, h: 2 }, label: 'b²', color: 'gold', remove: true },
+      { a: { x: 0, y: 4, w: 4, h: 2 }, b: { x: 0, y: 4, w: 4, h: 2 }, label: 'strip', color: 'gold', fadeOnMinus: true },
+    ],
+    dims: [{ from: [0, 0], to: [6, 0], side: 'top', text: 'x + 5' }],
+    dimsMinus: [{ from: [0, 0], to: [6, 0], side: 'top', text: 'x − 4' }],
+  };
+  const before = draw('layoutmorph', props, { m: 0, cut: 0, minus: 0, dims: 1 });
+  const after = draw('layoutmorph', props, { m: 0, cut: 1, minus: 1, dims: 1 });
+  assert.ok(before.includes('b²') && !after.includes('b²'));
+  assert.ok(after.includes('x − 4'));
+});
