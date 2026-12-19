@@ -37,7 +37,13 @@ export function SyntaxRail({a={},s={},w,h}) {
     {text(flip<.5?'NOUN':'VERB',x(2),roleY+6,48,flip<.5?theme.muted:theme.ink)}
   </g>;};
   const numbers=<g>{WORDS.map((word,i)=>text(String(i+1),x(i),numY,40,theme.muted))}</g>;
-  const guides=<g stroke={theme.muted} strokeWidth={4} strokeDasharray="4 8">{WORDS.map((word,i)=><line key={i} x1={x(i)} x2={x(i)} y1={numY+14} y2={bracketY-32}/>)}</g>;
+  const own=[theme.teal,theme.teal,theme.gold,theme.green,theme.green];
+  const guidesAt=(u)=><g>{WORDS.map((word,i)=>{const k=clamp(u*5-i*.8);return <g key={i} opacity={k}>
+    <rect data-role="owner-tint" x={x(i)-cell/2} y={y-79} width={cell} height={133} rx={18} fill={own[i]} opacity={.16}/>
+    <line x1={x(i)} x2={x(i)} y1={numY+14} y2={numY+14+(bracketY-32-numY-14)*k} stroke={own[i]} strokeWidth={7} strokeLinecap="round" strokeDasharray="2 12"/>
+    <circle cx={x(i)} cy={numY+14+(bracketY-32-numY-14)*k} r={9} fill={own[i]}/>
+  </g>;})}</g>;
+  const guides=guidesAt(1);
   const roleSet=(subj,verb,obj,gloss=true)=><g>
     {subj&&<g>{bracket(aL,aR,bracketY)}{role('SUBJECT',gA)}</g>}
     {verb&&<g>{bracket(vL,vR,bracketY)}{verbToken(1)}{gloss&&text('crew',x(2),roleY+84,44,theme.muted)}</g>}
@@ -58,7 +64,7 @@ export function SyntaxRail({a={},s={},w,h}) {
       {verbToken(p)}<g opacity={clamp((p-.55)*2.2)}>{text('crew',x(2),roleY+84,44,theme.muted)}</g></g>}
     {phase===11&&<g>{pinAt(pin12)}{roleSet(true,true,false)}{active(<g>{bracket(cL,cR,bracketY,p)}{role('OBJECT',gC)}</g>)}</g>}
     {phase===12&&<g>{pinAt(pin12)}{roleSet(true,true,true)}<g opacity={p}>{numbers}</g></g>}
-    {phase===13&&<g>{pinAt(pin12)}{roleSet(true,true,true)}{numbers}<g opacity={p}>{guides}</g></g>}
+    {phase===13&&<g>{pinAt(pin12)}{roleSet(true,true,true)}{numbers}{guidesAt(p)}</g>}
     {phase===14&&<g>{pinAt(pin12)}{roleSet(true,true,true,false)}{numbers}{guides}{active(para())}</g>}
     {phase===15&&<g>{pinAt(pin12)}{roleSet(true,true,true,false)}{numbers}{guides}{para()}
       <circle cx={pin12} cy={bracketY} r={30+14*p} fill="none" stroke={theme.gold} strokeWidth={5} opacity={.9-.4*p}/>
