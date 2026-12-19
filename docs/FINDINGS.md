@@ -630,3 +630,6 @@ Chunk-02 preview run 50462437866 stopped at chunk-review.mjs: "chunk-01: review 
 
 ### 2026-12-19 (resume agent, pass 2) — B014 fixed and verified in stills
 Chunk-02 preview run 50463104524: B014 now shows owner-coloured tiles plus travelling dotted guides; B013 settles visibly. Both chunk reviews verify locally. Earlier chunk-02 failure 50462939894 was a race: the dispatch resolved `main` to the previous commit because it fired 3 s after the push. Rule: wait ~30 s after a push before dispatching, or pass the commit's ref. Next: full draft, approval with new lesson SHA, final render.
+
+### 2026-12-19 (resume agent, pass 2) — Garden-path final re-rendered
+Final run 50464376873 on c1ea689: 99.4 s, 4.95 render min, release lesson-the-garden-path-parser-50464376873-1 (supersedes 50458934414). Render minutes added this pass: about 13 (previews, draft, final; estimate for the previews). Open: stillness 4.33 s in scenes 0,1,4,5,7, narrated camera language, empty lower third, symmetry weak beats.

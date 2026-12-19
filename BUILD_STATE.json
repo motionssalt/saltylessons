@@ -613,7 +613,7 @@
         "id": "C4",
         "title": "Chunk build fidelity",
         "status": "partial",
-        "notes": "First-chunk source preflight checks blueprint order and selected-scene coverage before narration. Both first chunks have 24 sampled SVG frames and no reported layout violations. Narrated clips, per-beat comparison evidence and contact sheets are not produced. Chunk previews and per-chunk cold reviews exist for both proofs (reports/<slug>/chunks/long/, REVIEW.json, 4x4 contact sheets). Per-beat comparison lists are in REVIEW.json; weak beats listed in FINDINGS.md were logged, not all fixed."
+        "notes": "First-chunk source preflight checks blueprint order and selected-scene coverage before narration. Both first chunks have 24 sampled SVG frames and no reported layout violations. Narrated clips, per-beat comparison evidence and contact sheets are not produced. Chunk previews and per-chunk cold reviews exist for both proofs (reports/<slug>/chunks/long/, REVIEW.json, 4x4 contact sheets). Per-beat comparison lists are in REVIEW.json; weak beats listed in FINDINGS.md were logged, not all fixed. Pass 2: garden-path B013/B014 fixed and verified in stills; chunk-01 and chunk-02 re-reviewed against the new scenes."
       },
       {
         "id": "C5",
@@ -625,7 +625,7 @@
         "id": "C6",
         "title": "Two proof lessons",
         "status": "done_with_caveats",
-        "notes": "Finals re-rendered after the boundary re-plan (continuation/scene_change). fold-test-symmetry: release lesson-fold-test-symmetry-50458933055-1, 94.2 s, 2 chunks, 16 beats (10 continuations, 5 scene changes after the opener), final run 50458933055, 13.27 render min. the-garden-path-parser: release lesson-the-garden-path-parser-50458934414-1, 99.4 s, 2 chunks, 16 beats (10 continuations, 5 scene changes), final run 50458934414, 5.5 render min. Dead-agent resume test passed earlier (symmetry resumed from the pushed written chunk). Caveats: both lessons are only ~95-100 s and two chunks; canvas is largely empty in many beats; garden-path B013/B014 are near-identical frames; garden-path longest stillness 4.33 s vs 3.5 s target. Substitutions: 0."
+        "notes": "Finals re-rendered after the boundary re-plan (continuation/scene_change). fold-test-symmetry: release lesson-fold-test-symmetry-50458933055-1, 94.2 s, 2 chunks, 16 beats (10 continuations, 5 scene changes after the opener), final run 50458933055, 13.27 render min. the-garden-path-parser (superseded by the fixed re-render): release lesson-the-garden-path-parser-50464376873-1, 99.4 s, 2 chunks, 16 beats (10 continuations, 5 scene changes), final run 50464376873, 4.95 render min; B014 ownership highlight fixed, cameras on scenes 0 and 13. Earlier final 50458934414 is the previous version. Dead-agent resume test passed earlier (symmetry resumed from the pushed written chunk). Caveats: both lessons are only ~95-100 s and two chunks; canvas is largely empty in many beats; garden-path B013/B014 are near-identical frames; garden-path longest stillness 4.33 s vs 3.5 s target. Substitutions: 0."
       },
       {
         "id": "C3-T",
@@ -643,9 +643,9 @@
       "Reported round 6 as partial rather than done: C2/C3/C4 acceptance criteria are not fully met and are recorded as open instead of being marked verified.",
       "Resume agent: chunk-02 REVIEW.json files were stale after the boundary re-plan (bound to older draft runs). Rewrote them from fresh stills (runs 50457313508, 50457315671) and recorded weak beats honestly rather than substituting, because fixes need engine motion work already queued under C2."
     ],
-    "render_minutes_so_far": 54.56,
-    "last_updated": "2026-12-19T07:33:51Z",
-    "next_step": "Remaining open work: C2 (camera language in narrated lessons, stillness under 3.5 s, fuller canvas use), C4 (per-beat fixes for weak beats B013/B014 garden-path; narrated chunk contact sheets). Proof finals are released and gated.",
+    "render_minutes_so_far": 67.51,
+    "last_updated": "2026-12-19T09:02:33Z",
+    "next_step": "Open: stillness above 3.5 s (events per scene), camera language (whip pan, dolly zoom, rack focus) in a narrated lesson, empty lower third of canvas, symmetry weak beats. Process rules: validate locally before dispatch, wait 30 s after push.",
     "blockers": [],
     "source_validation": {
       "action_run": 50426367288,
