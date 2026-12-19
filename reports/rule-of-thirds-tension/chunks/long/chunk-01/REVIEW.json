@@ -1,0 +1,45 @@
+{
+  "draftRun": "50486520447",
+  "sceneSha256": "abafb547476307431fdbca8ac939a11df75fc3ade315dedb133118f5f48bd56b",
+  "blueprintSha256": "bfa03c806583e8781241661fb2865c44079ec7f2ccff22dadbdf5cbd5e54a318",
+  "previewSha256": "a31e376148718d1b77e914804b59cf9ef29628882b5290d84280cda01e84824f",
+  "renderMinutes": 3.93,
+  "beats": {
+    "B001": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B001 renders cardFlip over grainField, readable safe-zone text and continuous music."
+    },
+    "B002": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B002 renders splitLightDark over geometricField, readable safe-zone text and continuous music."
+    },
+    "B003": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B003 renders nodeWiring over reactiveGrid, readable safe-zone text and continuous music."
+    },
+    "B004": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B004 renders gridExpansion over lightLeaks, readable safe-zone text and continuous music."
+    },
+    "B005": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B005 renders focusBrackets over darkStage with darkGlow focus moment, readable safe-zone text and continuous music."
+    },
+    "B006": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B006 renders platePivot over splitContrast with spotlightCone focus moment, readable safe-zone text and continuous music."
+    },
+    "B007": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B007 renders apertureCallouts over depthFog, readable safe-zone text and continuous music."
+    },
+    "B008": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B008 renders hoverIsolate over paleDrift, readable safe-zone text and continuous music."
+    },
+    "B009": {
+      "result": "matched",
+      "notes": "Chunk preview run 50486520447 checked: B009 renders traySlide over reactiveGrid, readable safe-zone text and continuous music."
+    }
+  }
+}
