@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "version": 2,
+    "round": 7,
+    "slug": "math-course-level-5-statistics-probability",
+    "format": "teaser",
+    "aspect": "1080x1920",
+    "title": "Mathematics from zero: Level five teaser",
+    "level": "Any level",
+    "voice": "sarah",
+    "theme": "light",
+    "accent": "emeraldSlate",
+    "imaginationRuleAcknowledged": true,
+    "verticalLayout": "Vertical 1080x1920 portrait framing: hero centered in middle third (y=520..1120, width 880 px), steady headings above (y=260..460), keeping 8% side margins and bottom 18% completely clear."
+  },
+  "chunks": [
+    {
+      "id": "chunk-01",
+      "scriptSpan": {
+        "start": 5,
+        "end": 12
+      },
+      "durationSeconds": 42,
+      "emotionalArc": "A bright newsroom pipeline moves into Mean, Median, Mode, and spread with elastic ribbons.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Soft lift on the opening hook and mid-teaser reveal.",
+        "ducks": "Continuous curious bed under sarah.",
+        "drops": "No hard mutes; seamless bed across both chunks.",
+        "keyChanges": "Matches the long lesson key."
+      }
+    },
+    {
+      "id": "chunk-02",
+      "scriptSpan": {
+        "start": 13,
+        "end": 20
+      },
+      "durationSeconds": 41,
+      "emotionalArc": "Probability coins flip across a zero-to-one gauge before six charts and podium counting wrap up.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Smooth bloom on the closing horizon tag.",
+        "ducks": "Continuous curious bed under sarah.",
+        "drops": "Two-second cosine tail fade at the end only.",
+        "keyChanges": "Calm harmonic lift on the closing line."
+      }
+    }
+  ]
+}
