@@ -16,11 +16,12 @@ Rational numbers are numbers that can be written as fractions. One half, three q
 And irrational numbers cannot be written as a fraction of two integers. Pi and the square root of two are the famous examples.
 
 ## Concept: Basic arithmetic
-There are four fundamental operations.
-Addition means combining quantities. Five plus three equals eight.
-Subtraction means taking away. Nine minus four equals five.
-Multiplication is repeated addition. Four times three equals twelve, because four plus four plus four equals twelve.
-Division means sharing or grouping equally. Twelve divided by three equals four.
+Every calculation you will ever meet is built from four fundamental operations.
+Addition means combining quantities. Picture five apples in one basket and three in another. Pour them together and you have eight. Five plus three equals eight.
+Subtraction means taking away. Start with nine apples, take four out, and five remain. Nine minus four equals five.
+Multiplication is repeated addition. Four times three equals twelve, because four plus four plus four equals twelve. Three groups of four.
+Division means sharing or grouping equally. Share twelve apples between three baskets and each basket gets four. Twelve divided by three equals four.
+Notice that division undoes multiplication, and subtraction undoes addition. Keep that pairing in mind.
 
 ## Concept: Order of operations
 When a calculation has more than one operation, which one goes first? The word BODMAS tells us.
@@ -74,9 +75,9 @@ Two thirds times five over four equals ten over twelve.
 That simplifies to five sixths.
 
 ## Concept: Decimals
-Decimals represent parts of a whole using a decimal point.
+Decimals represent parts of a whole using a decimal point. Everything to the right of the point is smaller than one.
 Zero point five equals one half. Zero point two five equals one quarter. Zero point seven five equals three quarters.
-Now the operations.
+Now the operations. Line up the decimal points, and the rest works like whole numbers.
 Addition: two point five plus one point three equals three point eight.
 Subtraction: five point eight minus two point three equals three point five.
 Multiplication: zero point five times four equals two.
@@ -95,14 +96,17 @@ To convert a decimal, do the same. Zero point seven five times one hundred equal
 ## Concept: Ratio and proportion
 A ratio compares two or more quantities.
 Imagine a class with ten boys and five girls.
-The ratio of boys to girls is ten to five, which simplifies to two to one.
+The ratio of boys to girls is ten to five. Both numbers divide by five, so it simplifies to two to one. For every two boys, there is one girl.
+Order matters. Girls to boys would be one to two, which is a different statement.
 Proportion means two ratios are equal.
-For example, two over four equals three over six.
+For example, two over four equals three over six. Both simplify to one half, so the two ratios are in proportion.
+When two ratios are in proportion, you can scale one quantity up or down and the other follows.
 
 ## Concept: Rounding and approximation
-Rounding makes numbers simpler.
+Rounding makes numbers simpler, so they are easier to work with and to remember.
 There are two rules. If the next digit is five or greater, round up. If the next digit is below five, leave the digit unchanged.
-Forty-seven rounded to the nearest ten is fifty.
-Forty-two rounded to the nearest ten is forty.
+Look at the digit after the place you are rounding to.
+Forty-seven rounded to the nearest ten is fifty, because the next digit, seven, is five or greater.
+Forty-two rounded to the nearest ten is forty, because the next digit, two, is below five.
 And three point six seven eight, rounded to two decimal places, is three point six eight.
 That completes Level One. You now have the foundations for everything that follows.
