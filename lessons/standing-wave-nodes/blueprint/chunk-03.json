@@ -8,7 +8,7 @@
   },
   "beats": [
     {
-      "id": "B017",
+      "id": "B019",
       "concept": "Geometry selects which rhythms survive",
       "narration": "Any ripple that misses a whole half-wave collides with its own echo and dies out.",
       "emotion": "tense",
@@ -44,12 +44,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "wipe",
-          "motivation": "Enter beat B017 cleanly from the preceding visual idea."
+          "type": "slashForward",
+          "motivation": "Enter B019 cleanly from the preceding visual state."
         },
         "out": {
           "type": "none",
-          "motivation": "Hand continuity cleanly out of beat B017 into the next beat."
+          "motivation": "Bridge B019 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -73,15 +73,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic grainField stage frames the opening anchor for B017.",
+        "compositionStart": "Dynamic grainField stage frames the anchor entering beat B019.",
         "compositionEnd": "Off-ratio wave visibly misses the right fret, tangles with its echo, and fades flat.",
         "elements": [
           {
-            "id": "stage-b017",
+            "id": "stage-b019",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -89,37 +89,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Clear at cut.",
+            "motion": "breath",
             "easing": "editorial",
             "timing": "Arrive on misses.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "misses"
             }
           },
           {
-            "id": "label-b017",
+            "id": "label-b019",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after misses.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after misses.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "misses"
             }
@@ -135,11 +135,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on misses."
           }
-        ]
+        ],
+        "motifs": {
+          "paperSlip": "Recurring editorial motif paperSlip unifies movement rhythm across the three lesson chunks.",
+          "breath": "Recurring editorial motif breath unifies movement rhythm across the three lesson chunks.",
+          "inkRise": "Recurring editorial motif inkRise unifies movement rhythm across the three lesson chunks.",
+          "paperReturn": "Recurring editorial motif paperReturn unifies movement rhythm across the three lesson chunks.",
+          "inkLift": "Recurring editorial motif inkLift unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce geometry selects which rhythms survive beat B019."
       }
     },
     {
-      "id": "B018",
+      "id": "B020",
       "concept": "Geometry selects which rhythms survive",
       "narration": "Only matching wavelengths survive, reinforcing themselves cycle after cycle.",
       "emotion": "building",
@@ -176,11 +187,11 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "Enter beat B018 cleanly from the preceding visual idea."
+          "motivation": "Enter B020 cleanly from the preceding visual state."
         },
         "out": {
-          "type": "iris",
-          "motivation": "Hand continuity cleanly out of beat B018 into the next beat."
+          "type": "gutterOpen",
+          "motivation": "Bridge B020 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -204,15 +215,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic lightLeaks stage frames the opening anchor for B018.",
+        "compositionStart": "Dynamic lightLeaks stage frames the anchor entering beat B020.",
         "compositionEnd": "Radial arcs converge cleanly onto locked resonant lobes glowing sharply inside the spotlight cone.",
         "elements": [
           {
-            "id": "stage-b018",
+            "id": "stage-b020",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -220,37 +231,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Clear at cut.",
+            "motion": "lean",
             "easing": "editorial",
             "timing": "Arrive on matching.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "matching"
             }
           },
           {
-            "id": "label-b018",
+            "id": "label-b020",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after matching.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after matching.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "matching"
             }
@@ -266,11 +277,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on matching."
           }
-        ]
+        ],
+        "motifs": {
+          "softenAway": "Recurring editorial motif softenAway unifies movement rhythm across the three lesson chunks.",
+          "lean": "Recurring editorial motif lean unifies movement rhythm across the three lesson chunks.",
+          "reverseRail": "Recurring editorial motif reverseRail unifies movement rhythm across the three lesson chunks.",
+          "counterSlide": "Recurring editorial motif counterSlide unifies movement rhythm across the three lesson chunks.",
+          "softFocus": "Recurring editorial motif softFocus unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B020."
       }
     },
     {
-      "id": "B019",
+      "id": "B021",
       "concept": "Geometry selects which rhythms survive",
       "narration": "The pattern never travels down the wire; it breathes straight up and down in place.",
       "emotion": "calm",
@@ -306,12 +328,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "wipe",
-          "motivation": "Enter beat B019 cleanly from the preceding visual idea."
+          "type": "gutterOpen",
+          "motivation": "Enter B021 cleanly from the preceding visual state."
         },
         "out": {
           "type": "none",
-          "motivation": "Hand continuity cleanly out of beat B019 into the next beat."
+          "motivation": "Bridge B021 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -335,15 +357,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic depthFog stage frames the opening anchor for B019.",
+        "compositionStart": "Dynamic depthFog stage frames the anchor entering beat B021.",
         "compositionEnd": "Side-by-side ghost trails prove the crests only rise and drop vertically between frozen anchors.",
         "elements": [
           {
-            "id": "stage-b019",
+            "id": "stage-b021",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -351,37 +373,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Clear at cut.",
+            "motion": "nudge",
             "easing": "editorial",
             "timing": "Arrive on breathes.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "breathes"
             }
           },
           {
-            "id": "label-b019",
+            "id": "label-b021",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after breathes.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after breathes.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "breathes"
             }
@@ -397,11 +419,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on breathes."
           }
-        ]
+        ],
+        "motifs": {
+          "baselineLower": "Recurring editorial motif baselineLower unifies movement rhythm across the three lesson chunks.",
+          "railDepart": "Recurring editorial motif railDepart unifies movement rhythm across the three lesson chunks.",
+          "baselineLock": "Recurring editorial motif baselineLock unifies movement rhythm across the three lesson chunks.",
+          "nudge": "Recurring editorial motif nudge unifies movement rhythm across the three lesson chunks.",
+          "railApproach": "Recurring editorial motif railApproach unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce geometry selects which rhythms survive beat B021."
       }
     },
     {
-      "id": "B020",
+      "id": "B022",
       "concept": "Geometry selects which rhythms survive",
       "narration": "That is why a plucked string plays a clean note instead of random static.",
       "emotion": "triumphant",
@@ -438,11 +471,11 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "Enter beat B020 cleanly from the preceding visual idea."
+          "motivation": "Enter B022 cleanly from the preceding visual state."
         },
         "out": {
-          "type": "slide",
-          "motivation": "Hand continuity cleanly out of beat B020 into the next beat."
+          "type": "lensStretch",
+          "motivation": "Bridge B022 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -466,15 +499,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic reactiveDots stage frames the opening anchor for B020.",
+        "compositionStart": "Dynamic reactiveDots stage frames the anchor entering beat B022.",
         "compositionEnd": "Luminous pitch badge blooms directly above a crisp glowing harmonic wave pattern.",
         "elements": [
           {
-            "id": "stage-b020",
+            "id": "stage-b022",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -482,37 +515,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Clear at cut.",
+            "motion": "tickShake",
             "easing": "editorial",
             "timing": "Arrive on clean.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "clean"
             }
           },
           {
-            "id": "label-b020",
+            "id": "label-b022",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after clean.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after clean.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "clean"
             }
@@ -528,11 +561,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on clean."
           }
-        ]
+        ],
+        "motifs": {
+          "hingeShut": "Recurring editorial motif hingeShut unifies movement rhythm across the three lesson chunks.",
+          "arcingLift": "Recurring editorial motif arcingLift unifies movement rhythm across the three lesson chunks.",
+          "arcAway": "Recurring editorial motif arcAway unifies movement rhythm across the three lesson chunks.",
+          "tickShake": "Recurring editorial motif tickShake unifies movement rhythm across the three lesson chunks.",
+          "hingeUnfold": "Recurring editorial motif hingeUnfold unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B022."
       }
     },
     {
-      "id": "B021",
+      "id": "B023",
       "concept": "Geometry selects which rhythms survive",
       "narration": "Change the tension or shorten the span, and the allowed nodes snap to new spacing.",
       "emotion": "building",
@@ -568,12 +612,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "wipe",
-          "motivation": "Enter beat B021 cleanly from the preceding visual idea."
+          "type": "lensStretch",
+          "motivation": "Enter B023 cleanly from the preceding visual state."
         },
         "out": {
           "type": "none",
-          "motivation": "Hand continuity cleanly out of beat B021 into the next beat."
+          "motivation": "Bridge B023 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -597,15 +641,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic reactiveGrid stage frames the opening anchor for B021.",
+        "compositionStart": "Dynamic reactiveGrid stage frames the anchor entering beat B023.",
         "compositionEnd": "Lateral sliding cards contrast loose long span against tight short span with snapping nodes.",
         "elements": [
           {
-            "id": "stage-b021",
+            "id": "stage-b023",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -613,37 +657,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Clear at cut.",
+            "motion": "squashTap",
             "easing": "editorial",
             "timing": "Arrive on tension.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "tension"
             }
           },
           {
-            "id": "label-b021",
+            "id": "label-b023",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after tension.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after tension.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "tension"
             }
@@ -659,11 +703,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on tension."
           }
-        ]
+        ],
+        "motifs": {
+          "squashTap": "Recurring editorial motif squashTap unifies movement rhythm across the three lesson chunks.",
+          "rubberPull": "Recurring editorial motif rubberPull unifies movement rhythm across the three lesson chunks.",
+          "stampSnap": "Recurring editorial motif stampSnap unifies movement rhythm across the three lesson chunks.",
+          "stampRecoil": "Recurring editorial motif stampRecoil unifies movement rhythm across the three lesson chunks.",
+          "rubberRelease": "Recurring editorial motif rubberRelease unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce geometry selects which rhythms survive beat B023."
       }
     },
     {
-      "id": "B022",
+      "id": "B024",
       "concept": "Geometry selects which rhythms survive",
       "narration": "Flutes, drumheads, and even laser cavities obey that exact same boundary rule.",
       "emotion": "surprising",
@@ -700,11 +755,11 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "Enter beat B022 cleanly from the preceding visual idea."
+          "motivation": "Enter B024 cleanly from the preceding visual state."
         },
         "out": {
-          "type": "wipe",
-          "motivation": "Hand continuity cleanly out of beat B022 into the next beat."
+          "type": "chevronCarry",
+          "motivation": "Bridge B024 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -728,15 +783,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic darkStage stage frames the opening anchor for B022.",
+        "compositionStart": "Dynamic darkStage stage frames the anchor entering beat B024.",
         "compositionEnd": "Dark #111114 stage expands three glowing tiles showing a flute pipe, drumhead, and laser mirror cavity.",
         "elements": [
           {
-            "id": "stage-b022",
+            "id": "stage-b024",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -744,37 +799,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Clear at cut.",
+            "motion": "arcEcho",
             "easing": "editorial",
             "timing": "Arrive on laser.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "laser"
             }
           },
           {
-            "id": "label-b022",
+            "id": "label-b024",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after laser.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after laser.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "laser"
             }
@@ -790,11 +845,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on laser."
           }
-        ]
+        ],
+        "motifs": {
+          "foldedFall": "Recurring editorial motif foldedFall unifies movement rhythm across the three lesson chunks.",
+          "orbitRelease": "Recurring editorial motif orbitRelease unifies movement rhythm across the three lesson chunks.",
+          "foldedDrop": "Recurring editorial motif foldedDrop unifies movement rhythm across the three lesson chunks.",
+          "arcEcho": "Recurring editorial motif arcEcho unifies movement rhythm across the three lesson chunks.",
+          "orbitDock": "Recurring editorial motif orbitDock unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B024."
       }
     },
     {
-      "id": "B023",
+      "id": "B025",
       "concept": "Geometry selects which rhythms survive",
       "narration": "Where boundaries lock motion, geometry picks the music that gets to stay.",
       "emotion": "triumphant",
@@ -830,12 +896,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "iris",
-          "motivation": "Enter beat B023 cleanly from the preceding visual idea."
+          "type": "chevronCarry",
+          "motivation": "Enter B025 cleanly from the preceding visual state."
         },
         "out": {
           "type": "none",
-          "motivation": "Hand continuity cleanly out of beat B023 into the next beat."
+          "motivation": "Bridge B025 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -859,15 +925,15 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic colorFlood stage frames the opening anchor for B023.",
+        "compositionStart": "Dynamic colorFlood stage frames the anchor entering beat B025.",
         "compositionEnd": "Bold kinetic typography locks above a crisp luminous harmonic arch in an open color flood.",
         "elements": [
           {
-            "id": "stage-b023",
+            "id": "stage-b025",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -875,37 +941,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Clear at cut.",
+            "motion": "breath",
             "easing": "editorial",
             "timing": "Arrive on geometry.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "geometry"
             }
           },
           {
-            "id": "label-b023",
+            "id": "label-b025",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "buoyantLift",
+            "exit": "buoyantDrift",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after geometry.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after geometry.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "geometry"
             }
@@ -921,11 +987,22 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on geometry."
           }
-        ]
+        ],
+        "motifs": {
+          "buoyantLift": "Recurring editorial motif buoyantLift unifies movement rhythm across the three lesson chunks.",
+          "perspectiveRetreat": "Recurring editorial motif perspectiveRetreat unifies movement rhythm across the three lesson chunks.",
+          "breath": "Recurring editorial motif breath unifies movement rhythm across the three lesson chunks.",
+          "buoyantDrift": "Recurring editorial motif buoyantDrift unifies movement rhythm across the three lesson chunks.",
+          "perspectiveRush": "Recurring editorial motif perspectiveRush unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce geometry selects which rhythms survive beat B025."
       }
     },
     {
-      "id": "B024",
+      "id": "B026",
       "concept": "Geometry selects which rhythms survive",
       "narration": "Next time you hear a pure harmonic, picture the silent knots holding the whole wave still.",
       "emotion": "reflective",
@@ -962,11 +1039,11 @@
       "transitions": {
         "in": {
           "type": "none",
-          "motivation": "Enter beat B024 cleanly from the preceding visual idea."
+          "motivation": "Enter B026 cleanly from the preceding visual state."
         },
         "out": {
-          "type": "fade",
-          "motivation": "Hand continuity cleanly out of beat B024 into the next beat."
+          "type": "none",
+          "motivation": "Bridge B026 cleanly toward the next visual beat."
         }
       },
       "sound": {
@@ -986,19 +1063,19 @@
           "visual": "Reveal or focus the key element on silent."
         }
       ],
-      "wowFactor": "Gentle quiet image lingers without a recap card, inviting the viewer to hear music differently.",
+      "wowFactor": "Gentle quiet image lingers without a summary wall, inviting the viewer to hear music differently.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Clean dynamic paleDrift stage frames the opening anchor for B024.",
+        "compositionStart": "Dynamic paleDrift stage frames the anchor entering beat B026.",
         "compositionEnd": "Closing pale canvas settles softly onto the glowing glass node rings hovering along the calm string.",
         "elements": [
           {
-            "id": "stage-b024",
+            "id": "stage-b026",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 460
+              "y": 465
             },
             "size": {
               "width": 1120,
@@ -1006,37 +1083,37 @@
             },
             "layer": 1,
             "depth": 0,
-            "entrance": "drawLive",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
-            "motion": "drift",
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Clear at cut.",
+            "motion": "lean",
             "easing": "editorial",
             "timing": "Arrive on silent.",
-            "secondary": "Subtle ambient parallax drift.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
             "trigger": {
               "word": "silent"
             }
           },
           {
-            "id": "label-b024",
+            "id": "label-b026",
             "type": "label",
             "position": {
               "x": 960,
-              "y": 210
+              "y": 200
             },
             "size": {
-              "width": 640,
+              "width": 660,
               "height": 84
             },
             "layer": 2,
             "depth": 1,
-            "entrance": "rise",
-            "exit": "fade",
-            "exitTiming": "Clear at scene cut.",
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Clear at cut.",
             "motion": "hold",
             "easing": "editorial",
-            "timing": "Settle after silent.",
-            "secondary": "Gentle kinetic breath on highlight.",
+            "timing": "Hold steady after silent.",
+            "secondary": "Crisp breathing rhythm on active cue.",
             "trigger": {
               "word": "silent"
             }
@@ -1052,7 +1129,18 @@
             "relativeDb": -14,
             "motionLink": "Punctuates the primary arrival on silent."
           }
-        ]
+        ],
+        "motifs": {
+          "lean": "Recurring editorial motif lean unifies movement rhythm across the three lesson chunks.",
+          "ribbonPeel": "Recurring editorial motif ribbonPeel unifies movement rhythm across the three lesson chunks.",
+          "pressAway": "Recurring editorial motif pressAway unifies movement rhythm across the three lesson chunks.",
+          "letterpress": "Recurring editorial motif letterpress unifies movement rhythm across the three lesson chunks.",
+          "ribbonSweep": "Recurring editorial motif ribbonSweep unifies movement rhythm across the three lesson chunks."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B026."
       }
     }
   ]

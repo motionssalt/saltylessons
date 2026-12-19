@@ -10,6 +10,7 @@ When two crests arrive at the middle together, they stack to twice the original 
 When a crest meets an equal trough, they cancel cleanly into flat rest.
 Wait a second: some points cancel on every single beat of the cycle.
 While their neighbors swing wildly, those exact spots refuse to budge.
+Instead of chasing left or right, the energy now seems pinned neatly in place.
 
 ## Concept: Nodes lock at exact fractions
 
@@ -21,6 +22,7 @@ One half-wave leaves zero interior nodes and rings out as the fundamental tone.
 Two half-waves place one node right at the midpoint and double the frequency.
 Three half-waves split the span into thirds with two motionless glass beads.
 Every higher harmonic simply adds one more silent anchor along the line.
+Each jump to the next harmonic raises the musical pitch by one crisp clean step.
 
 ## Concept: Geometry selects which rhythms survive
 
