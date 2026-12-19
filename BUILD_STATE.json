@@ -744,15 +744,16 @@
       "Course is far too large for one video (44 lessons, hours of runtime). Split into six lesson units, one per level, each its own slug and release. Reason: length/gate limits and 20-60 s chunk planning make one monolithic video unbuildable.",
       "Unit 1 slug math-course-level-1-foundations covers lessons 1-9; the outline is a breakdown, so a full spoken script was written (script.md + SCRIPT.md) and a teaser script.",
       "Voice: sarah, because the unit is intuition-first beginner maths with a warm, approachable register.",
-      "Numerals are spelled out in narration for clean TTS alignment."
+      "Numerals are spelled out in narration for clean TTS alignment.",
+      "Script re-lined one sentence per line so 124 beats fit 12 chunks of 8-25 beats; blueprint assembled and blueprint-gate --stage=plan PASSED (124 beats)."
     ],
     "queue": [
       {
         "id": "M1",
         "slug": "math-course-level-1-foundations",
         "title": "Level 1 foundations (L1-9)",
-        "status": "script_done",
-        "next": "plan blueprint/CHUNKS.json, push, write chunks one at a time"
+        "status": "blueprint_planned",
+        "next": "Create lesson.json (blueprintVersion 2, syncVersion 3, sarah, s3-pro-free) chunk by chunk, then teaser blueprint, then draft render on Actions"
       },
       {
         "id": "M2",

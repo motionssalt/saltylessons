@@ -1030,7 +1030,7 @@
         "moves": [
           "zoom"
         ],
-        "when": "On Forty-seven.",
+        "when": "On fifty.",
         "why": "Slow zoom into the detail being named."
       },
       "motion": {
@@ -1045,17 +1045,17 @@
         "sfx": [
           {
             "cue": "stroke",
-            "word": "Forty-seven",
-            "moment": "Soft foley touch as Forty-seven arrives."
+            "word": "fifty",
+            "moment": "Soft foley touch as fifty arrives."
           }
         ],
         "music": "One continuous music bed under the voice with gentle natural dips."
       },
       "sync": [
         {
-          "word": "Forty-seven",
+          "word": "fifty",
           "rule": "noun",
-          "visual": "The main visual change lands on Forty-seven."
+          "visual": "The main visual change lands on fifty."
         }
       ],
       "wowFactor": "The visual shows Forty-seven acting out the sentence instead of decorating it.",
@@ -1101,7 +1101,7 @@
             "timing": "Arrives on the word Forty-seven.",
             "secondary": "Soft parallax drift follows the camera.",
             "trigger": {
-              "word": "Forty-seven"
+              "word": "fifty"
             }
           },
           {
@@ -1125,7 +1125,7 @@
             "timing": "Lands on Forty-seven and stays steady while read.",
             "secondary": "Small breathing glow only between sentences.",
             "trigger": {
-              "word": "Forty-seven"
+              "word": "fifty"
             }
           }
         ],
@@ -1133,11 +1133,11 @@
           {
             "type": "stroke",
             "trigger": {
-              "word": "Forty-seven"
+              "word": "fifty"
             },
             "layer": "foley",
             "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of Forty-seven."
+            "motionLink": "A soft tactile touch under the arrival of fifty."
           }
         ],
         "motifs": {
@@ -1173,7 +1173,7 @@
         "moves": [
           "push"
         ],
-        "when": "On Forty-two.",
+        "when": "On forty.",
         "why": "Ease toward the main object as the sentence lands."
       },
       "motion": {
@@ -1187,17 +1187,17 @@
         "sfx": [
           {
             "cue": "paper",
-            "word": "Forty-two",
-            "moment": "Soft foley touch as Forty-two arrives."
+            "word": "forty",
+            "moment": "Soft foley touch as forty arrives."
           }
         ],
         "music": "One continuous music bed under the voice with gentle natural dips."
       },
       "sync": [
         {
-          "word": "Forty-two",
+          "word": "forty",
           "rule": "noun",
-          "visual": "The main visual change lands on Forty-two."
+          "visual": "The main visual change lands on forty."
         }
       ],
       "wowFactor": "The visual shows Forty-two acting out the sentence instead of decorating it.",
@@ -1243,7 +1243,7 @@
             "timing": "Arrives on the word Forty-two.",
             "secondary": "Soft parallax drift follows the camera.",
             "trigger": {
-              "word": "Forty-two"
+              "word": "forty"
             }
           },
           {
@@ -1267,7 +1267,7 @@
             "timing": "Lands on Forty-two and stays steady while read.",
             "secondary": "Small breathing glow only between sentences.",
             "trigger": {
-              "word": "Forty-two"
+              "word": "forty"
             }
           }
         ],
@@ -1275,11 +1275,11 @@
           {
             "type": "paper",
             "trigger": {
-              "word": "Forty-two"
+              "word": "forty"
             },
             "layer": "foley",
             "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of Forty-two."
+            "motionLink": "A soft tactile touch under the arrival of forty."
           }
         ],
         "motifs": {

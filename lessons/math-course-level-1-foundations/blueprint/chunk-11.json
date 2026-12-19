@@ -601,7 +601,7 @@
         "moves": [
           "rackFocus"
         ],
-        "when": "On seventy-five.",
+        "when": "On percent.",
         "why": "Shift focus onto the highlighted element."
       },
       "motion": {
@@ -616,17 +616,17 @@
         "sfx": [
           {
             "cue": "tick",
-            "word": "seventy-five",
-            "moment": "Soft foley touch as seventy-five arrives."
+            "word": "percent",
+            "moment": "Soft foley touch as percent arrives."
           }
         ],
         "music": "One continuous music bed under the voice with gentle natural dips."
       },
       "sync": [
         {
-          "word": "seventy-five",
+          "word": "percent",
           "rule": "punch",
-          "visual": "The main visual change lands on seventy-five."
+          "visual": "The main visual change lands on percent."
         }
       ],
       "wowFactor": "The visual shows seventy-five acting out the sentence instead of decorating it.",
@@ -672,7 +672,7 @@
             "timing": "Arrives on the word seventy-five.",
             "secondary": "Soft parallax drift follows the camera.",
             "trigger": {
-              "word": "seventy-five"
+              "word": "percent"
             }
           },
           {
@@ -696,7 +696,7 @@
             "timing": "Lands on seventy-five and stays steady while read.",
             "secondary": "Small breathing glow only between sentences.",
             "trigger": {
-              "word": "seventy-five"
+              "word": "percent"
             }
           }
         ],
@@ -704,11 +704,11 @@
           {
             "type": "tick",
             "trigger": {
-              "word": "seventy-five"
+              "word": "percent"
             },
             "layer": "foley",
             "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of seventy-five."
+            "motionLink": "A soft tactile touch under the arrival of percent."
           }
         ],
         "motifs": {

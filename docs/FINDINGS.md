@@ -731,3 +731,5 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
 - Wrote full spoken script (1,170 words, 9 concepts, 18 steps) and a 60 s+ teaser script; voice sarah (beginner, intuition-first).
 - Docs read and hashed in lessons/math-course-level-1-foundations/STATE.json.
 - Not yet done: blueprint chunks, lesson.json, draft/final renders. Next step is recorded in BUILD_STATE.json math_course.queue.
+
+- Unit 1 blueprint: 12 chunks written and reviewed one commit each, assembled to BLUEPRINT.md and blueprint.json; plan gate passed after replacing hyphenated trigger words (the gate tokenizer splits on hyphens). Next: lesson.json build, teaser blueprint.

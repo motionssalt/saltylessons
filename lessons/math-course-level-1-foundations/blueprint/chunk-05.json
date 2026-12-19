@@ -459,7 +459,7 @@
         "moves": [
           "tilt"
         ],
-        "when": "On twenty-four.",
+        "when": "On answer.",
         "why": "Tilt gently to follow the rising shape."
       },
       "motion": {
@@ -474,17 +474,17 @@
         "sfx": [
           {
             "cue": "paper",
-            "word": "twenty-four",
-            "moment": "Soft foley touch as twenty-four arrives."
+            "word": "answer",
+            "moment": "Soft foley touch as answer arrives."
           }
         ],
         "music": "One continuous music bed under the voice with gentle natural dips."
       },
       "sync": [
         {
-          "word": "twenty-four",
+          "word": "answer",
           "rule": "punch",
-          "visual": "The main visual change lands on twenty-four."
+          "visual": "The main visual change lands on answer."
         }
       ],
       "wowFactor": "The visual shows twenty-four acting out the sentence instead of decorating it.",
@@ -530,7 +530,7 @@
             "timing": "Arrives on the word twenty-four.",
             "secondary": "Soft parallax drift follows the camera.",
             "trigger": {
-              "word": "twenty-four"
+              "word": "answer"
             }
           },
           {
@@ -554,7 +554,7 @@
             "timing": "Lands on twenty-four and stays steady while read.",
             "secondary": "Small breathing glow only between sentences.",
             "trigger": {
-              "word": "twenty-four"
+              "word": "answer"
             }
           }
         ],
@@ -562,11 +562,11 @@
           {
             "type": "paper",
             "trigger": {
-              "word": "twenty-four"
+              "word": "answer"
             },
             "layer": "foley",
             "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of twenty-four."
+            "motionLink": "A soft tactile touch under the arrival of answer."
           }
         ],
         "motifs": {

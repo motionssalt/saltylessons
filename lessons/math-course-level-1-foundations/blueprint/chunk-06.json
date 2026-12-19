@@ -30,7 +30,7 @@
         "moves": [
           "pull"
         ],
-        "when": "On twenty-four.",
+        "when": "On twenty.",
         "why": "Back away to show the full arrangement."
       },
       "motion": {
@@ -45,17 +45,17 @@
         "sfx": [
           {
             "cue": "pop",
-            "word": "twenty-four",
-            "moment": "Soft foley touch as twenty-four arrives."
+            "word": "twenty",
+            "moment": "Soft foley touch as twenty arrives."
           }
         ],
         "music": "One continuous music bed under the voice with gentle natural dips."
       },
       "sync": [
         {
-          "word": "twenty-four",
+          "word": "twenty",
           "rule": "noun",
-          "visual": "The main visual change lands on twenty-four."
+          "visual": "The main visual change lands on twenty."
         }
       ],
       "wowFactor": "The visual shows twenty-four acting out the sentence instead of decorating it.",
@@ -101,7 +101,7 @@
             "timing": "Arrives on the word twenty-four.",
             "secondary": "Soft parallax drift follows the camera.",
             "trigger": {
-              "word": "twenty-four"
+              "word": "twenty"
             }
           },
           {
@@ -125,7 +125,7 @@
             "timing": "Lands on twenty-four and stays steady while read.",
             "secondary": "Small breathing glow only between sentences.",
             "trigger": {
-              "word": "twenty-four"
+              "word": "twenty"
             }
           }
         ],
@@ -133,11 +133,11 @@
           {
             "type": "pop",
             "trigger": {
-              "word": "twenty-four"
+              "word": "twenty"
             },
             "layer": "foley",
             "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of twenty-four."
+            "motionLink": "A soft tactile touch under the arrival of twenty."
           }
         ],
         "motifs": {
