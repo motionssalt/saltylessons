@@ -672,13 +672,13 @@
   },
   "fix_round_7": {
     "started": "2026-12-19T11:42:14Z",
-    "status": "in_progress",
+    "status": "done",
     "notes": "All fix_round_6 items are done or done_with_caveats. Starting fix_round_7: music-cutting bug root cause & fix, limits audit, dynamic backgrounds & focus moments, DNYX palette, DNYX recipe library + showcase reel, docs/gate/site prompt, two proof lessons, public repo secret scan.",
     "decisions": [
       "Saved redacted prompt to docs/FIX_ROUND_7_PROMPT.md with credential placeholders only.",
       "host-frontend/index.html already exists in repo; leaving untouched per rule."
     ],
-    "render_minutes": 0,
+    "render_minutes": 130.93,
     "queue": [
       {
         "id": "D1",
@@ -719,8 +719,8 @@
       {
         "id": "D7",
         "title": "Prove it (two new lessons through full pipeline)",
-        "status": "in_progress",
-        "notes": "Proof lessons standing-wave-nodes (Physics, Senior Secondary, adrian, electricMint) and rule-of-thirds-tension (Visual Design, Junior Secondary, sarah, violetCyan) built with 26 beats, 13 scenes (12 scene changes, 3 chunks), >=5 focus moments, dynamic backgrounds, DNYX recipes. Passing validate, docs-gate, blueprint-gate (build), and visual-review (0 errors). Chunk-01 previews running."
+        "status": "done",
+        "notes": "Two new proof lessons rendered end-to-end through full Round 7 chunked pipeline (26 beats, 13 scenes, 12 scene changes, 3 chunks, >=5 focus moments, dynamic backgrounds, DNYX recipes, 0 dropouts): standing-wave-nodes (Physics, Senior Secondary, adrian, electricMint, 182.2 s, -14.14 LUFS, max_sample_jump_fs=0.0173, release lesson-standing-wave-nodes-50490205619-1); rule-of-thirds-tension (Visual Design, Junior Secondary, sarah, violetCyan, 190.2 s, -14.24 LUFS, max_sample_jump_fs=0.0107, release lesson-rule-of-thirds-tension-50491402447-1). Reports saved in reports/standing-wave-nodes/CONTINUITY_REPORT.json and reports/rule-of-thirds-tension/CONTINUITY_REPORT.json."
       },
       {
         "id": "D8",
@@ -728,6 +728,13 @@
         "status": "done",
         "notes": "Scanned all 648 tracked files and full git history (git log --all -p). Zero live secrets, tokens, keys, passcodes, or personal emails found in repo or history. Wrote reports/SECRET_SCAN.md with placeholders only."
       }
-    ]
+    ],
+    "completed_at": "2026-12-19T13:22:04Z",
+    "releases": {
+      "dnyx_showcase": "https://github.com/motionssalt/saltylessons/releases/tag/round7-dnyx-showcase-50483892007-1",
+      "garden_path_retest": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-the-garden-path-parser-50484476269-1",
+      "standing_wave_nodes_final": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-standing-wave-nodes-50490205619-1",
+      "rule_of_thirds_tension_final": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-rule-of-thirds-tension-50491402447-1"
+    }
   }
 }
