@@ -1,0 +1,42 @@
+{
+  "slug": "the-garden-path-parser",
+  "formats": [
+    "long"
+  ],
+  "quality": "draft",
+  "chunk": "chunk-01",
+  "outputs": [
+    "the-garden-path-parser-long.mp4",
+    "the-garden-path-parser-long-mix-report.json",
+    "the-garden-path-parser-long.srt",
+    "the-garden-path-parser-long.mp3"
+  ],
+  "providers": {
+    "long": [
+      "fish:s3-pro-free:adrian"
+    ]
+  },
+  "voiceStats": {
+    "long": {
+      "fish": {
+        "provider": "fish",
+        "cacheHits": 0,
+        "apiCalls": 8,
+        "retries": 0,
+        "chunks": 8,
+        "errors": []
+      },
+      "gemini": {
+        "provider": "gemini",
+        "cacheHits": 0,
+        "apiCalls": 0,
+        "keyRotations": 0,
+        "usedBackup": false,
+        "keysSucceeded": [],
+        "errors": []
+      }
+    }
+  },
+  "gateInfo": {},
+  "renderMinutes": 3.39
+}
