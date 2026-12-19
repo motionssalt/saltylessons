@@ -265,8 +265,8 @@
       "marginSweep", "reverseSweep", "skylight", "floorRise", "shutterSplit", "ledgerSplit", "diamondBloom", "originIris", "cornerIris", "cornerDrift", "graphOrigin", "focusPin", "slashForward", "slashBack", "chevronCarry", "chevronReturn", "gutterOpen", "offsetWindow", "lensStretch", "horizonStretch", "fade", "cut"
      ]
     },
-    "transitionIn": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut"] },
-    "transitionOut": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut"] },
+    "transitionIn": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut","none"] },
+    "transitionOut": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut","none"] },
     "focusMode": {
      "enum": [
       "active",

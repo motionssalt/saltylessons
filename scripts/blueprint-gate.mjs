@@ -297,6 +297,48 @@ function findMappedScenesForBeat(beat, scenes) {
   return matched;
 }
 
+const sceneBeatIds = (scene) => [...new Set([...(scene.beatIds ?? []), ...(scene.beats ?? []).flatMap((b) => b.beatIds ?? []), ...(scene.actions ?? []).map((a) => a.beatId).filter(Boolean)])];
+// Built-timeline boundary check: a continuation keeps every working element on screen and takes no
+// transition; a scene_change must really replace something. Kinetic captions are transient overlays.
+export function checkBoundaries(bp, lesson, format = 'long') {
+  const errors = [];
+  const scenes = lesson?.formats?.[format] ?? [];
+  if (bp.version !== 2) return errors;
+  const byId = new Map(bp.beats.map((b) => [b.id, b]));
+  const kinds = (scene) => (scene.actions ?? []).map((a, k) => ({ key: a.carryId ?? `s:${scene.heading}:${k}`, transient: a.kind === 'kinetic' }));
+  const ownerScene = new Map();
+  scenes.forEach((sc, i) => sceneBeatIds(sc).forEach((id) => { if (!ownerScene.has(id)) ownerScene.set(id, i); }));
+  for (const beat of bp.beats) {
+    const i = ownerScene.get(beat.id);
+    if (i === undefined) continue;
+    const scene = scenes[i];
+    const first = sceneBeatIds(scene)[0] === beat.id;
+    const type = beat.boundary?.type;
+    if (!first) {
+      if (type === 'scene_change') errors.push(`boundary: ${beat.id} is marked scene_change but shares scene ${i + 1} with an earlier beat, so no transition is built there`);
+      continue;
+    }
+    if (i === 0) continue;
+    const prev = scenes[i - 1];
+    const prevEls = kinds(prev).filter((e) => !e.transient);
+    const nextKeys = new Set(kinds(scene).map((e) => e.key));
+    const carried = prevEls.filter((e) => nextKeys.has(e.key));
+    const replaced = prevEls.length - carried.length;
+    const prevKeys = new Set(prevEls.map((e) => e.key));
+    const added = kinds(scene).filter((e) => !e.transient && !prevKeys.has(e.key)).length;
+    const tIn = scene.transitionIn ?? scene.transition, tOut = prev.transitionOut ?? prev.transition;
+    if (type === 'continuation') {
+      if (replaced > 0) errors.push(`boundary: ${beat.id} is a continuation but ${replaced} of ${prevEls.length} on-screen elements of the previous scene are not carried (give them the same carryId or mark scene_change)`);
+      if (tIn !== 'none' || tOut !== 'none') errors.push(`boundary: ${beat.id} is a continuation but the built scenes still carry a transition (out=${tOut}, in=${tIn}); both must be "none"`);
+    } else if (type === 'scene_change') {
+      if (prevEls.length && replaced === 0 && added === 0) errors.push(`boundary: ${beat.id} is a scene_change but the on-screen element set is unchanged; mark it continuation and drop the transition`);
+      if (tIn !== beat.transitions?.in?.type || tOut !== beat.transitions?.in?.type) errors.push(`boundary: ${beat.id} built transition (out=${tOut}, in=${tIn}) differs from the blueprint (${beat.transitions?.in?.type})`);
+    }
+    if (type !== 'continuation' && prevEls.length >= 2 && replaced / prevEls.length > 0.5 && type !== 'scene_change') errors.push(`boundary: ${beat.id} replaces most elements and must be marked scene_change`);
+  }
+  return errors;
+}
+
 export function checkBlueprintCoverage(bp, lesson, format = 'long') {
   const errors = [];
   const scenes = lesson?.formats?.[format] ?? [];
@@ -360,6 +402,7 @@ export function checkBlueprintCoverage(bp, lesson, format = 'long') {
       }
     }
   }
+  errors.push(...checkBoundaries(bp, lesson, format));
   return { errors, mappedCounts };
 }
 

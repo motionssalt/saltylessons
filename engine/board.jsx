@@ -397,7 +397,7 @@ function verticalHeightClamp(h) {
   return Math.min(h, 170);
 }
 
-export function LessonBoard({ scene, vertical, index, total, themeName = 'light', carryOutIds = new Set(), carryInIds = new Set() }) {
+export function LessonBoard({ scene, prevScene = null, vertical, index, total, themeName = 'light', carryOutIds = new Set(), carryInIds = new Set(), continuesOut = false }) {
   applyTheme(themeName);
   const f = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
@@ -479,7 +479,8 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
     ? computeActionBounds(scene, activeAction, activeIdx, width, height, vertical)
     : { x: width / 2, y: height / 2, w: 0, h: 0 };
 
-  const cam = computeCamera({
+  const continuesIn = scene.transitionIn === 'none';
+  const cam0 = computeCamera({
     camera: scene.camera ?? 'followActive',
     frame: f,
     fps,
@@ -489,6 +490,15 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
     focusX: activeBounds.x + activeBounds.w / 2,
     focusY: activeBounds.y + activeBounds.h / 2,
   });
+
+  // A continuation inherits the previous scene's final camera and eases into its own, so there is no jump.
+  let cam = cam0;
+  if (continuesIn && prevScene) {
+    const prevFrames = Math.max(2, Math.round(prevScene.seconds * fps));
+    const end = computeCamera({ camera: prevScene.camera ?? 'followActive', frame: prevFrames - 1, fps, durationInFrames: prevFrames, width, height });
+    const k = easeInOutCubic(clamp(f / Math.max(1, fps * 0.5)));
+    cam = { ...cam0, zoom: end.zoom + (cam0.zoom - end.zoom) * k, panX: end.panX + (cam0.panX - end.panX) * k, panY: end.panY + (cam0.panY - end.panY) * k };
+  }
 
   // Heading settle entrance (no slow dim fade)
   const headT = entranceTransform({ preset: 'settle', frame: f, startFrame: 0, fps });
@@ -561,13 +571,15 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
 
           {scene.actions.map((a, i) => {
             const isCarriedIn = Boolean(a.carryId && carryInIds.has(a.carryId));
-            const start = isCarriedIn ? 0 : Math.max(0, Math.round((a.start ?? 0) * fps));
+            // continuation: the element simply stays on screen; only what it newly adds animates
+            const stays = isCarriedIn && continuesIn;
+            const start = isCarriedIn && !stays ? 0 : Math.max(0, Math.round((a.start ?? 0) * fps));
             const seconds = a.seconds ?? Math.min(1.6, Math.max(0.35, scene.seconds - (a.start ?? 0) - 0.15));
-            const p = isCarriedIn ? 1 : clamp((f - start + 1) / (seconds * fps));
+            const p = isCarriedIn && !stays ? 1 : clamp((f - start + 1) / (seconds * fps));
             if (!isCarriedIn && f < start) return null;
 
-            const isCarryInHidden = isCarriedIn && f < 10;
-            const isCarryOutHidden = a.carryId && carryOutIds.has(a.carryId) && f >= durationInFrames - 10;
+            const isCarryInHidden = isCarriedIn && !stays && f < 10;
+            const isCarryOutHidden = a.carryId && carryOutIds.has(a.carryId) && !continuesOut && f >= durationInFrames - 10;
             if (isCarryInHidden || isCarryOutHidden) return null;
 
             const bounds = computeActionBounds(scene, a, i, width, height, vertical);

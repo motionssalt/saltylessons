@@ -227,6 +227,16 @@
           }
         },
         "plan": {"type":"object","additionalProperties":false,"required":["compositionStart","compositionEnd","elements","sfx"],"properties":{"compositionStart":{"type":"string","minLength":12},"compositionEnd":{"type":"string","minLength":12},"elements":{"type":"array","minItems":1,"items":{"type":"object","additionalProperties":false,"required":["id","type","position","size","layer","depth","entrance","exit","exitTiming","motion","easing","timing","secondary","trigger"],"properties":{"id":{"type":"string","minLength":1},"type":{"enum":["text","equation","shape","graph","3d","label"]},"position":{"type":"object","additionalProperties":false,"required":["x","y"],"properties":{"x":{"type":"number"},"y":{"type":"number"}}},"size":{"type":"object","additionalProperties":false,"required":["width","height"],"properties":{"width":{"type":"number","exclusiveMinimum":0},"height":{"type":"number","exclusiveMinimum":0}}},"layer":{"type":"integer"},"depth":{"type":"number"},"entrance":{"type":"string","minLength":1},"exit":{"type":"string","minLength":1},"exitTiming":{"type":"string","minLength":4},"motion":{"type":"string","minLength":1},"easing":{"type":"string","minLength":1},"timing":{"type":"string","minLength":4},"secondary":{"type":"string","minLength":4},"trigger":{"type":"object","additionalProperties":false,"required":["word"],"properties":{"word":{"type":"string","minLength":1},"nth":{"type":"integer","minimum":1}}}}}},"sfx":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["type","trigger","layer","relativeDb","motionLink"],"properties":{"type":{"type":"string","minLength":1},"trigger":{"oneOf":[{"type":"object","additionalProperties":false,"required":["word"],"properties":{"word":{"type":"string","minLength":1},"nth":{"type":"integer","minimum":1}}},{"type":"object","additionalProperties":false,"required":["frame"],"properties":{"frame":{"type":"integer","minimum":0}}}]},"layer":{"type":"string","minLength":1},"relativeDb":{"type":"number","maximum":0},"motionLink":{"type":"string","minLength":8}}}},"silenceReason":{"type":"string","minLength":12},"motifs":{"type":"object","additionalProperties":{"type":"string","minLength":12}}}},
+        "boundary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type"],
+          "properties": {
+            "type": { "enum": ["continuation", "scene_change"] },
+            "carries": { "type": "string", "minLength": 8, "maxLength": 240 },
+            "reason": { "type": "string", "minLength": 12, "maxLength": 300 }
+          }
+        },
         "wowFactor": { "type": "string", "maxLength": 360 },
         "complexity": { "enum": ["low", "medium", "high", "extreme"] },
         "status": { "enum": ["planned", "built", "verified", "substituted"] },

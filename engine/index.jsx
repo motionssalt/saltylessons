@@ -105,6 +105,8 @@ export function Board({ lesson, format }) {
           <Sequence key={index} from={from} durationInFrames={durationInFrames}>
             <LessonBoard
               scene={scene}
+              prevScene={placements[index - 1]?.scene ?? null}
+              continuesOut={placements[index + 1]?.scene.transitionIn === 'none'}
               vertical={vertical}
               themeName={themeName}
               index={index}
@@ -117,7 +119,7 @@ export function Board({ lesson, format }) {
         {placements.slice(0, -1).map((p, idx) => {
           const next = placements[idx + 1];
           const hasCarry = [...carrySets[idx].carryOutIds].length > 0;
-          if (!hasCarry) return null;
+          if (!hasCarry || next.scene.transitionIn === 'none') return null;
           const bridgeFrom = Math.max(0, p.from + p.durationInFrames - 10);
           return (
             <Sequence key={`carry-${idx}`} from={bridgeFrom} durationInFrames={20}>

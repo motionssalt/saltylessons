@@ -20,9 +20,10 @@ const mask = {
   lensStretch:u=>`ellipse(${pc(90*u)} ${pc(100*u)} at 50% 50%)`,
   horizonStretch:u=>`ellipse(${pc(145*u)} ${pc(100*u)} at 0% 50%)`,
 };
-export const TRANSITIONS = Object.freeze([...Object.keys(mask),'slideLeft','wipe','zoomThrough','carry','matchCut','fade','cut']);
+export const TRANSITIONS = Object.freeze([...Object.keys(mask),'slideLeft','wipe','zoomThrough','carry','matchCut','fade','cut','none']);
 export function transitionFrame(name, progress) {
   const u = Math.min(1,Math.max(0,progress));
+  if (name === 'none') return {opacity:1};
   if (name === 'cut') return {opacity:u>0 ? 1 : 0};
   if (name === 'fade') return {opacity:u};
   if (!Object.hasOwn(mask,name)) return null;
