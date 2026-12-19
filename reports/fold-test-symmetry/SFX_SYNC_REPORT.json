@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "slug": "fold-test-symmetry",
+  "format": "long",
+  "durationSec": 94.233,
+  "mix": {
+    "finalLufs": -14.27,
+    "truePeakDbfs": -2.72,
+    "musicVsVoiceSpeechDb": -22.82,
+    "sfxPeakDbfs": -21,
+    "sfxVsVoicePeakDb": -19,
+    "sfxEventsRendered": 15,
+    "plannedExplicitSfx": 12,
+    "intentionalSilenceKeys": 7,
+    "plannedSfxTypes": {
+      "stroke": 3,
+      "paper": 4,
+      "hit": 2,
+      "tick": 3
+    }
+  },
+  "sync": {
+    "totalCues": 55,
+    "cuesOk": 55,
+    "sfxKeyCues": 12,
+    "sfxKeyCuesOk": 12,
+    "sfxOffsetsMs": {
+      "count": 12,
+      "minMs": -213,
+      "maxMs": -60,
+      "medianMs": -196
+    }
+  },
+  "motion": {
+    "sceneCount": 16,
+    "transitionsFired": 6,
+    "continuationsNoTransition": 10,
+    "transitions": [
+      {
+        "scene": 0,
+        "transition": "originIris"
+      },
+      {
+        "scene": 7,
+        "transition": "diamondBloom"
+      },
+      {
+        "scene": 8,
+        "transition": "slashForward"
+      },
+      {
+        "scene": 11,
+        "transition": "shutterSplit"
+      },
+      {
+        "scene": 12,
+        "transition": "ledgerSplit"
+      },
+      {
+        "scene": 15,
+        "transition": "horizonStretch"
+      }
+    ],
+    "impactsKept": 3,
+    "kineticWordsTotal": 11,
+    "avgEnergyScore": 71,
+    "longestStillnessSec": 3.53
+  },
+  "checks": [
+    {
+      "name": "final_lufs",
+      "ok": true,
+      "detail": "measured -14.27 LUFS (target -15.5..-12.5)"
+    },
+    {
+      "name": "true_peak_dbfs",
+      "ok": true,
+      "detail": "measured -2.72 dBTP (limit <= -1)"
+    },
+    {
+      "name": "music_vs_voice_speech_db",
+      "ok": true,
+      "detail": "measured -22.82 dB under speech (target -27..-20)"
+    },
+    {
+      "name": "sfx_peak_dbfs",
+      "ok": true,
+      "detail": "measured -21 dBFS (limit <= -20)"
+    },
+    {
+      "name": "sfx_vs_voice_peak_db",
+      "ok": true,
+      "detail": "measured -19 dB vs voice peak (limit <= -15)"
+    },
+    {
+      "name": "mix_errors",
+      "ok": true,
+      "detail": "0 errors"
+    },
+    {
+      "name": "sfx_events_present",
+      "ok": true,
+      "detail": "rendered 15 SFX events vs 12 explicit cues in mix-plan"
+    },
+    {
+      "name": "all_sync_cues_in_window",
+      "ok": true,
+      "detail": "55/55 cues inside rule windows"
+    },
+    {
+      "name": "sfx_motion_sync",
+      "ok": true,
+      "detail": "12/12 SFX-keyframe cues synced (-213..-60 ms, median -196 ms)"
+    }
+  ],
+  "errors": []
+}

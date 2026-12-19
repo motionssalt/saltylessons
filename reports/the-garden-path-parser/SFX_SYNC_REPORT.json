@@ -1,0 +1,118 @@
+{
+  "ok": true,
+  "slug": "the-garden-path-parser",
+  "format": "long",
+  "durationSec": 99.4,
+  "mix": {
+    "finalLufs": -14.2,
+    "truePeakDbfs": -2.99,
+    "musicVsVoiceSpeechDb": -24.6,
+    "sfxPeakDbfs": -20.5,
+    "sfxVsVoicePeakDb": -18.5,
+    "sfxEventsRendered": 17,
+    "plannedExplicitSfx": 14,
+    "intentionalSilenceKeys": 2,
+    "plannedSfxTypes": {
+      "paper": 3,
+      "tick": 6,
+      "stroke": 2,
+      "hit": 2,
+      "chime": 1
+    }
+  },
+  "sync": {
+    "totalCues": 50,
+    "cuesOk": 50,
+    "sfxKeyCues": 14,
+    "sfxKeyCuesOk": 14,
+    "sfxOffsetsMs": {
+      "count": 14,
+      "minMs": -213,
+      "maxMs": -60,
+      "medianMs": -203
+    }
+  },
+  "motion": {
+    "sceneCount": 16,
+    "transitionsFired": 6,
+    "continuationsNoTransition": 10,
+    "transitions": [
+      {
+        "scene": 0,
+        "transition": "marginSweep"
+      },
+      {
+        "scene": 4,
+        "transition": "focusPin"
+      },
+      {
+        "scene": 5,
+        "transition": "reverseSweep"
+      },
+      {
+        "scene": 7,
+        "transition": "diamondBloom"
+      },
+      {
+        "scene": 8,
+        "transition": "chevronReturn"
+      },
+      {
+        "scene": 15,
+        "transition": "cornerDrift"
+      }
+    ],
+    "impactsKept": 2,
+    "kineticWordsTotal": 10,
+    "avgEnergyScore": 66,
+    "longestStillnessSec": 4.33
+  },
+  "checks": [
+    {
+      "name": "final_lufs",
+      "ok": true,
+      "detail": "measured -14.2 LUFS (target -15.5..-12.5)"
+    },
+    {
+      "name": "true_peak_dbfs",
+      "ok": true,
+      "detail": "measured -2.99 dBTP (limit <= -1)"
+    },
+    {
+      "name": "music_vs_voice_speech_db",
+      "ok": true,
+      "detail": "measured -24.6 dB under speech (target -27..-20)"
+    },
+    {
+      "name": "sfx_peak_dbfs",
+      "ok": true,
+      "detail": "measured -20.5 dBFS (limit <= -20)"
+    },
+    {
+      "name": "sfx_vs_voice_peak_db",
+      "ok": true,
+      "detail": "measured -18.5 dB vs voice peak (limit <= -15)"
+    },
+    {
+      "name": "mix_errors",
+      "ok": true,
+      "detail": "0 errors"
+    },
+    {
+      "name": "sfx_events_present",
+      "ok": true,
+      "detail": "rendered 17 SFX events vs 14 explicit cues in mix-plan"
+    },
+    {
+      "name": "all_sync_cues_in_window",
+      "ok": true,
+      "detail": "50/50 cues inside rule windows"
+    },
+    {
+      "name": "sfx_motion_sync",
+      "ok": true,
+      "detail": "14/14 SFX-keyframe cues synced (-213..-60 ms, median -203 ms)"
+    }
+  ],
+  "errors": []
+}
