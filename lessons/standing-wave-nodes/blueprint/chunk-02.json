@@ -1,0 +1,1059 @@
+{
+  "continuity": {
+    "visualLanguage": "Clean pale grids and dark-glow hero moments paired with metric bars and aperture callouts.",
+    "motifs": "Half-wave lobes, numbered glass nodal beads, and bright frequency ratio bars.",
+    "palette": "Pale #F4F5F7 default alternating with splitContrast and darkStage focus reveals.",
+    "onScreen": "Harmonic labels stay inside top-mid safe zone with >= 36 px text and generous spacing.",
+    "handoff": "Ends on a crisp 3-harmonic stack ready to show why mismatched ripples die out in chunk 3."
+  },
+  "beats": [
+    {
+      "id": "B009",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "Touch the string lightly halfway between the frets and pluck one side again.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "focusMoment": null,
+      "recipe": "cursorConfirm",
+      "visuals": {
+        "description": "A crisp pointer touches the exact midpoint of the string as reactive dots ripple away from the finger.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "Move smoothly around halfway and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to halfway."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "wipe",
+          "motivation": "Enter beat B009 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B009 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "halfway",
+            "moment": "Subtle foley cue landing softly under halfway while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "halfway",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on halfway."
+        }
+      ],
+      "wowFactor": "Physical touch cue immediately turns theory into an experiment any student can try on a guitar.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic reactiveDots stage frames the opening anchor for B009.",
+        "compositionEnd": "A crisp pointer touches the exact midpoint of the string as reactive dots ripple away from the finger.",
+        "elements": [
+          {
+            "id": "stage-b009",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on halfway.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "halfway"
+            }
+          },
+          {
+            "id": "label-b009",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after halfway.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "halfway"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "halfway"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on halfway."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B010",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "The center goes dead quiet while both halves leap in opposite directions.",
+      "emotion": "surprising",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "splitContrast",
+      "focusMoment": "lightSweep",
+      "recipe": "platePivot",
+      "visuals": {
+        "description": "Split contrast stage sweeps light across left and right lobes pumping cleanly in opposite phase.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "whipPan"
+        ],
+        "when": "Move smoothly around quiet and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to quiet."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B010 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "slide",
+          "motivation": "Hand continuity cleanly out of beat B010 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "quiet",
+            "moment": "Subtle foley cue landing softly under quiet while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "quiet",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on quiet."
+        }
+      ],
+      "wowFactor": "Opposite-phase motion reads effortlessly around the completely pinned midpoint.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic splitContrast stage frames the opening anchor for B010.",
+        "compositionEnd": "Split contrast stage sweeps light across left and right lobes pumping cleanly in opposite phase.",
+        "elements": [
+          {
+            "id": "stage-b010",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on quiet.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "quiet"
+            }
+          },
+          {
+            "id": "label-b010",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after quiet.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "quiet"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "quiet"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on quiet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B011",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "That frozen crossing point is a node, and its twin peaks are antinodes.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "focusMoment": "darkGlow",
+      "recipe": "apertureCallouts",
+      "visuals": {
+        "description": "Background dims to #111114 while luminous aperture callouts name the silent Node and soaring Antinodes.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "Move smoothly around node and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to node."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "iris",
+          "motivation": "Enter beat B011 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B011 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "node",
+            "moment": "Subtle foley cue landing softly under node while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "node",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on node."
+        }
+      ],
+      "wowFactor": "Second darkGlow focus moment stamps the core vocabulary straight onto the glowing physics geometry.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic darkStage stage frames the opening anchor for B011.",
+        "compositionEnd": "Background dims to #111114 while luminous aperture callouts name the silent Node and soaring Antinodes.",
+        "elements": [
+          {
+            "id": "stage-b011",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on node.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "node"
+            }
+          },
+          {
+            "id": "label-b011",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after node.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "node"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "node"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on node."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B012",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "Because each end is fixed, the full string length must fit whole half-waves.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "scanStrip",
+      "focusMoment": null,
+      "recipe": "taskHighlight",
+      "visuals": {
+        "description": "Checklist highlight locks whole half-wave brackets cleanly between the two fixed brass frets.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Move smoothly around length and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "stagger"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to length."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B012 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "wipe",
+          "motivation": "Hand continuity cleanly out of beat B012 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "length",
+            "moment": "Subtle foley cue landing softly under length while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "length",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on length."
+        }
+      ],
+      "wowFactor": "Whole-number fit visually explains why the universe rejects clumsy half-leftovers.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic scanStrip stage frames the opening anchor for B012.",
+        "compositionEnd": "Checklist highlight locks whole half-wave brackets cleanly between the two fixed brass frets.",
+        "elements": [
+          {
+            "id": "stage-b012",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on length.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "length"
+            }
+          },
+          {
+            "id": "label-b012",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after length.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "length"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "length"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on length."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B013",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "One half-wave leaves zero interior nodes and rings out as the fundamental tone.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "focusMoment": null,
+      "recipe": "donutWipe",
+      "visuals": {
+        "description": "Single clean arch spans end to end beside a minimalist harmonic ratio dial reading 1x.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "Move smoothly around fundamental and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to fundamental."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "wipe",
+          "motivation": "Enter beat B013 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B013 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "fundamental",
+            "moment": "Subtle foley cue landing softly under fundamental while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "fundamental",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on fundamental."
+        }
+      ],
+      "wowFactor": "Clean breathing layout keeps the simplest harmonic unmistakably memorable.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic paleDrift stage frames the opening anchor for B013.",
+        "compositionEnd": "Single clean arch spans end to end beside a minimalist harmonic ratio dial reading 1x.",
+        "elements": [
+          {
+            "id": "stage-b013",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on fundamental.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "fundamental"
+            }
+          },
+          {
+            "id": "label-b013",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after fundamental.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "fundamental"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "fundamental"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on fundamental."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B014",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "Two half-waves place one node right at the midpoint and double the frequency.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "colorFlood",
+      "focusMoment": "pulseRing",
+      "recipe": "metricCountUp",
+      "visuals": {
+        "description": "Warm electric color flood washes the stage as frequency climbs from 1x to 2x with a midpoint ring.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "Move smoothly around double and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "overshoot"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to double."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B014 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "slide",
+          "motivation": "Hand continuity cleanly out of beat B014 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "double",
+            "moment": "Subtle foley cue landing softly under double while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "double",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on double."
+        }
+      ],
+      "wowFactor": "Frequency count-up links geometry straight to pitch doubling in one clean beat.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic colorFlood stage frames the opening anchor for B014.",
+        "compositionEnd": "Warm electric color flood washes the stage as frequency climbs from 1x to 2x with a midpoint ring.",
+        "elements": [
+          {
+            "id": "stage-b014",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on double.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "double"
+            }
+          },
+          {
+            "id": "label-b014",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after double.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "double"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "double"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on double."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B015",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "Three half-waves split the span into thirds with two motionless glass beads.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "focusMoment": null,
+      "recipe": "cardFan",
+      "visuals": {
+        "description": "Three clean fanned harmonic cards reveal the 1/3 and 2/3 silent glass beads locked along the span.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "Move smoothly around thirds and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "stagger"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to thirds."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "wipe",
+          "motivation": "Enter beat B015 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Hand continuity cleanly out of beat B015 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "thirds",
+            "moment": "Subtle foley cue landing softly under thirds while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "thirds",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on thirds."
+        }
+      ],
+      "wowFactor": "Side-by-side fanning lets learners instantly compare 1, 2, and 3 half-wave divisions.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic reactiveGrid stage frames the opening anchor for B015.",
+        "compositionEnd": "Three clean fanned harmonic cards reveal the 1/3 and 2/3 silent glass beads locked along the span.",
+        "elements": [
+          {
+            "id": "stage-b015",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on thirds.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "thirds"
+            }
+          },
+          {
+            "id": "label-b015",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after thirds.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "thirds"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "thirds"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on thirds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B016",
+      "concept": "Nodes lock at exact fractions",
+      "narration": "Every higher harmonic simply adds one more silent anchor along the line.",
+      "emotion": "reflective",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "focusMoment": null,
+      "recipe": "barReorientation",
+      "visuals": {
+        "description": "Harmonic bars reorient into an ascending staircase as each step adds one glowing node bead.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "Move smoothly around anchor and settle gently for reading.",
+        "why": "Guide eye directly onto the nodes lock at exact fractions anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "morph"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to anchor."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter beat B016 cleanly from the preceding visual idea."
+        },
+        "out": {
+          "type": "wipe",
+          "motivation": "Hand continuity cleanly out of beat B016 into the next beat."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "anchor",
+            "moment": "Subtle foley cue landing softly under anchor while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "anchor",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on anchor."
+        }
+      ],
+      "wowFactor": "Visual ladder turns an entire harmonic series into a single intuitive rule.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Clean dynamic parallaxPlanes stage frames the opening anchor for B016.",
+        "compositionEnd": "Harmonic bars reorient into an ascending staircase as each step adds one glowing node bead.",
+        "elements": [
+          {
+            "id": "stage-b016",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 460
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "drawLive",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "drift",
+            "easing": "editorial",
+            "timing": "Arrive on anchor.",
+            "secondary": "Subtle ambient parallax drift.",
+            "trigger": {
+              "word": "anchor"
+            }
+          },
+          {
+            "id": "label-b016",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 210
+            },
+            "size": {
+              "width": 640,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "rise",
+            "exit": "fade",
+            "exitTiming": "Clear at scene cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Settle after anchor.",
+            "secondary": "Gentle kinetic breath on highlight.",
+            "trigger": {
+              "word": "anchor"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "anchor"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on anchor."
+          }
+        ]
+      }
+    }
+  ]
+}
