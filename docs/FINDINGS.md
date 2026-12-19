@@ -549,3 +549,7 @@ Eight scenes implement the first proof chunk. Rigid geometry keeps the crease fi
 ### 2026-12-19T01:35:47Z — Garden-path chunk 01 source checkpoint
 
 Implemented the first eight scenes. Cold SVG checks flagged that a 42 px label fell below the 36 px floor during spring compression; enlarged the role badges to 52 px and reran all 24 frame samples successfully. The five lexical tiles are invariant while the bracket pivots at the fixed pin. This does not certify the narrated clip or the second chunk.
+
+### 2026-12-19T01:36:52Z — Round 6 source-only handoff
+
+Both proof plans are reviewed and assembled (2 chunks, 16 beats each); the first eight scenes for each lesson pass source checks. The chunk draft path now checks blueprint order and selected scene coverage before contacting narration providers. Fixed an SFX coverage false positive: an omitted `sfx` field was treated as a cue even when the action had no default. Both lesson states record current documentation hashes, without approving a render. No new media was generated and no proof release or contact sheet is claimed. The next step is the first narrated draft for each proof; do not proceed to second-chunk scene source before comparing those drafts to plan.

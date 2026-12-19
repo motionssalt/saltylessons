@@ -13,7 +13,7 @@ import {gateFromFiles,preRenderCheck,parseScript,lessonWords} from './script-gat
 import {checkSync,buildAlignment} from './sync-check.mjs';
 import {planMotion} from './motion-plan.mjs';
 import {checkVoice,loadCatalog} from './voice-gate.mjs';
-import {blueprintGate,requiresBlueprint} from './blueprint-gate.mjs';
+import {blueprintGate,checkBlueprintCommitOrder,checkBlueprintCoverage,requiresBlueprint} from './blueprint-gate.mjs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -61,6 +61,10 @@ for(const format of requested.formats){
     const chunkFile=JSON.parse(await readFile(join(dir,`${requested.chunk}.json`),'utf8'));
     chunkSpec=JSON.parse(await readFile(join(dir,'CHUNKS.json'),'utf8')).chunks.find(c=>c.id===requested.chunk);
     scenes=selectChunkScenes(scenes,chunkFile.beats);
+    const order=checkBlueprintCommitOrder(requested.slug,[format]);
+    const coverage=checkBlueprintCoverage({version:2,beats:chunkFile.beats},{...lesson,formats:{[format]:scenes}},format);
+    const issues=[...order.errors,...(Array.isArray(coverage)?coverage:coverage.errors)];
+    if(issues.length)throw Error(`Chunk source preflight failed (${requested.chunk}):\n- ${issues.join('\n- ')}`);
   }
   if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
   if(!scenes)continue;

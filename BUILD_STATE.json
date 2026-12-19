@@ -595,50 +595,51 @@
         "id": "C1",
         "title": "Chunked blueprint writing",
         "status": "done",
-        "notes": "Deterministic v2 assembly and manifest recovery; fresh-clone fixture and distinct history checkpoints tested. Git cannot attest separate network pushes."
+        "notes": "Both 16-beat canonical plans pass full-history assembly; the plan gate rejects altered or skipped script words. Symmetry resumes successfully from the pushed written chunk."
       },
       {
         "id": "C2",
         "title": "Motion language and showcase",
         "status": "in_progress",
-        "notes": "42 trajectories and 27 transition names; successful 1080p catalogue showcase. Expanded camera treatment and narrated teaching quality remain unverified."
+        "notes": "42 motion trajectories, 27 named transitions and an existing verified 1080p catalogue showcase. Rigid 3D paper hinge and fixed syntax rail source tested; full camera language and narrated motion fidelity remain open."
       },
       {
         "id": "C3",
         "title": "Detailed beat and transition plans",
         "status": "in_progress",
-        "notes": "Verified the v2 detailed beat plan, transition boundaries, planned SFX and variety gates on the assembled 16-beat symmetry blueprint. In-lesson renderer fidelity not yet verified."
+        "notes": "Both 16-beat plans pass detail, continuity, variety and script gates. First-chunk source matches transition names and includes explicit planned SFX; measured sync and relative levels remain unverified."
       },
       {
         "id": "C4",
         "title": "Chunk build fidelity",
         "status": "in_progress",
-        "notes": "Draft chunk selection and final evidence gate implemented and unit-tested, not verified through a narrated proof render."
+        "notes": "First-chunk source preflight checks blueprint order and selected-scene coverage before narration. Both first chunks have 24 sampled SVG frames and no reported layout violations. Narrated clips, per-beat comparison evidence and contact sheets are not produced."
       },
       {
         "id": "C5",
         "title": "Docs and site prompt",
         "status": "done",
-        "notes": "Production deployment and authenticated prompt verification passed in Actions 50425108777. Browser-runtime token fixture passed; four-field form unchanged."
+        "notes": "Production deployment and authenticated prompt verification passed in Actions 50425108777. Browser-runtime persistence/insertion tests passed; four-field form unchanged. Both proof states record the current required document hashes."
       },
       {
         "id": "C6",
         "title": "Two proof lessons",
         "status": "in_progress",
-        "notes": "Two original scripts pushed. Symmetry: cold remote clone resumed chunk-01, both chunks reviewed and canonical 16-beat assembly passed the plan gate. Garden-path: script and two planned chunks only. Neither lesson has a published MP4."
+        "notes": "Both lessons have 2 reviewed blueprint chunks, 16 planned beats and 8 verified-at-source scene mappings. Neither has a narrated preview or release. Cold resume of the symmetry plan is documented at 2faf1c3."
       }
     ],
     "decisions": [
       "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials.",
       "Integrated the separately pushed round-6 history on main; retain its chunk format so no existing proof checkpoint needs migration.",
-      "Preserve the existing deployed site and showcase; continue proof authoring from the latest main branch and distinguish source validation from render approval."
+      "Preserve the existing deployed site and showcase; continue proof authoring from the latest main branch and distinguish source validation from render approval.",
+      "Preserve the chunk-by-chunk build-and-review order: write the first source chunk for each proof and run source-only Actions, but do not create the second source chunks or claim rendered fidelity before the first preview is reviewed."
     ],
     "render_minutes_so_far": 2,
-    "last_updated": "2026-12-19T01:31:06Z",
-    "next_step": "Finish the garden-path blueprint in isolated checkpoints and implement verifiable lesson source without starting media generation.",
+    "last_updated": "2026-12-19T01:36:46Z",
+    "next_step": "With explicit authorization for new narrated media generation, run chunk-01 drafts using Fish Audio s3-pro-free, review and commit the evidence, then build chunk-02 and complete the proof release checks.",
     "blockers": [
-      "Proof lessons lack complete scene source and verified preview evidence; no final releases can be produced from the current source.",
-      "New Fish Audio narration and media generation were not started without explicit confirmation."
+      "New Fish Audio s3-pro-free narration and narrated media generation require explicit confirmation; no proof render was started.",
+      "The required chunk-01 narrated review must precede chunk-02 scene production. Consequently final contact sheets, mix and sync measurements, render approvals and both MP4 releases remain unverified."
     ]
   }
 }

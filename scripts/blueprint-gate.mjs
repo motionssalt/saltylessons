@@ -351,8 +351,8 @@ export function checkBlueprintCoverage(bp, lesson, format = 'long') {
       const hasSfx =
         mapped.some(({ scene }) => scene.sfx !== 'none') &&
         lesson.sfx !== 'none' &&
-        (taggedActions.some((a) => a.sfx !== 'none') ||
-          allActions.some((a) => (a.sfx && a.sfx !== 'none') || (a.keys ?? []).some((k) => k.sfx && k.sfx !== 'none')));
+        (taggedActions.some((a) => (a.sfx && a.sfx !== 'none') || (a.keys ?? []).some((k) => k.sfx && k.sfx !== 'none')) ||
+          (bp.version !== 2 && taggedActions.some((a) => !a.sfx && (['write','math','equation','cross','cancel','swap','pointer','arrow'].includes(a.kind) || a.impact || a.pop || a.color === 'rose'))));
       if (!hasSfx) {
         errors.push(`coverage: beat ${beat.id} plans SFX cue(s) but mapped scene/actions have audio disabled or no SFX`);
       } else {

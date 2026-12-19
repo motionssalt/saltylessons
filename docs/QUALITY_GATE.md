@@ -77,3 +77,7 @@ To print current doc hashes for `STATE.json` `docs_read`:
 ```bash
 node scripts/docs-gate.mjs --hashes
 ```
+
+### Round 6 chunk preflight
+
+Canonical assembly checks every chunk’s narration against its final script span, and rejects spans that omit any spoken words. Each selected preview verifies blueprint-before-source commit order and scene, camera, 3D and explicit Foley coverage before any TTS call. Other chunks need reviewed plans, not completed scene source. Passing source preflight does not replace the audio/video evidence required by the final gate.
