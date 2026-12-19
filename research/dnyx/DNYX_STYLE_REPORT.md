@@ -1,6 +1,6 @@
 # Dnyxstudios motion style report
 
-> **PROGRESS:** Chunks 0–14 documented; next: deep teardowns and synthesis. [described] Four standalone Shorts, nine studio films, and one caption-only TikTok showcase. Two mixed posts contribute only embedded edit segments.
+> **PROGRESS:** Chunks 0–14 documented; teardowns documented; next: synthesis. [described] Four standalone Shorts, nine studio films, and one caption-only TikTok showcase. Two mixed posts contribute only embedded edit segments.
 
 ## Contents
 
@@ -80,3 +80,105 @@
 
 ### 14. Consistency and variation
 [seen] The dark luminous studio end tag occurs in 13/13 standalone moving sources in this sample, but not every short ends the story at first payoff (T and M replay). The portable contrasts are persistent object vs hard reset, sparse hero vs data grid, light base vs dark field, and a discrete click or contact vs broad rhythmic background. [inferred] A useful style test: remove all brand assets; if the edited object’s identity and cause-and-effect remain apparent without sound, and the sound still accents decisive state changes, the piece carries the sample’s strongest reusable mechanics.
+
+## Deep teardowns
+
+All intervals below are approximate `[seen]` audiovisual sampling ranges, not verified cuts. High-change anchors given in the dimensions are more precise but do not necessarily mark scene boundaries. A named technique describes the observed result, unless a construction is marked `[inferred]`. Background audio is noted by phrase or beat; unverified individual hits are not assigned invented times. Source IDs resolve to the inventory links.
+
+### N · Nectar MCP
+
+- [seen] 0–3.5: cream stage, peach logo and badge, then fanned social cards. Soft music and reveal accents; cards multiply outward rather than cutting to a generic montage.
+- [seen] 3.5–8.6: document/prompt sits on the same cream field; cursor sends, loader briefly takes focal point, then vertical social tiles resolve into a compact grid. Click/whoosh over the bed.
+- [seen] 8.6–14.1: shift to dark prompt; horizontal creator carousel with engagement percentages picks up momentum. Bass stays steady beneath lateral movement.
+- [seen] 14.1–18.3: close live-action keyboard with white line, then strong single-color avatar plates. Contrast comes from replacing photographic texture with flat graphic color.
+- [seen] 18.3–23.8: cream prompt to split workspace, status at left and vertical footage at right. Red rects attach labels to the image before the ranked result. Short UI ticks over music.
+- [seen] 23.8–29.5: new test prompt, agent log, red crop frame centered on preview. Reuse the layout rather than introducing a wholly new transition each time.
+- [seen] 29.5–34.2: social-comment request, then a retail-image mosaic; notifications pop over the photos. Fast frame-difference changes cluster around 32–33.5 s.
+- [seen] 34.2–39.2: status/metrics panes set light against dark again; type, counts and a donut chart dominate. Music runs under the speed of the graphics.
+- [seen] 39.2–48.615: typeset claim and service icons replace data; Nectar branding gives way to luminous studio credit. A prominent change falls at 46.413 s; track resolves.
+
+### B · Base44
+
+- [seen] 0–2.1: orange icon and brackets on paper; introduce brand color with restrained geometry; soft electronic bed and VO.
+- [seen] 2.1–4.8: prompt typing, then tight focus on an orange send control. The click gives a point to cut out from.
+- [seen] 4.8–9.2: spinning candle image bridges into shop hero/grid, then component-choice modal. Whoosh and UI click underscore different actions.
+- [seen] 9.2–13.6: generated rows scroll; file tree stays at left as display typography stacks at right. The adjacent panes alternate where the eye reads. Beat/voice continue.
+- [seen] 13.6–16.9: held square frame cycles image results; warm product plate expands and occupies the shot; a soft tonal accent accompanies the reveal.
+- [seen] 16.9–21.5: connecting-tools text → bold app colors and link icon → social material on a weekly grid. Pops mark UI changes while VO drives the sequence.
+- [seen] 21.5–24.1: browser shot with blue product photography, then a foreground cutout lifts off the plane. Bed stays under VO.
+- [seen] 24.1–29.696: stable-center styling changes on the tagline, then logo and black studio tag. Prominent frame-change marker at 28.195 s; no exact glitch length claimed.
+
+### A · Agentgrid.io
+
+- [seen] 0–2: dark prompt with PDF and orange submit; typing then click over the start of the music and voice.
+- [seen] 2–4: white analytics plates burst outward; faint orange marks stay behind the cards. Pop/whoosh matches the move from one control to many outputs.
+- [seen] 4–8: organized split-screen contains disorganized versions; light chat right, dark animated status on left. Voice carries the rapid change of inputs.
+- [seen] 8–10: close on light editor and typing, then hard graphic interruption; major frame-change anchor at 9.443 s.
+- [seen] 10–13: blue-white pixel field behind centered product name; single analytics card slides in. Swoosh shifts from chaos to solution.
+- [seen] 13–16: cream dots stage connecting nodes and avatars; subtle UI pops hang off arrivals rather than drives of the lens.
+- [seen] 16–21.255: centered typed statement and brief blue accent before black credit; frame-change anchor 19.052 s, with electronic tail.
+
+### C · Customer.io
+
+- [seen] 0–2.6: letters and colored squares assemble on dark; light reset near the 1.635 s high-change frame brings in customer.io, then brand icon beside prompt. Hip-hop groove under both.
+- [seen] 2.6–5.3: list steps speed upward; orange brackets stabilize the selected row, which opens outward. The snare supplies a pulse rather than an audible cue for every line.
+- [seen] 5.3–8.7: dotted dark map with orange points and bracket corners; three white floating results interrupt the dark field. Vocal texture crosses the pops.
+- [seen] 8.7–10.3: bright branch condition and two outcomes replace the map. Top-down reveal; no need to carry map geometry into the cut.
+- [seen] 10.3–11.6: focused prompt and typing; the following transition uses moving panels against the continuing beat.
+- [seen] 11.6–14.4: dashboard with green graph and recent activity; strong image changes near 14.348 and 14.414 s as the dark branding passage begins.
+- [seen] ~14.4–17.184: client and studio wordmarks center on dark; music holds continuity while image density falls to one mark.
+
+### F · Figma Agent
+
+- [seen] 0–1.3: white toolbar extends on blue/yellow blurred plate; more vertically stable icon positions appear as width grows. Track builds underneath.
+- [seen] 1.3–2.7: wide dark workspace and beige coffee mockup; bright canvas content becomes center. Music settles into steady groove.
+- [seen] 2.7–4.5: sparkle/control opens prompt; closer framing steers attention toward blue send. Vocal texture rides over the click action.
+- [seen] ~4.5–5.5: single portrait mockup stands centered on white; strong change at 5.105 s, not measurement of the whole transition.
+- [seen] 5.5–7.6: layouts fan/slide laterally and blur on the way out; 7.508 s frame-change anchor. The beat persists across the fastest movement.
+- [seen] ~7.6–9.2: quiet centered logo and blue selection handles on dark after dense fan; handles make reveal feel like another UI state.
+- [seen] ~9.2–11.211: centered glowing studio tag; strongest late visual change at 9.877 s. Audio plays out.
+
+### P · Pinterest
+
+- [seen] 0–0.6: black sans-serif phrase fragment on white, brief color fringing; percussive build-up.
+- [seen] ~0.6–2.3: dark hook with crosshair guides and five surrounding photos; quick bright/dark change near 0.567 s; bass/vocal launch.
+- [seen] ~1.8–3.6: white board of mockups is entered by pan/zoom; green target pulls the center and hover adds icons. High-change frames at 2.269 and 2.302 s are inside this passage.
+- [seen] 3.6–5.8: isolate the chosen card on fine grid; emoji reactions punctuate the sides without replacing the hero. Music/vocals continue.
+- [seen] 5.8–~8: animated dashed ring around avatar yields to warm red Pinterest mark with similar center. Bass/vocal rhythm carries the transformation.
+- [seen] ~8–10.844: dark luminous credit passage; major late change at 9.376 s. Sound carries the hold. Exact ring geometry and point correspondence are unknown.
+
+### S · Shopify
+
+- [seen] 0–3: fast overhead photo replacements retain centered brand registration; a lone product card interrupts the montage. Three high-change markers before 2 s. Music and VO join the sequence.
+- [seen] ~3–6.5: dark prompt types in while five thumbnails fan above it; foreground UI sets the point of attention. VO continues.
+- [seen] ~6.5–10.5: cut/reveal into storefront hero; cursor and down-scroll take viewer toward 4-column grid. Strong changes around 7.1 and 9.9 s.
+- [seen] 10.5–13.5: template gallery under dark overlay; selected card expands and shifts focus. Audio remains continuous.
+- [seen] ~13.6–16: bands of photos lead to 3×3 mosaic with notification overlays; ding visible/audible association. The detector sees several changes in 13.6–15.8 s, not necessarily separate cuts.
+- [seen] 16–19.5: dark dotted map; dashed path between origin and destination with tracking move. Voice narrates, music keeps the pulse.
+- [seen] 19.5–24.5: clean typographic reset, short glyph disruption, green Shopify mark. Strong visual changes near 20.020 and 24.791 s.
+- [seen] ~24.8–26.727: center white credit on dark, static hold and musical tail.
+
+### Y · Symphony
+
+- [seen] 0–2.5: centered dock, green icon pops in, then leads into text beside it. Soft pop/whoosh on the continuous house bed.
+- [seen] 2.5–4.2: avatar and separate message bubbles enter from one side, gray surfaces with a blue link. Per-message pop accents.
+- [seen] 4.2–6.5: dark montage streams behind bracketed central site-analysis label and loader. 4.738 s frame-change anchor; faster lateral sound/visual action.
+- [seen] ~6.5–8: hard bright reset, green loading state flips into lightning icon; beat accent and short UI tone. Marker 6.673 s.
+- [seen] ~8–10.9: progress left, connected tools and workflow right; splitter holds as content changes. Electronic rhythm continues across states.
+- [seen] 10.9–13.747: centered client wordmark on paper gives way to white studio mark on black; major late change at 12.279 s. Track fades.
+
+### T · Theysaid
+
+- [seen] 0–1.7: seven photo cards on warm concentric stage converge into a portrait food UI; musical start plus convergence whoosh/pop.
+- [seen] 1.7–4.2: straight cut into white prompt; animated typing then an orange send contact, with corresponding discrete sounds.
+- [seen] 4.2–8.9: blue, orange and pink cursor flags change active areas on storefront and dark checkout overlay. Layers give a sense of multiple agents; bed keeps moving while callouts enter. Markers cluster around 6.17 and 7.44 s.
+- [seen] ~9–13.3: close replay of convergence and then prompt, not an entirely new second act; same audible motifs over the electronic rhythm.
+- [seen] 13.3–17.95: repeat checkout annotations with analogous frame-change clusters; this is why body beats should not be counted as nine independent mechanisms.
+- [seen] 17.95–20.020: sharp cut to centered glow tag; music resolves on a synth/vocal tail.
+
+### U, Z, O and M · square-format crossover examples
+
+- **U.** [seen] 0–2: pale chat bubbles and attached file deliver the request. 2–4: slide to a character tile; compact tile changes into the After Effects logo. 4–6: cursor interacts with graph controls; slim control expands into timeline. 6–8: cockpit image composes against the dense layer stack, then black credit. Bass-heavy music spans the sequence; separate per-click transients not verified. [inferred] Track the edit UI as a plate behind a cockpit mask.
+- **Z.** [seen] 0–3: pale typographic hook collapses to a pill, clicked and then rotated upright. 3–6: one white sleep dashboard expands, bars orient vertically. 6–8: alarm widget contracts, next becomes blue message. 8–11: cyan bed icon and luminous studio tag on dark. Trap pulse under the fast transitions. [inferred] Keep leading icon anchored over the same shape track to make the pill/dashboard and alarm state intelligible.
+- **O.** [seen] 0–3: Notes mark changes into small pale square then New pill; cursor confirms. 3–6: layered context menu moves above list. 6–9: checks advance, Undo appears, markup tray moves down. 9–12: blue sparkle and clean completion headline, then hard dark credit. Hip-hop bed continues; no separately verified SFX timeline.
+- **M.** [seen] 0–4: home-screen icon expands into dark mailbox sidebar and blue New Email pill clicks in. 4–7: message occupies front, then tilted image/meme card interrupts on bass accent. 7–11: replay of icon, sidebar and pill. 11–15: repeat message/tilt and land centered studio tag. [inferred] Match apparent perspective with a pivot, not independent camera drift.
