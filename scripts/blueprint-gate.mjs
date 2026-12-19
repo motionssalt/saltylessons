@@ -198,6 +198,18 @@ export function validateBlueprint(bp, mdText, { format = 'long' } = {}) {
     }
   }
 
+  if (bp.round >= 7) {
+    const bgBeats = bp.beats.filter((b) => Boolean(b.background)).length;
+    const fmBeats = bp.beats.filter((b) => Boolean(b.focusMoment)).length;
+    if (bgBeats < 1) {
+      errors.push('Round 7 blueprint requires a background plan (at least one beat must specify background)');
+    }
+    if (fmBeats < 1) {
+      errors.push('Round 7 blueprint requires focus moments (at least one beat must specify focusMoment)');
+    } else if (fmBeats < 5 && bp.beats.length >= 12) {
+      warnings.push(`Round 7 blueprint has only ${fmBeats} focus moments (aim for >= 5 across a full lesson)`);
+    }
+  }
   if (mentionsSpatial3d && !hasAny3d) {
     errors.push('blueprint mentions 3D/spatial geometry concepts, but no beat specifies a threeD moment with why3dBeats2d');
   }
