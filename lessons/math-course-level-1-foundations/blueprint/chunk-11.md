@@ -1,19 +1,5 @@
 ## chunk-11: Percentages
 
-### B103 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
-> Multiply that by two hundred and you get forty.
-- Visual: A second grid scales up to two hundred and the glow becomes forty.
-- Focus moment: `pulseRing`
-
-### B104 (calm, bg: paleDrift, recipe: luminousTag, boundary: continuation)
-> So twenty percent of two hundred is forty.
-- Visual: A mint label reads twenty percent of two hundred equals forty.
-
-### B105 (surprising, bg: darkStage, recipe: platePivot, boundary: continuation)
-> One hundred percent would be the whole two hundred, and twenty percent is one fifth of it.
-- Visual: Dark stage: the grid splits into five equal strips and one strip glows as one fifth.
-- Focus moment: `darkGlow`
-
 ### B106 (playful, bg: lightLeaks, recipe: traySlide, boundary: scene_change)
 > One half times one hundred is fifty percent.
 - Visual: A half bar fills fifty squares of the grid.
@@ -43,10 +29,26 @@
 > The order matters.
 - Visual: The seesaw tilts to show what happens when the ratio flips.
 
+### B113 (calm, bg: paleDrift, recipe: platePivot, boundary: continuation)
+> Boys to girls is ten to five, but girls to boys would be five to ten.
+- Visual: The labels flip positions and the ratio reads five to ten.
+
+### B114 (curious, bg: splitContrast, recipe: splitLightDark, boundary: scene_change)
+> Proportion means two ratios are equal.
+- Visual: Two ratio seesaws sit level next to each other.
+
+### B115 (building, bg: reactiveGrid, recipe: apertureCallouts, boundary: continuation)
+> Two over four equals three over six, because both are one half.
+- Visual: Two over four and three over six both shade a half bar.
+
+### B116 (reflective, bg: parallaxPlanes, recipe: routeTrace, boundary: continuation)
+> When two ratios match like this, scaling one up or down gives you the other, and that idea powers maps, recipes and speed.
+- Visual: A map scale bar, a cookie recipe card and a speedometer scale up together.
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the seesaw and dot groups stay on screen
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The seesaw tilts to show what happens when the ratio flips.
-- Handoff: Hands off to: The labels flip positions and the ratio reads five to ten.
+- On screen: A map scale bar, a cookie recipe card and a speedometer scale up together.
+- Handoff: Hands off to: A signpost with a nearby tens marker and a ball rolling toward it.

@@ -1,9 +1,4 @@
-## chunk-07: Factors and multiples
-
-### B063 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
-> The first one they share is twelve, so the lowest common multiple is twelve.
-- Visual: Both frogs land on twelve at the same moment and the line flashes.
-- Focus moment: `pulseRing`
+## chunk-07: Fractions
 
 ### B064 (curious, bg: lightLeaks, recipe: traySlide, boundary: scene_change)
 > A fraction represents part of a whole.

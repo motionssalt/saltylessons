@@ -1,5 +1,9 @@
 ## chunk-05: Order of operations
 
+### B042 (curious, bg: reactiveGrid, recipe: platePivot, boundary: scene_change)
+> Look at eight plus four times two.
+- Visual: The equation eight plus four times two lands in the centre of the kitchen counter.
+
 ### B043 (building, bg: depthFog, recipe: focusBrackets, boundary: continuation)
 > Multiplication comes before addition, so do four times two first, which is eight.
 - Visual: A bracket snaps around four times two and a one-line sign shows it equals eight.
@@ -42,10 +46,14 @@
 > A multiple is what you get when you multiply a number by whole numbers.
 - Visual: A friendly frog on a number line hops in equal strides, leaving glowing landing pads.
 
+### B053 (building, bg: reactiveGrid, recipe: routeTrace, boundary: continuation)
+> The multiples of four are four, eight, twelve, sixteen, twenty, twenty-four, and on and on.
+- Visual: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the tile tray, number line and overlapping circles keep their positions
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: A friendly frog on a number line hops in equal strides, leaving glowing landing pads.
-- Handoff: Hands off to: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
+- On screen: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
+- Handoff: Hands off to: Two overlapping circles appear and a sign asks which number sits in both.

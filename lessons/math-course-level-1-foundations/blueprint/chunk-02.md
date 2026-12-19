@@ -1,5 +1,17 @@
 ## chunk-02: Understanding numbers
 
+### B009 (playful, bg: parallaxPlanes, recipe: iconToPill, boundary: scene_change)
+> Some numbers are even, which means they divide exactly by two.
+- Visual: Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.
+
+### B010 (calm, bg: paleDrift, recipe: focusBrackets, boundary: continuation)
+> Two, four, six, eight.
+- Visual: Two, four, six, eight light up in teal pairs with little pair-bracket handles.
+
+### B011 (curious, bg: reactiveDots, recipe: hoverIsolate, boundary: continuation)
+> Odd numbers do not divide exactly by two.
+- Visual: One house in each odd number is left standing alone with a lonely extra dot on its roof.
+
 ### B012 (calm, bg: paleDrift, recipe: cardFan, boundary: continuation)
 > One, three, five, seven.
 - Visual: One, three, five, seven fan out with their lonely dots glowing violet.
@@ -29,27 +41,10 @@
 > A decimal shows parts of a whole with a decimal point, like zero point five, one point two five, or three point seven five.
 - Visual: A decimal point blinks at the door of a tiny house and slides along a ruler through 0.5, 1.25 and 3.75.
 
-### B019 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: scene_change)
-> Rational numbers are any numbers you can write as a fraction of two integers.
-- Visual: A wide ring called Rational wraps naturals, wholes, integers, fractions and decimals, with fraction ribbons tying them together.
-
-### B020 (calm, bg: paleDrift, recipe: cardFan, boundary: continuation)
-> One half, three quarters, minus five halves.
-- Visual: One half, three quarters and minus five halves slot into the rational ring as cards.
-
-### B021 (tense, bg: depthFog, recipe: hoverIsolate, boundary: scene_change)
-> Irrational numbers cannot be written as a fraction of two integers.
-- Visual: Outside the ring, a wild garden gate swings open and a never-ending ribbon of digits slips beyond the fence.
-
-### B022 (surprising, bg: darkStage, recipe: luminousTag, boundary: continuation)
-> Pi and the square root of two are the famous ones.
-- Visual: Pi and the square root of two glow on dark stage with trailing digits streaming off the screen edge.
-- Focus moment: `darkGlow`
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the number-street houses and the glowing rail stay in place while new doors light up
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: Pi and the square root of two glow on dark stage with trailing digits streaming off the screen edge.
-- Handoff: Hands off to: The camera pulls back over the whole street and every house glows in its family colour.
+- On screen: A decimal point blinks at the door of a tiny house and slides along a ruler through 0.5, 1.25 and 3.75.
+- Handoff: Hands off to: A wide ring called Rational wraps naturals, wholes, integers, fractions and decimals, with fraction ribbons tying them together.

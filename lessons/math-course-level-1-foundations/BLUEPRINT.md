@@ -4,7 +4,7 @@
 
 Plan the best teaching sequence first, with no regard for difficulty.
 
-<!-- CHUNKS.json sha256: 723a012a67c81ad4436c82e5d43468b3e0c19f960b0e6848694830fbd14ce4ef -->
+<!-- CHUNKS.json sha256: f37a6e12cad810d08be06addcda709fb54947292ee5c62749b0b4ac9829f8e3c -->
 
 ## chunk-01: Understanding numbers
 
@@ -42,6 +42,18 @@ Plan the best teaching sequence first, with no regard for difficulty.
 - Visual: A blue and orange flood meets at zero and a wide arch labelled Integers spans the whole street.
 - Focus moment: `lightSweep`
 
+## Continuity
+
+- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
+- Motifs: the number-street houses and the glowing rail stay in place while new doors light up
+- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
+- On screen: A blue and orange flood meets at zero and a wide arch labelled Integers spans the whole street.
+- Handoff: Hands off to: Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.
+
+---
+
+## chunk-02: Understanding numbers
+
 ### B009 (playful, bg: parallaxPlanes, recipe: iconToPill, boundary: scene_change)
 > Some numbers are even, which means they divide exactly by two.
 - Visual: Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.
@@ -53,18 +65,6 @@ Plan the best teaching sequence first, with no regard for difficulty.
 ### B011 (curious, bg: reactiveDots, recipe: hoverIsolate, boundary: continuation)
 > Odd numbers do not divide exactly by two.
 - Visual: One house in each odd number is left standing alone with a lonely extra dot on its roof.
-
-## Continuity
-
-- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
-- Motifs: the number-street houses and the glowing rail stay in place while new doors light up
-- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: One house in each odd number is left standing alone with a lonely extra dot on its roof.
-- Handoff: Hands off to: One, three, five, seven fan out with their lonely dots glowing violet.
-
----
-
-## chunk-02: Understanding numbers
 
 ### B012 (calm, bg: paleDrift, recipe: cardFan, boundary: continuation)
 > One, three, five, seven.
@@ -95,6 +95,18 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > A decimal shows parts of a whole with a decimal point, like zero point five, one point two five, or three point seven five.
 - Visual: A decimal point blinks at the door of a tiny house and slides along a ruler through 0.5, 1.25 and 3.75.
 
+## Continuity
+
+- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
+- Motifs: the number-street houses and the glowing rail stay in place while new doors light up
+- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
+- On screen: A decimal point blinks at the door of a tiny house and slides along a ruler through 0.5, 1.25 and 3.75.
+- Handoff: Hands off to: A wide ring called Rational wraps naturals, wholes, integers, fractions and decimals, with fraction ribbons tying them together.
+
+---
+
+## chunk-03: Understanding numbers
+
 ### B019 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: scene_change)
 > Rational numbers are any numbers you can write as a fraction of two integers.
 - Visual: A wide ring called Rational wraps naturals, wholes, integers, fractions and decimals, with fraction ribbons tying them together.
@@ -111,18 +123,6 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > Pi and the square root of two are the famous ones.
 - Visual: Pi and the square root of two glow on dark stage with trailing digits streaming off the screen edge.
 - Focus moment: `darkGlow`
-
-## Continuity
-
-- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
-- Motifs: the number-street houses and the glowing rail stay in place while new doors light up
-- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: Pi and the square root of two glow on dark stage with trailing digits streaming off the screen edge.
-- Handoff: Hands off to: The camera pulls back over the whole street and every house glows in its family colour.
-
----
-
-## chunk-03: Understanding numbers
 
 ### B023 (reflective, bg: paleDrift, recipe: iconToPill, boundary: scene_change)
 > So every number you will ever meet belongs to a family, and knowing the family tells you how it behaves.
@@ -145,6 +145,18 @@ Plan the best teaching sequence first, with no regard for difficulty.
 - Visual: The two piles merge, count to eight, and a big orange eight lands on the crate.
 - Focus moment: `pulseRing`
 
+## Continuity
+
+- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
+- Motifs: the fruit crate, apples and operation tokens stay centre stage
+- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
+- On screen: The two piles merge, count to eight, and a big orange eight lands on the crate.
+- Handoff: Hands off to: A hand lifts apples off the pile and carries them away as the minus token glows.
+
+---
+
+## chunk-04: Basic arithmetic
+
 ### B028 (calm, bg: paleDrift, recipe: traySlide, boundary: scene_change)
 > Subtraction means taking away.
 - Visual: A hand lifts apples off the pile and carries them away as the minus token glows.
@@ -165,18 +177,6 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > Four times three means four plus four plus four, and that makes twelve.
 - Visual: Dark stage: each row lights up in turn as four plus four plus four tallies to a glowing twelve.
 - Focus moment: `darkGlow`
-
-## Continuity
-
-- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
-- Motifs: the fruit crate, apples and operation tokens stay centre stage
-- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: Dark stage: each row lights up in turn as four plus four plus four tallies to a glowing twelve.
-- Handoff: Hands off to: Twelve apples roll toward three baskets as the divide token spins.
-
----
-
-## chunk-04: Basic arithmetic
 
 ### B033 (curious, bg: parallaxPlanes, recipe: platePivot, boundary: scene_change)
 > Division means sharing or grouping equally.
@@ -216,21 +216,21 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > D is division, M is multiplication, A is addition, and S is subtraction.
 - Visual: Division and multiplication share one rung, addition and subtraction share the next.
 
-### B042 (curious, bg: reactiveGrid, recipe: platePivot, boundary: scene_change)
-> Look at eight plus four times two.
-- Visual: The equation eight plus four times two lands in the centre of the kitchen counter.
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the BODMAS ladder and kitchen counter stay on screen
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The equation eight plus four times two lands in the centre of the kitchen counter.
-- Handoff: Hands off to: A bracket snaps around four times two and a one-line sign shows it equals eight.
+- On screen: Division and multiplication share one rung, addition and subtraction share the next.
+- Handoff: Hands off to: The equation eight plus four times two lands in the centre of the kitchen counter.
 
 ---
 
 ## chunk-05: Order of operations
+
+### B042 (curious, bg: reactiveGrid, recipe: platePivot, boundary: scene_change)
+> Look at eight plus four times two.
+- Visual: The equation eight plus four times two lands in the centre of the kitchen counter.
 
 ### B043 (building, bg: depthFog, recipe: focusBrackets, boundary: continuation)
 > Multiplication comes before addition, so do four times two first, which is eight.
@@ -274,21 +274,21 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > A multiple is what you get when you multiply a number by whole numbers.
 - Visual: A friendly frog on a number line hops in equal strides, leaving glowing landing pads.
 
+### B053 (building, bg: reactiveGrid, recipe: routeTrace, boundary: continuation)
+> The multiples of four are four, eight, twelve, sixteen, twenty, twenty-four, and on and on.
+- Visual: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the tile tray, number line and overlapping circles keep their positions
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: A friendly frog on a number line hops in equal strides, leaving glowing landing pads.
-- Handoff: Hands off to: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
+- On screen: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
+- Handoff: Hands off to: Two overlapping circles appear and a sign asks which number sits in both.
 
 ---
 
 ## chunk-06: Factors and multiples
-
-### B053 (building, bg: reactiveGrid, recipe: routeTrace, boundary: continuation)
-> The multiples of four are four, eight, twelve, sixteen, twenty, twenty-four, and on and on.
-- Visual: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
 
 ### B054 (curious, bg: splitContrast, recipe: apertureCallouts, boundary: scene_change)
 > The highest common factor is the biggest number that divides both.
@@ -327,22 +327,22 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > The multiples of six are six, twelve, eighteen.
 - Visual: The second frog lands on six, twelve and eighteen.
 
+### B063 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
+> The first one they share is twelve, so the lowest common multiple is twelve.
+- Visual: Both frogs land on twelve at the same moment and the line flashes.
+- Focus moment: `pulseRing`
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the tile tray, number line and overlapping circles keep their positions
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The second frog lands on six, twelve and eighteen.
-- Handoff: Hands off to: Both frogs land on twelve at the same moment and the line flashes.
+- On screen: Both frogs land on twelve at the same moment and the line flashes.
+- Handoff: Hands off to: A chocolate bar with four squares slides into a bright studio frame.
 
 ---
 
-## chunk-07: Factors and multiples
-
-### B063 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
-> The first one they share is twelve, so the lowest common multiple is twelve.
-- Visual: Both frogs land on twelve at the same moment and the line flashes.
-- Focus moment: `pulseRing`
+## chunk-07: Fractions
 
 ### B064 (curious, bg: lightLeaks, recipe: traySlide, boundary: scene_change)
 > A fraction represents part of a whole.
@@ -430,21 +430,21 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > Three quarters minus one quarter is two quarters, which simplifies to one half.
 - Visual: A bar of three quarters loses one quarter and simplifies visually into one half.
 
-### B082 (curious, bg: reactiveGrid, recipe: gridExpansion, boundary: scene_change)
-> Two thirds times three quarters.
-- Visual: A rectangle splits into a three by four grid with two thirds shaded in one direction.
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the chocolate bars and bench stay in the same frame while shading changes
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: A rectangle splits into a three by four grid with two thirds shaded in one direction.
-- Handoff: Hands off to: Two-by-three overlap cells glow as the tops multiply.
+- On screen: A bar of three quarters loses one quarter and simplifies visually into one half.
+- Handoff: Hands off to: A rectangle splits into a three by four grid with two thirds shaded in one direction.
 
 ---
 
 ## chunk-09: Fractions
+
+### B082 (curious, bg: reactiveGrid, recipe: gridExpansion, boundary: scene_change)
+> Two thirds times three quarters.
+- Visual: A rectangle splits into a three by four grid with two thirds shaded in one direction.
 
 ### B083 (building, bg: reactiveDots, recipe: hoverIsolate, boundary: continuation)
 > Multiply the tops, two times three is six.
@@ -488,18 +488,6 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > Zero point two five is one quarter.
 - Visual: The marker lands one quarter along and the bar shows a quarter shaded.
 
-## Continuity
-
-- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
-- Motifs: the ruler and bar frame stay while the marker moves
-- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The marker lands one quarter along and the bar shows a quarter shaded.
-- Handoff: Hands off to: The marker lands three quarters along the bar.
-
----
-
-## chunk-10: Decimals
-
 ### B093 (calm, bg: reactiveGrid, recipe: luminousTag, boundary: continuation)
 > Zero point seven five is three quarters.
 - Visual: The marker lands three quarters along the bar.
@@ -511,6 +499,18 @@ Plan the best teaching sequence first, with no regard for difficulty.
 ### B095 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: continuation)
 > Five point eight minus two point three is three point five.
 - Visual: A ruler loses two point three and shows three point five.
+
+## Continuity
+
+- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
+- Motifs: the ruler and bar frame stay while the marker moves
+- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
+- On screen: A ruler loses two point three and shows three point five.
+- Handoff: Hands off to: Four half-length bars stack into a two-unit tower.
+
+---
+
+## chunk-10: Decimals
 
 ### B096 (playful, bg: lightLeaks, recipe: gridExpansion, boundary: scene_change)
 > Zero point five times four is two.
@@ -541,18 +541,6 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > Twenty percent means twenty over one hundred.
 - Visual: Twenty of the hundred squares glow orange.
 
-## Continuity
-
-- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
-- Motifs: the hundred-square grid stays in place while cells fill
-- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: Twenty of the hundred squares glow orange.
-- Handoff: Hands off to: A second grid scales up to two hundred and the glow becomes forty.
-
----
-
-## chunk-11: Percentages
-
 ### B103 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
 > Multiply that by two hundred and you get forty.
 - Visual: A second grid scales up to two hundred and the glow becomes forty.
@@ -566,6 +554,18 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > One hundred percent would be the whole two hundred, and twenty percent is one fifth of it.
 - Visual: Dark stage: the grid splits into five equal strips and one strip glows as one fifth.
 - Focus moment: `darkGlow`
+
+## Continuity
+
+- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
+- Motifs: the hundred-square grid stays in place while cells fill
+- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
+- On screen: Dark stage: the grid splits into five equal strips and one strip glows as one fifth.
+- Handoff: Hands off to: A half bar fills fifty squares of the grid.
+
+---
+
+## chunk-11: Percentages
 
 ### B106 (playful, bg: lightLeaks, recipe: traySlide, boundary: scene_change)
 > One half times one hundred is fifty percent.
@@ -596,18 +596,6 @@ Plan the best teaching sequence first, with no regard for difficulty.
 > The order matters.
 - Visual: The seesaw tilts to show what happens when the ratio flips.
 
-## Continuity
-
-- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
-- Motifs: the seesaw and dot groups stay on screen
-- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The seesaw tilts to show what happens when the ratio flips.
-- Handoff: Hands off to: The labels flip positions and the ratio reads five to ten.
-
----
-
-## chunk-12: Ratio and proportion
-
 ### B113 (calm, bg: paleDrift, recipe: platePivot, boundary: continuation)
 > Boys to girls is ten to five, but girls to boys would be five to ten.
 - Visual: The labels flip positions and the ratio reads five to ten.
@@ -623,6 +611,18 @@ Plan the best teaching sequence first, with no regard for difficulty.
 ### B116 (reflective, bg: parallaxPlanes, recipe: routeTrace, boundary: continuation)
 > When two ratios match like this, scaling one up or down gives you the other, and that idea powers maps, recipes and speed.
 - Visual: A map scale bar, a cookie recipe card and a speedometer scale up together.
+
+## Continuity
+
+- Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
+- Motifs: the seesaw and dot groups stay on screen
+- Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
+- On screen: A map scale bar, a cookie recipe card and a speedometer scale up together.
+- Handoff: Hands off to: A signpost with a nearby tens marker and a ball rolling toward it.
+
+---
+
+## chunk-12: Rounding and approximation
 
 ### B117 (curious, bg: paleDrift, recipe: luminousTag, boundary: scene_change)
 > Rounding makes numbers simpler to work with.

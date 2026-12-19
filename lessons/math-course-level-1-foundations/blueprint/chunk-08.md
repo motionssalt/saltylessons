@@ -37,14 +37,10 @@
 > Three quarters minus one quarter is two quarters, which simplifies to one half.
 - Visual: A bar of three quarters loses one quarter and simplifies visually into one half.
 
-### B082 (curious, bg: reactiveGrid, recipe: gridExpansion, boundary: scene_change)
-> Two thirds times three quarters.
-- Visual: A rectangle splits into a three by four grid with two thirds shaded in one direction.
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the chocolate bars and bench stay in the same frame while shading changes
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: A rectangle splits into a three by four grid with two thirds shaded in one direction.
-- Handoff: Hands off to: Two-by-three overlap cells glow as the tops multiply.
+- On screen: A bar of three quarters loses one quarter and simplifies visually into one half.
+- Handoff: Hands off to: A rectangle splits into a three by four grid with two thirds shaded in one direction.

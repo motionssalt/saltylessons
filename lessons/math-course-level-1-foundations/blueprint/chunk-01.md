@@ -34,22 +34,10 @@
 - Visual: A blue and orange flood meets at zero and a wide arch labelled Integers spans the whole street.
 - Focus moment: `lightSweep`
 
-### B009 (playful, bg: parallaxPlanes, recipe: iconToPill, boundary: scene_change)
-> Some numbers are even, which means they divide exactly by two.
-- Visual: Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.
-
-### B010 (calm, bg: paleDrift, recipe: focusBrackets, boundary: continuation)
-> Two, four, six, eight.
-- Visual: Two, four, six, eight light up in teal pairs with little pair-bracket handles.
-
-### B011 (curious, bg: reactiveDots, recipe: hoverIsolate, boundary: continuation)
-> Odd numbers do not divide exactly by two.
-- Visual: One house in each odd number is left standing alone with a lonely extra dot on its roof.
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the number-street houses and the glowing rail stay in place while new doors light up
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: One house in each odd number is left standing alone with a lonely extra dot on its roof.
-- Handoff: Hands off to: One, three, five, seven fan out with their lonely dots glowing violet.
+- On screen: A blue and orange flood meets at zero and a wide arch labelled Integers spans the whole street.
+- Handoff: Hands off to: Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.

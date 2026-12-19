@@ -1,5 +1,9 @@
 ## chunk-09: Fractions
 
+### B082 (curious, bg: reactiveGrid, recipe: gridExpansion, boundary: scene_change)
+> Two thirds times three quarters.
+- Visual: A rectangle splits into a three by four grid with two thirds shaded in one direction.
+
 ### B083 (building, bg: reactiveDots, recipe: hoverIsolate, boundary: continuation)
 > Multiply the tops, two times three is six.
 - Visual: Two-by-three overlap cells glow as the tops multiply.
@@ -42,10 +46,22 @@
 > Zero point two five is one quarter.
 - Visual: The marker lands one quarter along and the bar shows a quarter shaded.
 
+### B093 (calm, bg: reactiveGrid, recipe: luminousTag, boundary: continuation)
+> Zero point seven five is three quarters.
+- Visual: The marker lands three quarters along the bar.
+
+### B094 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: scene_change)
+> Two point five plus one point three is three point eight.
+- Visual: Two rulers stack and their marked lengths add to three point eight.
+
+### B095 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: continuation)
+> Five point eight minus two point three is three point five.
+- Visual: A ruler loses two point three and shows three point five.
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the ruler and bar frame stay while the marker moves
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The marker lands one quarter along and the bar shows a quarter shaded.
-- Handoff: Hands off to: The marker lands three quarters along the bar.
+- On screen: A ruler loses two point three and shows three point five.
+- Handoff: Hands off to: Four half-length bars stack into a two-unit tower.

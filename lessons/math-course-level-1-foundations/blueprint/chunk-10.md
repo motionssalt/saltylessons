@@ -1,17 +1,5 @@
 ## chunk-10: Decimals
 
-### B093 (calm, bg: reactiveGrid, recipe: luminousTag, boundary: continuation)
-> Zero point seven five is three quarters.
-- Visual: The marker lands three quarters along the bar.
-
-### B094 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: scene_change)
-> Two point five plus one point three is three point eight.
-- Visual: Two rulers stack and their marked lengths add to three point eight.
-
-### B095 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: continuation)
-> Five point eight minus two point three is three point five.
-- Visual: A ruler loses two point three and shows three point five.
-
 ### B096 (playful, bg: lightLeaks, recipe: gridExpansion, boundary: scene_change)
 > Zero point five times four is two.
 - Visual: Four half-length bars stack into a two-unit tower.
@@ -41,10 +29,24 @@
 > Twenty percent means twenty over one hundred.
 - Visual: Twenty of the hundred squares glow orange.
 
+### B103 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
+> Multiply that by two hundred and you get forty.
+- Visual: A second grid scales up to two hundred and the glow becomes forty.
+- Focus moment: `pulseRing`
+
+### B104 (calm, bg: paleDrift, recipe: luminousTag, boundary: continuation)
+> So twenty percent of two hundred is forty.
+- Visual: A mint label reads twenty percent of two hundred equals forty.
+
+### B105 (surprising, bg: darkStage, recipe: platePivot, boundary: continuation)
+> One hundred percent would be the whole two hundred, and twenty percent is one fifth of it.
+- Visual: Dark stage: the grid splits into five equal strips and one strip glows as one fifth.
+- Focus moment: `darkGlow`
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the hundred-square grid stays in place while cells fill
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: Twenty of the hundred squares glow orange.
-- Handoff: Hands off to: A second grid scales up to two hundred and the glow becomes forty.
+- On screen: Dark stage: the grid splits into five equal strips and one strip glows as one fifth.
+- Handoff: Hands off to: A half bar fills fifty squares of the grid.

@@ -1,5 +1,22 @@
 ## chunk-03: Understanding numbers
 
+### B019 (building, bg: parallaxPlanes, recipe: nodeWiring, boundary: scene_change)
+> Rational numbers are any numbers you can write as a fraction of two integers.
+- Visual: A wide ring called Rational wraps naturals, wholes, integers, fractions and decimals, with fraction ribbons tying them together.
+
+### B020 (calm, bg: paleDrift, recipe: cardFan, boundary: continuation)
+> One half, three quarters, minus five halves.
+- Visual: One half, three quarters and minus five halves slot into the rational ring as cards.
+
+### B021 (tense, bg: depthFog, recipe: hoverIsolate, boundary: scene_change)
+> Irrational numbers cannot be written as a fraction of two integers.
+- Visual: Outside the ring, a wild garden gate swings open and a never-ending ribbon of digits slips beyond the fence.
+
+### B022 (surprising, bg: darkStage, recipe: luminousTag, boundary: continuation)
+> Pi and the square root of two are the famous ones.
+- Visual: Pi and the square root of two glow on dark stage with trailing digits streaming off the screen edge.
+- Focus moment: `darkGlow`
+
 ### B023 (reflective, bg: paleDrift, recipe: iconToPill, boundary: scene_change)
 > So every number you will ever meet belongs to a family, and knowing the family tells you how it behaves.
 - Visual: The camera pulls back over the whole street and every house glows in its family colour.
@@ -21,31 +38,10 @@
 - Visual: The two piles merge, count to eight, and a big orange eight lands on the crate.
 - Focus moment: `pulseRing`
 
-### B028 (calm, bg: paleDrift, recipe: traySlide, boundary: scene_change)
-> Subtraction means taking away.
-- Visual: A hand lifts apples off the pile and carries them away as the minus token glows.
-
-### B029 (building, bg: reactiveDots, recipe: apertureCallouts, boundary: continuation)
-> Nine minus four.
-- Visual: Nine apples sit in a grid and four are highlighted for removal.
-
-### B030 (calm, bg: depthFog, recipe: hoverIsolate, boundary: continuation)
-> Take four away from nine and five are left.
-- Visual: Four highlighted apples float away and five remain, counted in a row.
-
-### B031 (playful, bg: geometricField, recipe: gridExpansion, boundary: scene_change)
-> Multiplication is repeated addition.
-- Visual: Three rows of four apples grow downward and a bracket labelled Repeated addition hugs them.
-
-### B032 (triumphant, bg: darkStage, recipe: cardFan, boundary: continuation)
-> Four times three means four plus four plus four, and that makes twelve.
-- Visual: Dark stage: each row lights up in turn as four plus four plus four tallies to a glowing twelve.
-- Focus moment: `darkGlow`
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the fruit crate, apples and operation tokens stay centre stage
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: Dark stage: each row lights up in turn as four plus four plus four tallies to a glowing twelve.
-- Handoff: Hands off to: Twelve apples roll toward three baskets as the divide token spins.
+- On screen: The two piles merge, count to eight, and a big orange eight lands on the crate.
+- Handoff: Hands off to: A hand lifts apples off the pile and carries them away as the minus token glows.

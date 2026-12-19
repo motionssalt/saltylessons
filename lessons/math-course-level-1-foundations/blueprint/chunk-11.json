@@ -3,438 +3,10 @@
     "visualLanguage": "Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.",
     "motifs": "the seesaw and dot groups stay on screen",
     "palette": "Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.",
-    "onScreen": "The seesaw tilts to show what happens when the ratio flips.",
-    "handoff": "Hands off to: The labels flip positions and the ratio reads five to ten."
+    "onScreen": "A map scale bar, a cookie recipe card and a speedometer scale up together.",
+    "handoff": "Hands off to: A signpost with a nearby tens marker and a ball rolling toward it."
   },
   "beats": [
-    {
-      "concept": "Percentages",
-      "narration": "Multiply that by two hundred and you get forty.",
-      "emotion": "triumphant",
-      "energy": "peak",
-      "signatureMoment": false,
-      "background": "colorFlood",
-      "focusMoment": "pulseRing",
-      "recipe": "focusBrackets",
-      "visuals": {
-        "description": "A second grid scales up to two hundred and the glow becomes forty.",
-        "drawOrder": [
-          "dynamic background stage",
-          "primary visual anchor",
-          "steady equation or label"
-        ],
-        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
-        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
-        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
-      },
-      "camera": {
-        "moves": [
-          "follow"
-        ],
-        "when": "On forty.",
-        "why": "Follow the moving object across the frame."
-      },
-      "motion": {
-        "techniques": [
-          "bounce",
-          "squashStretch"
-        ],
-        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
-      },
-      "threeD": null,
-      "sound": {
-        "sfx": [
-          {
-            "cue": "pop",
-            "word": "forty",
-            "moment": "Soft foley touch as forty arrives."
-          }
-        ],
-        "music": "One continuous music bed under the voice with gentle natural dips."
-      },
-      "sync": [
-        {
-          "word": "forty",
-          "rule": "punch",
-          "visual": "The main visual change lands on forty."
-        }
-      ],
-      "wowFactor": "The visual shows forty acting out the sentence instead of decorating it.",
-      "complexity": "low",
-      "status": "planned",
-      "id": "B103",
-      "boundary": {
-        "type": "continuation",
-        "carries": "the hundred-square grid stays in place while cells fill"
-      },
-      "transitions": {
-        "in": {
-          "type": "none",
-          "motivation": "Continuation: no transition, the same elements carry on."
-        },
-        "out": {
-          "type": "none",
-          "motivation": "No transition: the next beat keeps the same elements."
-        }
-      },
-      "plan": {
-        "compositionStart": "Carry-over from the previous beat: the hundred-square grid stays in place while cells fill.",
-        "compositionEnd": "A second grid scales up to two hundred and the glow becomes forty.",
-        "elements": [
-          {
-            "id": "stage-b103",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 1100,
-              "height": 480
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "perspectiveRush",
-            "exit": "perspectiveRetreat",
-            "exitTiming": "Clears when the next beat takes the stage.",
-            "motion": "breath",
-            "easing": "editorial",
-            "timing": "Arrives on the word forty.",
-            "secondary": "Soft parallax drift follows the camera.",
-            "trigger": {
-              "word": "forty"
-            }
-          },
-          {
-            "id": "eq-b103",
-            "type": "equation",
-            "position": {
-              "x": 960,
-              "y": 790
-            },
-            "size": {
-              "width": 1200,
-              "height": 110
-            },
-            "layer": 2,
-            "depth": 1,
-            "entrance": "inkRise",
-            "exit": "paperReturn",
-            "exitTiming": "Holds steady until the sentence ends.",
-            "motion": "hold",
-            "easing": "editorial",
-            "timing": "Lands on forty and stays steady while read.",
-            "secondary": "Small breathing glow only between sentences.",
-            "trigger": {
-              "word": "forty"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "pop",
-            "trigger": {
-              "word": "forty"
-            },
-            "layer": "foley",
-            "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of forty."
-          }
-        ],
-        "motifs": {
-          "perspectiveRush": "perspectiveRush is a recurring signature move that gives the whole level a shared rhythm.",
-          "perspectiveRetreat": "perspectiveRetreat is a recurring signature move that gives the whole level a shared rhythm.",
-          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
-          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
-          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
-        }
-      }
-    },
-    {
-      "concept": "Percentages",
-      "narration": "So twenty percent of two hundred is forty.",
-      "emotion": "calm",
-      "energy": "low",
-      "signatureMoment": false,
-      "background": "paleDrift",
-      "recipe": "luminousTag",
-      "visuals": {
-        "description": "A mint label reads twenty percent of two hundred equals forty.",
-        "drawOrder": [
-          "dynamic background stage",
-          "primary visual anchor",
-          "steady equation or label"
-        ],
-        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
-        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
-        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
-      },
-      "camera": {
-        "moves": [
-          "zoom"
-        ],
-        "when": "On percent.",
-        "why": "Slow zoom into the detail being named."
-      },
-      "motion": {
-        "techniques": [
-          "editorial",
-          "parallax"
-        ],
-        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
-      },
-      "threeD": null,
-      "sound": {
-        "sfx": [
-          {
-            "cue": "pencil",
-            "word": "percent",
-            "moment": "Soft foley touch as percent arrives."
-          }
-        ],
-        "music": "One continuous music bed under the voice with gentle natural dips."
-      },
-      "sync": [
-        {
-          "word": "percent",
-          "rule": "noun",
-          "visual": "The main visual change lands on percent."
-        }
-      ],
-      "wowFactor": "The visual shows percent acting out the sentence instead of decorating it.",
-      "complexity": "medium",
-      "status": "planned",
-      "id": "B104",
-      "boundary": {
-        "type": "continuation",
-        "carries": "the hundred-square grid stays in place while cells fill"
-      },
-      "transitions": {
-        "in": {
-          "type": "none",
-          "motivation": "Continuation: no transition, the same elements carry on."
-        },
-        "out": {
-          "type": "none",
-          "motivation": "No transition: the next beat keeps the same elements."
-        }
-      },
-      "plan": {
-        "compositionStart": "Carry-over from the previous beat: the hundred-square grid stays in place while cells fill.",
-        "compositionEnd": "A mint label reads twenty percent of two hundred equals forty.",
-        "elements": [
-          {
-            "id": "stage-b104",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 1100,
-              "height": 480
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "buoyantLift",
-            "exit": "buoyantDrift",
-            "exitTiming": "Clears when the next beat takes the stage.",
-            "motion": "lean",
-            "easing": "editorial",
-            "timing": "Arrives on the word percent.",
-            "secondary": "Soft parallax drift follows the camera.",
-            "trigger": {
-              "word": "percent"
-            }
-          },
-          {
-            "id": "eq-b104",
-            "type": "equation",
-            "position": {
-              "x": 960,
-              "y": 790
-            },
-            "size": {
-              "width": 1200,
-              "height": 110
-            },
-            "layer": 2,
-            "depth": 1,
-            "entrance": "paperSlip",
-            "exit": "reverseRail",
-            "exitTiming": "Holds steady until the sentence ends.",
-            "motion": "hold",
-            "easing": "editorial",
-            "timing": "Lands on percent and stays steady while read.",
-            "secondary": "Small breathing glow only between sentences.",
-            "trigger": {
-              "word": "percent"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "pencil",
-            "trigger": {
-              "word": "percent"
-            },
-            "layer": "foley",
-            "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of percent."
-          }
-        ],
-        "motifs": {
-          "buoyantLift": "buoyantLift is a recurring signature move that gives the whole level a shared rhythm.",
-          "buoyantDrift": "buoyantDrift is a recurring signature move that gives the whole level a shared rhythm.",
-          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
-          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
-          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
-        }
-      },
-      "focusMoment": null
-    },
-    {
-      "concept": "Percentages",
-      "narration": "One hundred percent would be the whole two hundred, and twenty percent is one fifth of it.",
-      "emotion": "surprising",
-      "energy": "high",
-      "signatureMoment": true,
-      "background": "darkStage",
-      "focusMoment": "darkGlow",
-      "recipe": "platePivot",
-      "visuals": {
-        "description": "Dark stage: the grid splits into five equal strips and one strip glows as one fifth.",
-        "drawOrder": [
-          "dynamic background stage",
-          "primary visual anchor",
-          "steady equation or label"
-        ],
-        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
-        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
-        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
-      },
-      "camera": {
-        "moves": [
-          "push"
-        ],
-        "when": "On fifth.",
-        "why": "Ease toward the main object as the sentence lands."
-      },
-      "motion": {
-        "techniques": [
-          "editorial"
-        ],
-        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
-      },
-      "threeD": null,
-      "sound": {
-        "sfx": [
-          {
-            "cue": "stroke",
-            "word": "fifth",
-            "moment": "Soft foley touch as fifth arrives."
-          }
-        ],
-        "music": "One continuous music bed under the voice with gentle natural dips."
-      },
-      "sync": [
-        {
-          "word": "fifth",
-          "rule": "punch",
-          "visual": "The main visual change lands on fifth."
-        }
-      ],
-      "wowFactor": "The hundred-square grid splits into five strips with one glowing as a fifth.",
-      "complexity": "high",
-      "status": "planned",
-      "id": "B105",
-      "boundary": {
-        "type": "continuation",
-        "carries": "the hundred-square grid stays in place while cells fill"
-      },
-      "transitions": {
-        "in": {
-          "type": "none",
-          "motivation": "Continuation: no transition, the same elements carry on."
-        },
-        "out": {
-          "type": "cornerDrift",
-          "motivation": "Hands into the next scene change."
-        }
-      },
-      "plan": {
-        "compositionStart": "Carry-over from the previous beat: the hundred-square grid stays in place while cells fill.",
-        "compositionEnd": "Dark stage: the grid splits into five equal strips and one strip glows as one fifth.",
-        "elements": [
-          {
-            "id": "stage-b105",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 1100,
-              "height": 480
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "letterpress",
-            "exit": "pressAway",
-            "exitTiming": "Clears when the next beat takes the stage.",
-            "motion": "nudge",
-            "easing": "editorial",
-            "timing": "Arrives on the word fifth.",
-            "secondary": "Soft parallax drift follows the camera.",
-            "trigger": {
-              "word": "fifth"
-            }
-          },
-          {
-            "id": "eq-b105",
-            "type": "equation",
-            "position": {
-              "x": 960,
-              "y": 790
-            },
-            "size": {
-              "width": 1200,
-              "height": 110
-            },
-            "layer": 2,
-            "depth": 1,
-            "entrance": "counterSlide",
-            "exit": "softenAway",
-            "exitTiming": "Holds steady until the sentence ends.",
-            "motion": "hold",
-            "easing": "editorial",
-            "timing": "Lands on fifth and stays steady while read.",
-            "secondary": "Small breathing glow only between sentences.",
-            "trigger": {
-              "word": "fifth"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "stroke",
-            "trigger": {
-              "word": "fifth"
-            },
-            "layer": "foley",
-            "relativeDb": -14,
-            "motionLink": "A soft tactile touch under the arrival of fifth."
-          }
-        ],
-        "motifs": {
-          "letterpress": "letterpress is a recurring signature move that gives the whole level a shared rhythm.",
-          "pressAway": "pressAway is a recurring signature move that gives the whole level a shared rhythm.",
-          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
-          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
-          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
-        }
-      }
-    },
     {
       "concept": "Percentages",
       "narration": "One half times one hundred is fifty percent.",
@@ -1432,6 +1004,577 @@
           "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
           "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
           "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Ratio and proportion",
+      "narration": "Boys to girls is ten to five, but girls to boys would be five to ten.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "platePivot",
+      "visuals": {
+        "description": "The labels flip positions and the ratio reads five to ten.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On girls.",
+        "why": "Ease toward the main object as the sentence lands."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "girls",
+            "moment": "Soft foley touch as girls arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "girls",
+          "rule": "noun",
+          "visual": "The main visual change lands on girls."
+        }
+      ],
+      "wowFactor": "The visual shows girls acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B113",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the seesaw and dot groups stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "focusPin",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the seesaw and dot groups stay on screen.",
+        "compositionEnd": "The labels flip positions and the ratio reads five to ten.",
+        "elements": [
+          {
+            "id": "stage-b113",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrives on the word girls.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "girls"
+            }
+          },
+          {
+            "id": "eq-b113",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on girls and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "girls"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "girls"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of girls."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop is a recurring signature move that gives the whole level a shared rhythm.",
+          "foldedFall": "foldedFall is a recurring signature move that gives the whole level a shared rhythm.",
+          "squashTap": "squashTap is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLock": "baselineLock is a recurring signature move that gives the whole level a shared rhythm.",
+          "railDepart": "railDepart is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Ratio and proportion",
+      "narration": "Proportion means two ratios are equal.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "splitContrast",
+      "recipe": "splitLightDark",
+      "visuals": {
+        "description": "Two ratio seesaws sit level next to each other.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On Proportion.",
+        "why": "Glide sideways to follow the new item entering."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "Proportion",
+            "moment": "Soft foley touch as Proportion arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "Proportion",
+          "rule": "noun",
+          "visual": "The main visual change lands on Proportion."
+        }
+      ],
+      "wowFactor": "The visual shows Proportion acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B114",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Proportion needs two seesaws at once."
+      },
+      "transitions": {
+        "in": {
+          "type": "focusPin",
+          "motivation": "Proportion needs two seesaws at once."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Two ratio seesaws sit level next to each other.",
+        "elements": [
+          {
+            "id": "stage-b114",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Arrives on the word Proportion.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "Proportion"
+            }
+          },
+          {
+            "id": "label-b114",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on Proportion and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "Proportion"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "Proportion"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of Proportion."
+          }
+        ],
+        "motifs": {
+          "orbitDock": "orbitDock is a recurring signature move that gives the whole level a shared rhythm.",
+          "orbitRelease": "orbitRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcEcho": "arcEcho is a recurring signature move that gives the whole level a shared rhythm.",
+          "railApproach": "railApproach is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkLift": "inkLift is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Ratio and proportion",
+      "narration": "Two over four equals three over six, because both are one half.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "apertureCallouts",
+      "visuals": {
+        "description": "Two over four and three over six both shade a half bar.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On half.",
+        "why": "Shift focus onto the highlighted element."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "half",
+            "moment": "Soft foley touch as half arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "half",
+          "rule": "noun",
+          "visual": "The main visual change lands on half."
+        }
+      ],
+      "wowFactor": "The visual shows half acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B115",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the seesaw and dot groups stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the seesaw and dot groups stay on screen.",
+        "compositionEnd": "Two over four and three over six both shade a half bar.",
+        "elements": [
+          {
+            "id": "stage-b115",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrives on the word half.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "half"
+            }
+          },
+          {
+            "id": "eq-b115",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on half and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "half"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "half"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of half."
+          }
+        ],
+        "motifs": {
+          "perspectiveRush": "perspectiveRush is a recurring signature move that gives the whole level a shared rhythm.",
+          "perspectiveRetreat": "perspectiveRetreat is a recurring signature move that gives the whole level a shared rhythm.",
+          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Ratio and proportion",
+      "narration": "When two ratios match like this, scaling one up or down gives you the other, and that idea powers maps, recipes and speed.",
+      "emotion": "reflective",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "routeTrace",
+      "visuals": {
+        "description": "A map scale bar, a cookie recipe card and a speedometer scale up together.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "On recipes.",
+        "why": "Quick push when the key word is spoken."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "recipes",
+            "moment": "Soft foley touch as recipes arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "recipes",
+          "rule": "noun",
+          "visual": "The main visual change lands on recipes."
+        }
+      ],
+      "wowFactor": "The visual shows recipes acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B116",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the seesaw and dot groups stay on screen"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "slashForward",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the seesaw and dot groups stay on screen.",
+        "compositionEnd": "A map scale bar, a cookie recipe card and a speedometer scale up together.",
+        "elements": [
+          {
+            "id": "stage-b116",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "buoyantLift",
+            "exit": "buoyantDrift",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrives on the word recipes.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "recipes"
+            }
+          },
+          {
+            "id": "label-b116",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on recipes and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "recipes"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "recipes"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of recipes."
+          }
+        ],
+        "motifs": {
+          "buoyantLift": "buoyantLift is a recurring signature move that gives the whole level a shared rhythm.",
+          "buoyantDrift": "buoyantDrift is a recurring signature move that gives the whole level a shared rhythm.",
+          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
+          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
         }
       },
       "focusMoment": null

@@ -1,9 +1,5 @@
 ## chunk-06: Factors and multiples
 
-### B053 (building, bg: reactiveGrid, recipe: routeTrace, boundary: continuation)
-> The multiples of four are four, eight, twelve, sixteen, twenty, twenty-four, and on and on.
-- Visual: The frog lands on four, eight, twelve, sixteen, twenty and twenty-four while the line scrolls on.
-
 ### B054 (curious, bg: splitContrast, recipe: apertureCallouts, boundary: scene_change)
 > The highest common factor is the biggest number that divides both.
 - Visual: Two overlapping circles appear and a sign asks which number sits in both.
@@ -41,10 +37,15 @@
 > The multiples of six are six, twelve, eighteen.
 - Visual: The second frog lands on six, twelve and eighteen.
 
+### B063 (triumphant, bg: colorFlood, recipe: focusBrackets, boundary: continuation)
+> The first one they share is twelve, so the lowest common multiple is twelve.
+- Visual: Both frogs land on twelve at the same moment and the line flashes.
+- Focus moment: `pulseRing`
+
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the tile tray, number line and overlapping circles keep their positions
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The second frog lands on six, twelve and eighteen.
-- Handoff: Hands off to: Both frogs land on twelve at the same moment and the line flashes.
+- On screen: Both frogs land on twelve at the same moment and the line flashes.
+- Handoff: Hands off to: A chocolate bar with four squares slides into a bright studio frame.

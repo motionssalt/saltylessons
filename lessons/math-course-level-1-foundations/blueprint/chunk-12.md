@@ -1,20 +1,4 @@
-## chunk-12: Ratio and proportion
-
-### B113 (calm, bg: paleDrift, recipe: platePivot, boundary: continuation)
-> Boys to girls is ten to five, but girls to boys would be five to ten.
-- Visual: The labels flip positions and the ratio reads five to ten.
-
-### B114 (curious, bg: splitContrast, recipe: splitLightDark, boundary: scene_change)
-> Proportion means two ratios are equal.
-- Visual: Two ratio seesaws sit level next to each other.
-
-### B115 (building, bg: reactiveGrid, recipe: apertureCallouts, boundary: continuation)
-> Two over four equals three over six, because both are one half.
-- Visual: Two over four and three over six both shade a half bar.
-
-### B116 (reflective, bg: parallaxPlanes, recipe: routeTrace, boundary: continuation)
-> When two ratios match like this, scaling one up or down gives you the other, and that idea powers maps, recipes and speed.
-- Visual: A map scale bar, a cookie recipe card and a speedometer scale up together.
+## chunk-12: Rounding and approximation
 
 ### B117 (curious, bg: paleDrift, recipe: luminousTag, boundary: scene_change)
 > Rounding makes numbers simpler to work with.

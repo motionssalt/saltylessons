@@ -1,5 +1,26 @@
 ## chunk-04: Basic arithmetic
 
+### B028 (calm, bg: paleDrift, recipe: traySlide, boundary: scene_change)
+> Subtraction means taking away.
+- Visual: A hand lifts apples off the pile and carries them away as the minus token glows.
+
+### B029 (building, bg: reactiveDots, recipe: apertureCallouts, boundary: continuation)
+> Nine minus four.
+- Visual: Nine apples sit in a grid and four are highlighted for removal.
+
+### B030 (calm, bg: depthFog, recipe: hoverIsolate, boundary: continuation)
+> Take four away from nine and five are left.
+- Visual: Four highlighted apples float away and five remain, counted in a row.
+
+### B031 (playful, bg: geometricField, recipe: gridExpansion, boundary: scene_change)
+> Multiplication is repeated addition.
+- Visual: Three rows of four apples grow downward and a bracket labelled Repeated addition hugs them.
+
+### B032 (triumphant, bg: darkStage, recipe: cardFan, boundary: continuation)
+> Four times three means four plus four plus four, and that makes twelve.
+- Visual: Dark stage: each row lights up in turn as four plus four plus four tallies to a glowing twelve.
+- Focus moment: `darkGlow`
+
 ### B033 (curious, bg: parallaxPlanes, recipe: platePivot, boundary: scene_change)
 > Division means sharing or grouping equally.
 - Visual: Twelve apples roll toward three baskets as the divide token spins.
@@ -38,14 +59,10 @@
 > D is division, M is multiplication, A is addition, and S is subtraction.
 - Visual: Division and multiplication share one rung, addition and subtraction share the next.
 
-### B042 (curious, bg: reactiveGrid, recipe: platePivot, boundary: scene_change)
-> Look at eight plus four times two.
-- Visual: The equation eight plus four times two lands in the centre of the kitchen counter.
-
 ## Continuity
 
 - Visual language: Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.
 - Motifs: the BODMAS ladder and kitchen counter stay on screen
 - Palette: Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.
-- On screen: The equation eight plus four times two lands in the centre of the kitchen counter.
-- Handoff: Hands off to: A bracket snaps around four times two and a one-line sign shows it equals eight.
+- On screen: Division and multiplication share one rung, addition and subtraction share the next.
+- Handoff: Hands off to: The equation eight plus four times two lands in the centre of the kitchen counter.
