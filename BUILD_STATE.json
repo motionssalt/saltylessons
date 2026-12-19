@@ -630,11 +630,12 @@
     ],
     "decisions": [
       "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials.",
-      "Integrated the separately pushed round-6 history on main; retain its chunk format so no existing proof checkpoint needs migration."
+      "Integrated the separately pushed round-6 history on main; retain its chunk format so no existing proof checkpoint needs migration.",
+      "Preserve the existing deployed site and showcase; continue proof authoring from the latest main branch and distinguish source validation from render approval."
     ],
     "render_minutes_so_far": 2,
-    "last_updated": "2026-12-19T01:11:53Z",
-    "next_step": "Implement the symmetry scene source and complete the garden-path blueprint and scene source before narrated chunk previews. Do not start paid or generative media work without explicit confirmation.",
+    "last_updated": "2026-12-19T01:31:06Z",
+    "next_step": "Finish the garden-path blueprint in isolated checkpoints and implement verifiable lesson source without starting media generation.",
     "blockers": [
       "Proof lessons lack complete scene source and verified preview evidence; no final releases can be produced from the current source.",
       "New Fish Audio narration and media generation were not started without explicit confirmation."
