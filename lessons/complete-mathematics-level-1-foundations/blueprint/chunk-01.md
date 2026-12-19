@@ -78,7 +78,7 @@ Curiosity turns into a sense of order as the first six number types walk into th
 
 **End:** Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.
 
-**Choreography:** static on *egative*. Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above. integers-numerals: inkRise→carry, integers-waterline: springPin→carry, integers-positives: softLanding→carry.
+**Choreography:** static on *egative*. Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above. integers-waterline: springPin→carry, integers-numerals: inkRise→carry, integers-positives: softLanding→carry.
 
 **Background / focus:** reactiveGrid / dimHold.
 

@@ -92,7 +92,7 @@ def expand(fmt):
                   exitTiming=('Stay on screen through the next beat; it clears with the whole scene at the next scene change.' if ext=='carry' else 'Clears with the scene change that follows this beat, after the narration finishes.') ,
                   easing='Decelerate in, settle, hold while the narration names it.' if steady else 'Anticipate, travel on a short arc, settle with a small follow-through.',
                   timing=f'Lands on \u201c{trig}\u201d; the beat holds still afterwards so the learner can read it.',
-                  secondary=e[8] if len(e)>8 else b.get('feel','A faint shadow settles a moment after the object stops.'),
+                  secondary=(e[8] if len(e)>8 and e[8] else b.get('feel','A faint shadow settles a moment after the object stops.')),
                   trigger=dict(word=trig,**({'nth':e[9]} if len(e)>9 else {}))))
                 if len(e)>9 and not has(b['n'],trig,e[9]): raise SystemExit(f'{bid}: nth')
             sfxw=b.get('sfx')

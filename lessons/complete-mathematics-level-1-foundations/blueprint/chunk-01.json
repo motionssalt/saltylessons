@@ -840,7 +840,7 @@
           "visual": "integers-title"
         },
         {
-          "word": "directions",
+          "word": "go",
           "rule": "noun",
           "visual": "integers-line"
         },
@@ -899,10 +899,10 @@
             "motion": "nudge",
             "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
             "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
-            "timing": "Lands on “directions”; the beat holds still afterwards so the learner can read it.",
+            "timing": "Lands on “go”; the beat holds still afterwards so the learner can read it.",
             "secondary": "A pencil line is drawn outward from the middle in both directions at once.",
             "trigger": {
-              "word": "directions"
+              "word": "go"
             }
           },
           {
@@ -966,8 +966,8 @@
       "visuals": {
         "description": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
         "drawOrder": [
-          "integers-numerals",
           "integers-waterline",
+          "integers-numerals",
           "integers-positives"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
@@ -1017,13 +1017,13 @@
       "sync": [
         {
           "word": "negative",
-          "rule": "count",
-          "visual": "integers-numerals"
-        },
-        {
-          "word": "zero",
           "rule": "noun",
           "visual": "integers-waterline"
+        },
+        {
+          "word": "negative",
+          "rule": "count",
+          "visual": "integers-numerals"
         },
         {
           "word": "positive",
@@ -1039,30 +1039,6 @@
         "compositionEnd": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
         "elements": [
           {
-            "id": "integers-numerals",
-            "type": "equation",
-            "position": {
-              "x": 1175,
-              "y": 232
-            },
-            "size": {
-              "width": 350,
-              "height": 84
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "inkRise",
-            "exit": "carry",
-            "motion": "hold",
-            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
-            "easing": "Decelerate in, settle, hold while the narration names it.",
-            "timing": "Lands on “negative”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
-            "trigger": {
-              "word": "negative"
-            }
-          },
-          {
             "id": "integers-waterline",
             "type": "shape",
             "position": {
@@ -1073,17 +1049,42 @@
               "width": 330,
               "height": 36
             },
-            "layer": 2,
-            "depth": 12,
+            "layer": 1,
+            "depth": 0,
             "entrance": "springPin",
             "exit": "carry",
             "motion": "squashTap",
             "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
             "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
-            "timing": "Lands on “zero”; the beat holds still afterwards so the learner can read it.",
+            "timing": "Lands on “negative”; the beat holds still afterwards so the learner can read it.",
             "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
             "trigger": {
-              "word": "zero"
+              "word": "negative"
+            }
+          },
+          {
+            "id": "integers-numerals",
+            "type": "equation",
+            "position": {
+              "x": 1175,
+              "y": 232
+            },
+            "size": {
+              "width": 350,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “negative”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
+            "trigger": {
+              "word": "negative",
+              "nth": 2
             }
           },
           {
