@@ -15,10 +15,13 @@
   "chunks": [
     {
       "id": "chunk-01",
-      "scriptSpan": { "start": 5, "end": 13 },
+      "scriptSpan": {
+        "start": 5,
+        "end": 13
+      },
       "durationSeconds": 45,
       "emotionalArc": "Warm inviting hook opens the vertical street of numbers, builds crisp rhythm across the four tools and BODMAS, and lands on factors unlocking deeper structure.",
-      "status": "pending",
+      "status": "written",
       "musicPlan": {
         "swells": "Lift gently about one dB when integers and sixteen land.",
         "ducks": "Continuous curious bed sits comfortably beneath Sarah and dips slightly on key punches.",
@@ -28,7 +31,10 @@
     },
     {
       "id": "chunk-02",
-      "scriptSpan": { "start": 14, "end": 22 },
+      "scriptSpan": {
+        "start": 14,
+        "end": 22
+      },
       "durationSeconds": 48,
       "emotionalArc": "Playful morph from chocolate bar to ruler to hundred-square grid builds momentum into the three-outfit reveal, then opens wide toward the next forty lessons.",
       "status": "pending",

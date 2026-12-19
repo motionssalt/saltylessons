@@ -1,0 +1,1312 @@
+{
+  "continuity": {
+    "visualLanguage": "Vertical 1080x1920 crisp pale #F4F5F7 editorial stage punctuated by #111114 dark luminous focus beats.",
+    "motifs": "Number rail, focus brackets, and tactile floating pills carry cleanly across the vertical frame.",
+    "palette": "Pale #F4F5F7 base, ink #151517, accents #FF7038 orange, #427BFF blue, #65D79D mint (electricMint preset).",
+    "onScreen": "Two glowing convergence badges reading HCF = 6 and LCM = 12 hover above the factor/multiple node web.",
+    "handoff": "Hands off to chunk-02 slicing a whole chocolate bar into equal fraction pieces."
+  },
+  "beats": [
+    {
+      "id": "T001",
+      "concept": "Every number has a family",
+      "narration": "Maths feels hard only when nobody shows you where to start.",
+      "emotion": "curious",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "fringedHook",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "start",
+          "rule": "punch"
+        },
+        "color": "#65D79D",
+        "intensity": 0.9
+      },
+      "visuals": {
+        "description": "Near-black luminous stage cracks open with an orange doorway glowing behind crisp bold copy: Start here.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "On start.",
+        "why": "Snap viewer attention straight into the inviting doorway."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "start",
+            "moment": "Soft tactile pop lands with start."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "start",
+          "rule": "punch",
+          "visual": "Near-black luminous stage cracks open with an orange doorway glowing behind crisp bold copy: Start here."
+        }
+      ],
+      "wowFactor": "Dark-to-luminous hook gives immediate DNYX stopping power on a phone feed.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Vertical teaser opening: dark luminous hook pulls viewers in immediately."
+      },
+      "transitions": {
+        "in": {
+          "type": "originIris",
+          "motivation": "Vertical teaser opening: dark luminous hook pulls viewers in immediately."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dark #111114 vertical frame with a single pulsing hairline.",
+        "compositionEnd": "Glowing doorway frame with crisp headline centered above safe zone.",
+        "elements": [
+          {
+            "id": "hero-t001",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on the word start.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "start"
+            }
+          },
+          {
+            "id": "label-t001",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on start for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "start"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "start"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pop sound mirrors the physical landing on start."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "stampRecoil": "stampRecoil pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T002",
+      "concept": "Every number has a family",
+      "narration": "So start right here, with the numbers you already count on your fingers.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "cardFan",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Light pale canvas slides in as five tactile number cards fan smoothly like fingers counting one through five.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pullBack"
+        ],
+        "when": "On fingers.",
+        "why": "Give the fanned card deck breathing room in the portrait frame."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "fingers",
+            "moment": "Soft tactile paper lands with fingers."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "fingers",
+          "rule": "noun",
+          "visual": "Light pale canvas slides in as five tactile number cards fan smoothly like fingers counting one through five."
+        }
+      ],
+      "wowFactor": "Tactile card fan turns abstract counting into something you can hold.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Bright contrast switch from dark hook into welcoming pale number cards."
+      },
+      "transitions": {
+        "in": {
+          "type": "skylight",
+          "motivation": "Bright contrast switch from dark hook into welcoming pale number cards."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Clean pale canvas opening down from the top.",
+        "compositionEnd": "Five fanned cards numbered 1 through 5 arranged in an arc.",
+        "elements": [
+          {
+            "id": "hero-t002",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on the word fingers.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "fingers"
+            }
+          },
+          {
+            "id": "label-t002",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on fingers for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "fingers"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "fingers"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper sound mirrors the physical landing on fingers."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "arcAway": "arcAway pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T003",
+      "concept": "Every number has a family",
+      "narration": "One, two, three, then zero, then the negatives stretching backwards forever.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "routeTrace",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Vertical-centered number rail extends rightward for one, two, three, snaps a glowing zero ring, then traces blue negatives leftward.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On negatives.",
+        "why": "Track the rail stretching left past zero into negative territory."
+      },
+      "motion": {
+        "techniques": [
+          "glide"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "zero",
+            "moment": "Soft tactile tick lands with zero."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "zero",
+          "rule": "count",
+          "visual": "Vertical-centered number rail extends rightward for one, two, three, snaps a glowing zero ring, then traces blue negatives leftward."
+        }
+      ],
+      "wowFactor": "Zero acts like an illuminated pivot between warm positives and cool negatives.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Number cards dock onto the continuous horizontal rail centered in the portrait frame."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Five fanned cards tighten into a horizontal track.",
+        "compositionEnd": "Glowing number rail running across the frame from -3 through 0 to +3.",
+        "elements": [
+          {
+            "id": "hero-t003",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on the word zero.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "zero"
+            }
+          },
+          {
+            "id": "label-t003",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on zero for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "zero"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "zero"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft tick sound mirrors the physical landing on zero."
+          }
+        ],
+        "motifs": {
+          "railApproach": "railApproach repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "railDepart": "railDepart pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T004",
+      "concept": "Every number has a family",
+      "narration": "Put those together and you have built the integers.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "splitContrast",
+      "recipe": "splitLightDark",
+      "focusMoment": {
+        "variant": "lightSweep",
+        "cue": {
+          "word": "integers",
+          "rule": "punch"
+        },
+        "color": "#427BFF",
+        "intensity": 0.75
+      },
+      "visuals": {
+        "description": "Left dark pane holds cool negatives while right pale pane holds positives; a gleaming Integers bracket unites both halves.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pushIn"
+        ],
+        "when": "On integers.",
+        "why": "Frame the unified Integers arch sweeping across the seam."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "integers",
+            "moment": "Soft tactile chime lands with integers."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "integers",
+          "rule": "punch",
+          "visual": "Left dark pane holds cool negatives while right pale pane holds positives; a gleaming Integers bracket unites both halves."
+        }
+      ],
+      "wowFactor": "Split light-dark contrast physically shows negatives and positives as two halves of one family.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Same number rail stays anchored while the split light/dark frame sweeps behind it."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Full horizontal rail on pale grid.",
+        "compositionEnd": "Split dark/light backdrop crowned by a unified Integers badge.",
+        "elements": [
+          {
+            "id": "hero-t004",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word integers.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "integers"
+            }
+          },
+          {
+            "id": "label-t004",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on integers for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "integers"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "integers"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime sound mirrors the physical landing on integers."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "hingeShut": "hingeShut pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T005",
+      "concept": "Every number has a family",
+      "narration": "Add, subtract, multiply and divide are the four tools that move between them.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "toolbarExtension",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Four crisp physical tool pills (+, −, ×, ÷) snap out along a floating toolbar rail and pulse in spoken sequence.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "followActive"
+        ],
+        "when": "On tools.",
+        "why": "Keep all four tactile operator buttons crisp inside the portrait center."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "tools",
+            "moment": "Soft tactile pencil lands with tools."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "tools",
+          "rule": "noun",
+          "visual": "Four crisp physical tool pills (+, −, ×, ÷) snap out along a floating toolbar rail and pulse in spoken sequence."
+        }
+      ],
+      "wowFactor": "Operations feel like physical workshop switches ready to press.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New topic shift from number families to the four fundamental operations."
+      },
+      "transitions": {
+        "in": {
+          "type": "shutterSplit",
+          "motivation": "New topic shift from number families to the four fundamental operations."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Compact floating dock icon centered on reactive dot canvas.",
+        "compositionEnd": "Expanded four-button toolbar displaying plus, minus, times, divide.",
+        "elements": [
+          {
+            "id": "hero-t005",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on the word tools.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "tools"
+            }
+          },
+          {
+            "id": "label-t005",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on tools for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "tools"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "tools"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pencil sound mirrors the physical landing on tools."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "pinRelease": "pinRelease pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T006",
+      "concept": "Every number has a family",
+      "narration": "One rule keeps every calculation honest: multiplication beats addition.",
+      "emotion": "surprising",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "depthFog",
+      "recipe": "focusBrackets",
+      "focusMoment": {
+        "variant": "spotlightCone",
+        "cue": {
+          "word": "multiplication",
+          "rule": "noun"
+        },
+        "color": "#FF7038",
+        "intensity": 0.8
+      },
+      "visuals": {
+        "description": "Priority ladder rises inside fog; orange focus brackets lock onto multiplication above addition.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On multiplication.",
+        "why": "Pull attention sharply onto the winning rung of the ladder."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "multiplication",
+            "moment": "Soft tactile hit lands with multiplication."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "multiplication",
+          "rule": "noun",
+          "visual": "Priority ladder rises inside fog; orange focus brackets lock onto multiplication above addition."
+        }
+      ],
+      "wowFactor": "Focus brackets literally crown the higher-priority operation.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Move from the four equal tool icons into the BODMAS priority rule."
+      },
+      "transitions": {
+        "in": {
+          "type": "floorRise",
+          "motivation": "Move from the four equal tool icons into the BODMAS priority rule."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Soft depth fog with muted priority rungs.",
+        "compositionEnd": "Sharp orange brackets framing Multiply above Add.",
+        "elements": [
+          {
+            "id": "hero-t006",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word multiplication.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "multiplication"
+            }
+          },
+          {
+            "id": "label-t006",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on multiplication for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "multiplication"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "multiplication"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft hit sound mirrors the physical landing on multiplication."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "rubberRelease": "rubberRelease pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T007",
+      "concept": "Every number has a family",
+      "narration": "So eight plus four times two equals sixteen, never twenty four.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "sixteen",
+          "rule": "punch"
+        },
+        "color": "#65D79D",
+        "intensity": 0.9
+      },
+      "visuals": {
+        "description": "Working equation 8 + 4 × 2 glows crisply on dark stage; 4 × 2 folds into 8, then lands on luminous 16 while 24 strikes out.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pushIn"
+        ],
+        "when": "On sixteen.",
+        "why": "Reward the viewer with a bold phone-legible glowing answer."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "sixteen",
+            "moment": "Soft tactile chime lands with sixteen."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "sixteen",
+          "rule": "punch",
+          "visual": "Working equation 8 + 4 × 2 glows crisply on dark stage; 4 × 2 folds into 8, then lands on luminous 16 while 24 strikes out."
+        }
+      ],
+      "wowFactor": "Visual proof makes the wrong answer twenty-four vanish before your eyes.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Same priority spotlight holds steady while the worked equation replaces the abstract rule."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Darkened brackets framing 8 + 4 × 2.",
+        "compositionEnd": "Luminous mint 16 glowing cleanly with muted crossed-out 24 below.",
+        "elements": [
+          {
+            "id": "hero-t007",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on the word sixteen.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "sixteen"
+            }
+          },
+          {
+            "id": "label-t007",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on sixteen for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "sixteen"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "sixteen"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime sound mirrors the physical landing on sixteen."
+          }
+        ],
+        "motifs": {
+          "letterpress": "letterpress repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "pressAway": "pressAway pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T008",
+      "concept": "Every number has a family",
+      "narration": "Look underneath any number and you find its factors and its multiples.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "geometricField",
+      "recipe": "nodeWiring",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Tile 12 lifts and wires cleanly down to its factor nodes (1, 2, 3, 4, 6, 12) and forward along bright multiple stepping stones.",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "zoomFocus"
+        ],
+        "when": "On factors.",
+        "why": "Reveal the hidden wiring directly beneath the number twelve."
+      },
+      "motion": {
+        "techniques": [
+          "glide"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "factors",
+            "moment": "Soft tactile paper lands with factors."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "factors",
+          "rule": "noun",
+          "visual": "Tile 12 lifts and wires cleanly down to its factor nodes (1, 2, 3, 4, 6, 12) and forward along bright multiple stepping stones."
+        }
+      ],
+      "wowFactor": "Factors read immediately as structural wiring holding a number together.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept shift from BODMAS calculation to hidden factor/multiple structure."
+      },
+      "transitions": {
+        "in": {
+          "type": "diamondBloom",
+          "motivation": "New concept shift from BODMAS calculation to hidden factor/multiple structure."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Clean geometric field centered on a solitary 12 tile.",
+        "compositionEnd": "Connected node diagram showing factor roots below and multiple hops right.",
+        "elements": [
+          {
+            "id": "hero-t008",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on the word factors.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "factors"
+            }
+          },
+          {
+            "id": "label-t008",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on factors for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "factors"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "factors"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper sound mirrors the physical landing on factors."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "ribbonPeel": "ribbonPeel pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    },
+    {
+      "id": "T009",
+      "concept": "Every number has a family",
+      "narration": "They unlock the highest common factor and the lowest common multiple.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "radialConvergence",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Two paired rings (12 and 18) converge on shared peak 6 (HCF), while 4 and 6 hops converge on first meeting tile 12 (LCM).",
+        "drawOrder": [
+          "dynamic vertical background",
+          "hero reactive recipe",
+          "steady equation or label"
+        ],
+        "palette": "Crisp pale #F4F5F7 base, ink #151517, orange #FF7038, blue #427BFF, mint #65D79D; #111114 dark stage for focus glows.",
+        "sizes": "Vertical 1080x1920 safe zone: hero 880 px wide centered at x=540; labels >= 36 px, kinetic >= 42 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Keep 8% side margins (86 px) and bottom 18% (345 px) completely clear for mobile captions and player chrome."
+      },
+      "camera": {
+        "moves": [
+          "pullBack"
+        ],
+        "when": "On multiple.",
+        "why": "Display both HCF and LCM lock-ins side by side inside the frame."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while active working text holds steady for phone readability."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "multiple",
+            "moment": "Soft tactile pop lands with multiple."
+          }
+        ],
+        "music": "Single continuous curious music bed at -23 dB under Sarah, gentle swells on key reveals, never hard-muted."
+      },
+      "sync": [
+        {
+          "word": "multiple",
+          "rule": "punch",
+          "visual": "Two paired rings (12 and 18) converge on shared peak 6 (HCF), while 4 and 6 hops converge on first meeting tile 12 (LCM)."
+        }
+      ],
+      "wowFactor": "Dual convergence shows HCF and LCM as two sides of one simple matching game.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Same factor/multiple nodes stay visible and converge into the two shared badges."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen and continues cleanly."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Single factor/multiple tree centered.",
+        "compositionEnd": "Two glowing badges reading HCF = 6 and LCM = 12 cleanly aligned.",
+        "elements": [
+          {
+            "id": "hero-t009",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on the word multiple.",
+            "secondary": "Ambient parallax background and subtle glow pulse accompany the cue.",
+            "trigger": {
+              "word": "multiple"
+            }
+          },
+          {
+            "id": "label-t009",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on multiple for instant mobile readability.",
+            "secondary": "Crisp accent rule underlines the key term.",
+            "trigger": {
+              "word": "multiple"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "multiple"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pop sound mirrors the physical landing on multiple."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop repeats selectively as part of the crisp physical-UI motif across the teaser.",
+          "foldedFall": "foldedFall pairs cleanly with its entrance as part of the teaser's shared tactile rhythm.",
+          "baselineLock": "Working labels always lock cleanly onto the vertical reading rail.",
+          "baselineLower": "Labels step off quietly when replaced by the next phrase."
+        }
+      }
+    }
+  ]
+}
