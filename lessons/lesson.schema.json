@@ -458,7 +458,12 @@
          "minimum": 0.08,
          "maximum": 2.5
         },
-        "fromBlur": {
+        "defocusIn": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 1
+         },
+         "fromBlur": {
          "type": "number",
          "minimum": 2,
          "maximum": 24

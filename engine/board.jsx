@@ -499,7 +499,7 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
     const k = easeInOutCubic(clamp(f / Math.max(1, fps * 0.5)));
     cam = { ...cam0, zoom: end.zoom + (cam0.zoom - end.zoom) * k, panX: end.panX + (cam0.panX - end.panX) * k, panY: end.panY + (cam0.panY - end.panY) * k };
     const mix = (a, b, d) => (a ?? d) + ((b ?? d) - (a ?? d)) * k;
-    cam = { ...cam, roll: mix(end.roll, cam0.roll, 0), blur: mix(end.blur, cam0.blur, 0), bgZoom: mix(end.bgZoom, cam0.bgZoom, 1), bgBlur: mix(end.bgBlur, cam0.bgBlur, 0) };
+    cam = { ...cam, roll: mix(end.roll, cam0.roll, 0), blur: cam0.blur ?? 0, bgZoom: mix(end.bgZoom, cam0.bgZoom, 1), bgBlur: mix(end.bgBlur, cam0.bgBlur, 0) };
   }
 
   // Heading settle entrance (no slow dim fade)

@@ -75,7 +75,7 @@ Implemented in `computeCamera()` (`engine/motion.mjs`), applied in `engine/board
 | `zoomFocus` | microscope | "Zoom into the curve until it looks straight". | `fromZoom`, `toZoom`, `focusX/Y`, `fromSec`, `toSec` | reel segment 8 |
 | `whipPan` | snap, urgent | Arrival of a genuine `scene_change`; never on a continuation. | `dir` left/right, `dur` 0.3-1.2 s | reel segments 1-2 |
 | `dollyZoom` | vertigo, unease | The moment something is wrong or a surprise lands; at most once per lesson. | `amount` 0.08-0.5 | reel segment 3 |
-| `rackFocus` | shift of attention | Move the viewer from setting to subject. Stage sharpens, background softens. | `fromBlur` 2-24, `dur`, `fromSec` | reel segment 4 |
+| `rackFocus` | shift of attention | Move the viewer from setting to subject. Stage sharpens, background softens. | `fromBlur` 2-24, `dur`, `fromSec`, `defocusIn` 0.05-1 s (on a continuation: soften first, then pull focus) | reel segment 4 |
 | `handheld` | alive, human | Long holds and story beats so the frame breathes; amplitude stays under 12 px and 0.5 degrees. | `amount` 0.2-2.5, `seed` | reel segment 5 |
 | `punchIn` | emphasis | A key word lands: fast overshoot in, hold, slow release. | `at` (s), `zoom`, `hold` | reel segment 6 |
 

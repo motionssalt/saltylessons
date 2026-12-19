@@ -654,3 +654,6 @@ Run 50472846389 succeeded (6.1 render min): release lesson-the-garden-path-parse
 
 ### 2026-12-19 (pass 3 agent) — Symmetry: build now matches planned cameras
 B012 planned whipPan and B015 planned rackFocus, but scenes 11 and 14 rendered a gentle pan and a zoomFocus (plan/build mismatch the gate did not catch because it only checks non-static). Set scene 11 to whipPan right and scene 14 to rackFocus. Only chunk-02 scenes changed, so chunk-01 review stays valid. Idea for the gate: compare planned camera move names against scene camera modes where the plan names a modern mode.
+
+### 2026-12-19 (pass 3 agent) — Rack focus invisible on a continuation (root cause) and fix
+Symmetry chunk-02 preview 50473909033: B012 whipPan reads correctly (blurred edge-on kite slides in, settles). B015 rackFocus showed no blur in the start/mid/end stills. Root cause: scene 14 is a continuation, board.jsx blends the camera from the previous scene's final pose over 0.5 s, so the stage started sharp and the blend cancelled most of the blur. Fix: stage blur is no longer blended on continuations (cam0.blur), and rackFocus gets optional defocusIn (soften from sharp over N s, then pull focus) so it does not pop. Garden-path output is unchanged (its rackFocus is on a scene_change). Test added (124 pass). Re-dispatching symmetry chunk-02.

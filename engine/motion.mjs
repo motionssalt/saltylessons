@@ -315,7 +315,7 @@ export function computeCamera({
     const t = easeInOutCubic(clamp((sec - (cfg.fromSec ?? 0.1)) / dur));
     return {
       zoom: 1 + 0.035 * t, panX: 0, panY: 0, roll: 0,
-      blur: (cfg.fromBlur ?? 11) * (1 - t),
+      blur: (cfg.fromBlur ?? 11) * (1 - t) * (cfg.defocusIn ? clamp(sec / cfg.defocusIn) : 1), // defocusIn (s): soften first, then pull focus (use on continuations)
       bgZoom: 1, bgBlur: 6 * t,
     };
   }

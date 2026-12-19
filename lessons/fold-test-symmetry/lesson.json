@@ -1210,7 +1210,8 @@
         "camera": {
           "mode": "rackFocus",
           "fromBlur": 7,
-          "dur": 0.9
+          "dur": 1.0,
+          "defocusIn": 0.2
         },
         "transitionIn": "none",
         "transitionOut": "horizonStretch",

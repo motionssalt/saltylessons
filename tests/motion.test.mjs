@@ -89,3 +89,10 @@ test('punchIn overshoots on the key word, holds, and returns to rest', () => {
   assert.equal(camArgs(cfg, 0).zoom, 1);
   assert.ok(Math.abs(camArgs(cfg, 140).zoom - 1) < 0.001, 'back to rest');
 });
+
+test('rackFocus defocusIn softens from sharp first, then pulls focus', () => {
+  const cfg = { mode: 'rackFocus', fromBlur: 8, dur: 1.0, defocusIn: 0.2 };
+  assert.equal(camArgs(cfg, 0).blur, 0, 'starts sharp so a continuation does not pop');
+  assert.ok(camArgs(cfg, 7).blur > 6, 'soft after the defocus ramp');
+  assert.ok(camArgs(cfg, 60).blur < 0.1, 'sharp again after the pull');
+});
