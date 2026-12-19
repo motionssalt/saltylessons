@@ -12,7 +12,7 @@
     "beats"
   ],
   "properties": {
-    "version": { "type": "integer", "const": 1 },
+    "version": { "type": "integer", "enum": [1, 2] },
     "slug": { "type": "string", "minLength": 1, "maxLength": 64 },
     "format": { "enum": ["long", "teaser"] },
     "aspect": { "enum": ["1920x1080", "1080x1920"] },

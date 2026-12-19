@@ -1,6 +1,7 @@
 // Fix Round 5 (B1-B3): Expressive Blueprint validation, no-excuses substitution budget,
 // git commit-order enforcement, blueprint-vs-lesson coverage checks, and BLUEPRINT_REPORT.md verification.
 import Ajv from 'ajv';
+import { verifyChunkAssembly, checkChunkHistory, withBuildStatus } from "./blueprint-chunks.mjs";
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -40,6 +41,7 @@ const CAMERA_NARRATION_RE =
 const SPATIAL_3D_RE =
   /\b(3d|three[- ]dimensional|volume|cross[- ]section|slice\s+(?:through|the)|cone|sphere|cube|torus|paraboloid|saddle|prism|surface\s+in\s+space|in\s+space|eigenvector|eigenvalue|rotate\s+in\s+space|tilted\s+plane)\b/i;
 
+const ROUND_5_V1_SLUGS = new Set(["eigen-directions", "simile-metaphor-spark", "factorization-from-scratch"]);
 const SCHEMA_PATH = new URL('../lessons/blueprint.schema.json', import.meta.url);
 const blueprintSchema = JSON.parse(readFileSync(SCHEMA_PATH, 'utf8'));
 const validateBpSchema = new Ajv({ allErrors: true, strictRequired: false }).compile(blueprintSchema);
@@ -464,16 +466,33 @@ export function blueprintGate(
     }
     const mdText = readFileSync(p.md, 'utf8');
     const bp = JSON.parse(readFileSync(p.json, 'utf8'));
+    const mustUseChunks = !ROUND_5_V1_SLUGS.has(slug) && !PRE_ROUND_5_LEGACY_SLUGS.has(slug);
+    if (mustUseChunks && (bp.version !== 2 || (lesson && lesson.blueprintVersion !== 2))) {
+      errors.push(`${slug}/${fmt}: new lessons require chunked blueprint version 2`);
+      continue;
+    }
+    let builtBlueprint = bp;
+    if (bp.version === 2) {
+      try {
+        const plan = verifyChunkAssembly(join(baseDir, slug), fmt);
+        if (!skipCommitOrder) checkChunkHistory(plan, repoRoot);
+        if (stage !== "plan") builtBlueprint = withBuildStatus(bp, plan.dir);
+      } catch (err) {
+        errors.push(`${slug}/${fmt}: ${err.message}`);
+        continue;
+      }
+    }
     const bpRes = validateBlueprint(bp, mdText, { format: fmt });
     errors.push(...bpRes.errors);
+    if (bpRes.errors.length) continue;
 
     if (stage === 'build' || stage === 'final') {
-      const statusRes = checkBuildStatuses(bp, { requireComplete: stage === 'final' });
+      const statusRes = checkBuildStatuses(builtBlueprint, { requireComplete: stage === 'final' });
       errors.push(...statusRes.errors);
-      const budgetRes = checkSubstitutionBudget(bp, deviations);
+      const budgetRes = checkSubstitutionBudget(builtBlueprint, deviations);
       errors.push(...budgetRes.errors);
       if (lesson) {
-        const covRes = checkBlueprintCoverage(bp, lesson, fmt);
+        const covRes = checkBlueprintCoverage(builtBlueprint, lesson, fmt);
         if (Array.isArray(covRes)) errors.push(...covRes);
         else errors.push(...covRes.errors);
         summary.formats[fmt] = {

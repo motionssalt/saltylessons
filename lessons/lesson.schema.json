@@ -50,7 +50,7 @@
   "blueprintVersion": {
    "type": "integer",
    "minimum": 1,
-   "description": "1 = lesson follows Expressive Blueprint pipeline (BLUEPRINT.md + blueprint.json)"
+   "description": "1 = original Expressive Blueprint; 2 = assembled from reviewed chunks"
   },
   "gateExempt": {
    "type": "boolean",

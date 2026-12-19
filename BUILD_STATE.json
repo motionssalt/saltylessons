@@ -593,7 +593,8 @@
       {
         "id": "C1",
         "title": "Resumable chunked blueprints",
-        "status": "in_progress"
+        "status": "in_progress",
+        "notes": "Core version 2 chunk tooling and local cold-clone test implemented; GitHub Actions and proof-lesson verification pending."
       },
       {
         "id": "C2",

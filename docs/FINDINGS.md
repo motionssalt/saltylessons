@@ -485,3 +485,8 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 ## 2026-12-19 — Round 6 kickoff
 
 - Authorized repository API check returned HTTP 200; HTTPS git clone succeeded. HEAD at kickoff: `9b7b436`. No standalone `docs/DECISIONS.md`; decisions go in findings and state. Host frontend untouched. Brief retained without credential values. Next: inspect the existing gate before introducing chunk verification.
+
+## 2026-12-19 — Round 6 chunk source checkpoint
+
+- Added version 2 chunk manifest, resumable review, SHA-256 assembly, separate per-chunk git history checks, and a build-status ledger that leaves planning bytes unchanged. Version 1 is preserved for existing lessons. Teasers have their own chunk directory. Git history establishes commit order, not remote push times.
+- `npm test`: 104 passed; `node scripts/validate.mjs`: passed. A fresh local clone fixture resumed chunk 02 with chunk 01 continuity; this is not the full proof-lesson resume. Next: GitHub Actions validation without a media-render trigger.

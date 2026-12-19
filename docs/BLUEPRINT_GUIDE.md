@@ -126,3 +126,12 @@ Once `BLUEPRINT.md` and `blueprint.json` are committed and pushed:
    - Beat totals: `planned`, `built`, `verified`, `substituted` (plus one line per substituted beat).
    - Round 4 motion-energy summary (`avgEnergyScore`, `longestStillnessSec`, `kineticWordsTotal`, per-scene highlights).
    - Second-look cold comparison table noting weaker beats found and fixes made (or honest remaining gaps).
+
+## Round 6 — resumable source chunks (version 2)
+
+For a new lesson, commit the final script and `blueprint/CHUNKS.json` before writing a chunk. For the teaser repeat the same process in `blueprint-teaser/` against `SCRIPT.teaser.md`. `CHUNKS.json` contains `blueprint` (the former top-level metadata with `version: 2` but without `beats`) and an ordered `chunks` array. Each row has `id: "chunk-01"`, `scriptSpan: { startLine: 1, endLine: 12 }` (1-based and inclusive), `emotionalArc`, `durationSec` (20–60), and `status: "pending"`. Aim for 8–25 beats where the script supports that cadence; keep natural teaching boundaries.
+
+1. Push `in_progress`, then write one `chunk-NN.md` and `chunk-NN.json` pair. The JSON contains `{ id, beats, continuity }`. Use sequential beat IDs across the format; every source beat is `planned`. End the Markdown with a `### Continuity` section; the JSON continuity keys are `visualLanguage`, `motifs`, `palette`, `motionPalette`, `endFrame`, and `nextPickup`. Commit and push the pair as `written` on its own, before another chunk.
+2. Reread the chunk cold. Fix plain beats, log specific changes in `docs/FINDINGS.md`, then run `node scripts/blueprint-chunks.mjs review <slug> <long|teaser> "review notes"`. Push the review. A fresh checkout runs `node scripts/blueprint-chunks.mjs resume <slug> <long|teaser>`; a `written` chunk goes to review, not back to drafting.
+3. After all chunks pass review, read their rhythm together. Reopen and re-review any edited chunk. Run `node scripts/blueprint-chunks.mjs assemble <slug> <long|teaser>` and check the plan gate. Commit and push those outputs **before** `lesson.json`. Never edit them directly. The gate checks source and assembly hashes plus commit order, not the timestamp of a remote push.
+4. Set `blueprintVersion: 2` in `lesson.json`. Store per-beat `built`, `verified`, or `substituted` status in the format's `BUILD.json`, e.g. `{ "B001": { "status": "verified" } }`; for substitution include `deviationRef`. The ledger cannot change narration or planned visuals.
