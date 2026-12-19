@@ -1,0 +1,1155 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial canvas with ink #151517, dark #111114 focus stages, and orangeBlue accents.",
+    "motifs": "The steel row column grid ledger anchors the concept cleanly across beats.",
+    "palette": "Pale #F4F5F7 base, dark #111114 focus glow, orangeBlue accent preset.",
+    "onScreen": "Checkmark confirms matrix toolkit unlocked ready for vectors.",
+    "handoff": "Hands off cleanly to Vectors."
+  },
+  "beats": [
+    {
+      "id": "B049",
+      "concept": "Matrices",
+      "narration": "A matrix is a crisp rectangular arrangement of numbers organized into rows and columns.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "gridExpansion",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Square brackets close cleanly around a tidy two-by-two number grid.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On rectangular.",
+        "why": "Guide the learner cleanly onto rectangular."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "rectangular",
+            "moment": "Soft tactile paper accompanies rectangular."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "rectangular",
+          "rule": "noun",
+          "visual": "Square brackets close cleanly around a tidy two-by-two number grid."
+        }
+      ],
+      "wowFactor": "Physical gridExpansion metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept: Matrices introduces steel row column grid ledger."
+      },
+      "transitions": {
+        "in": {
+          "type": "slashForward",
+          "motivation": "New concept: Matrices introduces steel row column grid ledger."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Square brackets close cleanly around a tidy two-by-two number grid.",
+        "elements": [
+          {
+            "id": "hero-b049",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on rectangular.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "rectangular"
+            }
+          },
+          {
+            "id": "label-b049",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on rectangular for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "rectangular"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "rectangular"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with rectangular."
+          }
+        ],
+        "motifs": {
+          "orbitDock": "orbitDock repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "orbitRelease": "orbitRelease mirrors orbitDock cleanly across scene handoffs.",
+          "letterpress": "letterpress rotates across label entrances for readable calm variety.",
+          "pressAway": "pressAway pairs with letterpress on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B050",
+      "concept": "Matrices",
+      "narration": "Think of a steel ledger tray where every cell holds an exact row and column address.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "focusBrackets",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Horizontal row highlight crosses vertical column highlight on cell entry 2.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On address.",
+        "why": "Guide the learner cleanly onto address."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "address",
+            "moment": "Soft tactile paper accompanies address."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "address",
+          "rule": "noun",
+          "visual": "Horizontal row highlight crosses vertical column highlight on cell entry 2."
+        }
+      ],
+      "wowFactor": "Physical focusBrackets metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Horizontal row highlight crosses vertical column highlight on cell entry 2.",
+        "elements": [
+          {
+            "id": "hero-b050",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on address.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "address"
+            }
+          },
+          {
+            "id": "label-b050",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on address for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "address"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "address"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with address."
+          }
+        ],
+        "motifs": {
+          "perspectiveRush": "perspectiveRush repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "perspectiveRetreat": "perspectiveRetreat mirrors perspectiveRush cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B051",
+      "concept": "Matrices",
+      "narration": "Matrices can be added and subtracted element by element whenever their shapes match.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "gridExpansion",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Matching top-left and bottom-right entries glow in synchronized pairs.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On element.",
+        "why": "Guide the learner cleanly onto element."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "element",
+            "moment": "Soft tactile paper accompanies element."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "element",
+          "rule": "noun",
+          "visual": "Matching top-left and bottom-right entries glow in synchronized pairs."
+        }
+      ],
+      "wowFactor": "Physical gridExpansion metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Matching top-left and bottom-right entries glow in synchronized pairs.",
+        "elements": [
+          {
+            "id": "hero-b051",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on element.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "element"
+            }
+          },
+          {
+            "id": "label-b051",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on element for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "element"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "element"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with element."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "arcAway": "arcAway mirrors arcingLift cleanly across scene handoffs.",
+          "paperSlip": "paperSlip rotates across label entrances for readable calm variety.",
+          "paperReturn": "paperReturn pairs with paperSlip on label exits.",
+          "squashTap": "squashTap is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B052",
+      "concept": "Matrices",
+      "narration": "Matrix multiplication pairs rows against columns to transform vectors and space.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "nodeWiring",
+      "focusMoment": {
+        "variant": "lightSweep",
+        "cue": {
+          "word": "multiplication",
+          "rule": "punch"
+        },
+        "color": "#427BFF",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "Row vector glides across column vector summing pairwise products.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On multiplication.",
+        "why": "Guide the learner cleanly onto multiplication."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "multiplication",
+            "moment": "Soft tactile pop accompanies multiplication."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "multiplication",
+          "rule": "punch",
+          "visual": "Row vector glides across column vector summing pairwise products."
+        }
+      ],
+      "wowFactor": "Physical nodeWiring metaphor lets learners see Matrices in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "slashBack",
+          "motivation": "Show rows flipping cleanly into columns before noting invertibility."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Row vector glides across column vector summing pairwise products.",
+        "elements": [
+          {
+            "id": "hero-b052",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on multiplication.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "multiplication"
+            }
+          },
+          {
+            "id": "label-b052",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on multiplication for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "multiplication"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "multiplication"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft pop hit lands right with multiplication."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "hingeShut": "hingeShut mirrors hingeUnfold cleanly across scene handoffs.",
+          "counterSlide": "counterSlide rotates across label entrances for readable calm variety.",
+          "reverseRail": "reverseRail pairs with counterSlide on label exits.",
+          "lean": "lean is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B053",
+      "concept": "Matrices",
+      "narration": "Transposing flips a matrix cleanly across its main diagonal, turning rows into columns.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "cardFlip",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Entries two and three swap diagonally cleanly across the box.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On diagonal.",
+        "why": "Guide the learner cleanly onto diagonal."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "diagonal",
+            "moment": "Soft tactile tick accompanies diagonal."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "diagonal",
+          "rule": "noun",
+          "visual": "Entries two and three swap diagonally cleanly across the box."
+        }
+      ],
+      "wowFactor": "Physical cardFlip metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Show rows flipping cleanly into columns before noting invertibility."
+      },
+      "transitions": {
+        "in": {
+          "type": "slashBack",
+          "motivation": "Show rows flipping cleanly into columns before noting invertibility."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Entries two and three swap diagonally cleanly across the box.",
+        "elements": [
+          {
+            "id": "hero-b053",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on diagonal.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "diagonal"
+            }
+          },
+          {
+            "id": "label-b053",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on diagonal for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "diagonal"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "diagonal"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft tick hit lands right with diagonal."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "rubberRelease": "rubberRelease mirrors rubberPull cleanly across scene handoffs.",
+          "softFocus": "softFocus rotates across label entrances for readable calm variety.",
+          "softenAway": "softenAway pairs with softFocus on label exits.",
+          "arcEcho": "arcEcho is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B054",
+      "concept": "Matrices",
+      "narration": "And when an inverse exists, multiplying A by A inverse returns the clean identity grid.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "splitLightDark",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A and A inverse cancel softly into ones along the diagonal.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On inverse.",
+        "why": "Guide the learner cleanly onto inverse."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "inverse",
+            "moment": "Soft tactile paper accompanies inverse."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "inverse",
+          "rule": "noun",
+          "visual": "A and A inverse cancel softly into ones along the diagonal."
+        }
+      ],
+      "wowFactor": "Physical splitLightDark metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A and A inverse cancel softly into ones along the diagonal.",
+        "elements": [
+          {
+            "id": "hero-b054",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on inverse.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "inverse"
+            }
+          },
+          {
+            "id": "label-b054",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on inverse for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "inverse"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "inverse"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with inverse."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "stampRecoil": "stampRecoil mirrors stampSnap cleanly across scene handoffs.",
+          "baselineLock": "baselineLock rotates across label entrances for readable calm variety.",
+          "baselineLower": "baselineLower pairs with baselineLock on label exits.",
+          "hold": "hold is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B055",
+      "concept": "Matrices",
+      "narration": "Modern graphics, robotics, and machine learning run on millions of matrices per second.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "toolbarExtension",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Clean pills link matrices to 3D graphics, robotics, and data models.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On robotics.",
+        "why": "Guide the learner cleanly onto robotics."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "robotics",
+            "moment": "Soft tactile paper accompanies robotics."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "robotics",
+          "rule": "noun",
+          "visual": "Clean pills link matrices to 3D graphics, robotics, and data models."
+        }
+      ],
+      "wowFactor": "Physical toolbarExtension metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Clean pills link matrices to 3D graphics, robotics, and data models.",
+        "elements": [
+          {
+            "id": "hero-b055",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on robotics.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "robotics"
+            }
+          },
+          {
+            "id": "label-b055",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on robotics for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "robotics"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "robotics"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with robotics."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "foldedFall": "foldedFall mirrors foldedDrop cleanly across scene handoffs.",
+          "railApproach": "railApproach rotates across label entrances for readable calm variety.",
+          "railDepart": "railDepart pairs with railApproach on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B056",
+      "concept": "Matrices",
+      "narration": "With matrices in hand, vectors give those numbers direction in space.",
+      "emotion": "triumphant",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "cursorConfirm",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Checkmark confirms matrix toolkit unlocked ready for vectors.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset orangeBlue.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On direction.",
+        "why": "Guide the learner cleanly onto direction."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "direction",
+            "moment": "Soft tactile paper accompanies direction."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "direction",
+          "rule": "noun",
+          "visual": "Checkmark confirms matrix toolkit unlocked ready for vectors."
+        }
+      ],
+      "wowFactor": "Physical cursorConfirm metaphor lets learners see Matrices in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "chevronCarry",
+          "motivation": "New concept: Vectors introduces wind vane arrow in 3d space."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Checkmark confirms matrix toolkit unlocked ready for vectors.",
+        "elements": [
+          {
+            "id": "hero-b056",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on direction.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "direction"
+            }
+          },
+          {
+            "id": "label-b056",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on direction for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "direction"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "direction"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with direction."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "ribbonPeel": "ribbonPeel mirrors ribbonSweep cleanly across scene handoffs.",
+          "letterpress": "letterpress rotates across label entrances for readable calm variety.",
+          "pressAway": "pressAway pairs with letterpress on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    }
+  ]
+}
