@@ -1,3 +1,5 @@
+import {transitionFrame} from './round6-transitions.mjs';
+import {moveTransform, ENTRANCES, EXITS} from './round6-motion.mjs';
 import React, { useEffect, useState } from 'react';
 import { AbsoluteFill, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { FLOORS, FONTS, FONT_FILES, applyTheme, theme } from './theme.mjs';
@@ -439,7 +441,12 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
   let sceneTy = 0;
   let sceneScale = 1;
   let sceneOpacity = 1;
-  if (transMode === 'wipe') {
+  const boundaryIn = transitionFrame(scene.transitionIn ?? transMode, clamp(f / Math.max(1,fps*.32)));
+  const boundaryOut = transitionFrame(scene.transitionOut ?? transMode, 1-exitU);
+  const boundary = exitU > 0 ? boundaryOut : boundaryIn;
+  if (boundaryIn || boundaryOut) {
+    sceneOpacity = boundary?.opacity ?? 1;
+  } else if (transMode === 'wipe') {
     sceneTx = (1 - enterS) * 210 - exitU * 140;
     sceneOpacity = clamp(f / 4) * (1 - exitU * 0.88);
   } else if (transMode === 'zoomThrough') {
@@ -537,7 +544,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
         <rect width={width} height={height} fill="url(#board-grid)" opacity={theme.isLight ? 1 : 0.35} />
 
         {/* Scene transition container; keep heading immune to camera zoom/pan so pushIn never clips top margin */}
-        <g opacity={sceneOpacity}>
+        <g opacity={sceneOpacity} style={boundary?.clipPath ? {clipPath:boundary.clipPath,transformBox:'view-box'} : undefined}>
           <g transform={`translate(${width / 2 + sceneTx + camShakeX * 0.35} ${height / 2 + sceneTy + camShakeY * 0.35}) scale(${sceneScale}) translate(${-width / 2} ${-height / 2})`}>
             {scene.bigHeading && (
               <g opacity={headT.opacity} transform={`translate(0 ${headT.ty})`}>
@@ -575,12 +582,13 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
                   frame: f,
                   startFrame: start,
                   fps,
-                  steady: Boolean(a.steady),
+                  steady: Boolean(a.steady || (isWorking && Object.hasOwn(ENTRANCES,a.entrance))),
                 });
             const ext = exitTransform({
               exit: a.exit ?? 'shrinkPop',
               frame: f,
-              exitStartFrame: durationInFrames - 10,
+              exitStartFrame: durationInFrames - (Object.hasOwn(EXITS,a.exit) ? Math.ceil(EXITS[a.exit][6]*fps) : 10),
+              fps, steady: Boolean(isWorking),
               durationFrames: 9,
               carry: Boolean(a.carryId && carryOutIds.has(a.carryId)),
             });
@@ -609,8 +617,9 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
             const parkDx = pk ? (pad + 40 - bounds.x - cx) * parkU : 0;
             const parkDy = pk ? ((vertical ? 280 : 216) - bounds.y - cy) * parkU : 0;
             const totalOpacity = ent.opacity * ext.opacity * focusOpacity * (pk ? pk.opacity : 1);
-            const sx = ent.scaleX * ext.scaleX * focusScale * (pk ? pk.scale : 1);
-            const sy = ent.scaleY * ext.scaleY * focusScale * (pk ? pk.scale : 1);
+            const accent = !isWorking && a.accent ? moveTransform(a.accent, f-start, fps, 'accent') : null;
+            const sx = (accent?.scaleX ?? 1) * ent.scaleX * ext.scaleX * focusScale * (pk ? pk.scale : 1);
+            const sy = (accent?.scaleY ?? 1) * ent.scaleY * ext.scaleY * focusScale * (pk ? pk.scale : 1);
             // Subtle secondary float on active non-working kinetic/story objects so settled holds still breathe
             const secFloat = !isWorking && isActive && ['kinetic', 'story', 'swap'].includes(a.kind)
               ? Math.sin(f / fps * 2.2 + i) * 2.6 * clamp((f - start - 10) / 15)
@@ -620,7 +629,7 @@ export function LessonBoard({ scene, vertical, index, total, themeName = 'light'
               <g
                 key={i}
                 opacity={totalOpacity}
-                transform={`translate(${bounds.x + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + ent.ty + ext.ty + impact.shakeY + parkDy + secFloat}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
+                transform={`translate(${bounds.x + (accent?.tx ?? 0) + ent.tx + ext.tx + impact.shakeX + parkDx} ${bounds.y + (accent?.ty ?? 0) + ent.ty + ext.ty + impact.shakeY + parkDy + secFloat}) translate(${cx} ${cy}) rotate(${ent.rotate + ext.rotate + (accent?.rotate ?? 0)}) scale(${sx} ${sy}) translate(${-cx} ${-cy})`}
               >
 
                 <RenderActionContent

@@ -8,6 +8,8 @@ The automated render gate (`scripts/docs-gate.mjs`) **blocks final renders** unl
 
 ## Ordered Reading List
 
+For new v2 lessons, also read and hash **`docs/ROUND_6_CHUNKS.md`**, **`docs/MOTION_LANGUAGE.md`**, and **`docs/TRANSITIONS.md`** before planning.
+
 Read these in order before planning your lesson:
 
 1. **`docs/START_HERE.md`** *(this file)* — non-negotiable rules and workflow order.
@@ -24,7 +26,7 @@ Also skim **`voices/VOICES.json`** (canonical machine-readable voice config) and
 
 ## Non-Negotiable Rules (Plain Words)
 
-1. **Expressive Blueprint FIRST — imagine before you build.** After `SCRIPT.md` is final, write `lessons/<slug>/BLUEPRINT.md` and `lessons/<slug>/blueprint.json` (plus `BLUEPRINT.teaser.md` + `blueprint.teaser.json` for a teaser) imagining the best, most expressive animation with **no regard for difficulty**. Commit and push the blueprint **before** writing or committing `lesson.json`. Build exactly what it says — never silently downgrade. Only rare truly impossible beats go in `deviations.json` (max 10%; `extreme` beats need >= 2 serious logged attempts).
+1. **Expressive Blueprint FIRST — imagine before you build.** Follow `docs/ROUND_6_CHUNKS.md`. Plan and push the chunk manifest after the script, then write, review, and push one chunk at a time. Assemble only after the full rhythm pass. Build exactly what it says and preserve the Round 5 substitution budget.
 2. **Two signature voices only (`adrian` or `sarah`).** Choose one based on subject, level, and mood, and explain why in `voice_choice_reason`. Both `long` and `teaser` always share the same voice. Never add another voice or pick randomly. Always use `ttsModel: "s3-pro-free"` (Fish Audio).
 3. **Never compress or rewrite a provided script.** Save finished scripts verbatim in `SCRIPT.md` (and `SCRIPT.teaser.md` if building a teaser). If given a breakdown instead of a script, write a full teachable-pace script first and save it to `lessons/<slug>/script.md` (and `SCRIPT.md`) before building scenes. The length gate checks pacing (`0.85–1.35×` expected duration, `>= 30 s` per concept, `>= 10 s` per worked step; teaser `60–120 s`).
 4. **Sync everything to spoken words (`syncVersion: 3`).** Never hand-type `start` seconds. Bind every action and keyframe to a word in its beat via `cue: { word, nth?, rule? }`. Nouns lead (`-200 ms`), counts hit (`-50 ms`), punchlines lag (`+150 ms`). Cuts need `>= 400 ms` of silence.
@@ -42,8 +44,8 @@ Also skim **`voices/VOICES.json`** (canonical machine-readable voice config) and
 1. Read the **7** docs above (including `docs/BLUEPRINT_GUIDE.md`) and record `docs_read` hashes in `lessons/<slug>/STATE.json`.
 2. Save `SCRIPT.md` (and `SCRIPT.teaser.md` if requested) with `## Concept:` and `### Step:` markers.
 3. Choose `voice` (`adrian` or `sarah`) and write `voice_choice_reason`.
-4. **Expressive Blueprint FIRST:** Write `BLUEPRINT.md` + `blueprint.json` (and `BLUEPRINT.teaser.md` + `blueprint.teaser.json` if teaser) with the Imagination Rule. Validate with `node scripts/blueprint-gate.mjs <slug> <format> --stage=plan`, **then commit and push** before creating `lesson.json`.
-5. Build `lesson.json` (`blueprintVersion: 1`, `syncVersion: 3`, `ttsModel: "s3-pro-free"`, `theme: "light"`) matching every beat — tag `beatIds` / `beatId`, prototype hard beats first, never silently downgrade, log any rare impossible substitution in `deviations.json`. Update beat statuses to `built`/`substituted`.
+4. **Expressive Blueprint FIRST:** Plan, write and cold-review each chunk, pushing each checkpoint. Assemble after the whole-lesson review and run `node scripts/blueprint-gate.mjs <slug> <format> --stage=plan`. Push the assembled blueprint before creating `lesson.json`.
+5. Build `lesson.json` (`blueprintVersion: 2`, `syncVersion: 3`, `ttsModel: "s3-pro-free"`, `theme: "light"`) chunk by chunk, matching every beat. Tag `beatIds`/`beatId`. Verify stills and a preview against the chunk blueprint, fix weaker beats, and push each checkpoint. Update beat statuses at the source and reassemble.
 6. Run local checks: `npm test && node scripts/validate.mjs && node scripts/visual-review.mjs <slug> && node scripts/docs-gate.mjs <slug> && node scripts/blueprint-gate.mjs <slug> <format> --stage=build`.
 7. Render `draft` on CI, inspect beat frames (`scripts/beat-frames.sh`), contact sheets, and motion/sync/mix/blur reports. Perform the cold second-look comparison vs blueprint and fix weaker beats.
 8. Write `reports/<slug>/BLUEPRINT_REPORT.md`, update verified beat statuses, record `approvals.<format>` with current `lesson.json` SHA-256 and `docs_read` hashes, append slug to `lessons/HISTORY.json`.

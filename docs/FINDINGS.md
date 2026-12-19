@@ -494,3 +494,30 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 ## 2026-12-19 — Round 6 site prompt checkpoint
 
 - Updated the generated prompt for resumable chunk writing, per-beat choreography, teaser chunks, and chunk-by-chunk fidelity review. Left the four-field form and app code unchanged. Browser-runtime fixture passed token restore after reload, local insertion, and no network transmission. Pushing to start the existing Pages deployment; live verification pending.
+### 2026-12-19T01:02:12Z — Round 6 kickoff
+
+Authenticated repository read returned HTTP 200; cloned the project. Starting chunk validation on a separate branch to protect main. Archived the brief without its credential section. The optional decisions file named by the brief is absent; decisions go in BUILD_STATE.json and here.
+
+### 2026-12-19T01:02:58Z — Round 6 chunk checkpoint
+
+Version 2 preserves existing v1 release contracts. Assembly consumes reviewed checkpoints and embeds SHA-256 provenance; history verifies ancestry and distinct chunk-add commits. Git cannot retrospectively prove separate network pushes, so agents must still push each review checkpoint as they go. `node scripts/chunk-blueprint.mjs <slug> long next` distinguishes written-but-unreviewed work from a new chunk.
+
+### 2026-12-19T01:04:18Z — Round 6 CI diagnosis
+
+Run 50422558574 failed at G4 with `spawnSync ffmpeg ENOENT`; the no-render workflow now installs FFmpeg if absent because existing picture-quality unit tests still need it. Local `npm test` passed 102 tests and `node scripts/validate.mjs` passed.
+
+### 2026-12-19T01:09:32Z — Round 6 integration checkpoint
+
+The v2 detail gate and chunk evidence path are committed. Local unit tests: 107 passing, plus `node scripts/validate.mjs` across 22 existing lesson directories. GitHub verification passed at 4b5751a (run 50423007311). Cloudflare preview deployment succeeded and returned HTTP 200 for `/`; `/api/session`, `/api/template`, and `/api/login` returned 503 because preview lacks `SITE_PASSCODE` and `SESSION_SECRET`. Production remains unchanged; scoped preview CI will bind those names and test authenticated generation. No lesson renders or proof releases are claimed.
+
+### 2026-12-19T01:10:51Z — Cold resume on the symmetry proof
+
+A fresh `git clone --single-branch --branch round-6` landed at `2faf1c3`. The repository-only next command recovered `chunk-01` as written with script lines 3–11 and intact visual continuity. Cold review caught B003 shifting a cue into the description, restored a short `hit` and the reading hold, and validated the eight beats before marking the chunk reviewed. The resume command now selects chunk-02.
+
+### 2026-12-19T01:11:51Z — Symmetry blueprint and showcase verified
+
+Reviewed the second chunk against the first: the tip marks repeat without promising a match, an intentional silence frames the pre-contact hold, and the ending leaves enough time to trace each outline. `node scripts/chunk-blueprint.mjs fold-test-symmetry long assemble` and `node scripts/blueprint-gate.mjs fold-test-symmetry long --stage=plan` passed with 2 reviewed chunks and 16 beats. No scene code or rendered proof is claimed. Showcase Actions run 50423007256 verified and published a 1920×1080 H.264 fixture, 1092 frames at 30 fps, with a two-minute render step. Preview Actions run 50423278222 passed authentication and generated-prompt assertions after binding preview authentication; the production deploy was not changed.
+
+### 2026-12-19 — Unified Round 6 integration
+
+- Found the separately pushed `round-6` branch, including a verified showcase, complete blueprint gate and a cold-resumed real lesson plan. Merged its history to keep the original per-chunk checkpoints and chose its format as canonical, removing the duplicate prototype. Preserved newer main work and all findings. Our initial no-media CI run failed with `spawnSync ffmpeg ENOENT` because the existing blur test requires FFmpeg; the validation job now installs it when missing.

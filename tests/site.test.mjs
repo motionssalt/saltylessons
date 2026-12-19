@@ -2,7 +2,6 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
-import { runInNewContext } from 'node:vm';
 
 execFileSync(process.execPath, ['site/build.mjs']);
 const { onRequest } = await import('../site/functions/[[path]].js');
@@ -68,9 +67,10 @@ test('private template and prompt require valid signed session and same origin',
     'Read `docs/START_HERE.md` and everything it lists before doing anything else.',
     'BLUEPRINT_GUIDE.md',
     'blueprint/CHUNKS.json',
-    'Never hold back or rush the planning stage',
-    'build chunk by chunk exactly as planned',
-    'blueprint-teaser/',
+    'blueprint-teaser/CHUNKS.json',
+    'blueprintVersion: 2',
+    'push the reviewed checkpoint',
+    'Build chunk by chunk',
     'BLUEPRINT.md',
     'blueprint.json',
     'deviations.json',
@@ -115,38 +115,30 @@ test('site form contains only the 4 required fields and browser keeps token loca
   assert.ok(!js.includes("apiPost('prompt'"));
 });
 
-test('browser restores the token after reload and inserts it without sending it', async () => {
-  const storage = new Map();
-  const http = [];
-  const source = readFileSync('site/public/app.js', 'utf8');
-  const template = readFileSync('site/template.md', 'utf8');
-  const token = 'fixture-token-not-a-secret';
-  async function load() {
-    const nodes = new Map();
-    const field = (id) => {
-      if (!nodes.has(id)) nodes.set(id, { value: '', handlers: {}, scrollIntoView() {}, addEventListener(k, f) { this.handlers[k] = f; } });
-      return nodes.get(id);
-    };
-    runInNewContext(source, {
-      document: { getElementById: field },
-      localStorage: { setItem: (k, v) => storage.set(k, v), getItem: (k) => storage.get(k), removeItem: (k) => storage.delete(k) },
-      URL: { createObjectURL: () => 'blob:test' }, Blob,
-      fetch: async (path, options) => { http.push([path, options]); return { ok: true, json: async () => path === '/api/session' ? { authenticated: true } : { template } }; },
-    });
-    await new Promise((r) => setImmediate(r));
-    return field;
-  }
-  const first = await load();
-  first('github-token').value = token;
-  first('github-token').handlers.input();
-  const reloaded = await load();
-  assert.equal(reloaded('github-token').value, token);
-  reloaded('content').value = 'Words and meaning.';
-  reloaded('level').value = 'Primary';
-  reloaded('teaser').checked = true;
-  await reloaded('brief').handlers.submit({ preventDefault() {}, currentTarget: { querySelector: () => null } });
-  assert.match(reloaded('output').value, /fixture-token-not-a-secret/);
-  assert.match(reloaded('output').value, /blueprint\/CHUNKS\.json/);
-  assert.deepEqual(http.map(([path]) => path), ['/api/session', '/api/session', '/api/template']);
-  assert.ok(!JSON.stringify(http).includes(token));
+test('browser prompt restores, persists, and inserts a fixture token without sending it', async () => {
+  const {runInNewContext} = await import('node:vm');
+  const template=(await import('../site/template.generated.mjs')).default;
+  const storage = new Map([['saltylessons_github_pat','previous-fixture']]);
+  const calls=[], nodes=new Map();
+  const node=id=>{
+    if (!nodes.has(id)) nodes.set(id,{value:'',checked:false,events:{},addEventListener(name,fn){this.events[name]=fn;},querySelector(){return null;},scrollIntoView(){},removeAttribute(){}});
+    return nodes.get(id);
+  };
+  runInNewContext(readFileSync('site/public/app.js','utf8'),{
+    document:{getElementById:node}, localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},
+    fetch:async (url,req)=>{calls.push([url,req]);return {ok:true,json:async()=>url==='/api/template'?{template}:{}};},URL,Blob,
+  });
+  const event=id=>({preventDefault(){},currentTarget:node(id)});
+  await node('unlock').events.submit(event('unlock'));
+  assert.equal(node('github-token').value,'previous-fixture');
+  node('github-token').value='new-test-fixture-not-a-real-token';
+  node('github-token').events.input();
+  assert.equal(storage.get('saltylessons_github_pat'),'new-test-fixture-not-a-real-token');
+  node('content').value='A shape and its shadow.'; node('level').value='Primary';
+  await node('brief').events.submit(event('brief'));
+  assert.match(node('output').value,/new-test-fixture-not-a-real-token/);
+  assert.match(node('output').value,/blueprint\/CHUNKS\.json/);
+  assert.equal(calls.at(-1)[0],'/api/template');
+  assert.equal(calls.at(-1)[1].method,'GET');
+  assert.ok(!JSON.stringify(calls).includes('new-test-fixture-not-a-real-token'));
 });

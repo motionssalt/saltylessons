@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "version": 2,
+    "slug": "fold-test-symmetry",
+    "format": "long",
+    "aspect": "1920x1080",
+    "title": "The fold test",
+    "level": "Primary",
+    "voice": "sarah",
+    "imaginationRuleAcknowledged": true
+  },
+  "chunks": [
+    {
+      "id": "chunk-01",
+      "scriptSpan": {
+        "start": 3,
+        "end": 11
+      },
+      "durationSeconds": 38,
+      "emotionalArc": "Curiosity resolves into the pleasure of a perfect match.",
+      "status": "reviewed",
+      "musicPlan": {
+        "swells": "A small instrumental lift between setup and the reveal.",
+        "ducks": "Keep the bed below narration for every explanatory line.",
+        "drops": "Let the breakthrough briefly land in exposed room tone.",
+        "keyChanges": "Stay in one key so the palette remains continuous."
+      },
+      "reviewFinding": "Cold clone confirmed continuity and exposed B003 cue misalignment; fixed tip landing with a restrained hit and explicit reading hold."
+    },
+    {
+      "id": "chunk-02",
+      "scriptSpan": {
+        "start": 13,
+        "end": 21
+      },
+      "durationSeconds": 40,
+      "emotionalArc": "False confidence turns into surprise, then a practical check.",
+      "status": "reviewed",
+      "musicPlan": {
+        "swells": "Lift briefly in the pause before the takeaway.",
+        "ducks": "Keep the bed below narration for every explanatory line.",
+        "drops": "Drop beneath the visual mismatch or structural correction.",
+        "keyChanges": "Stay in one key so the palette remains continuous."
+      },
+      "reviewFinding": "Checked the cross-chunk registration callback, preserved room-tone contrast at the freeze, and verified the near miss ends in a whole-outline reading hold."
+    }
+  ]
+}

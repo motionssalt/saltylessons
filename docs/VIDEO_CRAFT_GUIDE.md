@@ -1,5 +1,7 @@
 # SaltyLessons Video Craft Guide
 
+> For new v2 lessons, follow the Round 6 chunk workflow in [`ROUND_6_CHUNKS.md`](ROUND_6_CHUNKS.md); the existing expressive blueprint and teaching safeguards still apply.
+
 Consolidated craft standards with exact numbers, presets, and source attributions.
 
 **Rule precedence when sources conflict:**

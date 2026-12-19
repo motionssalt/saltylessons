@@ -1,0 +1,49 @@
+name: Render Round 6 motion showcase
+on:
+  push:
+    branches: [round-6]
+    paths: [.github/workflows/round-6-showcase.yml, engine/round6-showcase.jsx, scripts/render-round6-showcase.mjs]
+concurrency:
+  group: round-6-showcase
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: node scripts/render-round6-showcase.mjs
+      - name: Verify showcase resolution and full duration
+        run: |
+          ffprobe -v error -of json -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames out/round6-motion-showcase.mp4 | jq -e '.streams[0] | .codec_name == "h264" and .width == 1920 and .height == 1080 and (.nb_frames|tonumber) == 1092'
+          test -s out/round6-motion-showcase.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: round6-motion-showcase
+          path: out/round6-motion-showcase.*
+          if-no-files-found: error
+  release:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: round6-motion-showcase
+          path: out
+      - name: Publish verified showcase
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "round6-motion-showcase-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" out/round6-motion-showcase.* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false --title "Round 6 motion showcase" --notes "Illustrates 42 named action trajectories and the new mask transitions. This is a renderer fixture, not a proof lesson."

@@ -5,6 +5,10 @@ on:
     paths: [.ci/render-request.json]
   workflow_dispatch:
     inputs:
+      chunk:
+        description: Optional draft-only chunk checkpoint (for example chunk-01)
+        type: string
+        required: false
       lesson:
         description: Lesson slug
         required: true
@@ -27,6 +31,7 @@ jobs:
       lesson: ${{ steps.request.outputs.lesson }}
       quality: ${{ steps.request.outputs.quality }}
       tag: ${{ steps.request.outputs.tag }}
+      chunk: ${{ steps.request.outputs.chunk }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,6 +64,7 @@ jobs:
       - name: Resolve trusted render request
         id: request
         env:
+          CHUNK: ${{ inputs.chunk }}
           LESSON: ${{ inputs.lesson }}
           FORMAT: ${{ inputs.format }}
           QUALITY: ${{ inputs.quality }}
@@ -77,6 +83,7 @@ jobs:
           LESSON: ${{ steps.request.outputs.lesson }}
           FORMAT: ${{ steps.request.outputs.format }}
           QUALITY: ${{ steps.request.outputs.quality }}
+          CHUNK: ${{ steps.request.outputs.chunk }}
           FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
@@ -88,7 +95,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p out
-          npm run render -- "$LESSON" "$FORMAT" "$QUALITY" 2>&1 | tee render.log || {
+          npm run render -- "$LESSON" "$FORMAT" "$QUALITY" "$CHUNK" 2>&1 | tee render.log || {
             msg=$(tail -c 3000 render.log | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
             echo "::error title=render failed::${msg}"
             exit 1
@@ -108,6 +115,11 @@ jobs:
             fmt="${base#out/${LESSON}-}"
             bp_file="lessons/${LESSON}/blueprint.json"
             if [ "$fmt" = "teaser" ]; then bp_file="lessons/${LESSON}/blueprint.teaser.json"; fi
+            if [ -n "$CHUNK" ]; then
+              bp_dir=blueprint
+              if [ "$fmt" = "teaser" ]; then bp_dir=blueprint-teaser; fi
+              bp_file="lessons/${LESSON}/${bp_dir}/${CHUNK}.json"
+            fi
             if [ -f "$bp_file" ]; then
               bash scripts/beat-frames.sh "$base.mp4" "$al" "$bp_file" "out/beats-${LESSON}-${fmt}"
             fi
@@ -126,6 +138,7 @@ jobs:
           retention-days: 3
   release:
     needs: render
+    if: needs.render.outputs.chunk == ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

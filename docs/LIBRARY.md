@@ -1,5 +1,7 @@
 # SaltyLessons Round 4 Motion, Visual & Audio Library
 
+> For new v2 lessons, follow the Round 6 chunk workflow in [`ROUND_6_CHUNKS.md`](ROUND_6_CHUNKS.md); the existing expressive blueprint and teaching safeguards still apply.
+
 Start with **`docs/START_HERE.md`** before creating any lesson. Make **one big visual idea per screen** with purposeful kinetic energy on key terms, reveals, and transitions—while keeping working equations steady and readable. JSON is validated by `lessons/lesson.schema.json`, `node scripts/validate.mjs`, `node scripts/visual-review.mjs <slug>`, `node scripts/docs-gate.mjs <slug>`, and `scripts/final-gate.mjs`.
 
 **Reference reels:**

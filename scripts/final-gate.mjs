@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { preRenderCheck } from './script-gate.mjs';
 import { freshnessCheck, loadPrevious } from './freshness-check.mjs';
 import { runVisualReview } from './visual-review.mjs';
-import { checkDocsRead } from './docs-gate.mjs';
+import { checkDocsRead, REQUIRED_DOCS, ROUND_6_DOCS } from './docs-gate.mjs';
 import { blueprintGate, requiresBlueprint } from './blueprint-gate.mjs';
 
 export async function finalGate(slug, formats, baseDir = 'lessons') {
@@ -60,7 +60,7 @@ export async function finalGate(slug, formats, baseDir = 'lessons') {
     if (!lesson.ttsModel || lesson.ttsModel !== 's3-pro-free') {
       throw Error(`Final prohibited: ${slug} must set ttsModel: "s3-pro-free" (got ${JSON.stringify(lesson.ttsModel)})`);
     }
-    const docsErrs = checkDocsRead(state, '.');
+    const docsErrs = checkDocsRead(state, '.', lesson.blueprintVersion >= 2 ? ROUND_6_DOCS : REQUIRED_DOCS);
     if (docsErrs.length) {
       throw Error(`Final prohibited (docs_read gate failed):\n- ${docsErrs.join('\n- ')}`);
     }

@@ -1,0 +1,46 @@
+name: Verify Round 6 Pages preview
+on:
+  push:
+    branches: [round-6]
+    paths: [.github/workflows/round-6-pages-preview.yml, site/**]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      NEW_SITE_PASSCODE: ${{ secrets.NEW_SITE_PASSCODE }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Bind preview authentication without changing production
+        run: |
+          set -euo pipefail
+          test -n "$NEW_SITE_PASSCODE" && test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID"
+          export PREVIEW_SESSION_SECRET=$(openssl rand -hex 32)
+          jq -n '{deployment_configs:{preview:{env_vars:{SITE_PASSCODE:{type:"secret_text",value:env.NEW_SITE_PASSCODE},SESSION_SECRET:{type:"secret_text",value:env.PREVIEW_SESSION_SECRET}}}}}' |
+            curl -sS --fail -o /dev/null -X PATCH "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/saltylessons" -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' --data-binary @-
+      - name: Deploy preview, not main
+        working-directory: site
+        run: node build.mjs && npx --yes wrangler@4.176.0 pages deploy public --project-name saltylessons --branch round-6
+      - name: Verify gated prompt and published chunk instructions
+        run: |
+          set -euo pipefail
+          preview=https://round-6.saltylessons.pages.dev
+          cookie=$(mktemp)
+          trap 'rm -f "$cookie"' EXIT
+          sleep 12
+          unauth=$(curl -sS -o /dev/null -w '%{http_code}' "$preview/api/template")
+          test "$unauth" = 401
+          jq -n '{passcode:env.NEW_SITE_PASSCODE}' |
+            curl -fsS -o /dev/null -c "$cookie" -X POST "$preview/api/login" -H "Origin: $preview" -H 'Content-Type: application/json' --data-binary @-
+          curl -fsS -b "$cookie" -X POST "$preview/api/prompt" -H "Origin: $preview" -H 'Content-Type: application/json' --data '{"content":"A shadow and a shape.","level":"Primary","teaser":true}' |
+            jq -e '.prompt | contains("blueprint/CHUNKS.json") and contains("blueprint-teaser/CHUNKS.json") and contains("push the reviewed checkpoint") and contains("Build chunk by chunk") and contains("<PASTE_GITHUB_PAT>")' >/dev/null

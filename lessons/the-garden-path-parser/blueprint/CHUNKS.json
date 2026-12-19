@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "version": 2,
+    "slug": "the-garden-path-parser",
+    "format": "long",
+    "aspect": "1920x1080",
+    "title": "The garden-path parser",
+    "level": "College or university",
+    "voice": "adrian",
+    "imaginationRuleAcknowledged": true
+  },
+  "chunks": [
+    {
+      "id": "chunk-01",
+      "scriptSpan": {
+        "start": 3,
+        "end": 11
+      },
+      "durationSeconds": 38,
+      "emotionalArc": "Smooth reading runs into an unexpected syntactic dead end.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "A small instrumental lift between setup and the reveal.",
+        "ducks": "Keep the bed below narration for every explanatory line.",
+        "drops": "Let the breakthrough briefly land in exposed room tone.",
+        "keyChanges": "Stay in one key so the palette remains continuous."
+      }
+    },
+    {
+      "id": "chunk-02",
+      "scriptSpan": {
+        "start": 13,
+        "end": 21
+      },
+      "durationSeconds": 40,
+      "emotionalArc": "A visible switch point resolves the ambiguity and transfers the method.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Lift briefly in the pause before the takeaway.",
+        "ducks": "Keep the bed below narration for every explanatory line.",
+        "drops": "Drop beneath the visual mismatch or structural correction.",
+        "keyChanges": "Stay in one key so the palette remains continuous."
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Skills Digest — Reference Review & Conflict Resolution
 
+> For new v2 lessons, follow the Round 6 chunk workflow in [`ROUND_6_CHUNKS.md`](ROUND_6_CHUNKS.md); the existing expressive blueprint and teaching safeguards still apply.
+
 Full review of both reference motion collections vendored under `reference/`:
 1. **`reference/motion-skills/`** (`iart-ai/motion-skills`)
 2. **`reference/motion-design-skill/`** (LottieFiles `motion-design-skill`)

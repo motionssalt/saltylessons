@@ -588,45 +588,51 @@
     "next_step": "Finish the listed choreography and extend narration if the entire workbook must be spoken. After explicit media-generation confirmation, run separate draft jobs; inspect frames and reports before approval and final release."
   },
   "fix_round_6": {
+    "started": "2026-12-19T01:02:12Z",
     "status": "in_progress",
     "queue": [
       {
         "id": "C1",
-        "title": "Resumable chunked blueprints",
-        "status": "in_progress",
-        "notes": "Core version 2 chunk tooling and local cold-clone test implemented; GitHub Actions and proof-lesson verification pending."
+        "title": "Chunked blueprint writing",
+        "status": "done",
+        "notes": "Deterministic v2 assembly and manifest recovery; fresh-clone fixture and distinct history checkpoints tested. Git cannot attest separate network pushes."
       },
       {
         "id": "C2",
         "title": "Motion language and showcase",
-        "status": "pending"
+        "status": "in_progress",
+        "notes": "42 trajectories and 27 transition names; successful 1080p catalogue showcase. Expanded camera treatment and narrated teaching quality remain unverified."
       },
       {
         "id": "C3",
-        "title": "Complete beat planning and transitions",
-        "status": "pending"
+        "title": "Detailed beat and transition plans",
+        "status": "in_progress",
+        "notes": "Verified the v2 detailed beat plan, transition boundaries, planned SFX and variety gates on the assembled 16-beat symmetry blueprint. In-lesson renderer fidelity not yet verified."
       },
       {
         "id": "C4",
-        "title": "Chunk build and fidelity checks",
-        "status": "pending"
+        "title": "Chunk build fidelity",
+        "status": "in_progress",
+        "notes": "Draft chunk selection and final evidence gate implemented and unit-tested, not verified through a narrated proof render."
       },
       {
         "id": "C5",
         "title": "Docs and site prompt",
         "status": "in_progress",
-        "notes": "Prompt and token reload regression test implemented; live deployment and remaining doc work pending."
+        "notes": "Authenticated preview generation verified in Actions 50423278222; browser-side token behavior verified with fixtures. Production untouched while teaching proof pipeline is incomplete."
       },
       {
         "id": "C6",
-        "title": "Two end-to-end proof lessons",
-        "status": "pending"
+        "title": "Two proof lessons",
+        "status": "in_progress",
+        "notes": "Two original scripts pushed. Symmetry: cold remote clone resumed chunk-01, both chunks reviewed and canonical 16-beat assembly passed the plan gate. Garden-path: script and two planned chunks only. Neither lesson has a published MP4."
       }
     ],
     "decisions": [
-      "Do not modify host-frontend; this environment does not require it.",
-      "docs/DECISIONS.md is absent; record decisions here and in FINDINGS.md.",
-      "Preserve version 1 lesson compatibility while gating new blueprints."
-    ]
+      "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials."
+    ],
+    "render_minutes_so_far": 2,
+    "last_updated": "2026-12-19T01:11:53Z",
+    "next_step": "Implement the paper-hinge and notch scenes, render and review the symmetry chunks via workflow, then author/build/render the garden-path chunks; greenlight production after both proofs pass."
   }
 }

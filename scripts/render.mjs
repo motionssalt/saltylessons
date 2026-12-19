@@ -1,13 +1,15 @@
 import {bundle} from '@remotion/bundler';
 import {selectComposition,renderMedia} from '@remotion/renderer';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {chunkFolder} from './chunk-blueprint.mjs';
+import {reviewChunks,selectChunkScenes} from './chunk-review.mjs';
 import {inputs} from './inputs.mjs';
 import {mathSvg} from './math.mjs';
 import {captions} from './captions.mjs';
 import {validateLesson} from './validate.mjs';
 import {finalGate} from './final-gate.mjs';
 import {runVisualReview} from './visual-review.mjs';
-import {gateFromFiles,preRenderCheck} from './script-gate.mjs';
+import {gateFromFiles,preRenderCheck,parseScript,lessonWords} from './script-gate.mjs';
 import {checkSync,buildAlignment} from './sync-check.mjs';
 import {planMotion} from './motion-plan.mjs';
 import {checkVoice,loadCatalog} from './voice-gate.mjs';
@@ -29,7 +31,7 @@ if(requested.slug!=="smoke"){
   await writeFile(`out/${requested.slug}-visual-review.json`,JSON.stringify(vr,null,1));
   if(vr.errors.length&&!lesson.gateExempt)throw Error(`Visual review failed before render:\n- ${vr.errors.join("\n- ")}`);
   if(requiresBlueprint(requested.slug,lesson)){
-    const bpStage=requested.quality==='final'?'final':'build';
+    const bpStage=requested.chunk?'plan':requested.quality==='final'?'final':'build';
     const bpRes=blueprintGate(requested.slug,requested.formats,'lessons',{stage:bpStage,skipReport:requested.quality!=='final'});
     if(bpRes.errors.length)throw Error(`Blueprint gate failed (${bpStage}):\n- ${bpRes.errors.join('\n- ')}`);
     console.log('blueprint gate ok',requested.slug,bpStage,JSON.stringify(bpRes.summary.formats));
@@ -50,7 +52,16 @@ const voiceStats={};
 const gateInfo={};
 
 for(const format of requested.formats){
-  const scenes=lesson.formats?.[format];
+  let scenes=lesson.formats?.[format];
+  let chunkSpec;
+  if(requested.chunk){
+    if(!lesson.blueprintVersion || lesson.blueprintVersion < 2 || lesson.gateExempt)throw Error('Chunk previews require a v2 teaching lesson');
+    reviewChunks('lessons',requested.slug,format,scenes,{before:requested.chunk});
+    const dir=chunkFolder('lessons',requested.slug,format);
+    const chunkFile=JSON.parse(await readFile(join(dir,`${requested.chunk}.json`),'utf8'));
+    chunkSpec=JSON.parse(await readFile(join(dir,'CHUNKS.json'),'utf8')).chunks.find(c=>c.id===requested.chunk);
+    scenes=selectChunkScenes(scenes,chunkFile.beats);
+  }
   if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
   if(!scenes)continue;
   const temp=await mkdtemp(join(tmpdir(),"salty-"));
@@ -60,7 +71,12 @@ for(const format of requested.formats){
     console.log(`voice for ${format}: ${lesson.voice??"(default)"}`);
     if(gated){ // stage 1, before any TTS call: the whole input script must be present word for word
       let md;try{md=await readFile(`lessons/${requested.slug}/SCRIPT${format==="teaser"?".teaser":""}.md`,'utf8');}catch{throw Error(`Render prohibited: lessons/${requested.slug}/SCRIPT${format==="teaser"?".teaser":""}.md (verbatim input script) is missing`);}
-      const pre=preRenderCheck({format,scriptMd:md,scenes});
+      if (chunkSpec) {
+        const {start,end}=chunkSpec.scriptSpan;
+        const selected=md.split(/\r?\n/).slice(start-1,end).join('\n');
+        if (parseScript(selected).words.join(' ') !== lessonWords(scenes).join(' ')) throw Error('Chunk narration differs from the planned final script span');
+      }
+      const pre=chunkSpec ? {errors:[]} : preRenderCheck({format,scriptMd:md,scenes});
       if(pre.errors.length)throw Error(`Script gate failed before render:\n- ${pre.errors.join('\n- ')}`);
     }
     await writeFile(src,JSON.stringify(scenes));
@@ -72,7 +88,7 @@ for(const format of requested.formats){
     const parsed=JSON.parse(await readFile(dest,"utf8"));
     tracks[format]=parsed.scenes??parsed;
     if(gated){ // stage 2, after TTS and before the expensive video render: duration, concept/step minimums, words per minute
-      gateInfo[format]=await gateFromFiles(requested.slug,format,scenes.map((s,i)=>({...s,...{}})),tracks[format]);
+      if(!chunkSpec) gateInfo[format]=await gateFromFiles(requested.slug,format,scenes.map((s,i)=>({...s,...{}})),tracks[format]);
       console.log('length gate',format,gateInfo[format]);
       const al=buildAlignment(format,tracks[format]);
       await writeFile(`out/${requested.slug}-${format}-alignment.json`,JSON.stringify(al));

@@ -50,7 +50,7 @@
   "blueprintVersion": {
    "type": "integer",
    "minimum": 1,
-   "description": "1 = original Expressive Blueprint; 2 = assembled from reviewed chunks"
+   "description": "1 = legacy Expressive Blueprint; 2 = chunk-authored Expressive Blueprint"
   },
   "gateExempt": {
    "type": "boolean",
@@ -261,9 +261,12 @@
       "wipe",
       "zoomThrough",
       "carry",
-      "matchCut"
+      "matchCut",
+      "marginSweep", "reverseSweep", "skylight", "floorRise", "shutterSplit", "ledgerSplit", "diamondBloom", "originIris", "cornerIris", "cornerDrift", "graphOrigin", "focusPin", "slashForward", "slashBack", "chevronCarry", "chevronReturn", "gutterOpen", "offsetWindow", "lensStretch", "horizonStretch", "fade", "cut"
      ]
     },
+    "transitionIn": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut"] },
+    "transitionOut": { "enum": ["marginSweep","reverseSweep","skylight","floorRise","shutterSplit","ledgerSplit","diamondBloom","originIris","cornerIris","cornerDrift","graphOrigin","focusPin","slashForward","slashBack","chevronCarry","chevronReturn","gutterOpen","offsetWindow","lensStretch","horizonStretch","slideLeft","wipe","zoomThrough","carry","matchCut","fade","cut"] },
     "focusMode": {
      "enum": [
       "active",
@@ -600,7 +603,8 @@
       "drop",
       "stretch",
       "slideLeft",
-      "slideRight"
+      "slideRight",
+      "inkRise", "paperSlip", "counterSlide", "softFocus", "baselineLock", "railApproach", "arcingLift", "hingeUnfold", "rubberPull", "stampSnap", "foldedDrop", "orbitDock", "perspectiveRush", "buoyantLift", "letterpress", "ribbonSweep", "springPin", "softLanding"
      ]
     },
     "exit": {
@@ -608,9 +612,11 @@
       "shrinkPop",
       "slideLeft",
       "dropOut",
-      "none"
+      "none",
+      "inkLift", "paperReturn", "reverseRail", "softenAway", "baselineLower", "railDepart", "arcAway", "hingeShut", "rubberRelease", "stampRecoil", "foldedFall", "orbitRelease", "perspectiveRetreat", "buoyantDrift", "pressAway", "ribbonPeel", "pinRelease", "settleUnder"
      ]
     },
+    "accent": { "enum": ["breath","lean","nudge","tickShake","squashTap","arcEcho"] },
     "impact": {
      "anyOf": [
       {

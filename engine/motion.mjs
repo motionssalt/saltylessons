@@ -1,3 +1,4 @@
+import {moveTransform, STEADY_CAPABLE} from './round6-motion.mjs';
 import { entrance as presetEntrance } from './presets.mjs';
 
 export const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
@@ -50,6 +51,8 @@ export function entranceTransform({
     return { visible: false, opacity: 0, tx: 0, ty: 0, scaleX: 0, scaleY: 0, rotate: 0 };
   }
   const mode = entrance || preset;
+  const named = (!steady || STEADY_CAPABLE.has(mode)) && moveTransform(mode, local, fps, 'enter');
+  if (named) return named;
   // Working text, equations and diagrams: editorial ease-out, 12 px rise, 0.42 s, zero bounce (Appendix A)
   if (steady || mode === 'settle') {
     const e = presetEntrance('editorial', local / fps);
@@ -151,11 +154,16 @@ export function exitTransform({
   frame = 0,
   exitStartFrame = 99999,
   durationFrames = 10,
+  fps = 30,
+  steady = false,
   carry = false,
 }) {
   if (carry || frame < exitStartFrame) {
     return { opacity: 1, tx: 0, ty: 0, scaleX: 1, scaleY: 1, rotate: 0 };
   }
+  const named = (!steady || STEADY_CAPABLE.has(exit)) && moveTransform(exit, frame - exitStartFrame, fps, 'exit');
+  if (named) return named;
+  if (steady && !['none','shrinkPop','slideLeft','dropOut'].includes(exit)) return {opacity:1,tx:0,ty:0,scaleX:1,scaleY:1,rotate:0};
   const u = clamp((frame - exitStartFrame) / Math.max(1, durationFrames));
   const e = easeInOutCubic(u);
   if (exit === 'none') {
