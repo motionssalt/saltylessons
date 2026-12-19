@@ -1,0 +1,4330 @@
+{
+  "title": "Mathematics from zero: Level five, statistics and probability",
+  "theme": "light",
+  "accent": "emeraldSlate",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "sarah",
+  "voice_choice_reason": "Sarah brings bright curiosity and warm clarity ideal for storytelling with data, central tendency, probability, charts, and combinatorics.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 1
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Introduction to statistics",
+        "concept": "Introduction to statistics",
+        "beatIds": [
+          "B001",
+          "B002",
+          "B003",
+          "B004",
+          "B005",
+          "B006"
+        ],
+        "seconds": 32.77,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "newsroom-survey-clipboards-desk",
+          "why_this_visual": "A four-station newsroom desk turns collecting, organizing, analyzing, and interpreting data into a crisp physical pipeline."
+        },
+        "beats": [
+          {
+            "text": "Statistics is the art of turning messy real world data into clear honest decisions.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          },
+          {
+            "text": "Picture a bright newsroom desk divided into four tidy work stations.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          },
+          {
+            "text": "First comes collecting raw observations from surveys, measurements, or experiments.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          },
+          {
+            "text": "Second comes organizing those numbers neatly into ordered tables and groups.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          },
+          {
+            "text": "Third comes analyzing patterns using averages, spreads, and clean visual charts.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B005"
+            ]
+          },
+          {
+            "text": "Fourth comes interpreting what those patterns truly say about the world.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Data into insight",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "insight"
+            ],
+            "beatId": "B001",
+            "cue": {
+              "word": "decisions",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights decisions crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B001",
+            "cue": {
+              "word": "decisions",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "Scattered luminous data points snap crisply into",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s0-a1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Scattered luminous data points snap crisply into clean emerald columns on dark studio glass.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "B002",
+            "cue": {
+              "word": "stations",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "Four clean station cards connect horizontally ac",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s0-a2",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Four clean station cards connect horizontally across the light canvas.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B003",
+            "cue": {
+              "word": "collecting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "Survey clipboards and sensor dots gather smoothl",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s0-a3",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Survey clipboards and sensor dots gather smoothly into tray one.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B004",
+            "cue": {
+              "word": "organizing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "Jumbled tokens snap cleanly into aligned rows in",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s0-a4",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Jumbled tokens snap cleanly into aligned rows inside tray two.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B005",
+            "cue": {
+              "word": "analyzing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "Clean mini bars rise smoothly inside station thr",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s0-a5",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean mini bars rise smoothly inside station three.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B006",
+            "cue": {
+              "word": "interpreting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "A calm insight callout ticks verified inside sta",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s0-a6",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A calm insight callout ticks verified inside station four.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Following the four step pipeline",
+        "concept": "Introduction to statistics",
+        "step": true,
+        "beatIds": [
+          "B007",
+          "B008"
+        ],
+        "seconds": 11.97,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "newsroom-survey-clipboards-desk",
+          "why_this_visual": "A four-station newsroom desk turns collecting, organizing, analyzing, and interpreting data into a crisp physical pipeline."
+        },
+        "beats": [
+          {
+            "text": "From collecting to organizing, analyzing, and interpreting, every study follows one steady loop.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B007"
+            ]
+          },
+          {
+            "text": "Never jump straight to conclusions before letting the numbers speak clearly first.",
+            "actions": [
+              2
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "One steady loop",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "loop"
+            ],
+            "beatId": "B007",
+            "cue": {
+              "word": "loop",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights loop crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B007",
+            "cue": {
+              "word": "loop",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "Connected arrows loop cleanly through Collect, O",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s1-a1",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Connected arrows loop cleanly through Collect, Organize, Analyze, and Interpret.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B008",
+            "cue": {
+              "word": "conclusions",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "INTRODUCTION TO STATISTICS",
+              "title": "A soft sweep illuminates the completed four-stag",
+              "items": [
+                "Collect",
+                "Organize",
+                "Analyze",
+                "Interpret"
+              ]
+            },
+            "carryId": "m5-l-s1-a2",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "A soft sweep illuminates the completed four-stage data pipeline.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "lightSweep",
+          "start": 6.71,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Measures of central tendency",
+        "concept": "Measures of central tendency",
+        "beatIds": [
+          "B009",
+          "B010"
+        ],
+        "seconds": 13.33,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wooden-bench-center-finder",
+          "why_this_visual": "Balancing dots on a bench, standing in the middle seat, and spotlighting the busiest seat distinguish mean, median, and mode instantly."
+        },
+        "beats": [
+          {
+            "text": "Measures of central tendency summarize a whole dataset with one single middle story.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          },
+          {
+            "text": "First, the mean adds every observation together and divides equally by how many there are.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Three kinds of middle",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "middle"
+            ],
+            "beatId": "B009",
+            "cue": {
+              "word": "middle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights middle crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "B009",
+            "cue": {
+              "word": "middle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Three distinct summary chips align cleanly: Mean",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s2-a1",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three distinct summary chips align cleanly: Mean, Median, and Mode.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "B010",
+            "cue": {
+              "word": "mean",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Values pour together into one shared container a",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s2-a2",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Values pour together into one shared container and split evenly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{Mean}=\\frac{\\text{Sum}}{\\text{Count}}",
+            "steady": true,
+            "beatId": "B010",
+            "cue": {
+              "word": "mean",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as mean is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Finding mean median and mode",
+        "concept": "Measures of central tendency",
+        "step": true,
+        "beatIds": [
+          "B011",
+          "B012",
+          "B013",
+          "B014",
+          "B015",
+          "B016"
+        ],
+        "seconds": 41.8,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wooden-bench-center-finder",
+          "why_this_visual": "Balancing dots on a bench, standing in the middle seat, and spotlighting the busiest seat distinguish mean, median, and mode instantly."
+        },
+        "beats": [
+          {
+            "text": "For two, four, six, and eight, add them to twenty and divide by four to get mean five.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B011"
+            ]
+          },
+          {
+            "text": "Second, the median is the exact middle value once you line the numbers up in order.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B012"
+            ]
+          },
+          {
+            "text": "In two, four, six, eight, and ten, six sits squarely in the center seat.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          },
+          {
+            "text": "Third, the mode is simply the value that shows up most often.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B014"
+            ]
+          },
+          {
+            "text": "In two, three, three, four, and five, three appears twice so the mode is three.",
+            "actions": [
+              7,
+              8
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B015"
+            ]
+          },
+          {
+            "text": "Mean balances, median sits in the middle, and mode counts the busiest crowd.",
+            "actions": [
+              9
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Mean = 5",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "mean"
+            ],
+            "beatId": "B011",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights twenty crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B011",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Blocks 2, 4, 6, 8 level out smoothly at height f",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s3-a1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Blocks 2, 4, 6, 8 level out smoothly at height five.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{2+4+6+8}{4}=5",
+            "steady": true,
+            "beatId": "B011",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as twenty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B012",
+            "cue": {
+              "word": "median",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Ordered cards flank outward leaving the center s",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s3-a3",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Ordered cards flank outward leaving the center seat clearly highlighted.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "B013",
+            "cue": {
+              "word": "center",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Two cards left, two cards right: glowing bracket",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s3-a4",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Two cards left, two cards right: glowing bracket crowns six.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{Median} = 6",
+            "steady": true,
+            "beatId": "B013",
+            "cue": {
+              "word": "center",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as center is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "hoverIsolate",
+            "beatId": "B014",
+            "cue": {
+              "word": "often",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Repeated chips stack taller than their neighbour",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s3-a6",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Repeated chips stack taller than their neighbours drawing instant focus.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "B015",
+            "cue": {
+              "word": "twice",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Twin three badges pulse bright emerald above the",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s3-a7",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Twin three badges pulse bright emerald above the ordered strip.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{Mode} = 3",
+            "steady": true,
+            "beatId": "B015",
+            "cue": {
+              "word": "twice",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as twice is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B016",
+            "cue": {
+              "word": "crowd",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "MEASURES OF CENTRAL TENDENCY",
+              "title": "Three glowing medallions lock Mean 5, Median 6, ",
+              "items": [
+                "Mean = 5",
+                "Median = 6",
+                "Mode = 3",
+                "Center values"
+              ]
+            },
+            "carryId": "m5-l-s3-a9",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Three glowing medallions lock Mean 5, Median 6, Mode 3 cleanly together.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 36.09,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Range and variance",
+        "concept": "Range and variance",
+        "beatIds": [
+          "B017",
+          "B018"
+        ],
+        "seconds": 13.33,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "elastic-ribbon-spread-ruler",
+          "why_this_visual": "Stretching a ribbon from lowest to highest value and measuring gap distances from the mean shows spread physically."
+        },
+        "beats": [
+          {
+            "text": "Two datasets can share the exact same mean yet tell completely different stories about spread.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B017"
+            ]
+          },
+          {
+            "text": "The simplest measure of spread is the range: highest value minus lowest value.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B018"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "How spread out is it",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "spread"
+            ],
+            "beatId": "B017",
+            "cue": {
+              "word": "spread",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights spread crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B017",
+            "cue": {
+              "word": "spread",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "Tight clustered dots contrast vividly against wi",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s4-a1",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Tight clustered dots contrast vividly against wide scattered dots sharing one center.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B018",
+            "cue": {
+              "word": "range",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "An elastic ribbon stretches tightly from minimum",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s4-a2",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "An elastic ribbon stretches tightly from minimum pin to maximum pin.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{Range}=\\text{Max}-\\text{Min}",
+            "steady": true,
+            "beatId": "B018",
+            "cue": {
+              "word": "range",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as range is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Calculating range and variance",
+        "concept": "Range and variance",
+        "step": true,
+        "beatIds": [
+          "B019",
+          "B020",
+          "B021",
+          "B022",
+          "B023",
+          "B024"
+        ],
+        "seconds": 37.28,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "curious",
+        "metaphor": {
+          "id": "elastic-ribbon-spread-ruler",
+          "why_this_visual": "Stretching a ribbon from lowest to highest value and measuring gap distances from the mean shows spread physically."
+        },
+        "beats": [
+          {
+            "text": "For two, four, six, eight, and ten, subtract two from ten to get a range of eight.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B019"
+            ]
+          },
+          {
+            "text": "Range sees only the two ends, so variance measures how far every point sits from the mean.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B020"
+            ]
+          },
+          {
+            "text": "Subtract the mean from each value so negative and positive gaps appear.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B021"
+            ]
+          },
+          {
+            "text": "Square every gap so opposite signs stop cancelling each other out.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B022"
+            ]
+          },
+          {
+            "text": "Add those squares together and divide by the total count N.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B023"
+            ]
+          },
+          {
+            "text": "Small variance means tight consistency; large variance signals wide scatter.",
+            "actions": [
+              8
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Range = 8",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "range"
+            ],
+            "beatId": "B019",
+            "cue": {
+              "word": "subtract",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights subtract crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B019",
+            "cue": {
+              "word": "subtract",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "Span indicator bridges 2 to 10 locking cleanly a",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s5-a1",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Span indicator bridges 2 to 10 locking cleanly at Range = 8.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "10 - 2 = 8",
+            "steady": true,
+            "beatId": "B019",
+            "cue": {
+              "word": "subtract",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as subtract is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B020",
+            "cue": {
+              "word": "variance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "Every individual dot wires a crisp gap arrow bac",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s5-a3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Every individual dot wires a crisp gap arrow back toward mean line mu.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B021",
+            "cue": {
+              "word": "gaps",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "Leftward and rightward difference bars fan softl",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s5-a4",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Leftward and rightward difference bars fan softly away from the center line.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B022",
+            "cue": {
+              "word": "square",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "Each distance bar unfolds smoothly into a clean ",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s5-a5",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Each distance bar unfolds smoothly into a clean positive square.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B023",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "All gap squares average neatly into one single s",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s5-a6",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "All gap squares average neatly into one single spread indicator.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sigma^2=\\frac{\\sum(x-\\mu)^2}{N}",
+            "steady": true,
+            "beatId": "B023",
+            "cue": {
+              "word": "divide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as divide is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B024",
+            "cue": {
+              "word": "consistency",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "RANGE AND VARIANCE",
+              "title": "Luminous comparison card contrasts low versus hi",
+              "items": [
+                "Range = 10 - 2",
+                "= 8",
+                "Variance σ²",
+                "Spread from mean"
+              ]
+            },
+            "carryId": "m5-l-s5-a8",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous comparison card contrasts low versus high spread clearly.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 32.92,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#3B82F6",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Probability",
+        "concept": "Probability",
+        "beatIds": [
+          "B025",
+          "B026",
+          "B027"
+        ],
+        "seconds": 19.09,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "originIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "brass-coin-and-zero-one-gauge",
+          "why_this_visual": "A horizontal likelihood gauge from impossible zero to certain one gives every fraction probability an intuitive home."
+        },
+        "beats": [
+          {
+            "text": "Probability measures how likely an event is to happen on a clean scale from zero to one.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B025"
+            ]
+          },
+          {
+            "text": "Zero means impossible, one means completely certain, and one half sits dead center.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B026"
+            ]
+          },
+          {
+            "text": "The core rule divides favourable outcomes by total possible outcomes.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B027"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "From impossible to certain",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "certain"
+            ],
+            "beatId": "B025",
+            "cue": {
+              "word": "likely",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights likely crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B025",
+            "cue": {
+              "word": "likely",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "A sleek calibrated meter stretches from zero (Im",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s6-a1",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A sleek calibrated meter stretches from zero (Impossible) to one (Certain).",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B026",
+            "cue": {
+              "word": "center",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "Three luminous markers tag 0, 0.5, and 1 along t",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s6-a2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three luminous markers tag 0, 0.5, and 1 along the gauge.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B027",
+            "cue": {
+              "word": "favourable",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "Numerator and denominator cards snap cleanly int",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s6-a3",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Numerator and denominator cards snap cleanly into the probability fraction.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "P(E)=\\frac{\\text{Favourable}}{\\text{Total}}",
+            "steady": true,
+            "beatId": "B027",
+            "cue": {
+              "word": "favourable",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as favourable is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Tossing a fair coin",
+        "concept": "Probability",
+        "step": true,
+        "beatIds": [
+          "B028",
+          "B029",
+          "B030",
+          "B031",
+          "B032"
+        ],
+        "seconds": 29.26,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "cornerIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "brass-coin-and-zero-one-gauge",
+          "why_this_visual": "A horizontal likelihood gauge from impossible zero to certain one gives every fraction probability an intuitive home."
+        },
+        "beats": [
+          {
+            "text": "A fair coin has exactly two equally likely outcomes: head and tail.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B028"
+            ]
+          },
+          {
+            "text": "Exactly one outcome is a head, out of two possible outcomes in total.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B029"
+            ]
+          },
+          {
+            "text": "So the probability of getting a head equals one half, or zero point five.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B030"
+            ]
+          },
+          {
+            "text": "Every real probability in the universe lives safely between zero and one.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B031"
+            ]
+          },
+          {
+            "text": "Never trust a probability below zero or larger than one.",
+            "actions": [
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B032"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "P(Head) = 1/2",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "head"
+            ],
+            "beatId": "B028",
+            "cue": {
+              "word": "outcomes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights outcomes crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "B028",
+            "cue": {
+              "word": "outcomes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "A matte brass coin flips crisply revealing Head ",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s7-a1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "A matte brass coin flips crisply revealing Head on one side and Tail on the other.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B029",
+            "cue": {
+              "word": "total",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "One glowing emerald slot lights inside a two-slo",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s7-a2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "One glowing emerald slot lights inside a two-slot outcome tray.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B030",
+            "cue": {
+              "word": "half",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "Glowing midpoint pin snaps onto 1/2 = 0.5 on stu",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s7-a3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing midpoint pin snaps onto 1/2 = 0.5 on studio black.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "P(H)=\\frac{1}{2}",
+            "steady": true,
+            "beatId": "B030",
+            "cue": {
+              "word": "half",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as half is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B031",
+            "cue": {
+              "word": "between",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "Bounding brackets guard the closed interval from",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s7-a5",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Bounding brackets guard the closed interval from zero to one.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "0 \\le P(E) \\le 1",
+            "steady": true,
+            "beatId": "B031",
+            "cue": {
+              "word": "between",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as between is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B032",
+            "cue": {
+              "word": "larger",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "Clean check confirms valid fractions stay strict",
+              "items": [
+                "P(E) = fav/total",
+                "P(H) = 1/2",
+                "0 Impossible",
+                "1 Certain"
+              ]
+            },
+            "carryId": "m5-l-s7-a7",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean check confirms valid fractions stay strictly inside zero to one.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 12.47,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Data presentation",
+        "concept": "Data presentation",
+        "beatIds": [
+          "B033",
+          "B034",
+          "B035",
+          "B036",
+          "B037"
+        ],
+        "seconds": 27.91,
+        "focusMode": "all",
+        "background": "parallaxPlanes",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "cornerIris",
+        "transitionOut": "cornerDrift",
+        "mood": "curious",
+        "metaphor": {
+          "id": "six-panel-exhibition-gallery",
+          "why_this_visual": "Hanging six classic chart styles side by side shows each chart answers a slightly different visual question."
+        },
+        "beats": [
+          {
+            "text": "Raw columns of numbers hide patterns until you choose the right picture to display them.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B033"
+            ]
+          },
+          {
+            "text": "Bar charts compare separate categories cleanly using spaced rectangular bars.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B034"
+            ]
+          },
+          {
+            "text": "Pie charts slice one complete whole into proportional circular wedges.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B035"
+            ]
+          },
+          {
+            "text": "Histograms group continuous number ranges into touching bars with zero gaps.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B036"
+            ]
+          },
+          {
+            "text": "Frequency tables keep exact counts neatly organized in tidy columns and rows.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B037"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Choose the right picture",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "picture"
+            ],
+            "beatId": "B033",
+            "cue": {
+              "word": "picture",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights picture crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B033",
+            "cue": {
+              "word": "picture",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "Dense numeric rows dissolve smoothly into crisp ",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s8-a1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Dense numeric rows dissolve smoothly into crisp visual gallery frames.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B034",
+            "cue": {
+              "word": "categories",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "Clean vertical emerald bars rise side by side wi",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s8-a2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean vertical emerald bars rise side by side with clear spacing.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "visual",
+            "gen": "fractionbar",
+            "beatId": "B035",
+            "cue": {
+              "word": "proportional",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "cuts": 4,
+              "label": "Proportional slices"
+            },
+            "init": {
+              "cuts": 1,
+              "shaded": 0,
+              "draw": 1
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "proportional",
+                  "rule": "noun"
+                },
+                "set": {
+                  "cuts": 4,
+                  "shaded": 3,
+                  "draw": 1
+                }
+              }
+            ],
+            "carryId": "m5-l-s8-a3",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A crisp ring chart sweeps four neat proportional colour wedges.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B036",
+            "cue": {
+              "word": "continuous",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "Continuous interval bars lock flush shoulder to ",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s8-a4",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Continuous interval bars lock flush shoulder to shoulder across the axis.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B037",
+            "cue": {
+              "word": "tables",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "Clean rows pair categories cleanly alongside tal",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s8-a5",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean rows pair categories cleanly alongside tallied frequencies.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Reading trends with lines and polygons",
+        "concept": "Data presentation",
+        "step": true,
+        "beatIds": [
+          "B038",
+          "B039",
+          "B040"
+        ],
+        "seconds": 18.65,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "cornerDrift",
+        "transitionOut": "graphOrigin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "six-panel-exhibition-gallery",
+          "why_this_visual": "Hanging six classic chart styles side by side shows each chart answers a slightly different visual question."
+        },
+        "beats": [
+          {
+            "text": "Line graphs trace change over time by connecting ordered points smoothly left to right.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B038"
+            ]
+          },
+          {
+            "text": "Frequency polygons connect the midpoints across the tops of histogram bars.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B039"
+            ]
+          },
+          {
+            "text": "Match the chart to the question and the pattern jumps straight off the screen.",
+            "actions": [
+              3
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B040"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Track change over time",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "over"
+            ],
+            "beatId": "B038",
+            "cue": {
+              "word": "connecting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights connecting crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B038",
+            "cue": {
+              "word": "connecting",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "A bright emerald path climbs crisply through tim",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s9-a1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A bright emerald path climbs crisply through time-stamped milestones.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B039",
+            "cue": {
+              "word": "midpoints",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "Crisp midpoint pins wire smoothly across the rid",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s9-a2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Crisp midpoint pins wire smoothly across the ridge of a distribution.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B040",
+            "cue": {
+              "word": "pattern",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "DATA PRESENTATION",
+              "title": "All six chart gallery frames illuminate together",
+              "items": [
+                "Bar & Pie",
+                "Histogram",
+                "Freq table",
+                "Line & Polygon"
+              ]
+            },
+            "carryId": "m5-l-s9-a3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "All six chart gallery frames illuminate together cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "lightSweep",
+          "start": 12.48,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Permutation and combination",
+        "concept": "Permutation and combination",
+        "beatIds": [
+          "B041",
+          "B042",
+          "B043",
+          "B044"
+        ],
+        "seconds": 24.86,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "graphOrigin",
+        "transitionOut": "focusPin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "podium-slots-vs-team-huddle",
+          "why_this_visual": "Ranked podium medals care about order while a flat team huddle ignores order, separating nPr from nCr forever."
+        },
+        "beats": [
+          {
+            "text": "Counting arrangements fast starts with the factorial sign, an exclamation mark.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B041"
+            ]
+          },
+          {
+            "text": "Five factorial multiplies five by four by three by two by one, giving one hundred twenty.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B042"
+            ]
+          },
+          {
+            "text": "A permutation arranges objects where order strictly matters, like gold, silver, and bronze podium steps.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B043"
+            ]
+          },
+          {
+            "text": "Its formula divides n factorial by n minus r factorial.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B044"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "When order matters",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "matters"
+            ],
+            "beatId": "B041",
+            "cue": {
+              "word": "factorial",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights factorial crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B041",
+            "cue": {
+              "word": "factorial",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "A glowing five exclamation mark stamps cleanly o",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s10-a1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A glowing five exclamation mark stamps cleanly onto the stage.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B042",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "Factors cascade smoothly down multiplying up to ",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s10-a2",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Factors cascade smoothly down multiplying up to 120.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "5! = 5\\cdot4\\cdot3\\cdot2\\cdot1 = 120",
+            "steady": true,
+            "beatId": "B042",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as twenty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B043",
+            "cue": {
+              "word": "podium",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "Three ranked podium slots shift badges proving A",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s10-a4",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three ranked podium slots shift badges proving ABC differs from BAC.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B044",
+            "cue": {
+              "word": "divides",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "Clean fraction locks smoothly beside the ranked ",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s10-a5",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean fraction locks smoothly beside the ranked podium icons.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "{}_nP_r = \\frac{n!}{(n-r)!}",
+            "steady": true,
+            "beatId": "B044",
+            "cue": {
+              "word": "divides",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as divides is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Comparing permutations and combinations",
+        "concept": "Permutation and combination",
+        "step": true,
+        "beatIds": [
+          "B045",
+          "B046",
+          "B047",
+          "B048"
+        ],
+        "seconds": 25.76,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "podium-slots-vs-team-huddle",
+          "why_this_visual": "Ranked podium medals care about order while a flat team huddle ignores order, separating nPr from nCr forever."
+        },
+        "beats": [
+          {
+            "text": "A combination selects objects where order does not matter at all, like picking a team huddle.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B045"
+            ]
+          },
+          {
+            "text": "Its formula adds one extra r factorial underneath to erase duplicate orders.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B046"
+            ]
+          },
+          {
+            "text": "Always ask one calm question first: does swapping two picks create a new outcome?",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B047"
+            ]
+          },
+          {
+            "text": "With statistics, charts, probability, and counting mastered, advanced maths opens wide next.",
+            "actions": [
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B048"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Team vs Podium",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "podium"
+            ],
+            "beatId": "B045",
+            "cue": {
+              "word": "huddle",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights huddle crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "B045",
+            "cue": {
+              "word": "huddle",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "Spotlight groups identical trio members together",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s11-a1",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Spotlight groups identical trio members together showing ABC equals BAC.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B046",
+            "cue": {
+              "word": "duplicate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "An orange r! factor slips cleanly into the denom",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s11-a2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "An orange r! factor slips cleanly into the denominator cancelling repeats.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "{}_nC_r = \\frac{n!}{r!(n-r)!}",
+            "steady": true,
+            "beatId": "B046",
+            "cue": {
+              "word": "duplicate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as duplicate is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B047",
+            "cue": {
+              "word": "swapping",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "A crisp decision switch flips between Order Matt",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s11-a4",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A crisp decision switch flips between Order Matters (P) and Order Free (C).",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B048",
+            "cue": {
+              "word": "advanced",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERMUTATION AND COMBINATION",
+              "title": "Luminous closing card marks Level 5 complete and",
+              "items": [
+                "5! = 120",
+                "nPr order matters",
+                "nCr order ignored",
+                "Podium vs team"
+              ]
+            },
+            "carryId": "m5-l-s11-a5",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card marks Level 5 complete and welcomes Level 6 Advanced Maths.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "Turn data into clarity",
+        "concept": "Turn data into clarity",
+        "beatIds": [
+          "T001"
+        ],
+        "seconds": 4.86,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-5-statistics-probability-teaser-s1",
+          "why_this_visual": "Glowing scattered dots organize smoothly into clean columns."
+        },
+        "beats": [
+          {
+            "text": "Statistics turns messy real world numbers into calm, honest answers.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "T001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Data into clarity",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "clarity"
+            ],
+            "beatId": "T001",
+            "cue": {
+              "word": "honest",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights honest crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "fringedHook",
+            "beatId": "T001",
+            "cue": {
+              "word": "honest",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LEVEL 5 STATS",
+              "title": "Glowing scattered dots organize smoothly int",
+              "items": [
+                "LEVEL 5 STATS"
+              ]
+            },
+            "carryId": "m5-t-s0-a1",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing scattered dots organize smoothly into clean columns.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Turn data into clarity",
+        "concept": "Turn data into clarity",
+        "beatIds": [
+          "T002",
+          "T003",
+          "T004"
+        ],
+        "seconds": 18.65,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-5-statistics-probability-teaser-s2",
+          "why_this_visual": "Four station pills light up left to right across the frame."
+        },
+        "beats": [
+          {
+            "text": "Collect, organize, analyze, and interpret through one tidy four step loop.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T002"
+            ]
+          },
+          {
+            "text": "Find the mean by sharing evenly, so two, four, six, eight balance at five.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T003"
+            ]
+          },
+          {
+            "text": "Find the median in the exact middle seat and the mode where crowds repeat.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "T002",
+            "cue": {
+              "word": "interpret",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "4 STEP PIPELINE",
+              "title": "Four station pills light up left to right ac",
+              "items": [
+                "4 STEP PIPELINE"
+              ]
+            },
+            "carryId": "m5-t-s1-a0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Four station pills light up left to right across the frame.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "T003",
+            "cue": {
+              "word": "balance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MEAN",
+              "title": "Four blocks level cleanly at height five.",
+              "items": [
+                "MEAN"
+              ]
+            },
+            "carryId": "m5-t-s1-a1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Four blocks level cleanly at height five.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{Mean}=5",
+            "steady": true,
+            "beatId": "T003",
+            "cue": {
+              "word": "balance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as balance is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "T004",
+            "cue": {
+              "word": "crowds",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "MEDIAN & MODE",
+              "title": "Brackets spotlight center 6 and repeated twi",
+              "items": [
+                "MEDIAN & MODE"
+              ]
+            },
+            "carryId": "m5-t-s1-a3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Brackets spotlight center 6 and repeated twin 3s.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Turn data into clarity",
+        "concept": "Turn data into clarity",
+        "beatIds": [
+          "T005",
+          "T006"
+        ],
+        "seconds": 10.17,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-5-statistics-probability-teaser-s5",
+          "why_this_visual": "Span stretches 2 to 10 while gap squares average around mean."
+        },
+        "beats": [
+          {
+            "text": "Measure full span with range and average squared gaps using variance.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T005"
+            ]
+          },
+          {
+            "text": "Two datasets with identical means can have wildly different scatter.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "T005",
+            "cue": {
+              "word": "variance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "RANGE & VARIANCE",
+              "title": "Span stretches 2 to 10 while gap squares ave",
+              "items": [
+                "RANGE & VARIANCE"
+              ]
+            },
+            "carryId": "m5-t-s2-a0",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Span stretches 2 to 10 while gap squares average around mean.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\sigma^2=\\frac{\\sum(x-\\mu)^2}{N}",
+            "steady": true,
+            "beatId": "T005",
+            "cue": {
+              "word": "variance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as variance is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "T006",
+            "cue": {
+              "word": "scatter",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "WHY SPREAD MATTERS",
+              "title": "Clustered vs scattered sets stand cleanly si",
+              "items": [
+                "WHY SPREAD MATTERS"
+              ]
+            },
+            "carryId": "m5-t-s2-a2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clustered vs scattered sets stand cleanly side by side.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Turn data into clarity",
+        "concept": "Turn data into clarity",
+        "beatIds": [
+          "T007",
+          "T008"
+        ],
+        "seconds": 11.07,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-5-statistics-probability-teaser-s7",
+          "why_this_visual": "Gauge pins 0 Impossible, 1/2 Even, and 1 Certain."
+        },
+        "beats": [
+          {
+            "text": "Slide likelihood cleanly along a probability scale from zero to one.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T007"
+            ]
+          },
+          {
+            "text": "Toss a fair coin and land right on one half for heads.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "T007",
+            "cue": {
+              "word": "scale",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "PROBABILITY",
+              "title": "Gauge pins 0 Impossible, 1/2 Even, and 1 Cer",
+              "items": [
+                "PROBABILITY"
+              ]
+            },
+            "carryId": "m5-t-s3-a0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Gauge pins 0 Impossible, 1/2 Even, and 1 Certain.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "T008",
+            "cue": {
+              "word": "coin",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "FAIR COIN",
+              "title": "Flipping brass coin locks P(H) = 1/2 cleanly",
+              "items": [
+                "FAIR COIN"
+              ]
+            },
+            "carryId": "m5-t-s3-a1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Flipping brass coin locks P(H) = 1/2 cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "P(H)=1/2",
+            "steady": true,
+            "beatId": "T008",
+            "cue": {
+              "word": "coin",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as coin is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 5.81,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Turn data into clarity",
+        "concept": "Turn data into clarity",
+        "beatIds": [
+          "T009",
+          "T010"
+        ],
+        "seconds": 11.97,
+        "focusMode": "all",
+        "background": "parallaxPlanes",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-5-statistics-probability-teaser-s9",
+          "why_this_visual": "Six gallery chart cards fan neatly into view."
+        },
+        "beats": [
+          {
+            "text": "Pick from six crisp charts: bar, pie, histogram, table, line, or polygon.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
+          },
+          {
+            "text": "Match every chart directly to the question you want your audience to see.",
+            "actions": [
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T010"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "T009",
+            "cue": {
+              "word": "charts",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "DATA DISPLAY",
+              "title": "Six gallery chart cards fan neatly into view",
+              "items": [
+                "DATA DISPLAY"
+              ]
+            },
+            "carryId": "m5-t-s4-a0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Six gallery chart cards fan neatly into view.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "donutWipe",
+            "beatId": "T010",
+            "cue": {
+              "word": "question",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "VISUAL STORY",
+              "title": "Crisp pie and bar pairs sweep into harmony.",
+              "items": [
+                "VISUAL STORY"
+              ]
+            },
+            "carryId": "m5-t-s4-a1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Crisp pie and bar pairs sweep into harmony.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Turn data into clarity",
+        "concept": "Turn data into clarity",
+        "beatIds": [
+          "T011",
+          "T012",
+          "T013",
+          "T014",
+          "T015",
+          "T016"
+        ],
+        "seconds": 31.41,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emeraldSlate",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-5-statistics-probability-teaser-s11",
+          "why_this_visual": "Factorial strip multiplies rapidly to 120."
+        },
+        "beats": [
+          {
+            "text": "Multiply downward for factorials, so five factorial equals one hundred twenty.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T011"
+            ]
+          },
+          {
+            "text": "Use permutations when podium order matters, combinations when picking a team.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T012"
+            ]
+          },
+          {
+            "text": "One quick question separates every counting problem before you compute.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T013"
+            ]
+          },
+          {
+            "text": "Six clear lessons bridge everyday data straight into advanced calculus.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T014"
+            ]
+          },
+          {
+            "text": "Read charts critically, spot real patterns, and estimate odds with ease.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T015"
+            ]
+          },
+          {
+            "text": "Step inside Level five and let the numbers tell their true story.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "T011",
+            "cue": {
+              "word": "factorials",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "FACTORIALS",
+              "title": "Factorial strip multiplies rapidly to 120.",
+              "items": [
+                "FACTORIALS"
+              ]
+            },
+            "carryId": "m5-t-s5-a0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Factorial strip multiplies rapidly to 120.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "5!=120",
+            "steady": true,
+            "beatId": "T011",
+            "cue": {
+              "word": "factorials",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as factorials is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "T012",
+            "cue": {
+              "word": "podium",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "nPr vs nCr",
+              "title": "Ranked podium contrasts neatly beside a flat",
+              "items": [
+                "nPr vs nCr"
+              ]
+            },
+            "carryId": "m5-t-s5-a2",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Ranked podium contrasts neatly beside a flat team huddle.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "T013",
+            "cue": {
+              "word": "separates",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "COUNTING KEY",
+              "title": "Order switch toggles cleanly between P and C",
+              "items": [
+                "COUNTING KEY"
+              ]
+            },
+            "carryId": "m5-t-s5-a3",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Order switch toggles cleanly between P and C.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "T014",
+            "cue": {
+              "word": "calculus",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "6 CORE LESSONS",
+              "title": "Six glowing Level 5 cards bloom upward.",
+              "items": [
+                "6 CORE LESSONS"
+              ]
+            },
+            "carryId": "m5-t-s5-a4",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Six glowing Level 5 cards bloom upward.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "T015",
+            "cue": {
+              "word": "patterns",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LEVEL 5 SKILLS",
+              "title": "Connected insight web links odds, averages, ",
+              "items": [
+                "LEVEL 5 SKILLS"
+              ]
+            },
+            "carryId": "m5-t-s5-a5",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Connected insight web links odds, averages, and visuals.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Let the numbers speak",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "speak"
+            ],
+            "beatId": "T016",
+            "cue": {
+              "word": "story",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights story crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T016",
+            "cue": {
+              "word": "story",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "START LEVEL 5",
+              "title": "Luminous closing card invites learners into ",
+              "items": [
+                "START LEVEL 5"
+              ]
+            },
+            "carryId": "m5-t-s5-a7",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card invites learners into Level 5.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 26.15,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#34D399",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ]
+  }
+}
