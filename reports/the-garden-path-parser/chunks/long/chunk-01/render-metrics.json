@@ -20,10 +20,10 @@
     "long": {
       "fish": {
         "provider": "fish",
-        "cacheHits": 0,
-        "apiCalls": 8,
+        "cacheHits": 8,
+        "apiCalls": 0,
         "retries": 0,
-        "chunks": 8,
+        "chunks": 0,
         "errors": []
       },
       "gemini": {
@@ -38,5 +38,5 @@
     }
   },
   "gateInfo": {},
-  "renderMinutes": 3.39
+  "renderMinutes": 2.47
 }
