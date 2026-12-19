@@ -55,7 +55,28 @@
       "takeaway": "One continuous offline music bed verified by check-audio-continuity, never hard-muted."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "009be678147189d564c55706396b627dbcf33b0323a1dcc41c5701652ae4ea0c",
+      "draftRun": "50526296517",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50526296517 verified on 8a8477e (dur=530.167s, contrast min=67.0, edge=99.5, 0 blur fails, continuity ok=true, lufs=-14.16); visual inspection of 80-tile contact-sheet.png passed."
+    },
+    "teaser": {
+      "lessonSha256": "009be678147189d564c55706396b627dbcf33b0323a1dcc41c5701652ae4ea0c",
+      "draftRun": "50515928269",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "Draft 50515928269 verified (dur=107.233s, contrast min=69.0, edge=109.68, 0 blur fails, continuity ok=true, lufs=-14.16); chunk REVIEW.json & contact sheet already committed."
+    }
+  },
   "stage": "script_done_blueprint_pending",
   "decisions": [
     "Voice set to adrian: Adrian provides a calm, steady baritone ideal for introducing algebraic symbols, equation balancing, quadratics, exponents, and logarithms.",

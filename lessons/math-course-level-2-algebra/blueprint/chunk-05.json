@@ -61,7 +61,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "New concept: Factorization introduces blueprint grid rectangle reassembly."
@@ -203,7 +203,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -345,7 +345,7 @@
       ],
       "wowFactor": "Physical traySlide metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "scene_change",
         "reason": "Work through common-factor extraction and quadratic pair hunting."
@@ -487,7 +487,7 @@
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -629,7 +629,7 @@
       ],
       "wowFactor": "Physical nodeWiring metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -728,7 +728,7 @@
       "recipe": "gridExpansion",
       "focusMoment": null,
       "visuals": {
-        "description": "Paired clue badges flash ×6 and +5 side by side above the grid.",
+        "description": "Paired clue badges flash \u00d76 and +5 side by side above the grid.",
         "drawOrder": [
           "dynamic background stage",
           "primary visual anchor",
@@ -766,12 +766,12 @@
         {
           "word": "multiply",
           "rule": "noun",
-          "visual": "Paired clue badges flash ×6 and +5 side by side above the grid."
+          "visual": "Paired clue badges flash \u00d76 and +5 side by side above the grid."
         }
       ],
       "wowFactor": "Physical gridExpansion metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -788,7 +788,7 @@
       },
       "plan": {
         "compositionStart": "Previous stage holds cleanly ready for the next cue.",
-        "compositionEnd": "Paired clue badges flash ×6 and +5 side by side above the grid.",
+        "compositionEnd": "Paired clue badges flash \u00d76 and +5 side by side above the grid.",
         "elements": [
           {
             "id": "hero-b038",
@@ -913,7 +913,7 @@
       ],
       "wowFactor": "Physical cursorConfirm metaphor lets learners see Factorization in action.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
@@ -1063,7 +1063,7 @@
       ],
       "wowFactor": "Physical luminousTag metaphor lets learners see Factorization in action.",
       "complexity": "high",
-      "status": "planned",
+      "status": "verified",
       "boundary": {
         "type": "continuation",
         "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
