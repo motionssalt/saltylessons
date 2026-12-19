@@ -79,3 +79,10 @@ class TestOrdinaryWordsNotSplit(unittest.TestCase):
         import align
         words = [w for w, _, _ in align.expand_asr([(" 12", 0, .5), (" divided", .5, 1), (" by", 1, 1.2), (" 3.", 1.2, 1.6)])]
         self.assertEqual(words, ["twelve", " divided", " by", "three"])
+
+
+class TestSpelledAcronyms(unittest.TestCase):
+    def test_hcf_lcm_expand_to_letters(self):
+        import align
+        words = [w for w, _, _ in align.expand_asr([(" the", 0, .2), (" HCF.", .2, .8), (" LCM", .8, 1.4)])]
+        self.assertEqual(words, [" the", "h", "c", "f", "l", "c", "m"])

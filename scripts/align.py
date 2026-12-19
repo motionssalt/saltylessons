@@ -44,6 +44,8 @@ _ALG = re.compile(r"^([+\-\u2212\u2013])?(\d{1,4})([xyabcmnz])([\u00b2\u00b3])?$
 _POW = re.compile(r"^([xyabcmnz])([\u00b2\u00b3])$", re.I)
 _ALG_TOKENS = {
     "gcf": ["g", "c", "f"],
+    "hcf": ["h", "c", "f"],
+    "lcm": ["l", "c", "m"],
     "ac": ["a", "c"],
     "xy": ["x", "y"],
     "ax": ["a", "x"],
