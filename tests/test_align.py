@@ -86,3 +86,16 @@ class TestSpelledAcronyms(unittest.TestCase):
         import align
         words = [w for w, _, _ in align.expand_asr([(" the", 0, .2), (" HCF.", .2, .8), (" LCM", .8, 1.4)])]
         self.assertEqual(words, [" the", "h", "c", "f", "l", "c", "m"])
+
+
+class TestUnitAbbreviations(unittest.TestCase):
+    def test_metric_units_expand_to_spoken_words(self):
+        import align
+        words = align.script_words("Length counts edges in centimeters. Area counts flat squares in square centimeters.")
+        asr = align.expand_asr([
+            (" Length", 0.0, 0.4), (" counts", 0.4, 0.7), (" edges", 0.7, 1.0),
+            (" in", 1.0, 1.1), (" cm.", 1.1, 1.5), (" Area", 1.6, 1.9),
+            (" counts", 1.9, 2.2), (" flat", 2.2, 2.5), (" squares", 2.5, 2.9),
+            (" in", 2.9, 3.0), (" cm2.", 3.0, 3.6),
+        ])
+        self.assertEqual(align.match_ratio(align.map_asr_to_script(words, asr, 3.8)), 1.0)

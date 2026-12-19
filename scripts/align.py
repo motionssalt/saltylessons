@@ -54,6 +54,23 @@ _ALG_TOKENS = {
     "by": ["b", "y"],
     "ab": ["a", "b"],
 }
+_UNIT_TOKENS = {
+    "cm": ["centimeters"],
+    "cm2": ["square", "centimeters"],
+    "cm\u00b2": ["square", "centimeters"],
+    "cm3": ["cubic", "centimeters"],
+    "cm\u00b3": ["cubic", "centimeters"],
+    "mm": ["millimeters"],
+    "mm2": ["square", "millimeters"],
+    "mm\u00b2": ["square", "millimeters"],
+    "km": ["kilometers"],
+    "km2": ["square", "kilometers"],
+    "km\u00b2": ["square", "kilometers"],
+    "m2": ["square", "meters"],
+    "m\u00b2": ["square", "meters"],
+    "m3": ["cubic", "meters"],
+    "m\u00b3": ["cubic", "meters"],
+}
 
 
 def _split_timed(words: list[str], st: float, en: float):
@@ -128,6 +145,10 @@ def expand_asr(asr):
         tok_exp = _ALG_TOKENS.get(raw.lower())
         if tok_exp and (raw.isupper() or raw.lower() in ("gcf", "xy", "ax", "bx")):  # lowercase "by", "ay", "ab", "ac" are ordinary words
             out.extend(_split_timed(tok_exp, st, en))
+            continue
+        unit_exp = _UNIT_TOKENS.get(raw.lower())
+        if unit_exp:
+            out.extend(_split_timed(unit_exp, st, en))
             continue
         m = _NUM.match(raw)
         if m:

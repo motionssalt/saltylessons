@@ -275,9 +275,31 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
                   <text x={-cw / 2 + 44} y={-ch / 2 + 57} textAnchor="middle" fill={isHero ? '#FFFFFF' : inkCol()} fontFamily={FONTS.mono} fontSize={28} fontWeight="600">
                     {i + 1}
                   </text>
-                  <text x={0} y={14} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.sans} fontSize={32} fontWeight="700">
-                    {it}
-                  </text>
+                  {(() => {
+                    const str = String(it ?? '');
+                    const words = str.split(/\s+/).filter(Boolean);
+                    if (str.length > 10 && words.length >= 2) {
+                      const cut = Math.ceil(words.length / 2);
+                      const l1 = words.slice(0, cut).join(' ');
+                      const l2 = words.slice(cut).join(' ');
+                      const fs = Math.max(28, fitRecipeText(30, l1.length >= l2.length ? l1 : l2, cw - 24, 0.52));
+                      return (
+                        <>
+                          <text x={0} y={0} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.sans} fontSize={fs} fontWeight="700">
+                            {l1}
+                          </text>
+                          <text x={0} y={fs + 4} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.sans} fontSize={fs} fontWeight="700">
+                            {l2}
+                          </text>
+                        </>
+                      );
+                    }
+                    return (
+                      <text x={0} y={14} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.sans} fontSize={Math.max(28, fitRecipeText(32, str, cw - 24, 0.52))} fontWeight="700">
+                        {str}
+                      </text>
+                    );
+                  })()}
                   <line x1={-cw / 2 + 28} y1={ch / 2 - 64} x2={cw / 2 - 28} y2={ch / 2 - 64} stroke={theme.line} strokeWidth={6} strokeLinecap="round" />
                   <line x1={-cw / 2 + 28} y1={ch / 2 - 40} x2={cw / 2 - 70} y2={ch / 2 - 40} stroke={isHero ? color : theme.line} strokeWidth={6} strokeLinecap="round" />
                 </SoftCard>
@@ -417,8 +439,9 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
       const isDark = u >= 0.45;
       return (
         <g>
-          <rect x={cx - 480} y={cy - 200} width={960} height={400} rx={32} fill={isDark ? '#111114' : '#FFFFFF'} stroke={isDark ? color : cardStroke()} strokeWidth={3} />
-          <text x={cx} y={cy + 18} textAnchor="middle" fill={isDark ? '#FAFAFA' : '#151517'} fontFamily={FONTS.display} fontSize={58} fontWeight="700">
+          <rect x={cx - 480} y={cy - 200} width={960} height={400} rx={32} fill={isDark ? '#111114' : '#FFFFFF'} stroke={isDark ? color : '#151517'} strokeWidth={5} />
+          <rect x={cx - 120} y={cy - 156} width={240} height={10} rx={5} fill={color} />
+          <text x={cx} y={cy + 18} textAnchor="middle" fill={isDark ? '#FAFAFA' : '#151517'} fontFamily={FONTS.display} fontSize={fitRecipeText(58, title, 860)} fontWeight="700">
             {title}
           </text>
           <text x={cx} y={cy + 88} textAnchor="middle" fill={color} fontFamily={FONTS.mono} fontSize={28} fontWeight="600">
@@ -912,14 +935,14 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
             const px = cx + Math.cos(ang) * rad;
             const py = cy + Math.sin(ang) * rad * 0.65;
             return (
-              <g key={i} opacity={clamp(1 - u * 0.9)}>
-                <SoftCard x={px - 52} y={py - 36} w={104} h={72} rx={16} stroke={i % 2 ? color : color2} strokeWidth={3.5} shadow={false} />
+              <g key={i} opacity={Math.max(0.85, clamp(1 - u * 0.65))} transform={`translate(${px} ${py}) scale(${Math.max(0.45, 1 - u * 0.45)})`}>
+                <SoftCard x={-52} y={-36} w={104} h={72} rx={16} fill={theme.isLight ? '#151517' : '#FAFAFA'} stroke={i % 2 ? color : color2} strokeWidth={4.5} shadow={false} />
               </g>
             );
           })}
-          <g transform={`translate(${cx} ${cy}) scale(${0.5 + 0.5 * eo})`} opacity={Math.max(0.65, clamp((u - 0.08) / 0.26))}>
-            <circle r={76} fill={color} />
-            <text y={12} textAnchor="middle" fill="#FFFFFF" fontFamily={FONTS.sans} fontSize={36} fontWeight="700">
+          <g transform={`translate(${cx} ${cy}) scale(${0.65 + 0.35 * eo})`} opacity={Math.max(0.92, clamp((u - 0.04) / 0.22))}>
+            <circle r={96} fill="#151517" stroke={color} strokeWidth={6} />
+            <text y={11} textAnchor="middle" fill="#FAFAFA" fontFamily={FONTS.sans} fontSize={Math.max(28, fitRecipeText(34, label, 168, 0.54))} fontWeight="700">
               {label}
             </text>
           </g>
@@ -929,15 +952,21 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
 
     // 34. Plate pivot: lifted card with trailing soft shadow and gentle yaw
     case 'platePivot': {
-      const tilt = Math.sin(u * Math.PI) * 11;
-      const lift = eo * 26;
+      const tilt = Math.sin(u * Math.PI) * 9;
+      const lift = eo * 22;
+      const plateFill = theme.isLight ? '#151517' : '#FAFAFA';
+      const plateInk = theme.isLight ? '#FAFAFA' : '#151517';
       return (
         <g>
-          <rect x={cx - 280} y={cy - 115 + lift * 0.9} width={560} height={240} rx={30} fill="rgba(21,21,23,0.18)" />
+          <rect x={cx - 288} y={cy - 102 + lift * 0.75} width={596} height={248} rx={32} fill={color} opacity={0.92} />
           <g transform={`translate(${cx} ${cy - lift}) rotate(${tilt})`}>
-            <SoftCard x={-280} y={-120} w={560} h={240} rx={30} stroke={color} strokeWidth={3.5} shadow={false}>
-              <text y={14} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.display} fontSize={50} fontWeight="700">
+            <SoftCard x={-298} y={-124} w={596} h={248} rx={30} fill={plateFill} stroke={plateInk} strokeWidth={5} shadow={false}>
+              <rect x={-100} y={-86} width={200} height={8} rx={4} fill={color} />
+              <text y={10} textAnchor="middle" fill={plateInk} fontFamily={FONTS.display} fontSize={fitRecipeText(58, title, 520)} fontWeight="700">
                 {title}
+              </text>
+              <text y={68} textAnchor="middle" fill={color} fontFamily={FONTS.mono} fontSize={Math.max(28, fitRecipeText(28, label.toUpperCase(), 500, 0.58))} fontWeight="600" letterSpacing="4">
+                {label.toUpperCase()}
               </text>
             </SoftCard>
           </g>
@@ -952,11 +981,11 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
         <g>
           <polygon
             points={`${cx - 340 + skew},${cy - 140} ${cx + 340 - skew},${cy - 140} ${cx + 420},${cy + 150} ${cx - 420},${cy + 150}`}
-            fill={theme.surface2}
-            stroke={color2}
-            strokeWidth={3}
+            fill={theme.isLight ? '#151517' : '#FAFAFA'}
+            stroke={color}
+            strokeWidth={5}
           />
-          <text x={cx} y={cy + 20} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.sans} fontSize={44} fontWeight="700">
+          <text x={cx} y={cy + 20} textAnchor="middle" fill={theme.isLight ? '#FAFAFA' : '#151517'} fontFamily={FONTS.sans} fontSize={fitRecipeText(48, title, 640)} fontWeight="700">
             {title}
           </text>
         </g>
@@ -970,8 +999,9 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
       const back = cos < 0;
       return (
         <g transform={`translate(${cx} ${cy}) scale(${sx} 1)`}>
-          <SoftCard x={-280} y={-120} w={560} h={240} rx={30} fill={back ? '#111114' : cardBg()} stroke={back ? color : color2} strokeWidth={3.5}>
-            <text y={16} textAnchor="middle" fill={back ? '#FAFAFA' : inkCol()} fontFamily={FONTS.display} fontSize={50} fontWeight="700">
+          <SoftCard x={-290} y={-124} w={580} h={248} rx={30} fill={back ? '#111114' : cardBg()} stroke={back ? color : '#151517'} strokeWidth={5} shadow={false}>
+            <rect x={-90} y={-86} width={180} height={8} rx={4} fill={color} />
+            <text y={18} textAnchor="middle" fill={back ? '#FAFAFA' : inkCol()} fontFamily={FONTS.display} fontSize={fitRecipeText(54, back ? label : title, 510)} fontWeight="700">
               {back ? label : title}
             </text>
           </SoftCard>
