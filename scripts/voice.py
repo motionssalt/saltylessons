@@ -900,7 +900,31 @@ def generate(data: list, folder: Path, voice: str = FISH_DEFAULT_VOICE, model: s
                 if str(cached_wav) in OFFLINE_WORDS:
                     words, source = OFFLINE_WORDS[str(cached_wav)], "offline"
                 else:
-                    words, source = alignmod.align_beat(local_wav, text, length)
+                    try:
+                        words, source = alignmod.align_beat(local_wav, text, length)
+                    except RuntimeError as align_err:
+                        if "matched only" in str(align_err) and Path(cached_wav).exists():
+                            try:
+                                Path(cached_wav).unlink()
+                            except OSError:
+                                pass
+                            print(f"VOICE-RETRY: alignment failed ({align_err}); evicted cached WAV and retrying TTS once", file=sys.stderr)
+                            cached_wav, length, islands, prov_tag = provider.synthesize_beat(
+                                text,
+                                voice=beat_voice,
+                                style=style,
+                                delivery=delivery,
+                                model=beat_model,
+                                custom_tags=beat.get("fishTags"),
+                                add_break=(delivery == "pre_reveal"),
+                            )
+                            shutil.copyfile(cached_wav, local_wav)
+                            words, source = alignmod.align_beat(local_wav, text, length)
+                            assets[-1] = {"path": str(local_wav), "time": t}
+                            providers[-1] = prov_tag
+                            subtitles[-1] = {"start": round(t, 3), "end": round(t + length, 3), "text": text}
+                        else:
+                            raise
                 sources.add(source)
                 beat_t[n], beat_w[n] = t, words
                 for w in words:
