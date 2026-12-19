@@ -175,3 +175,41 @@ jobs:
           done
           [ "$ok" = 1 ] || { echo "::error title=release failed::gh release create failed 3 times"; exit 1; }
           echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
+  evidence:
+    needs: render
+    if: needs.render.outputs.chunk != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: lesson-render
+          path: out
+      - name: Commit chunk preview evidence
+        env:
+          LESSON: ${{ needs.render.outputs.lesson }}
+          CHUNK: ${{ needs.render.outputs.chunk }}
+        run: |
+          set -euo pipefail
+          find out -maxdepth 2 | head -60
+          for mp4 in out/*.mp4; do
+            [ -e "$mp4" ] || continue
+            fmt=$(basename "$mp4" .mp4); fmt=${fmt#${LESSON}-}
+            case "$fmt" in teaser*) f=teaser;; *) f=long;; esac
+            dir="reports/${LESSON}/chunks/${f}/${CHUNK}"
+            mkdir -p "$dir"
+            cp "$mp4" "$dir/preview.mp4"
+            for d in out/beats-${LESSON}-*; do [ -d "$d" ] && cp "$d"/*.jpg "$dir"/ 2>/dev/null || true; done
+            echo "$GITHUB_RUN_ID" > "$dir/draft-run.txt"
+            [ -f out/render-metrics.json ] && cp out/render-metrics.json "$dir/render-metrics.json" || true
+          done
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports
+          git commit -m "Chunk preview evidence: ${LESSON} ${CHUNK} (run ${GITHUB_RUN_ID})"
+          for try in 1 2 3 4; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
