@@ -619,7 +619,7 @@
         "id": "C5",
         "title": "Docs and site prompt",
         "status": "in_progress",
-        "notes": "Authenticated preview generation verified in Actions 50423278222; browser-side token behavior verified with fixtures. Production untouched while teaching proof pipeline is incomplete."
+        "notes": "Prompt, four-field form behavior and authenticated generation verified. Production deployment of the unified commit is tracked in run 50425108777."
       },
       {
         "id": "C6",
@@ -629,10 +629,15 @@
       }
     ],
     "decisions": [
-      "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials."
+      "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials.",
+      "Integrated the separately pushed round-6 history on main; retain its chunk format so no existing proof checkpoint needs migration."
     ],
     "render_minutes_so_far": 2,
     "last_updated": "2026-12-19T01:11:53Z",
-    "next_step": "Implement the paper-hinge and notch scenes, render and review the symmetry chunks via workflow, then author/build/render the garden-path chunks; greenlight production after both proofs pass."
+    "next_step": "Implement the symmetry scene source and complete the garden-path blueprint and scene source before narrated chunk previews. Do not start paid or generative media work without explicit confirmation.",
+    "blockers": [
+      "Proof lessons lack complete scene source and verified preview evidence; no final releases can be produced from the current source.",
+      "New Fish Audio narration and media generation were not started without explicit confirmation."
+    ]
   }
 }

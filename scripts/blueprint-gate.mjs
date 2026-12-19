@@ -43,6 +43,7 @@ const CAMERA_NARRATION_RE =
 const SPATIAL_3D_RE =
   /\b(3d|three[- ]dimensional|volume|cross[- ]section|slice\s+(?:through|the)|cone|sphere|cube|torus|paraboloid|saddle|prism|surface\s+in\s+space|in\s+space|eigenvector|eigenvalue|rotate\s+in\s+space|tilted\s+plane)\b/i;
 
+const ROUND_5_BLUEPRINT_SLUGS = new Set(["eigen-directions", "simile-metaphor-spark", "factorization-from-scratch"]);
 const SCHEMA_PATH = new URL('../lessons/blueprint.schema.json', import.meta.url);
 const blueprintSchema = JSON.parse(readFileSync(SCHEMA_PATH, 'utf8'));
 const validateBpSchema = new Ajv({ allErrors: true, strictRequired: false }).compile(blueprintSchema);
@@ -470,6 +471,11 @@ export function blueprintGate(
     const mdText = readFileSync(p.md, 'utf8');
     const rawJson = readFileSync(p.json, 'utf8');
     const bp = JSON.parse(rawJson);
+    const legacy = PRE_ROUND_5_LEGACY_SLUGS.has(slug) || ROUND_5_BLUEPRINT_SLUGS.has(slug);
+    if (!legacy && (bp?.version !== 2 || (lesson && lesson.blueprintVersion !== 2))) {
+      errors.push(`${fmt}: new lessons require blueprint version 2 and reviewed chunks`);
+      continue;
+    }
     if (bp.version === 2 || lesson?.blueprintVersion >= 2) {
       try {
         const result = assembleChunks(baseDir, slug, fmt);
@@ -482,6 +488,7 @@ export function blueprintGate(
     }
     const bpRes = validateBlueprint(bp, mdText, { format: fmt });
     errors.push(...bpRes.errors);
+    if (bpRes.errors.length) continue;
 
     if (stage === 'build' || stage === 'final') {
       const statusRes = checkBuildStatuses(bp, { requireComplete: stage === 'final' });

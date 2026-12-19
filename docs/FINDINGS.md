@@ -521,3 +521,5 @@ Reviewed the second chunk against the first: the tip marks repeat without promis
 ### 2026-12-19 — Unified Round 6 integration
 
 - Found the separately pushed `round-6` branch, including a verified showcase, complete blueprint gate and a cold-resumed real lesson plan. Merged its history to keep the original per-chunk checkpoints and chose its format as canonical, removing the duplicate prototype. Preserved newer main work and all findings. Our initial no-media CI run failed with `spawnSync ffmpeg ENOENT` because the existing blur test requires FFmpeg; the validation job now installs it when missing.
+
+- Integrated and pushed `a45e3fd`. Local source validation: 107 unit tests passed, existing lesson schemas passed, and the full-history symmetry gate passed (2 reviewed chunks, 16 beats). Closed the v1 fallback for new lessons; older slugs retain compatibility. No new proof-narration render started in this session; complete both lesson sources before rendering.
