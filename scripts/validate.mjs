@@ -80,7 +80,14 @@ export function validateLesson(lesson, slug) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   for (const slug of readdirSync('lessons', { withFileTypes: true }).filter((e) => e.isDirectory() && e.name !== 'smoke').map((e) => e.name)) {
-    validateLesson(JSON.parse(readFileSync(`lessons/${slug}/lesson.json`, 'utf8')), slug);
+    const root = `lessons/${slug}`;
+    if (!existsSync(`${root}/lesson.json`) && existsSync(`${root}/SCRIPT.md`) && existsSync(`${root}/blueprint/CHUNKS.json`)) {
+      const plan = JSON.parse(readFileSync(`${root}/blueprint/CHUNKS.json`, 'utf8'));
+      if (plan.metadata?.version !== 2 || plan.metadata.slug !== slug || !plan.chunks?.length) throw Error(`Invalid authoring checkpoint: ${slug}`);
+      console.log(`Draft blueprint checkpoint (no lesson.json): ${slug}`);
+      continue;
+    }
+    validateLesson(JSON.parse(readFileSync(`${root}/lesson.json`, 'utf8')), slug);
     console.log(`Validated ${slug}`);
   }
 }
