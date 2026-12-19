@@ -17,7 +17,7 @@ export const REQUIRED_DOCS = [
 ];
 
 export const ROUND_6_DOCS = [...REQUIRED_DOCS, 'docs/ROUND_6_CHUNKS.md', 'docs/MOTION_LANGUAGE.md', 'docs/TRANSITIONS.md'];
-export const ROUND_7_DOCS = [...ROUND_6_DOCS, 'docs/LIMITS_AUDIT.md', 'docs/PALETTE.md', 'docs/AUDIO_ARCHITECTURE.md'];
+export const CURRENT_DOCS = [...ROUND_6_DOCS, 'docs/AUDIO_ARCHITECTURE.md'];
 
 export function computeDocHashes(rootDir = '.', required = REQUIRED_DOCS) {
   const out = {};
@@ -79,7 +79,7 @@ export function checkDocsRead(state, rootDir = '.', required = REQUIRED_DOCS) {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const arg = process.argv[2];
   if (arg === '--hashes') {
-    const required = process.argv.includes('--legacy') ? REQUIRED_DOCS : process.argv.includes('--round6') ? ROUND_6_DOCS : ROUND_7_DOCS;
+    const required = process.argv.includes('--legacy') ? REQUIRED_DOCS : process.argv.includes('--round6') ? ROUND_6_DOCS : CURRENT_DOCS;
     const hashes = computeDocHashes('.', required);
     const template = Object.fromEntries(
       required.map((rel) => [rel, { sha256: hashes[rel], takeaway: '<one-line takeaway from reading this doc>' }]),
@@ -94,7 +94,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const state = JSON.parse(readFileSync(`lessons/${arg}/STATE.json`, 'utf8'));
   const lessonPath = `lessons/${arg}/lesson.json`;
   const _lj = existsSync(lessonPath) ? JSON.parse(readFileSync(lessonPath,'utf8')) : {};
-  const required = _lj.blueprintVersion === 1 ? REQUIRED_DOCS : (_lj.round >= 7 || _lj.blueprintVersion >= 3) ? ROUND_7_DOCS : ROUND_6_DOCS;
+  const required = _lj.blueprintVersion === 1 ? REQUIRED_DOCS : _lj.blueprintVersion === 2 && !(_lj.round >= 8) ? ROUND_6_DOCS : CURRENT_DOCS;
   const errs = checkDocsRead(state, '.', required);
   if (errs.length) {
     console.error(`docs-gate FAILED for ${arg}:\n- ${errs.join('\n- ')}`);

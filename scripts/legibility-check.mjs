@@ -150,7 +150,7 @@ export function auditSvgMarkup(markup, ctxLabel = '') {
         if (Number.isFinite(swNum) && swNum > 0) {
           const effSw = swNum * scale;
           // PenTip ring / tiny decorative window line check avoided by data-role="accent"; real strokes must be >= 3px (allow subtle 2.5px in small inset math lines)
-          if (effSw < FLOORS.minGraphStroke - 0.25 && swNum > 0.2 && !tag.includes('defs')) {
+          if (effSw < FLOORS.minGraphStroke - 0.25 && swNum > 0.2) {
             errors.push(`${ctxLabel}: ${tag} stroke effective width ${effSw.toFixed(2)}px < ${FLOORS.minGraphStroke}px (raw=${swNum}, scale=${scale.toFixed(2)})`);
           }
         }

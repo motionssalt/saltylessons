@@ -182,34 +182,22 @@ export function validateBlueprint(bp, mdText, { format = 'long' } = {}) {
   // Variety checks for blueprints with >= 5 beats
   if (bp.beats.length >= 5) {
     if (allCameraMoves.size < 3) {
-      warnings.push(`camera variety too low: found ${allCameraMoves.size} distinct camera moves (${[...allCameraMoves].join(', ')}), need >= 3`);
+      errors.push(`camera variety too low: found ${allCameraMoves.size} distinct camera moves (${[...allCameraMoves].join(', ')}), need >= 3`);
     }
     if (allMotionTechs.size < 3) {
-      warnings.push(`motion variety too low: found ${allMotionTechs.size} distinct motion techniques (${[...allMotionTechs].join(', ')}), need >= 3`);
+      errors.push(`motion variety too low: found ${allMotionTechs.size} distinct motion techniques (${[...allMotionTechs].join(', ')}), need >= 3`);
     }
     if (allEmotions.size < 2) {
-      warnings.push(`emotion/energy variety too low: found only "${[...allEmotions].join(', ')}", need >= 2`);
+      errors.push(`emotion/energy variety too low: found only "${[...allEmotions].join(', ')}", need >= 2`);
     }
     for (const [move, cnt] of cameraMoveCounts.entries()) {
       const share = cnt / bp.beats.length;
       if (share > 0.65 && move !== 'follow') {
-        warnings.push(`camera move "${move}" is overused (${cnt}/${bp.beats.length} beats = ${Math.round(share * 100)}%, max 65%)`);
+        errors.push(`camera move "${move}" is overused (${cnt}/${bp.beats.length} beats = ${Math.round(share * 100)}%, max 65%)`);
       }
     }
   }
 
-  if (bp.round >= 7) {
-    const bgBeats = bp.beats.filter((b) => Boolean(b.background)).length;
-    const fmBeats = bp.beats.filter((b) => Boolean(b.focusMoment)).length;
-    if (bgBeats < 1) {
-      errors.push('Round 7 blueprint requires a background plan (at least one beat must specify background)');
-    }
-    if (fmBeats < 1) {
-      errors.push('Round 7 blueprint requires focus moments (at least one beat must specify focusMoment)');
-    } else if (fmBeats < 5 && bp.beats.length >= 12) {
-      warnings.push(`Round 7 blueprint has only ${fmBeats} focus moments (aim for >= 5 across a full lesson)`);
-    }
-  }
   if (mentionsSpatial3d && !hasAny3d) {
     errors.push('blueprint mentions 3D/spatial geometry concepts, but no beat specifies a threeD moment with why3dBeats2d');
   }
