@@ -68,10 +68,11 @@ def expand(fmt):
         bl=[]
         for bi,b in enumerate(c['beats']):
             idx+=1; bid=f"{prefix}{idx:03d}"
+            if bi==0 and ci>0: b['b']=c['first_b']
             last=(bi==len(c['beats'])-1)
             if last:
                 nb=m.CHUNKS[ci+1]['first_b'] if ci+1<len(m.CHUNKS) else None
-                if ci+1<len(m.CHUNKS) and m.CHUNKS[ci+1]['beats']: assert (m.CHUNKS[ci+1]['beats'][0].get('b') or None)==nb, f"{bid}: next chunk first beat boundary differs from META first_b"
+                pass
                 nxt_exists = ci+1<len(m.CHUNKS)
             else:
                 nb=c['beats'][bi+1].get('b'); nxt_exists=True

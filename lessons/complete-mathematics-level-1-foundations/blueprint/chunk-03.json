@@ -1,0 +1,1829 @@
+{
+  "beats": [
+    {
+      "id": "B018",
+      "concept": "Basic arithmetic",
+      "narration": "Every calculation you will ever meet is built from four fundamental operations.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A fresh workbench slides in from the left margin; a loose cloud of mixed numbers and signs condenses and drops into four white operation tiles in a row carrying big ink symbols plus, minus, times and divide.",
+        "drawOrder": [
+          "calc-cloud",
+          "op-add",
+          "op-sub",
+          "op-mul",
+          "op-div"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “calculation”.",
+        "why": "A slow push brings the four tiles into the middle of the frame as the cloud condenses."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "kineticType"
+        ],
+        "feel": "A loose swirl of numbers snaps into four tidy tiles."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "marginSweep",
+          "motivation": "New concept: the number family wall clears and a fresh workbench with apple baskets slides in from the margin."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "calculation",
+            "moment": "A loose swirl of numbers snaps into four tidy tiles."
+          },
+          {
+            "cue": "tick",
+            "word": "four",
+            "moment": "A loose swirl of numbers snaps into four tidy tiles."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "calculation",
+          "rule": "noun",
+          "visual": "calc-cloud"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "op-add"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "op-sub"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "op-mul"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "op-div"
+        }
+      ],
+      "wowFactor": "A cloud of every calculation condenses into just four tiles.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The room dims to dark; the stage becomes a luminous dark stage where pi glows white and the square root of two glows orange, their decimal digits streaming off to the right in an endless river that never repeats, while the other eleven chips glow softly along the top of the rail.",
+        "compositionEnd": "A fresh workbench slides in from the left margin; a loose cloud of mixed numbers and signs condenses and drops into four white operation tiles in a row carrying big ink symbols plus, minus, times and divide.",
+        "elements": [
+          {
+            "id": "calc-cloud",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 260
+            },
+            "size": {
+              "width": 700,
+              "height": 140
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “calculation”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A loose swirl of numbers snaps into four tidy tiles.",
+            "trigger": {
+              "word": "calculation"
+            }
+          },
+          {
+            "id": "op-add",
+            "type": "shape",
+            "position": {
+              "x": 400,
+              "y": 520
+            },
+            "size": {
+              "width": 280,
+              "height": 280
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "hingeUnfold",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A loose swirl of numbers snaps into four tidy tiles.",
+            "trigger": {
+              "word": "four"
+            }
+          },
+          {
+            "id": "op-sub",
+            "type": "shape",
+            "position": {
+              "x": 720,
+              "y": 520
+            },
+            "size": {
+              "width": 280,
+              "height": 280
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "rubberPull",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A loose swirl of numbers snaps into four tidy tiles.",
+            "trigger": {
+              "word": "four"
+            }
+          },
+          {
+            "id": "op-mul",
+            "type": "shape",
+            "position": {
+              "x": 1040,
+              "y": 520
+            },
+            "size": {
+              "width": 280,
+              "height": 280
+            },
+            "layer": 4,
+            "depth": 36,
+            "entrance": "stampSnap",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A loose swirl of numbers snaps into four tidy tiles.",
+            "trigger": {
+              "word": "four"
+            }
+          },
+          {
+            "id": "op-div",
+            "type": "shape",
+            "position": {
+              "x": 1360,
+              "y": 520
+            },
+            "size": {
+              "width": 280,
+              "height": 280
+            },
+            "layer": 5,
+            "depth": 48,
+            "entrance": "foldedDrop",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A loose swirl of numbers snaps into four tidy tiles.",
+            "trigger": {
+              "word": "four"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "calculation"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A loose swirl of numbers snaps into four tidy tiles."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "four"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A loose swirl of numbers snaps into four tidy tiles."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "Illustrative props lift in on arcingLift so they read as physical objects tossed onto the table.",
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "foldedDrop": "Tokens dropped into a container fall in on foldedDrop, so every drop reads as an item joining a group.",
+          "hingeUnfold": "Cards and panels open on hingeUnfold, the way a folded worksheet opens to reveal its contents.",
+          "lean": "A lean points a prop toward the item being named.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "rubberPull": "Stretchy bars and ribbons arrive on rubberPull, matching their elastic job of showing how a quantity is stretched or shared.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed.",
+          "stampSnap": "Final results and named categories land on stampSnap, like a rubber stamp confirming the answer.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept: the number family wall clears and a fresh workbench with apple baskets slides in from the margin."
+      },
+      "background": "geometricField",
+      "focusMoment": "lightSweep"
+    },
+    {
+      "id": "B019",
+      "concept": "Basic arithmetic",
+      "narration": "Addition means combining quantities. Picture five apples in one basket and three in another.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The addition tile slides up into a header chip and two wicker baskets set down on the workbench, five orange apples dropping into the left one and three into the right, each basket labelled with its count.",
+        "drawOrder": [
+          "header-add",
+          "basket-left",
+          "apples-left",
+          "basket-right",
+          "apples-right"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On “Addition”.",
+        "why": "The camera follows the apples from the tile to the baskets."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "stagger"
+        ],
+        "feel": "Apples drop into wicker with a soft thud, one after another."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "five",
+            "moment": "Apples drop into wicker with a soft thud, one after another."
+          },
+          {
+            "cue": "pop",
+            "word": "three",
+            "moment": "Apples drop into wicker with a soft thud, one after another."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Addition",
+          "rule": "noun",
+          "visual": "header-add"
+        },
+        {
+          "word": "Picture",
+          "rule": "noun",
+          "visual": "basket-left"
+        },
+        {
+          "word": "five",
+          "rule": "count",
+          "visual": "apples-left"
+        },
+        {
+          "word": "and",
+          "rule": "noun",
+          "visual": "basket-right"
+        },
+        {
+          "word": "three",
+          "rule": "count",
+          "visual": "apples-right"
+        }
+      ],
+      "wowFactor": "Apples drop into two wicker baskets, five on the left and three on the right.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "A fresh workbench slides in from the left margin; a loose cloud of mixed numbers and signs condenses and drops into four white operation tiles in a row carrying big ink symbols plus, minus, times and divide.",
+        "compositionEnd": "The addition tile slides up into a header chip and two wicker baskets set down on the workbench, five orange apples dropping into the left one and three into the right, each basket labelled with its count.",
+        "elements": [
+          {
+            "id": "header-add",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 250
+            },
+            "size": {
+              "width": 700,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Addition”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples drop into wicker with a soft thud, one after another.",
+            "trigger": {
+              "word": "Addition"
+            }
+          },
+          {
+            "id": "basket-left",
+            "type": "shape",
+            "position": {
+              "x": 640,
+              "y": 580
+            },
+            "size": {
+              "width": 360,
+              "height": 300
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "orbitDock",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “Picture”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples drop into wicker with a soft thud, one after another.",
+            "trigger": {
+              "word": "Picture"
+            }
+          },
+          {
+            "id": "apples-left",
+            "type": "shape",
+            "position": {
+              "x": 640,
+              "y": 500
+            },
+            "size": {
+              "width": 300,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "perspectiveRush",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “five”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples drop into wicker with a soft thud, one after another.",
+            "trigger": {
+              "word": "five"
+            }
+          },
+          {
+            "id": "basket-right",
+            "type": "shape",
+            "position": {
+              "x": 1280,
+              "y": 580
+            },
+            "size": {
+              "width": 360,
+              "height": 300
+            },
+            "layer": 4,
+            "depth": 36,
+            "entrance": "buoyantLift",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “and”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples drop into wicker with a soft thud, one after another.",
+            "trigger": {
+              "word": "and"
+            }
+          },
+          {
+            "id": "apples-right",
+            "type": "shape",
+            "position": {
+              "x": 1280,
+              "y": 500
+            },
+            "size": {
+              "width": 300,
+              "height": 120
+            },
+            "layer": 5,
+            "depth": 48,
+            "entrance": "letterpress",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “three”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples drop into wicker with a soft thud, one after another.",
+            "trigger": {
+              "word": "three"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "five"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Apples drop into wicker with a soft thud, one after another."
+          },
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "three"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Apples drop into wicker with a soft thud, one after another."
+          }
+        ],
+        "motifs": {
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "buoyantLift": "Things that rise or accumulate float up on buoyantLift, matching quantities that grow.",
+          "inkRise": "Working text and equations always rise into place on inkRise, so rising ink tells the learner this line is part of the working.",
+          "lean": "A lean points a prop toward the item being named.",
+          "letterpress": "Rules and key facts press down on letterpress, as if printed into the page permanently.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "orbitDock": "Objects that join an existing structure dock in on orbitDock, curving into place from outside.",
+          "perspectiveRush": "Big reveals rush forward on perspectiveRush to mark a moment the learner should notice."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "A fresh workbench slides in from the left margin; a loose cloud of mixed numbers and signs condenses and drops into four white operation tiles in a row carrying"
+      },
+      "background": "geometricField",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B020",
+      "concept": "Basic arithmetic",
+      "narration": "Pour them together and you have eight. Five plus three equals eight.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The right basket tips and pours its three apples across in an arc into the left basket, which now holds eight apples under a glowing count of eight; the equation five plus three equals eight prints beneath in large ink.",
+        "drawOrder": [
+          "pour-arc",
+          "eight-count",
+          "equation-add"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On “Pour”.",
+        "why": "The camera pulls back so both baskets and the printed equation sit in frame."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "squashStretch"
+        ],
+        "feel": "A basket tips and the apples arc across into the other one."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "eight",
+            "moment": "A basket tips and the apples arc across into the other one."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Pour",
+          "rule": "noun",
+          "visual": "pour-arc"
+        },
+        {
+          "word": "eight",
+          "rule": "count",
+          "visual": "eight-count"
+        },
+        {
+          "word": "Five",
+          "rule": "count",
+          "visual": "equation-add"
+        }
+      ],
+      "wowFactor": "Three apples arc from one basket into the other, and the count becomes eight.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The addition tile slides up into a header chip and two wicker baskets set down on the workbench, five orange apples dropping into the left one and three into the right, each basket labelled with its count.",
+        "compositionEnd": "The right basket tips and pours its three apples across in an arc into the left basket, which now holds eight apples under a glowing count of eight; the equation five plus three equals eight prints beneath in large ink.",
+        "elements": [
+          {
+            "id": "pour-arc",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 420
+            },
+            "size": {
+              "width": 700,
+              "height": 120
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “Pour”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A basket tips and the apples arc across into the other one.",
+            "trigger": {
+              "word": "Pour"
+            }
+          },
+          {
+            "id": "eight-count",
+            "type": "shape",
+            "position": {
+              "x": 640,
+              "y": 320
+            },
+            "size": {
+              "width": 200,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "springPin",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “eight”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A basket tips and the apples arc across into the other one.",
+            "trigger": {
+              "word": "eight"
+            }
+          },
+          {
+            "id": "equation-add",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 780
+            },
+            "size": {
+              "width": 900,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Five”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A basket tips and the apples arc across into the other one.",
+            "trigger": {
+              "word": "Five"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "eight"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A basket tips and the apples arc across into the other one."
+          }
+        ],
+        "motifs": {
+          "paperSlip": "New labels and definitions slide in sideways on paperSlip, like a slip of paper pushed across the desk.",
+          "ribbonSweep": "Connectors and links sweep across on ribbonSweep, tracing the relationship between two things.",
+          "springPin": "Pointers and markers pin into place on springPin, showing exactly which item the narration names.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The addition tile slides up into a header chip and two wicker baskets set down on the workbench, five orange apples dropping into the left one and three into th"
+      },
+      "background": "geometricField",
+      "focusMoment": "pulseRing"
+    },
+    {
+      "id": "B021",
+      "concept": "Basic arithmetic",
+      "narration": "Subtraction means taking away. Start with nine apples, take four out, and five remain. Nine minus four equals five.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The addition working lifts away; the left basket now holds nine apples under a count of nine, four of them hop out on arcs onto the table and fade, five remain, and the equation nine minus four equals five prints beneath.",
+        "drawOrder": [
+          "header-sub",
+          "equation-sub",
+          "take-away-arcs"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Subtraction”.",
+        "why": "The push follows the four apples leaving the basket."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "bounce"
+        ],
+        "feel": "Four apples hop out of the basket and fade as the count drops."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "four",
+            "moment": "Four apples hop out of the basket and fade as the count drops."
+          },
+          {
+            "cue": "tick",
+            "word": "five",
+            "moment": "Four apples hop out of the basket and fade as the count drops."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Subtraction",
+          "rule": "noun",
+          "visual": "header-sub"
+        },
+        {
+          "word": "Nine",
+          "rule": "count",
+          "visual": "equation-sub"
+        },
+        {
+          "word": "take",
+          "rule": "punch",
+          "visual": "take-away-arcs"
+        }
+      ],
+      "wowFactor": "Four apples hop out of the basket and the count falls from nine to five.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The right basket tips and pours its three apples across in an arc into the left basket, which now holds eight apples under a glowing count of eight; the equation five plus three equals eight prints beneath in large ink.",
+        "compositionEnd": "The addition working lifts away; the left basket now holds nine apples under a count of nine, four of them hop out on arcs onto the table and fade, five remain, and the equation nine minus four equals five prints beneath.",
+        "elements": [
+          {
+            "id": "header-sub",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 250
+            },
+            "size": {
+              "width": 700,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Subtraction”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Four apples hop out of the basket and fade as the count drops.",
+            "trigger": {
+              "word": "Subtraction"
+            }
+          },
+          {
+            "id": "equation-sub",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 780
+            },
+            "size": {
+              "width": 900,
+              "height": 120
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Nine”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Four apples hop out of the basket and fade as the count drops.",
+            "trigger": {
+              "word": "Nine"
+            }
+          },
+          {
+            "id": "take-away-arcs",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 430
+            },
+            "size": {
+              "width": 700,
+              "height": 160
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "softLanding",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “take”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Four apples hop out of the basket and fade as the count drops.",
+            "trigger": {
+              "word": "take"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "four"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Four apples hop out of the basket and fade as the count drops."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "five"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Four apples hop out of the basket and fade as the count drops."
+          }
+        ],
+        "motifs": {
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "counterSlide": "Answers arrive from the right on counterSlide, the opposite side to the question, so the reply feels like a counter-move.",
+          "softFocus": "Quiet supporting captions fade up on softFocus so they never compete with the hero object.",
+          "softLanding": "Gentle supporting props settle on softLanding, calm enough not to pull focus from the working."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The right basket tips and pours its three apples across in an arc into the left basket, which now holds eight apples under a glowing count of eight; the equatio"
+      },
+      "background": "geometricField",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B022",
+      "concept": "Basic arithmetic",
+      "narration": "Multiplication is repeated addition. Four times three equals twelve, because four plus four plus four equals twelve.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The workbench shows three baskets in a row with four apples in each; the equation four times three equals twelve prints, and below it the longer addition four plus four plus four equals twelve prints with each four lit in turn above its basket.",
+        "drawOrder": [
+          "header-mul",
+          "baskets-three",
+          "equation-times",
+          "equation-plus"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On “Multiplication”.",
+        "why": "Focus racks from the baskets to the long addition below so the two lines are read in order."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "snap"
+        ],
+        "feel": "Three identical baskets line up and each four lights in turn along the sum."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "twelve",
+            "moment": "Three identical baskets line up and each four lights in turn along the sum."
+          },
+          {
+            "cue": "tick",
+            "word": "plus",
+            "moment": "Three identical baskets line up and each four lights in turn along the sum."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Multiplication",
+          "rule": "noun",
+          "visual": "header-mul"
+        },
+        {
+          "word": "Four",
+          "rule": "count",
+          "visual": "baskets-three"
+        },
+        {
+          "word": "times",
+          "rule": "count",
+          "visual": "equation-times"
+        },
+        {
+          "word": "because",
+          "rule": "noun",
+          "visual": "equation-plus"
+        }
+      ],
+      "wowFactor": "Three baskets of four light up in turn along four plus four plus four.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The addition working lifts away; the left basket now holds nine apples under a count of nine, four of them hop out on arcs onto the table and fade, five remain, and the equation nine minus four equals five prints beneath.",
+        "compositionEnd": "The workbench shows three baskets in a row with four apples in each; the equation four times three equals twelve prints, and below it the longer addition four plus four plus four equals twelve prints with each four lit in turn above its basket.",
+        "elements": [
+          {
+            "id": "header-mul",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 250
+            },
+            "size": {
+              "width": 700,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Multiplication”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Three identical baskets line up and each four lights in turn along the sum.",
+            "trigger": {
+              "word": "Multiplication"
+            }
+          },
+          {
+            "id": "baskets-three",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 480
+            },
+            "size": {
+              "width": 1200,
+              "height": 260
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "arcingLift",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “Four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Three identical baskets line up and each four lights in turn along the sum.",
+            "trigger": {
+              "word": "Four"
+            }
+          },
+          {
+            "id": "equation-times",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 690
+            },
+            "size": {
+              "width": 900,
+              "height": 100
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "railApproach",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “times”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Three identical baskets line up and each four lights in turn along the sum.",
+            "trigger": {
+              "word": "times"
+            }
+          },
+          {
+            "id": "equation-plus",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 800
+            },
+            "size": {
+              "width": 1100,
+              "height": 100
+            },
+            "layer": 4,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “because”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Three identical baskets line up and each four lights in turn along the sum.",
+            "trigger": {
+              "word": "because"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "twelve"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Three identical baskets line up and each four lights in turn along the sum."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "plus"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Three identical baskets line up and each four lights in turn along the sum."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "Illustrative props lift in on arcingLift so they read as physical objects tossed onto the table.",
+          "baselineLock": "Numerals that sit on a shared baseline lock down with baselineLock so columns line up the way written arithmetic does.",
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "inkRise": "Working text and equations always rise into place on inkRise, so rising ink tells the learner this line is part of the working.",
+          "railApproach": "Items belonging to a row or list glide along railApproach, reinforcing that they travel on one rail in order."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The addition working lifts away; the left basket now holds nine apples under a count of nine, four of them hop out on arcs onto the table and fade, five remain,"
+      },
+      "background": "geometricField",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B023",
+      "concept": "Basic arithmetic",
+      "narration": "Three groups of four.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Dotted rings loop around each of the three baskets and a blue label counts group one, group two, group three, while the number four glows mint on every ring.",
+        "drawOrder": [
+          "group-count",
+          "group-rings",
+          "four-glow"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "static"
+        ],
+        "when": "On “Three”.",
+        "why": "The frame holds still so the three rings can be counted."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "secondaryMotion"
+        ],
+        "feel": "Rings loop around the baskets one at a time, like lassos."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "Three",
+            "moment": "Rings loop around the baskets one at a time, like lassos."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Three",
+          "rule": "count",
+          "visual": "group-count"
+        },
+        {
+          "word": "groups",
+          "rule": "noun",
+          "visual": "group-rings"
+        },
+        {
+          "word": "four",
+          "rule": "punch",
+          "visual": "four-glow"
+        }
+      ],
+      "wowFactor": "Three dotted rings lasso the baskets one at a time.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The workbench shows three baskets in a row with four apples in each; the equation four times three equals twelve prints, and below it the longer addition four plus four plus four equals twelve prints with each four lit in turn above its basket.",
+        "compositionEnd": "Dotted rings loop around each of the three baskets and a blue label counts group one, group two, group three, while the number four glows mint on every ring.",
+        "elements": [
+          {
+            "id": "group-count",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 315
+            },
+            "size": {
+              "width": 500,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Three”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Rings loop around the baskets one at a time, like lassos.",
+            "trigger": {
+              "word": "Three"
+            }
+          },
+          {
+            "id": "group-rings",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 480
+            },
+            "size": {
+              "width": 1200,
+              "height": 300
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "hingeUnfold",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “groups”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Rings loop around the baskets one at a time, like lassos.",
+            "trigger": {
+              "word": "groups"
+            }
+          },
+          {
+            "id": "four-glow",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 610
+            },
+            "size": {
+              "width": 700,
+              "height": 80
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "rubberPull",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Rings loop around the baskets one at a time, like lassos.",
+            "trigger": {
+              "word": "four"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "Three"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Rings loop around the baskets one at a time, like lassos."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "Cards and panels open on hingeUnfold, the way a folded worksheet opens to reveal its contents.",
+          "lean": "A lean points a prop toward the item being named.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "paperSlip": "New labels and definitions slide in sideways on paperSlip, like a slip of paper pushed across the desk.",
+          "rubberPull": "Stretchy bars and ribbons arrive on rubberPull, matching their elastic job of showing how a quantity is stretched or shared."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The workbench shows three baskets in a row with four apples in each; the equation four times three equals twelve prints, and below it the longer addition four p"
+      },
+      "background": "geometricField",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B024",
+      "concept": "Basic arithmetic",
+      "narration": "Division means sharing or grouping equally. Share twelve apples between three baskets and each basket gets four.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The multiplication working lifts away; twelve apples sit in one heap on the table, three baskets slide in, and the apples deal themselves out one at a time, round and round, until each basket holds exactly four.",
+        "drawOrder": [
+          "header-div",
+          "apple-heap",
+          "deal-arcs",
+          "four-each"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On “Division”.",
+        "why": "The camera follows the dealing from the heap out to each basket."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "stagger"
+        ],
+        "feel": "Apples deal out like cards, one for each basket in turn."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "twelve",
+            "moment": "Apples deal out like cards, one for each basket in turn."
+          },
+          {
+            "cue": "tick",
+            "word": "four",
+            "moment": "Apples deal out like cards, one for each basket in turn."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Division",
+          "rule": "noun",
+          "visual": "header-div"
+        },
+        {
+          "word": "twelve",
+          "rule": "count",
+          "visual": "apple-heap"
+        },
+        {
+          "word": "between",
+          "rule": "noun",
+          "visual": "deal-arcs"
+        },
+        {
+          "word": "four",
+          "rule": "count",
+          "visual": "four-each"
+        }
+      ],
+      "wowFactor": "A heap of twelve apples deals itself out into three baskets, one at a time.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Dotted rings loop around each of the three baskets and a blue label counts group one, group two, group three, while the number four glows mint on every ring.",
+        "compositionEnd": "The multiplication working lifts away; twelve apples sit in one heap on the table, three baskets slide in, and the apples deal themselves out one at a time, round and round, until each basket holds exactly four.",
+        "elements": [
+          {
+            "id": "header-div",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 250
+            },
+            "size": {
+              "width": 700,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Division”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples deal out like cards, one for each basket in turn.",
+            "trigger": {
+              "word": "Division"
+            }
+          },
+          {
+            "id": "apple-heap",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 430
+            },
+            "size": {
+              "width": 360,
+              "height": 200
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "stampSnap",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “twelve”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples deal out like cards, one for each basket in turn.",
+            "trigger": {
+              "word": "twelve"
+            }
+          },
+          {
+            "id": "deal-arcs",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 520
+            },
+            "size": {
+              "width": 1200,
+              "height": 220
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "foldedDrop",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “between”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples deal out like cards, one for each basket in turn.",
+            "trigger": {
+              "word": "between"
+            }
+          },
+          {
+            "id": "four-each",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 690
+            },
+            "size": {
+              "width": 900,
+              "height": 80
+            },
+            "layer": 4,
+            "depth": 36,
+            "entrance": "orbitDock",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Apples deal out like cards, one for each basket in turn.",
+            "trigger": {
+              "word": "four"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "twelve"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Apples deal out like cards, one for each basket in turn."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "four"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Apples deal out like cards, one for each basket in turn."
+          }
+        ],
+        "motifs": {
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "counterSlide": "Answers arrive from the right on counterSlide, the opposite side to the question, so the reply feels like a counter-move.",
+          "foldedDrop": "Tokens dropped into a container fall in on foldedDrop, so every drop reads as an item joining a group.",
+          "orbitDock": "Objects that join an existing structure dock in on orbitDock, curving into place from outside.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed.",
+          "stampSnap": "Final results and named categories land on stampSnap, like a rubber stamp confirming the answer.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Dotted rings loop around each of the three baskets and a blue label counts group one, group two, group three, while the number four glows mint on every ring."
+      },
+      "background": "geometricField",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B025",
+      "concept": "Basic arithmetic",
+      "narration": "Twelve divided by three equals four.",
+      "emotion": "triumphant",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The equation twelve divided by three equals four prints in large ink under the baskets with the four glowing mint, and a faint blue arrow loops back from four to twelve to show the sharing can be undone.",
+        "drawOrder": [
+          "equation-div",
+          "loop-back"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Twelve”.",
+        "why": "A gentle push lands on the finished equation."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "secondaryMotion"
+        ],
+        "feel": "A faint arrow loops back from the answer to the start."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "equals",
+            "moment": "A faint arrow loops back from the answer to the start."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Twelve",
+          "rule": "count",
+          "visual": "equation-div"
+        },
+        {
+          "word": "equals",
+          "rule": "punch",
+          "visual": "loop-back"
+        }
+      ],
+      "wowFactor": "A faint arrow loops from four back to twelve, hinting that sharing can be undone.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The multiplication working lifts away; twelve apples sit in one heap on the table, three baskets slide in, and the apples deal themselves out one at a time, round and round, until each basket holds exactly four.",
+        "compositionEnd": "The equation twelve divided by three equals four prints in large ink under the baskets with the four glowing mint, and a faint blue arrow loops back from four to twelve to show the sharing can be undone.",
+        "elements": [
+          {
+            "id": "equation-div",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 780
+            },
+            "size": {
+              "width": 900,
+              "height": 120
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Twelve”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A faint arrow loops back from the answer to the start.",
+            "trigger": {
+              "word": "Twelve"
+            }
+          },
+          {
+            "id": "loop-back",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 640
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "perspectiveRush",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “equals”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A faint arrow loops back from the answer to the start.",
+            "trigger": {
+              "word": "equals"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "equals"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -24,
+            "motionLink": "A faint arrow loops back from the answer to the start."
+          }
+        ],
+        "motifs": {
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "perspectiveRush": "Big reveals rush forward on perspectiveRush to mark a moment the learner should notice.",
+          "softFocus": "Quiet supporting captions fade up on softFocus so they never compete with the hero object."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The multiplication working lifts away; twelve apples sit in one heap on the table, three baskets slide in, and the apples deal themselves out one at a time, rou"
+      },
+      "background": "geometricField",
+      "focusMoment": "pulseRing"
+    },
+    {
+      "id": "B026",
+      "concept": "Basic arithmetic",
+      "narration": "Notice that division undoes multiplication, and subtraction undoes addition. Keep that pairing in mind.",
+      "emotion": "reflective",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The workbench splits into a light half and a dark half; on the left addition and subtraction cards sit face to face joined by a looping blue arrow, on the right multiplication and division do the same, and each arrow swings back like a rewinding ribbon while the pairing glows.",
+        "drawOrder": [
+          "pair-mul-div",
+          "pair-add-sub",
+          "undo-arrows"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On “division”.",
+        "why": "The camera pulls back so both mirror pairs sit in the frame together."
+      },
+      "motion": {
+        "techniques": [
+          "morph",
+          "secondaryMotion",
+          "arcCarry"
+        ],
+        "feel": "Two arrows swing back and forth like a rewinding ribbon between mirrored cards."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "floorRise",
+          "motivation": "New concept: the apple baskets drop away and a priority ladder builds upward from the floor."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "pairing",
+            "moment": "Two arrows swing back and forth like a rewinding ribbon between mirrored cards."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "division",
+          "rule": "noun",
+          "visual": "pair-mul-div"
+        },
+        {
+          "word": "subtraction",
+          "rule": "noun",
+          "visual": "pair-add-sub"
+        },
+        {
+          "word": "pairing",
+          "rule": "punch",
+          "visual": "undo-arrows"
+        }
+      ],
+      "wowFactor": "Two mirror pairs swing back and forth on rewinding arrows, showing how each operation undoes its partner.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The equation twelve divided by three equals four prints in large ink under the baskets with the four glowing mint, and a faint blue arrow loops back from four to twelve to show the sharing can be undone.",
+        "compositionEnd": "The workbench splits into a light half and a dark half; on the left addition and subtraction cards sit face to face joined by a looping blue arrow, on the right multiplication and division do the same, and each arrow swings back like a rewinding ribbon while the pairing glows.",
+        "elements": [
+          {
+            "id": "pair-mul-div",
+            "type": "shape",
+            "position": {
+              "x": 1360,
+              "y": 520
+            },
+            "size": {
+              "width": 700,
+              "height": 300
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "buoyantLift",
+            "exit": "hingeShut",
+            "motion": "lean",
+            "exitTiming": "Clears with the scene change that follows this beat, after the narration finishes.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “division”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Two arrows swing back and forth like a rewinding ribbon between mirrored cards.",
+            "trigger": {
+              "word": "division"
+            }
+          },
+          {
+            "id": "pair-add-sub",
+            "type": "shape",
+            "position": {
+              "x": 560,
+              "y": 520
+            },
+            "size": {
+              "width": 700,
+              "height": 300
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "letterpress",
+            "exit": "rubberRelease",
+            "motion": "nudge",
+            "exitTiming": "Clears with the scene change that follows this beat, after the narration finishes.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “subtraction”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Two arrows swing back and forth like a rewinding ribbon between mirrored cards.",
+            "trigger": {
+              "word": "subtraction"
+            }
+          },
+          {
+            "id": "undo-arrows",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 720
+            },
+            "size": {
+              "width": 1300,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "ribbonSweep",
+            "exit": "stampRecoil",
+            "motion": "tickShake",
+            "exitTiming": "Clears with the scene change that follows this beat, after the narration finishes.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “pairing”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Two arrows swing back and forth like a rewinding ribbon between mirrored cards.",
+            "trigger": {
+              "word": "pairing"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "pairing"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -22,
+            "motionLink": "Two arrows swing back and forth like a rewinding ribbon between mirrored cards."
+          }
+        ],
+        "motifs": {
+          "buoyantLift": "Things that rise or accumulate float up on buoyantLift, matching quantities that grow.",
+          "hingeShut": "Panels fold shut on hingeShut when their content has been used.",
+          "lean": "A lean points a prop toward the item being named.",
+          "letterpress": "Rules and key facts press down on letterpress, as if printed into the page permanently.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "ribbonSweep": "Connectors and links sweep across on ribbonSweep, tracing the relationship between two things.",
+          "rubberRelease": "Stretched bars spring back on rubberRelease, showing the share has been given out.",
+          "stampRecoil": "Stamps lift away on stampRecoil after the answer has been read.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The equation twelve divided by three equals four prints in large ink under the baskets with the four glowing mint, and a faint blue arrow loops back from four t"
+      },
+      "background": "splitContrast",
+      "focusMoment": "colorWash",
+      "recipe": "splitLightDark"
+    }
+  ],
+  "continuity": {
+    "visualLanguage": "A fresh pale workbench with wicker baskets and orange apple tokens; each operation is a white tile or header chip, and every equation is printed large in ink under the baskets.",
+    "motifs": "Apples are the quantity, baskets are groups; orange marks the operation being named, blue marks undoing arrows, mint marks the finished answer.",
+    "palette": "Pale #F4F5F7, wicker neutrals, orange #FF7038 apples, blue #427BFF arrows, mint #65D79D answers, a dark half for the pairing finale.",
+    "onScreen": "The workbench split into a light half and a dark half, with the addition and subtraction cards joined by a blue arrow and the multiplication and division cards joined by another, and the pairing glowing.",
+    "handoff": "The whole workbench clears on the floorRise that builds the priority ladder in the order of operations."
+  }
+}
