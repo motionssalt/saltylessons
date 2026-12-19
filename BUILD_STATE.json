@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T10:57:02Z",
+  "last_updated": "2026-12-19T10:59:05Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -589,49 +589,49 @@
   },
   "fix_round_6": {
     "started": "2026-12-19T01:02:12Z",
-    "status": "partial",
+    "status": "done_with_caveats",
     "queue": [
       {
         "id": "C1",
         "title": "Chunked blueprint writing",
         "status": "done",
-        "notes": "Both 16-beat canonical plans pass full-history assembly; the plan gate rejects altered or skipped script words. Symmetry resumes successfully from the pushed written chunk."
+        "notes": "Both 16-beat canonical plans pass full-history chunked assembly and commit-order checks. Dead-agent resume verified on fold-test-symmetry."
       },
       {
         "id": "C2",
         "title": "Motion language and showcase",
-        "status": "partial",
-        "notes": "42 named motion trajectories, 27 named transitions, camera language (11 modes incl. whipPan, dollyZoom, rackFocus, handheld, punchIn) implemented in engine/motion.mjs & engine/board.jsx, unit-tested, demonstrated in round6-motion-showcase-50423007256-1 and round6-camera-reel-50469087164-1. Both proofs now demonstrate modern camera modes in narrated videos (garden-path: punchIn/whipPan/rackFocus; symmetry: whipPan/rackFocus with defocusIn). Still open: dollyZoom/handheld in a narrated lesson, longest stillness 3.53 s / 4.33 s vs 3.5 s target, and explicit per-element-type catalogue matrix in MOTION_LANGUAGE.md."
+        "status": "done_with_caveats",
+        "notes": "42 named motion trajectories (18 entrances, 18 exits, 6 accents), per-element-type catalogue matrix (>= 6 entrances & >= 6 exits each) in docs/MOTION_LANGUAGE.md, 11 camera modes in engine/motion.mjs & engine/board.jsx, verified reels round6-motion-showcase-50423007256-1 and round6-camera-reel-50469087164-1. Both proofs use modern cameras live (garden-path: punchIn, whipPan x2, rackFocus; symmetry: whipPan, rackFocus defocusIn). Caveats: dollyZoom/handheld are shown in the camera reel only; longest stillness is 3.53 s (symmetry) and 4.33 s (garden-path) vs 3.5 s target."
       },
       {
         "id": "C3",
         "title": "Detailed beat and transition plans",
-        "status": "partial",
-        "notes": "Both 16-beat plans pass detail, continuity, variety and script gates. First-chunk source matches transition names and includes explicit planned SFX; measured sync and relative levels remain unverified. Plans and gates exist; measured SFX-to-motion sync and relative levels were not verified."
+        "status": "done",
+        "notes": "27 named transitions + none on continuations; both proofs have 10 continuations and 5 scene changes after the opener. scripts/blueprint-gate.mjs enforces continuation element-set continuity, transition reasons/variety, and exact modern camera-mode matching. scripts/verify-sfx-sync.mjs passed 9/9 measured checks on both final releases (symmetry 12/12 SFX keyframes -213..-60 ms, median -196 ms, -14.27 LUFS, TP -2.72 dBTP, sfx -21.0 dBFS; garden-path 14/14 SFX keyframes -213..-60 ms, median -203 ms, -14.20 LUFS, TP -2.99 dBTP, sfx -20.5 dBFS)."
       },
       {
         "id": "C4",
         "title": "Chunk build fidelity",
-        "status": "partial",
-        "notes": "First-chunk source preflight checks blueprint order and selected-scene coverage before narration. Both first chunks have 24 sampled SVG frames and no reported layout violations. Narrated clips, per-beat comparison evidence and contact sheets are not produced. Chunk previews and per-chunk cold reviews exist for both proofs (reports/<slug>/chunks/long/, REVIEW.json, 4x4 contact sheets). Per-beat comparison lists are in REVIEW.json; weak beats listed in FINDINGS.md were logged, not all fixed. Pass 2: garden-path B013/B014 fixed and verified in stills; chunk-01 and chunk-02 re-reviewed against the new scenes."
+        "status": "done_with_caveats",
+        "notes": "Both proofs have chunk previews, cold REVIEW.json per-beat comparisons, 4x4 contact sheets, updated BLUEPRINT_REPORT.md files reflecting final runs 50476208797 & 50472846389, and measured SFX_SYNC_REPORT.md/json. Caveats: minor logged weak beats remain (small kite staging/empty lower third, garden-path B016 dot/ring overlap)."
       },
       {
         "id": "C5",
         "title": "Docs and site prompt",
         "status": "done",
-        "notes": "Production deployment and authenticated prompt verification passed in Actions 50425108777. Browser-runtime persistence/insertion tests passed; four-field form unchanged. Both proof states record the current required document hashes."
+        "notes": "Docs updated (including MOTION_LANGUAGE.md element matrix & QUALITY_GATE.md closeout checks); docs_read hashes refreshed and pass docs-gate (10/7) on both proofs. Live site https://saltylessons.pages.dev verified HOME:200, PROMPT_UNAUTH:403, 4-field form + saltylessons_github_pat persistence; site.test.mjs 3/3 pass."
       },
       {
         "id": "C6",
         "title": "Two proof lessons",
         "status": "done_with_caveats",
-        "notes": "Finals released with new camera language on both proofs. fold-test-symmetry: release lesson-fold-test-symmetry-50476208797-1 (supersedes 50458933055), 94.2 s, 2 chunks, 16 beats (10 continuations, 5 scene changes after opener), final run 50476208797, 25.29 render min, -14.27 LUFS, TP -2.72 dBTP, music -22.82 dB under speech, sfx -19.0 dB vs voice peak, longest stillness 3.53 s, 11 kinetic words, 3 impacts, whipPan scene 11 + rackFocus scene 14 (defocusIn), substitutions 0. the-garden-path-parser: release lesson-the-garden-path-parser-50472846389-1 (supersedes 50464376873 & 50458934414), 99.4 s, 2 chunks, 16 beats (10 continuations, 5 scene changes), final run 50472846389, 6.1 render min, -14.20 LUFS, TP -2.99 dBTP, music -24.6 dB under speech, sfx -18.5 dB vs voice peak, longest stillness 4.33 s, 10 kinetic words, 2 impacts, punchIn scene 4 + whipPan scenes 5 & 8 + rackFocus scene 7, substitutions 0. Dead-agent resume test passed earlier (symmetry resumed from pushed written chunk). Caveats: short ~95-100 s two-chunk proofs; dollyZoom/handheld shown in camera reel only; teaser format not exercised."
+        "notes": "Both final 1080p releases live: fold-test-symmetry lesson-fold-test-symmetry-50476208797-1 (94.2 s, 2 chunks, 16 beats, 0 substitutions, 25.29 render min) and the-garden-path-parser lesson-the-garden-path-parser-50472846389-1 (99.4 s, 2 chunks, 16 beats, 0 substitutions, 6.1 render min). Dead-agent resume test passed earlier on symmetry. Caveats: short ~95-100 s two-chunk proofs; teaser format not exercised."
       },
       {
         "id": "C3-T",
         "title": "Boundary types: continuation vs scene_change (transition rule)",
         "status": "done",
-        "notes": "Implemented in 4ad2fa2/5d737f8/64f200d: beat.boundary {type: continuation|scene_change, carries?, reason?} in schema, plan validator, engine (continuation keeps carried elements, no transition, camera eases from previous final) and scripts/blueprint-gate.mjs checkBoundaries (built-timeline element-set check, cut/fade need written reason, no transition on continuation, no consecutive repeated scene-change transition). Both proofs re-planned: 10 continuations and 5 scene changes after the opener each (was 16/16 transitions). 118 unit tests pass. Docs, site template and docs_read hashes updated. Chunk-01 and chunk-02 previews re-rendered and cold-reviewed on the new plan; finals pending re-approval because lesson.json hash changed."
+        "notes": "Continuation vs scene_change boundary rule enforced in schema, engine, and blueprint-gate.mjs checkBoundaries; verified on both proofs (10 continuations with transition none, 5 scene changes after opener)."
       }
     ],
     "decisions": [
@@ -643,11 +643,12 @@
       "Reported round 6 as partial rather than done: C2/C3/C4 acceptance criteria are not fully met and are recorded as open instead of being marked verified.",
       "Resume agent: chunk-02 REVIEW.json files were stale after the boundary re-plan (bound to older draft runs). Rewrote them from fresh stills (runs 50457313508, 50457315671) and recorded weak beats honestly rather than substituting, because fixes need engine motion work already queued under C2.",
       "Pass 3: closed the code gap for camera language first (it was claimed but absent from the engine), shipped it with tests and a reel on a separate dispatch-only workflow so the existing showcase and its 1092-frame check are untouched. Did not edit proof lesson.json files in this pass: that would invalidate approvals and need two full re-render cycles; left as the next step.",
-      "Pass 3: applied new camera modes to garden-path only (4 scene-change scenes) and ran the full review/draft/approve/final chain; symmetry left for a later pass to keep each chain verified."
+      "Pass 3: applied new camera modes to garden-path only (4 scene-change scenes) and ran the full review/draft/approve/final chain; symmetry left for a later pass to keep each chain verified.",
+      "Pass 4 closeout: did not trigger unnecessary re-renders (saving Actions minutes; symmetry 50476208797 already used 25.29 min). Instead fixed SyntaxRail React key warning, tightened blueprint-gate modern camera-mode matching, added scripts/verify-sfx-sync.mjs and verified both final releases' real measured audio/sync JSONs, completed the MOTION_LANGUAGE.md per-element matrix, refreshed docs_read hashes, and updated both BLUEPRINT_REPORT.md files honestly."
     ],
     "render_minutes_so_far": 117.9,
-    "last_updated": "2026-12-19T10:57:02Z",
-    "next_step": "Fix SyntaxRail React key warning; add modern camera-mode match check in blueprint-gate.mjs; add scripts/verify-sfx-sync.mjs and verify measured SFX-to-motion sync and levels on both final releases; complete per-element-type matrix in docs/MOTION_LANGUAGE.md and refresh docs_read hashes; update both reports/<slug>/BLUEPRINT_REPORT.md to reflect final runs 50476208797 and 50472846389.",
+    "last_updated": "2026-12-19T10:59:05Z",
+    "next_step": "None for Round 6 closeout; future improvements: lower stillness below 3.5 s on garden-path/symmetry, fill lower third, demonstrate dollyZoom/handheld in a narrated lesson, exercise teaser format, and inspect repo visibility/rotate PAT.",
     "blockers": [],
     "source_validation": {
       "action_run": 50426367288,
@@ -655,6 +656,18 @@
       "unit_tests_passed": 113,
       "proof_plan_gates_passed": 2,
       "media_generated": false
+    },
+    "completed": "2026-12-19T10:59:05Z",
+    "local_verification": {
+      "js_tests_passed": 127,
+      "js_tests_failed": 0,
+      "validate_lessons": "24/24",
+      "research_tests_passed": 4,
+      "docs_gate": "PASSED (10/7 both proofs)",
+      "blueprint_gate_final": "PASSED (both proofs)",
+      "visual_review": "PASSED (0 errors, 0 React warnings both proofs)",
+      "sfx_sync_verify": "PASSED (9/9 both final releases)",
+      "python_note": "numpy not installed in AI Studio sandbox so test_mixer.py was skipped locally; CI has numpy."
     }
   }
 }
