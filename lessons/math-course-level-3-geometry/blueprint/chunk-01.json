@@ -1,0 +1,1163 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial canvas with ink #151517, dark #111114 focus stages, and emberGold accents.",
+    "motifs": "The wooden drafting stencil board anchors the concept cleanly across beats.",
+    "palette": "Pale #F4F5F7 base, dark #111114 focus glow, emberGold accent preset.",
+    "onScreen": "A bright sweep highlights all seven stencil shapes glowing in harmony.",
+    "handoff": "Hands off cleanly to Angles."
+  },
+  "beats": [
+    {
+      "id": "B001",
+      "concept": "Basic geometric shapes",
+      "narration": "Geometry studies shapes, sizes, positions, and the spaces between objects.",
+      "emotion": "curious",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "shapes",
+          "rule": "punch"
+        },
+        "color": "#FFB020",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "Crisp luminous outlines bloom across a dark drafting table.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On shapes.",
+        "why": "Guide the learner cleanly onto shapes."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "shapes",
+            "moment": "Soft tactile chime accompanies shapes."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "shapes",
+          "rule": "punch",
+          "visual": "Crisp luminous outlines bloom across a dark drafting table."
+        }
+      ],
+      "wowFactor": "Physical luminousTag metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New concept: Basic geometric shapes introduces wooden drafting stencil board."
+      },
+      "transitions": {
+        "in": {
+          "type": "marginSweep",
+          "motivation": "New concept: Basic geometric shapes introduces wooden drafting stencil board."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Crisp luminous outlines bloom across a dark drafting table.",
+        "elements": [
+          {
+            "id": "hero-b001",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on shapes.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "shapes"
+            }
+          },
+          {
+            "id": "label-b001",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on shapes for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "shapes"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "shapes"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime hit lands right with shapes."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "arcAway": "arcAway mirrors arcingLift cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B002",
+      "concept": "Basic geometric shapes",
+      "narration": "Picture a wooden drafting board laid out with clean flat stencil templates.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "cardFan",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Flat matte geometric templates arrange neatly along an airy pale grid.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On templates.",
+        "why": "Guide the learner cleanly onto templates."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "templates",
+            "moment": "Soft tactile paper accompanies templates."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "templates",
+          "rule": "noun",
+          "visual": "Flat matte geometric templates arrange neatly along an airy pale grid."
+        }
+      ],
+      "wowFactor": "Physical cardFan metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Flat matte geometric templates arrange neatly along an airy pale grid.",
+        "elements": [
+          {
+            "id": "hero-b002",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on templates.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "templates"
+            }
+          },
+          {
+            "id": "label-b002",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on templates for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "templates"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "templates"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with templates."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "hingeShut": "hingeShut mirrors hingeUnfold cleanly across scene handoffs.",
+          "paperSlip": "paperSlip rotates across label entrances for readable calm variety.",
+          "paperReturn": "paperReturn pairs with paperSlip on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B003",
+      "concept": "Basic geometric shapes",
+      "narration": "A triangle has three straight sides meeting at three sharp corners.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "cardFan",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Three crisp triangle edges snap closed around three glowing vertices.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On triangle.",
+        "why": "Guide the learner cleanly onto triangle."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "triangle",
+            "moment": "Soft tactile paper accompanies triangle."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "triangle",
+          "rule": "noun",
+          "visual": "Three crisp triangle edges snap closed around three glowing vertices."
+        }
+      ],
+      "wowFactor": "Physical cardFan metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Three crisp triangle edges snap closed around three glowing vertices.",
+        "elements": [
+          {
+            "id": "hero-b003",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on triangle.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "triangle"
+            }
+          },
+          {
+            "id": "label-b003",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on triangle for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "triangle"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "triangle"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with triangle."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "rubberRelease": "rubberRelease mirrors rubberPull cleanly across scene handoffs.",
+          "counterSlide": "counterSlide rotates across label entrances for readable calm variety.",
+          "reverseRail": "reverseRail pairs with counterSlide on label exits.",
+          "squashTap": "squashTap is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B004",
+      "concept": "Basic geometric shapes",
+      "narration": "A square has four equal sides and four square corners, while a rectangle matches opposite sides.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "splitLightDark",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A square locks beside a stretched rectangle marking opposite equal edges.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On rectangle.",
+        "why": "Guide the learner cleanly onto rectangle."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "rectangle",
+            "moment": "Soft tactile paper accompanies rectangle."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "rectangle",
+          "rule": "noun",
+          "visual": "A square locks beside a stretched rectangle marking opposite equal edges."
+        }
+      ],
+      "wowFactor": "Physical splitLightDark metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A square locks beside a stretched rectangle marking opposite equal edges.",
+        "elements": [
+          {
+            "id": "hero-b004",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on rectangle.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "rectangle"
+            }
+          },
+          {
+            "id": "label-b004",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on rectangle for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "rectangle"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "rectangle"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with rectangle."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "stampRecoil": "stampRecoil mirrors stampSnap cleanly across scene handoffs.",
+          "softFocus": "softFocus rotates across label entrances for readable calm variety.",
+          "softenAway": "softenAway pairs with softFocus on label exits.",
+          "lean": "lean is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B005",
+      "concept": "Basic geometric shapes",
+      "narration": "A circle is a smooth round plane shape where every rim point matches the center.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "cardFan",
+      "focusMoment": null,
+      "visuals": {
+        "description": "A compass sweeps an exact radius around one center pin.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On circle.",
+        "why": "Guide the learner cleanly onto circle."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "circle",
+            "moment": "Soft tactile paper accompanies circle."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "circle",
+          "rule": "noun",
+          "visual": "A compass sweeps an exact radius around one center pin."
+        }
+      ],
+      "wowFactor": "Physical cardFan metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A compass sweeps an exact radius around one center pin.",
+        "elements": [
+          {
+            "id": "hero-b005",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on circle.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "circle"
+            }
+          },
+          {
+            "id": "label-b005",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on circle for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "circle"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "circle"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with circle."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "foldedFall": "foldedFall mirrors foldedDrop cleanly across scene handoffs.",
+          "baselineLock": "baselineLock rotates across label entrances for readable calm variety.",
+          "baselineLower": "baselineLower pairs with baselineLock on label exits.",
+          "arcEcho": "arcEcho is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B006",
+      "concept": "Basic geometric shapes",
+      "narration": "Count up further: a pentagon has five sides, a hexagon has six, and an octagon has eight.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "gridExpansion",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Pentagon, hexagon, and octagon tiles snap neatly into a row with crisp side counts.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On octagon.",
+        "why": "Guide the learner cleanly onto octagon."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "octagon",
+            "moment": "Soft tactile paper accompanies octagon."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "octagon",
+          "rule": "noun",
+          "visual": "Pentagon, hexagon, and octagon tiles snap neatly into a row with crisp side counts."
+        }
+      ],
+      "wowFactor": "Physical gridExpansion metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "reverseSweep",
+          "motivation": "Lock all seven shapes cleanly onto one reference shelf."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Pentagon, hexagon, and octagon tiles snap neatly into a row with crisp side counts.",
+        "elements": [
+          {
+            "id": "hero-b006",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on octagon.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "octagon"
+            }
+          },
+          {
+            "id": "label-b006",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on octagon for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "octagon"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "octagon"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with octagon."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "ribbonPeel": "ribbonPeel mirrors ribbonSweep cleanly across scene handoffs.",
+          "railApproach": "railApproach rotates across label entrances for readable calm variety.",
+          "railDepart": "railDepart pairs with railApproach on label exits.",
+          "hold": "hold is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B007",
+      "concept": "Basic geometric shapes",
+      "narration": "From three sides up to eight, naming polygons simply counts their straight edges.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "toolbarExtension",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Labeled polygon pills light left to right by edge count.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On edges.",
+        "why": "Guide the learner cleanly onto edges."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "edges",
+            "moment": "Soft tactile paper accompanies edges."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "edges",
+          "rule": "noun",
+          "visual": "Labeled polygon pills light left to right by edge count."
+        }
+      ],
+      "wowFactor": "Physical toolbarExtension metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Lock all seven shapes cleanly onto one reference shelf."
+      },
+      "transitions": {
+        "in": {
+          "type": "reverseSweep",
+          "motivation": "Lock all seven shapes cleanly onto one reference shelf."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Labeled polygon pills light left to right by edge count.",
+        "elements": [
+          {
+            "id": "hero-b007",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softLanding",
+            "exit": "settleUnder",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on edges.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "edges"
+            }
+          },
+          {
+            "id": "label-b007",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on edges for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "edges"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "edges"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with edges."
+          }
+        ],
+        "motifs": {
+          "softLanding": "softLanding repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "settleUnder": "settleUnder mirrors softLanding cleanly across scene handoffs.",
+          "letterpress": "letterpress rotates across label entrances for readable calm variety.",
+          "pressAway": "pressAway pairs with letterpress on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "B008",
+      "concept": "Basic geometric shapes",
+      "narration": "Once you see the sides and corners, every shape obeys clear predictable rules.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "lightSweep",
+        "cue": {
+          "word": "rules",
+          "rule": "punch"
+        },
+        "color": "#FFB020",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "A bright sweep highlights all seven stencil shapes glowing in harmony.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emberGold.",
+        "sizes": "1920x1080 safe zone: hero 1180px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On rules.",
+        "why": "Guide the learner cleanly onto rules."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "rules",
+            "moment": "Soft tactile chime accompanies rules."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "rules",
+          "rule": "punch",
+          "visual": "A bright sweep highlights all seven stencil shapes glowing in harmony."
+        }
+      ],
+      "wowFactor": "Physical luminousTag metaphor lets learners see Basic geometric shapes in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "skylight",
+          "motivation": "New concept: Angles introduces brass surveyor protractor gate."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "A bright sweep highlights all seven stencil shapes glowing in harmony.",
+        "elements": [
+          {
+            "id": "hero-b008",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1180,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on rules.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "rules"
+            }
+          },
+          {
+            "id": "label-b008",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 165
+            },
+            "size": {
+              "width": 820,
+              "height": 100
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on rules for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "rules"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "rules"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime hit lands right with rules."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "pinRelease": "pinRelease mirrors springPin cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    }
+  ]
+}
