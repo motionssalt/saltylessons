@@ -1,0 +1,1563 @@
+{
+  "beats": [
+    {
+      "id": "B001",
+      "concept": "Understanding numbers",
+      "narration": "Numbers are symbols we use for counting, measuring, and calculating.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A single huge ink numeral seven stands on a white card centre stage with a soft shadow and an orange halo, and three pills unfold in a row beneath it, each with a tiny icon: a handful of dots for counting, a ruler tick for measuring and calculator keys for calculating.",
+        "drawOrder": [
+          "numeral-seven",
+          "pill-counting",
+          "pill-measuring",
+          "pill-calculating"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Numbers”.",
+        "why": "A slow push toward the seven puts the whole opening attention on one symbol before the three jobs of numbers appear."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "stagger",
+          "secondaryMotion"
+        ],
+        "feel": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "originIris",
+          "motivation": "Opening: the lesson irises open from the centre of a blank workbench, where the first numeral will land."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "counting",
+            "moment": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+          },
+          {
+            "cue": "pop",
+            "word": "measuring",
+            "moment": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+          },
+          {
+            "cue": "tick",
+            "word": "calculating",
+            "moment": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Numbers",
+          "rule": "noun",
+          "visual": "numeral-seven"
+        },
+        {
+          "word": "counting",
+          "rule": "noun",
+          "visual": "pill-counting"
+        },
+        {
+          "word": "measuring",
+          "rule": "noun",
+          "visual": "pill-measuring"
+        },
+        {
+          "word": "calculating",
+          "rule": "noun",
+          "visual": "pill-calculating"
+        }
+      ],
+      "wowFactor": "The seven is a physical block with a halo, and each job of numbers pops open as its own pill.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "A blank pale workbench, softly lit; nothing has been placed on it yet.",
+        "compositionEnd": "A single huge ink numeral seven stands on a white card centre stage with a soft shadow and an orange halo, and three pills unfold in a row beneath it, each with a tiny icon: a handful of dots for counting, a ruler tick for measuring and calculator keys for calculating.",
+        "elements": [
+          {
+            "id": "numeral-seven",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 360
+            },
+            "size": {
+              "width": 400,
+              "height": 400
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Numbers”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words.",
+            "trigger": {
+              "word": "Numbers"
+            }
+          },
+          {
+            "id": "pill-counting",
+            "type": "shape",
+            "position": {
+              "x": 520,
+              "y": 720
+            },
+            "size": {
+              "width": 420,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "arcingLift",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “counting”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words.",
+            "trigger": {
+              "word": "counting"
+            }
+          },
+          {
+            "id": "pill-measuring",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 720
+            },
+            "size": {
+              "width": 420,
+              "height": 110
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "hingeUnfold",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “measuring”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words.",
+            "trigger": {
+              "word": "measuring"
+            }
+          },
+          {
+            "id": "pill-calculating",
+            "type": "shape",
+            "position": {
+              "x": 1400,
+              "y": 720
+            },
+            "size": {
+              "width": 420,
+              "height": 110
+            },
+            "layer": 4,
+            "depth": 36,
+            "entrance": "rubberPull",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “calculating”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words.",
+            "trigger": {
+              "word": "calculating"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "counting"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+          },
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "measuring"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "calculating"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A wooden numeral block lands on thick paper while three pills pop open one by one, in step with the three words."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "Illustrative props lift in on arcingLift so they read as physical objects tossed onto the table.",
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "hingeUnfold": "Cards and panels open on hingeUnfold, the way a folded worksheet opens to reveal its contents.",
+          "inkRise": "Working text and equations always rise into place on inkRise, so rising ink tells the learner this line is part of the working.",
+          "lean": "A lean points a prop toward the item being named.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "rubberPull": "Stretchy bars and ribbons arrive on rubberPull, matching their elastic job of showing how a quantity is stretched or shared."
+        }
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Opening: the lesson irises open from the centre of a blank workbench, where the first numeral will land."
+      },
+      "background": "reactiveDots",
+      "focusMoment": "lightSweep",
+      "recipe": "iconToPill"
+    },
+    {
+      "id": "B002",
+      "concept": "Understanding numbers",
+      "narration": "Let's meet the family, one type at a time.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty white picture frames in a four-by-three grid unrolls behind them; a warm orange spotlight rests on the first frame, waiting.",
+        "drawOrder": [
+          "wall",
+          "seven-portrait",
+          "spotlight-frame-1"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On “family”.",
+        "why": "The camera eases back so the single numeral becomes one member of a whole gallery."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "parallax",
+          "secondaryMotion"
+        ],
+        "feel": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "family",
+            "moment": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "family",
+          "rule": "noun",
+          "visual": "wall"
+        },
+        {
+          "word": "meet",
+          "rule": "noun",
+          "visual": "seven-portrait"
+        },
+        {
+          "word": "type",
+          "rule": "punch",
+          "visual": "spotlight-frame-1"
+        }
+      ],
+      "wowFactor": "The lone seven becomes a family portrait hung on a wall of twelve frames.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "A single huge ink numeral seven stands on a white card centre stage with a soft shadow and an orange halo, and three pills unfold in a row beneath it, each with a tiny icon: a handful of dots for counting, a ruler tick for measuring and calculator keys for calculating.",
+        "compositionEnd": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty white picture frames in a four-by-three grid unrolls behind them; a warm orange spotlight rests on the first frame, waiting.",
+        "elements": [
+          {
+            "id": "wall",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 480
+            },
+            "size": {
+              "width": 1560,
+              "height": 740
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “family”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper.",
+            "trigger": {
+              "word": "family"
+            }
+          },
+          {
+            "id": "seven-portrait",
+            "type": "shape",
+            "position": {
+              "x": 1565,
+              "y": 730
+            },
+            "size": {
+              "width": 380,
+              "height": 230
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "foldedDrop",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “meet”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper.",
+            "trigger": {
+              "word": "meet"
+            }
+          },
+          {
+            "id": "spotlight-frame-1",
+            "type": "shape",
+            "position": {
+              "x": 395,
+              "y": 230
+            },
+            "size": {
+              "width": 380,
+              "height": 230
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "orbitDock",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “type”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper.",
+            "trigger": {
+              "word": "type"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "family"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper."
+          }
+        ],
+        "motifs": {
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "foldedDrop": "Tokens dropped into a container fall in on foldedDrop, so every drop reads as an item joining a group.",
+          "orbitDock": "Objects that join an existing structure dock in on orbitDock, curving into place from outside.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed.",
+          "stampSnap": "Final results and named categories land on stampSnap, like a rubber stamp confirming the answer.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The numeral seven and the three purpose pills stay on screen, shrinking into the caption strip and the twelfth frame."
+      },
+      "background": "parallaxPlanes",
+      "focusMoment": "spotlightCone"
+    },
+    {
+      "id": "B003",
+      "concept": "Understanding numbers",
+      "narration": "Natural numbers are the counting numbers: one, two, three, four, five, and on forever.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with three dots to say forever, while the frame's border turns orange for the moment it is named.",
+        "drawOrder": [
+          "natural-title",
+          "natural-numerals",
+          "natural-arrow"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Natural”.",
+        "why": "The push into frame one makes the numerals in the first frame large enough to read on a phone."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "stagger"
+        ],
+        "feel": "Tokens drop in like coins onto felt, each one a tiny count."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "one",
+            "moment": "Tokens drop in like coins onto felt, each one a tiny count."
+          },
+          {
+            "cue": "stroke",
+            "word": "forever",
+            "moment": "Tokens drop in like coins onto felt, each one a tiny count."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Natural",
+          "rule": "noun",
+          "visual": "natural-title"
+        },
+        {
+          "word": "one",
+          "rule": "count",
+          "visual": "natural-numerals"
+        },
+        {
+          "word": "forever",
+          "rule": "punch",
+          "visual": "natural-arrow"
+        }
+      ],
+      "wowFactor": "Five tokens drop one by one while an arrow trails off to say forever.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty white picture frames in a four-by-three grid unrolls behind them; a warm orange spotlight rests on the first frame, waiting.",
+        "compositionEnd": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with three dots to say forever, while the frame's border turns orange for the moment it is named.",
+        "elements": [
+          {
+            "id": "natural-title",
+            "type": "text",
+            "position": {
+              "x": 395,
+              "y": 148
+            },
+            "size": {
+              "width": 340,
+              "height": 48
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Natural”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens drop in like coins onto felt, each one a tiny count.",
+            "trigger": {
+              "word": "Natural"
+            }
+          },
+          {
+            "id": "natural-numerals",
+            "type": "equation",
+            "position": {
+              "x": 395,
+              "y": 232
+            },
+            "size": {
+              "width": 350,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “one”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens drop in like coins onto felt, each one a tiny count.",
+            "trigger": {
+              "word": "one"
+            }
+          },
+          {
+            "id": "natural-arrow",
+            "type": "shape",
+            "position": {
+              "x": 395,
+              "y": 310
+            },
+            "size": {
+              "width": 330,
+              "height": 44
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "perspectiveRush",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “forever”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens drop in like coins onto felt, each one a tiny count.",
+            "trigger": {
+              "word": "forever"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "one"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Tokens drop in like coins onto felt, each one a tiny count."
+          },
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "forever"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -24,
+            "motionLink": "Tokens drop in like coins onto felt, each one a tiny count."
+          }
+        ],
+        "motifs": {
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "counterSlide": "Answers arrive from the right on counterSlide, the opposite side to the question, so the reply feels like a counter-move.",
+          "paperSlip": "New labels and definitions slide in sideways on paperSlip, like a slip of paper pushed across the desk.",
+          "perspectiveRush": "Big reveals rush forward on perspectiveRush to mark a moment the learner should notice."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty wh"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B004",
+      "concept": "Understanding numbers",
+      "narration": "Whole numbers are the natural numbers plus zero: zero, one, two, three, four.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks into place before the one, and a thin bracket labelled plus zero joins it to the row.",
+        "drawOrder": [
+          "whole-title",
+          "whole-numerals",
+          "whole-zero-ring"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On “Whole”.",
+        "why": "The camera follows the spotlight from frame one to frame two, so the viewer sees that whole numbers start where natural numbers start, plus one more."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry",
+          "overshoot"
+        ],
+        "feel": "A hollow ring rolls in like a coin and snaps in at the front of the row."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "zero",
+            "moment": "A hollow ring rolls in like a coin and snaps in at the front of the row."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Whole",
+          "rule": "noun",
+          "visual": "whole-title"
+        },
+        {
+          "word": "zero",
+          "rule": "count",
+          "visual": "whole-numerals"
+        },
+        {
+          "word": "plus",
+          "rule": "noun",
+          "visual": "whole-zero-ring"
+        }
+      ],
+      "wowFactor": "A hollow zero ring rolls in from the left and snaps to the front of the row.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with three dots to say forever, while the frame's border turns orange for the moment it is named.",
+        "compositionEnd": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks into place before the one, and a thin bracket labelled plus zero joins it to the row.",
+        "elements": [
+          {
+            "id": "whole-title",
+            "type": "text",
+            "position": {
+              "x": 785,
+              "y": 148
+            },
+            "size": {
+              "width": 340,
+              "height": 48
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Whole”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A hollow ring rolls in like a coin and snaps in at the front of the row.",
+            "trigger": {
+              "word": "Whole"
+            }
+          },
+          {
+            "id": "whole-numerals",
+            "type": "equation",
+            "position": {
+              "x": 785,
+              "y": 232
+            },
+            "size": {
+              "width": 350,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “zero”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A hollow ring rolls in like a coin and snaps in at the front of the row.",
+            "trigger": {
+              "word": "zero"
+            }
+          },
+          {
+            "id": "whole-zero-ring",
+            "type": "shape",
+            "position": {
+              "x": 785,
+              "y": 310
+            },
+            "size": {
+              "width": 330,
+              "height": 44
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "buoyantLift",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “plus”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A hollow ring rolls in like a coin and snaps in at the front of the row.",
+            "trigger": {
+              "word": "plus"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "zero"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A hollow ring rolls in like a coin and snaps in at the front of the row."
+          }
+        ],
+        "motifs": {
+          "baselineLock": "Numerals that sit on a shared baseline lock down with baselineLock so columns line up the way written arithmetic does.",
+          "buoyantLift": "Things that rise or accumulate float up on buoyantLift, matching quantities that grow.",
+          "lean": "A lean points a prop toward the item being named.",
+          "softFocus": "Quiet supporting captions fade up on softFocus so they never compete with the hero object."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with thre"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B005",
+      "concept": "Understanding numbers",
+      "narration": "Integers go in both directions.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, then a blue pulse runs to the left, so both directions are lit.",
+        "drawOrder": [
+          "integers-title",
+          "integers-line",
+          "integers-pulses"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Integers”.",
+        "why": "A push into frame three frames the two-way line so both ends stay on screen."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "secondaryMotion"
+        ],
+        "feel": "A pencil line is drawn outward from the middle in both directions at once."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "both",
+            "moment": "A pencil line is drawn outward from the middle in both directions at once."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Integers",
+          "rule": "noun",
+          "visual": "integers-title"
+        },
+        {
+          "word": "directions",
+          "rule": "noun",
+          "visual": "integers-line"
+        },
+        {
+          "word": "both",
+          "rule": "punch",
+          "visual": "integers-pulses"
+        }
+      ],
+      "wowFactor": "Two pulses leave zero together, one orange to the right and one blue to the left.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks into place before the one, and a thin bracket labelled plus zero joins it to the row.",
+        "compositionEnd": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, then a blue pulse runs to the left, so both directions are lit.",
+        "elements": [
+          {
+            "id": "integers-title",
+            "type": "text",
+            "position": {
+              "x": 1175,
+              "y": 148
+            },
+            "size": {
+              "width": 340,
+              "height": 48
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "railApproach",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Integers”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A pencil line is drawn outward from the middle in both directions at once.",
+            "trigger": {
+              "word": "Integers"
+            }
+          },
+          {
+            "id": "integers-line",
+            "type": "shape",
+            "position": {
+              "x": 1175,
+              "y": 290
+            },
+            "size": {
+              "width": 330,
+              "height": 60
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "letterpress",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “directions”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A pencil line is drawn outward from the middle in both directions at once.",
+            "trigger": {
+              "word": "directions"
+            }
+          },
+          {
+            "id": "integers-pulses",
+            "type": "shape",
+            "position": {
+              "x": 1175,
+              "y": 330
+            },
+            "size": {
+              "width": 330,
+              "height": 30
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "ribbonSweep",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “both”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A pencil line is drawn outward from the middle in both directions at once.",
+            "trigger": {
+              "word": "both"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "both"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -24,
+            "motionLink": "A pencil line is drawn outward from the middle in both directions at once."
+          }
+        ],
+        "motifs": {
+          "letterpress": "Rules and key facts press down on letterpress, as if printed into the page permanently.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "railApproach": "Items belonging to a row or list glide along railApproach, reinforcing that they travel on one rail in order.",
+          "ribbonSweep": "Connectors and links sweep across on ribbonSweep, tracing the relationship between two things.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clic"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B006",
+      "concept": "Understanding numbers",
+      "narration": "They include negative numbers, zero, and positive numbers: negative three, negative two, negative one, zero, one, two, three.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
+        "drawOrder": [
+          "integers-numerals",
+          "integers-waterline",
+          "integers-positives"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "static"
+        ],
+        "when": "On “negative”.",
+        "why": "The framing holds still while the seven signed numerals are read in order."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "snap"
+        ],
+        "feel": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "three",
+            "moment": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above."
+          },
+          {
+            "cue": "tick",
+            "word": "two",
+            "moment": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "negative",
+          "rule": "count",
+          "visual": "integers-numerals"
+        },
+        {
+          "word": "zero",
+          "rule": "noun",
+          "visual": "integers-waterline"
+        },
+        {
+          "word": "positive",
+          "rule": "punch",
+          "visual": "integers-positives"
+        }
+      ],
+      "wowFactor": "Negative numbers dip below a waterline while positive numbers float above it.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, then a blue pulse runs to the left, so both directions are lit.",
+        "compositionEnd": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
+        "elements": [
+          {
+            "id": "integers-numerals",
+            "type": "equation",
+            "position": {
+              "x": 1175,
+              "y": 232
+            },
+            "size": {
+              "width": 350,
+              "height": 84
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “negative”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
+            "trigger": {
+              "word": "negative"
+            }
+          },
+          {
+            "id": "integers-waterline",
+            "type": "shape",
+            "position": {
+              "x": 1175,
+              "y": 268
+            },
+            "size": {
+              "width": 330,
+              "height": 36
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "springPin",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “zero”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
+            "trigger": {
+              "word": "zero"
+            }
+          },
+          {
+            "id": "integers-positives",
+            "type": "shape",
+            "position": {
+              "x": 1175,
+              "y": 342
+            },
+            "size": {
+              "width": 330,
+              "height": 36
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "softLanding",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “positive”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
+            "trigger": {
+              "word": "positive"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "three"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "two"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above."
+          }
+        ],
+        "motifs": {
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "inkRise": "Working text and equations always rise into place on inkRise, so rising ink tells the learner this line is part of the working.",
+          "softLanding": "Gentle supporting props settle on softLanding, calm enough not to pull focus from the working.",
+          "springPin": "Pointers and markers pin into place on springPin, showing exactly which item the narration names.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, t"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B007",
+      "concept": "Understanding numbers",
+      "narration": "Even numbers are numbers divisible by two. Two, four, six, eight.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a mint tick appears beside each pair.",
+        "drawOrder": [
+          "even-title",
+          "even-numerals",
+          "even-pairs"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On “Even”.",
+        "why": "The camera follows the spotlight across to frame four on the right edge."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "bounce"
+        ],
+        "feel": "Dots pair up like dancers, no one left standing alone."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "four",
+            "moment": "Dots pair up like dancers, no one left standing alone."
+          },
+          {
+            "cue": "tick",
+            "word": "six",
+            "moment": "Dots pair up like dancers, no one left standing alone."
+          },
+          {
+            "cue": "tick",
+            "word": "eight",
+            "moment": "Dots pair up like dancers, no one left standing alone."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Even",
+          "rule": "noun",
+          "visual": "even-title"
+        },
+        {
+          "word": "Two",
+          "rule": "count",
+          "visual": "even-numerals"
+        },
+        {
+          "word": "divisible",
+          "rule": "noun",
+          "visual": "even-pairs"
+        }
+      ],
+      "wowFactor": "Every dot finds a partner, so nothing is left over.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
+        "compositionEnd": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a mint tick appears beside each pair.",
+        "elements": [
+          {
+            "id": "even-title",
+            "type": "text",
+            "position": {
+              "x": 1565,
+              "y": 148
+            },
+            "size": {
+              "width": 340,
+              "height": 48
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Even”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Dots pair up like dancers, no one left standing alone.",
+            "trigger": {
+              "word": "Even"
+            }
+          },
+          {
+            "id": "even-numerals",
+            "type": "equation",
+            "position": {
+              "x": 1565,
+              "y": 232
+            },
+            "size": {
+              "width": 350,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Two”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Dots pair up like dancers, no one left standing alone.",
+            "trigger": {
+              "word": "Two"
+            }
+          },
+          {
+            "id": "even-pairs",
+            "type": "shape",
+            "position": {
+              "x": 1565,
+              "y": 310
+            },
+            "size": {
+              "width": 330,
+              "height": 44
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "arcingLift",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “divisible”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Dots pair up like dancers, no one left standing alone.",
+            "trigger": {
+              "word": "divisible"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "four"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Dots pair up like dancers, no one left standing alone."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "six"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Dots pair up like dancers, no one left standing alone."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "eight"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Dots pair up like dancers, no one left standing alone."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "Illustrative props lift in on arcingLift so they read as physical objects tossed onto the table.",
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "counterSlide": "Answers arrive from the right on counterSlide, the opposite side to the question, so the reply feels like a counter-move.",
+          "paperSlip": "New labels and definitions slide in sideways on paperSlip, like a slip of paper pushed across the desk."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the wa"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B008",
+      "concept": "Understanding numbers",
+      "narration": "Odd numbers are not divisible by two. One, three, five, seven.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Frame five, titled Odd, shows tokens one, three, five and seven, each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
+        "drawOrder": [
+          "odd-title",
+          "odd-numerals",
+          "odd-leftover"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On “Odd”.",
+        "why": "Focus racks from the finished even frame to the odd frame so the contrast reads at once."
+      },
+      "motion": {
+        "techniques": [
+          "stagger",
+          "secondaryMotion"
+        ],
+        "feel": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "three",
+            "moment": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+          },
+          {
+            "cue": "tick",
+            "word": "five",
+            "moment": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+          },
+          {
+            "cue": "tick",
+            "word": "seven",
+            "moment": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Odd",
+          "rule": "noun",
+          "visual": "odd-title"
+        },
+        {
+          "word": "One",
+          "rule": "count",
+          "visual": "odd-numerals"
+        },
+        {
+          "word": "divisible",
+          "rule": "noun",
+          "visual": "odd-leftover"
+        }
+      ],
+      "wowFactor": "A single orange dot is always left over, bobbing alone.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a mint tick appears beside each pair.",
+        "compositionEnd": "Frame five, titled Odd, shows tokens one, three, five and seven, each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
+        "elements": [
+          {
+            "id": "odd-title",
+            "type": "text",
+            "position": {
+              "x": 395,
+              "y": 398
+            },
+            "size": {
+              "width": 340,
+              "height": 48
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Odd”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "One stubborn orange dot bobs at the end of each token, refusing to pair up.",
+            "trigger": {
+              "word": "Odd"
+            }
+          },
+          {
+            "id": "odd-numerals",
+            "type": "equation",
+            "position": {
+              "x": 395,
+              "y": 482
+            },
+            "size": {
+              "width": 350,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “One”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "One stubborn orange dot bobs at the end of each token, refusing to pair up.",
+            "trigger": {
+              "word": "One"
+            }
+          },
+          {
+            "id": "odd-leftover",
+            "type": "shape",
+            "position": {
+              "x": 395,
+              "y": 560
+            },
+            "size": {
+              "width": 330,
+              "height": 44
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "hingeUnfold",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “divisible”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "One stubborn orange dot bobs at the end of each token, refusing to pair up.",
+            "trigger": {
+              "word": "divisible"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "three"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "five"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "seven"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "One stubborn orange dot bobs at the end of each token, refusing to pair up."
+          }
+        ],
+        "motifs": {
+          "baselineLock": "Numerals that sit on a shared baseline lock down with baselineLock so columns line up the way written arithmetic does.",
+          "hingeUnfold": "Cards and panels open on hingeUnfold, the way a folded worksheet opens to reveal its contents.",
+          "lean": "A lean points a prop toward the item being named.",
+          "softFocus": "Quiet supporting captions fade up on softFocus so they never compete with the hero object."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a m"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "blurDesat"
+    }
+  ],
+  "continuity": {
+    "visualLanguage": "A pale workbench carrying a gallery wall of twelve white picture frames in a four-by-three grid; each number type is hung in its own frame with a title, a specimen row of large numerals and a small illustrated prop.",
+    "motifs": "The numeral seven is the opening hero and returns in the twelfth frame; orange marks the frame being named, blue marks a completed frame; frames only accumulate and never clear.",
+    "palette": "Pale #F4F5F7, white frames, ink #151517 numerals, orange #FF7038 spotlight, blue #427BFF finished frames, mint #65D79D tokens.",
+    "onScreen": "The wall with the first five frames filled (natural, whole, integers, even, odd), the seven portrait in the twelfth frame, and the purpose pills as a caption strip.",
+    "handoff": "Carry the whole wall into chunk two; the spotlight travels from the odd frame to the sixth frame for prime numbers."
+  }
+}

@@ -86,7 +86,7 @@ def expand(fmt):
                 ent=rot.nxt('si',STEADY_IN) if steady else rot.nxt('pi',PROP_IN)
                 ext='carry' if not exit_clear else (rot.nxt('so',STEADY_OUT) if steady else rot.nxt('po',PROP_OUT))
                 motion='hold' if steady else rot.nxt('ac',ACC)
-                used.update([ent,motion]+([] if ext=='carry' else [ext]))
+                used.update([x for x in [ent,motion]+([] if ext=='carry' else [ext]) if x not in ('hold','carry')])
                 els.append(dict(id=eid,type=typ,position=dict(x=x,y=y),size=dict(width=w,height=h),layer=len(els)+1,depth=0 if steady else 12*len(els),
                   entrance=ent,exit=ext,motion=motion,
                   exitTiming=('Stay on screen through the next beat; it clears with the whole scene at the next scene change.' if ext=='carry' else 'Clears with the scene change that follows this beat, after the narration finishes.') ,
