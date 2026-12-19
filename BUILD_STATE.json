@@ -601,7 +601,7 @@
         "id": "C2",
         "title": "Motion language and showcase",
         "status": "partial",
-        "notes": "42 motion trajectories, 27 named transitions and an existing verified 1080p catalogue showcase. Rigid 3D paper hinge and fixed syntax rail source tested; full camera language and narrated motion fidelity remain open. Final-render motion reports for both proofs show 0 kinetic words, 0 impacts and longest stillness 4.42 s / 5.17 s against a 3.5 s target. Full camera language (whip pan, dolly zoom, rack focus) is not demonstrated in a narrated lesson. Open. Resume agent: motion report transition field fixed (it read a legacy field and showed slideLeft on every scene); kinetic words now 11 and 10 and impacts 3 and 2 in the proofs. Full camera language (whip pan, dolly zoom, rack focus) still not shown in a narrated lesson. Stays partial."
+        "notes": "42 motion trajectories, 27 named transitions and an existing verified 1080p catalogue showcase. Rigid 3D paper hinge and fixed syntax rail source tested; full camera language and narrated motion fidelity remain open. Final-render motion reports for both proofs show 0 kinetic words, 0 impacts and longest stillness 4.42 s / 5.17 s against a 3.5 s target. Full camera language (whip pan, dolly zoom, rack focus) is not demonstrated in a narrated lesson. Open. Resume agent: motion report transition field fixed (it read a legacy field and showed slideLeft on every scene); kinetic words now 11 and 10 and impacts 3 and 2 in the proofs. Full camera language (whip pan, dolly zoom, rack focus) still not shown in a narrated lesson. Stays partial. Pass 3: whipPan, dollyZoom, rackFocus, handheld and punchIn are now implemented in computeCamera (roll/blur/bgZoom/bgBlur channels applied in board.jsx), schema-enabled, unit-tested (123 tests) and demonstrated in the camera reel Release round6-camera-reel-50469087164-1 (run 50469087164, 720 frames, 1080p; blur and background recession verified in stills). Still open: using these modes in a narrated proof lesson (needs a lesson.json change, which invalidates draft approvals and requires re-render and re-review of both proofs)."
       },
       {
         "id": "C3",
@@ -641,11 +641,12 @@
       "Preserve the chunk-by-chunk build-and-review order: write the first source chunk for each proof and run source-only Actions, but do not create the second source chunks or claim rendered fidelity before the first preview is reviewed.",
       "Earlier Fish Audio blocker cleared by the task brief; finals rendered with cached voice (16 cache hits, 0 API calls).",
       "Reported round 6 as partial rather than done: C2/C3/C4 acceptance criteria are not fully met and are recorded as open instead of being marked verified.",
-      "Resume agent: chunk-02 REVIEW.json files were stale after the boundary re-plan (bound to older draft runs). Rewrote them from fresh stills (runs 50457313508, 50457315671) and recorded weak beats honestly rather than substituting, because fixes need engine motion work already queued under C2."
+      "Resume agent: chunk-02 REVIEW.json files were stale after the boundary re-plan (bound to older draft runs). Rewrote them from fresh stills (runs 50457313508, 50457315671) and recorded weak beats honestly rather than substituting, because fixes need engine motion work already queued under C2.",
+      "Pass 3: closed the code gap for camera language first (it was claimed but absent from the engine), shipped it with tests and a reel on a separate dispatch-only workflow so the existing showcase and its 1092-frame check are untouched. Did not edit proof lesson.json files in this pass: that would invalidate approvals and need two full re-render cycles; left as the next step."
     ],
-    "render_minutes_so_far": 67.51,
-    "last_updated": "2026-12-19T09:02:33Z",
-    "next_step": "Open: stillness above 3.5 s (events per scene), camera language (whip pan, dolly zoom, rack focus) in a narrated lesson, empty lower third of canvas, symmetry weak beats. Process rules: validate locally before dispatch, wait 30 s after push.",
+    "render_minutes_so_far": 70.51,
+    "last_updated": "2026-12-19T09:12:35Z",
+    "next_step": "Open: use whipPan/rackFocus/punchIn/handheld in a narrated lesson (garden-path scenes with scene_change boundaries are the natural place), then re-review chunks, re-approve, re-render; stillness above 3.5 s; empty lower third; symmetry weak beats.",
     "blockers": [],
     "source_validation": {
       "action_run": 50426367288,
