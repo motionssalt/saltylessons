@@ -138,7 +138,7 @@ export function DynamicBackground({
   const cy = height / 2;
 
   return (
-    <g style={bgFilter} pointerEvents="none">
+    <g style={bgFilter} pointerEvents="none" data-role="accent">
       <defs>
         <radialGradient id={`${uid}-glow`} cx={`${50 + Math.sin(t * 0.25 + sceneIndex) * 14}%`} cy={`${44 + Math.cos(t * 0.21 + sceneIndex) * 12}%`} r="68%">
           <stop offset="0%" stopColor={darkBase ? '#20222C' : '#FFFFFF'} stopOpacity={darkBase ? 0.9 : 0.95} />
@@ -173,7 +173,7 @@ export function DynamicBackground({
           patternUnits="userSpaceOnUse"
           patternTransform={`translate(${parX.toFixed(1)} ${parY.toFixed(1)})`}
         >
-          <path d="M 64 0 L 0 0 0 64" fill="none" stroke={lineCol} strokeWidth="1.2" opacity="0.65" />
+          <path d="M 64 0 L 0 0 0 64" fill="none" stroke={lineCol} data-role="accent" strokeWidth="1.2" opacity="0.65" />
         </pattern>
         <filter id={`${uid}-grain`} x="0" y="0" width="100%" height="100%">
           <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" seed={(sceneIndex * 17 + Math.floor(frame / 2)) % 97} />
@@ -229,7 +229,7 @@ export function DynamicBackground({
               x2={width}
               y2={((t * 140) % (height + 160)) - 80}
               stroke={accent}
-              strokeWidth="2.5"
+              data-role="accent" strokeWidth="2.5"
               opacity="0.32"
             />
             <line
@@ -238,7 +238,7 @@ export function DynamicBackground({
               x2={((t * 180 + sceneIndex * 110) % (width + 160)) - 80}
               y2={height}
               stroke={accent2}
-              strokeWidth="2"
+              data-role="accent" strokeWidth="2"
               opacity="0.24"
             />
           </>
@@ -252,7 +252,7 @@ export function DynamicBackground({
               return (
                 <g key={i} transform={`translate(${ox.toFixed(1)} ${oy.toFixed(1)}) rotate(${(i - 1) * 6 + Math.sin(t * 0.18 + i) * 3} ${cx} ${cy})`} opacity={0.14 + i * 0.08}>
                   <rect x={width * (0.1 + i * 0.14)} y={height * (0.12 + i * 0.08)} width={width * 0.52} height={height * 0.44} rx={28} fill={i === 1 ? accent : i === 2 ? accent2 : lineCol} opacity={i === 0 ? 0.5 : 0.35} />
-                  <rect x={width * (0.1 + i * 0.14)} y={height * (0.12 + i * 0.08)} width={width * 0.52} height={height * 0.44} rx={28} fill="none" stroke={i === 2 ? accent2 : lineCol} strokeWidth={2} />
+                  <rect x={width * (0.1 + i * 0.14)} y={height * (0.12 + i * 0.08)} width={width * 0.52} height={height * 0.44} rx={28} fill="none" stroke={i === 2 ? accent2 : lineCol} data-role="accent" strokeWidth={2} />
                 </g>
               );
             })}
@@ -293,11 +293,11 @@ export function DynamicBackground({
               return (
                 <g key={i} transform={`translate(${(bx + drift + parX * 0.3).toFixed(1)} ${(by + drift * 0.5 + parY * 0.3).toFixed(1)}) rotate(${rot.toFixed(1)})`} opacity={darkBase ? 0.18 : 0.16}>
                   {i % 3 === 0 ? (
-                    <rect x={-sz / 2} y={-sz / 2} width={sz} height={sz} rx={sz * 0.24} fill="none" stroke={col} strokeWidth={2.5} />
+                    <rect x={-sz / 2} y={-sz / 2} width={sz} height={sz} rx={sz * 0.24} fill="none" stroke={col} data-role="accent" strokeWidth={2.5} />
                   ) : i % 3 === 1 ? (
                     <circle r={sz * 0.45} fill={col} />
                   ) : (
-                    <path d={`M ${-sz / 2} 0 H ${sz / 2} M 0 ${-sz / 2} V ${sz / 2}`} stroke={col} strokeWidth={2.5} strokeLinecap="round" />
+                    <path d={`M ${-sz / 2} 0 H ${sz / 2} M 0 ${-sz / 2} V ${sz / 2}`} stroke={col} data-role="accent" strokeWidth={2.5} strokeLinecap="round" />
                   )}
                 </g>
               );
@@ -362,7 +362,7 @@ export function DynamicBackground({
                     rx={18}
                     fill={darkBase ? '#1F212A' : '#E7E9EF'}
                     stroke={col % 3 === 0 ? accent : lineCol}
-                    strokeWidth={1.8}
+                    data-role="accent" strokeWidth={1.8}
                     opacity={darkBase ? 0.42 : 0.48}
                   />
                 );
@@ -397,7 +397,7 @@ export function DynamicBackground({
                   <rect x={0} y={0} width={sx} height={height} fill="#F4F5F7" />
                   <rect x={sx} y={0} width={width - sx} height={height} fill="#111114" />
                   <rect x={sx} y={0} width={width - sx} height={height} fill={`url(#${uid}-dots)`} opacity={0.28} />
-                  <line x1={sx} y1={0} x2={sx} y2={height} stroke={accent} strokeWidth={3} opacity={0.85} />
+                  <line x1={sx} y1={0} x2={sx} y2={height} stroke={accent} data-role="accent" strokeWidth={3} opacity={0.85} />
                 </>
               );
             })()}
@@ -419,7 +419,7 @@ export function DynamicBackground({
                   {Array.from({ length: 9 }).map((_, i) => {
                     const prog = ((i / 9) + (t * 0.14)) % 1;
                     const y = hy + (height - hy) * (prog * prog);
-                    return <line key={`h-${i}`} x1={0} y1={y} x2={width} y2={y} stroke={accent2} strokeWidth={1.5} opacity={0.25 + prog * 0.55} />;
+                    return <line key={`h-${i}`} x1={0} y1={y} x2={width} y2={y} stroke={accent2} data-role="accent" strokeWidth={1.5} opacity={0.25 + prog * 0.55} />;
                   })}
                 </g>
               );
