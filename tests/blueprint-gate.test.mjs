@@ -116,7 +116,7 @@ test('validateBlueprint accepts ambitious varied blueprint and catches missing i
   // Low camera variety
   const flatCam = makeBlueprint();
   for (const b of flatCam.beats) b.camera.moves = ['static'];
-  assert.ok(validateBlueprint(flatCam, VALID_MD).warnings.some((w) => /camera variety too low/i.test(w)));
+  assert.ok(validateBlueprint(flatCam, VALID_MD).errors.some((e) => /camera variety too low/i.test(e)));
 
   // Spatial 3D concept without any threeD beat
   const no3d = makeBlueprint();
