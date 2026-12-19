@@ -6,11 +6,16 @@ import { mathSvg } from './math.mjs';
 import { wordsOf } from './script-gate.mjs';
 import { freshnessCheck, loadPrevious } from './freshness-check.mjs';
 import { checkImmersion } from './immersion-check.mjs';
+import { ARCHIVED_ROUND7_SLUGS, checkLessonForRound7Refs } from './round7-guard.mjs';
 
 const schema = JSON.parse(readFileSync('lessons/lesson.schema.json', 'utf8'));
 const validate = new Ajv({ allErrors: true, strictRequired: false }).compile(schema);
 
 export function validateLesson(lesson, slug) {
+  if (slug && !ARCHIVED_ROUND7_SLUGS.has(slug)) {
+    const r7Errs = checkLessonForRound7Refs(lesson, slug);
+    if (r7Errs.length) throw Error(`Round 7 regression guard failed:\n- ${r7Errs.join("\n- ")}`);
+  }
   if (lesson.ttsModel && !/^(s3-pro-free|gemini-)/.test(lesson.ttsModel)) {
     throw Error(`Allowed TTS model is s3-pro-free (or legacy gemini-*), got: ${lesson.ttsModel}`);
   }
@@ -85,6 +90,10 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
       const plan = JSON.parse(readFileSync(`${root}/blueprint/CHUNKS.json`, 'utf8'));
       if (plan.metadata?.version !== 2 || plan.metadata.slug !== slug || !plan.chunks?.length) throw Error(`Invalid authoring checkpoint: ${slug}`);
       console.log(`Draft blueprint checkpoint (no lesson.json): ${slug}`);
+      continue;
+    }
+    if (ARCHIVED_ROUND7_SLUGS.has(slug)) {
+      console.log(`[archived-round7] Skipping removed-style schema check for ${slug}`);
       continue;
     }
     validateLesson(JSON.parse(readFileSync(`${root}/lesson.json`, 'utf8')), slug);

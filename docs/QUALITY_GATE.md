@@ -96,3 +96,9 @@ Canonical assembly checks every chunk’s narration against its final script spa
 - **`scripts/check-audio-continuity.py`:** runs automatically inside `scripts/render.mjs` on **both** the isolated music stem (`<base>-music.wav`) and the final MP4/mix audio (`<slug>-<format>.mp4`). Fails on duration mismatch, opening silence, unplanned dropouts outside `music.plannedSilences` and the final fade, unplanned restarts (cross-correlation `>= 0.72`), or seam clicks (`>= 0.08 FS`).
 - **`tests/audio-continuity.test.mjs`:** asserts zero `<Audio>` tags exist anywhere in `engine/` and verifies the continuity rules.
 - **`docs_read`:** `scripts/docs-gate.mjs` includes `docs/AUDIO_ARCHITECTURE.md` for new lessons (`CURRENT_DOCS`).
+
+### Round 7 Regression Guard (`scripts/round7-guard.mjs`)
+
+- Blocks any active/new lesson, `engine/`, `site/template.md`, or active core doc from referencing removed Round 7 components (`kind: "recipe"`, `dnyx-recipes`, `DynamicBackground`, `FocusMomentOverlay`, `backgrounds.jsx`, `focusMoment`, `round7-dnyx-showcase`) or rejected docs (`docs/LIMITS_AUDIT.md`, `docs/PALETTE.md`).
+- Adds **no new limits on motion** beyond earlier rounds' rules.
+- Archived historical Round 7 slugs (`standing-wave-nodes`, `rule-of-thirds-tension`, and `math-course-level-1..6`) remain intact for history only and are exempt from the active guard.

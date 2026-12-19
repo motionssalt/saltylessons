@@ -7,6 +7,15 @@
 
 ---
 
+
+## This is educational content
+
+- **The audience is learning.** Motion exists to make the idea clearer: to show a change, enact what the narration says (a real zoom when it says "zoom in"), direct attention, or add a little life.
+- **Expressive means purposeful and well made**, with real depth and polish, not flashy. No effects for their own sake: no heavy glitch or colour-split, no dark dim-and-glow takeovers, no constant background animation, no dense motion competing with working text.
+- **The background stays a steady, clean canvas.** Working text and equations stay steady and readable.
+- **Everything is judged by one question:** does this help the viewer understand or stay with the lesson?
+- **Earlier rules stand:** sync, length, readability, and no-continuation-transitions remain mandatory.
+
 ## Why This Stage Exists
 
 Earlier rounds proved that planning and building in the same breath creates an invisible ceiling: while thinking about code effort, agents quietly replace soaring camera dives, expressive physics, and bespoke 3D scenes with flat boxes and static slides.

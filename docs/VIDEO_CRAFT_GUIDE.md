@@ -12,6 +12,15 @@ Consolidated craft standards with exact numbers, presets, and source attribution
 
 ---
 
+
+## This is educational content
+
+- **The audience is learning.** Motion exists to make the idea clearer: to show a change, enact what the narration says (a real zoom when it says "zoom in"), direct attention, or add a little life.
+- **Expressive means purposeful and well made**, with real depth and polish, not flashy. No effects for their own sake: no heavy glitch or colour-split, no dark dim-and-glow takeovers, no constant background animation, no dense motion competing with working text.
+- **The background stays a steady, clean canvas.** Working text and equations stay steady and readable.
+- **Everything is judged by one question:** does this help the viewer understand or stay with the lesson?
+- **Earlier rules stand:** sync, length, readability, and no-continuation-transitions remain mandatory.
+
 ## 1. Script, Length & Pacing *(Source: Appendix A §Q9, `scripts/script-gate.mjs`)*
 
 - **Baseline teaching pace:** `120–145 WPM` (hard gate: `95–165 WPM`, `tempo <= 1.05`).
