@@ -42,7 +42,18 @@
       "takeaway": "Match transition names at the boundary while preserving anchors and unimpeded reading holds."
     }
   },
-  "approvals": {},
+  "approvals": {
+    "long": {
+      "lessonSha256": "3d17e07c2de2719e01b6fc6c6b609e6893b06f7155e9e07832836665fd2707e8",
+      "draftRun": "50449458528",
+      "math": true,
+      "facts": true,
+      "visual": true,
+      "audio": true,
+      "sync": true,
+      "notes": "All 16 beats inspected cold from chunk previews and the full draft 50449458528; sync, blur and mix checks passed. Known weaknesses are listed in BLUEPRINT_REPORT.md."
+    }
+  },
   "round6": {
     "plannedChunks": 2,
     "plannedBeats": 16,
