@@ -1,0 +1,45 @@
+{
+  "draftRun": "50487204835",
+  "sceneSha256": "08e85458a67dccc534185278a96da4fe34de2ba4f4d3d320fe934b18a161375d",
+  "blueprintSha256": "326fd6cc7d6ac95e78837959034e54d1b22ec71dabc5740c230d97cb310fd596",
+  "previewSha256": "512572d544749d1f50227f59b1fa4e9812dcc37eaadbe8825d35a5e6181740c7",
+  "renderMinutes": 3.75,
+  "beats": {
+    "B010": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B010 renders cursorConfirm over reactiveDots, crisp safe-zone contrast at 400px."
+    },
+    "B011": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B011 renders platePivot over splitContrast with lightSweep focus moment, crisp safe-zone contrast at 400px."
+    },
+    "B012": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B012 renders apertureCallouts over darkStage with darkGlow focus moment, crisp safe-zone contrast at 400px."
+    },
+    "B013": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B013 renders taskHighlight over scanStrip, crisp safe-zone contrast at 400px."
+    },
+    "B014": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B014 renders donutWipe over paleDrift, crisp safe-zone contrast at 400px."
+    },
+    "B015": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B015 renders metricCountUp over colorFlood with pulseRing focus moment, crisp safe-zone contrast at 400px."
+    },
+    "B016": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B016 renders cardFan over reactiveGrid, crisp safe-zone contrast at 400px."
+    },
+    "B017": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B017 renders barReorientation over parallaxPlanes, crisp safe-zone contrast at 400px."
+    },
+    "B018": {
+      "result": "matched",
+      "notes": "Chunk preview run 50487204835 checked: B018 renders ringToIcon over geometricField, crisp safe-zone contrast at 400px."
+    }
+  }
+}
