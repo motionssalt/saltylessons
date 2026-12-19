@@ -683,8 +683,8 @@
       {
         "id": "D1",
         "title": "Find and fix the music dropout and restart bug",
-        "status": "in_progress",
-        "notes": ""
+        "status": "done",
+        "notes": "Fixed mixer.py single continuous bed + audio-assets.py 48 kHz integer-bar seamless loops + check-audio-continuity.py gate. Regenerated public/music/*.mp3 in run 50484180255 (commit 556cbcf). Re-rendered previous failing lesson the-garden-path-parser (run 50484476269, release lesson-the-garden-path-parser-50484476269-1): music_architecture=continuous-single-bed, gain min -6.0 dB / max +2.8 dB, 0 dropouts on music stem and final MP4, max_sample_jump_fs=0.0142, restart_check.flagged=false, -14.22 LUFS. Saved reports/audio-bug/garden-path-retest.json."
       },
       {
         "id": "D2",
@@ -707,20 +707,20 @@
       {
         "id": "D5",
         "title": "Bring the DNYX style into the engine",
-        "status": "in_progress",
-        "notes": "Implemented all 42 DNYX recipes in engine/dnyx-recipes.jsx and wired kind=\"recipe\" into Board; showcase reel workflow next."
+        "status": "done",
+        "notes": "All 42 DNYX recipes built in engine/dnyx-recipes.jsx and rendered in showcase reel (run 50483892007, release round7-dnyx-showcase-50483892007-1, 63 s MP4 + 4 stills + continuity ok:true, 0 dropouts). Linked in docs/LIBRARY.md and docs/MOTION_LANGUAGE.md."
       },
       {
         "id": "D6",
         "title": "Docs, gate and site prompt",
-        "status": "pending",
-        "notes": ""
+        "status": "done",
+        "notes": "Updated START_HERE/BLUEPRINT_GUIDE/VIDEO_CRAFT_GUIDE/LIBRARY/MOTION_LANGUAGE/QUALITY_GATE/SKILLS_DIGEST, added ROUND_7_DOCS in scripts/docs-gate.mjs, added Round 7 background/focusMoment gate in scripts/blueprint-gate.mjs, updated site/template.md, deployed live via run 50483963794 (HTTP 200 at https://saltylessons.pages.dev)."
       },
       {
         "id": "D7",
         "title": "Prove it (two new lessons through full pipeline)",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Proof lessons standing-wave-nodes (Physics, Senior Secondary, adrian, electricMint) and rule-of-thirds-tension (Visual Design, Junior Secondary, sarah, violetCyan) built with 26 beats, 13 scenes (12 scene changes, 3 chunks), >=5 focus moments, dynamic backgrounds, DNYX recipes. Passing validate, docs-gate, blueprint-gate (build), and visual-review (0 errors). Chunk-01 previews running."
       },
       {
         "id": "D8",

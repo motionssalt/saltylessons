@@ -1,0 +1,107 @@
+{
+  "release_tag": "lesson-the-garden-path-parser-50484476269-1",
+  "release_url": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-the-garden-path-parser-50484476269-1",
+  "run_id": 50484476269,
+  "render-metrics.json": {
+    "slug": "the-garden-path-parser",
+    "formats": [
+      "long"
+    ],
+    "quality": "draft",
+    "outputs": [
+      "the-garden-path-parser-long.mp4",
+      "the-garden-path-parser-long-music.wav",
+      "the-garden-path-parser-long-mix-report.json",
+      "the-garden-path-parser-long-continuity-report.json",
+      "the-garden-path-parser-long.srt",
+      "the-garden-path-parser-long.mp3"
+    ],
+    "providers": {
+      "long": [
+        "fish:s3-pro-free:adrian"
+      ]
+    },
+    "voiceStats": {
+      "long": {
+        "fish": {
+          "provider": "fish",
+          "cacheHits": 16,
+          "apiCalls": 0,
+          "retries": 0,
+          "chunks": 0,
+          "errors": []
+        },
+        "gemini": {
+          "provider": "gemini",
+          "cacheHits": 0,
+          "apiCalls": 0,
+          "keyRotations": 0,
+          "usedBackup": false,
+          "keysSucceeded": [],
+          "errors": []
+        }
+      }
+    },
+    "gateInfo": {
+      "long": {
+        "actual": 99.4,
+        "words": 161,
+        "speech": 67.8,
+        "wpm": 142.5,
+        "T_expected": 75.6,
+        "ratio": 1.32
+      }
+    },
+    "renderMinutes": 4.96
+  },
+  "the-garden-path-parser-long-continuity-report.json": {
+    "ok": true,
+    "errors": [],
+    "planned_silences": [],
+    "music_stem": {
+      "file": "out/the-garden-path-parser-long-music.wav",
+      "duration": 99.4,
+      "head_db": -39.4,
+      "median_active_db": -38.8,
+      "dropout_threshold_db": -52.0,
+      "dropouts": [],
+      "max_sample_jump_fs": 0.0142,
+      "restart_check": {
+        "max_xcorr": 0.314,
+        "at_sec": 90.0,
+        "flagged": false
+      },
+      "errors": []
+    },
+    "final_mix": {
+      "file": "out/the-garden-path-parser-long.mp4",
+      "duration": 99.4,
+      "dropouts": [],
+      "errors": []
+    }
+  },
+  "the-garden-path-parser-long-mix-report.json": {
+    "duration": 99.4,
+    "voice_lufs": -14.05,
+    "voice_peak_dbfs": -2.0,
+    "speech_fraction": 0.62,
+    "music_architecture": "continuous-single-bed",
+    "music_tracks": [
+      "curious-1"
+    ],
+    "music_crossfades": [],
+    "planned_silences": [],
+    "music_vs_voice_speech_db": -23.04,
+    "music_lufs": -35.34,
+    "sfx_peak_dbfs": -20.5,
+    "sfx_vs_voice_peak_db": -18.5,
+    "sfx_events": 17,
+    "final_lufs": -14.22,
+    "true_peak_dbfs": -2.85,
+    "music_gain_db": {
+      "min": -6.0,
+      "max": 2.8
+    },
+    "errors": []
+  }
+}
