@@ -586,5 +586,45 @@
       "T002": "Draw the four pairwise multiplication arcs over the area pieces."
     },
     "next_step": "Finish the listed choreography and extend narration if the entire workbook must be spoken. After explicit media-generation confirmation, run separate draft jobs; inspect frames and reports before approval and final release."
+  },
+  "fix_round_6": {
+    "started": "2026-12-19T01:02:12Z",
+    "status": "in_progress",
+    "queue": [
+      {
+        "id": "C1",
+        "title": "Chunked blueprint writing",
+        "status": "in_progress"
+      },
+      {
+        "id": "C2",
+        "title": "Motion language and showcase",
+        "status": "pending"
+      },
+      {
+        "id": "C3",
+        "title": "Detailed beat and transition plans",
+        "status": "pending"
+      },
+      {
+        "id": "C4",
+        "title": "Chunk build fidelity",
+        "status": "pending"
+      },
+      {
+        "id": "C5",
+        "title": "Docs and site prompt",
+        "status": "pending"
+      },
+      {
+        "id": "C6",
+        "title": "Two proof lessons",
+        "status": "pending"
+      }
+    ],
+    "decisions": [
+      "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials."
+    ],
+    "render_minutes_so_far": 0
   }
 }
