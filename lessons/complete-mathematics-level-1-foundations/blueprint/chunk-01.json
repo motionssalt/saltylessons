@@ -246,11 +246,11 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty white picture frames in a four-by-three grid unrolls behind them; a warm orange spotlight rests on the first frame, waiting.",
+        "description": "The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the top, and a large white stage card rises centre-screen under a warm orange spotlight, waiting for the first family member.",
         "drawOrder": [
-          "wall",
-          "seven-portrait",
-          "spotlight-frame-1"
+          "rail",
+          "stage-card",
+          "seven-chip"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
         "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
@@ -261,7 +261,7 @@
           "pull"
         ],
         "when": "On “family”.",
-        "why": "The camera eases back so the single numeral becomes one member of a whole gallery."
+        "why": "The camera eases back so the single numeral becomes one member of a whole family."
       },
       "motion": {
         "techniques": [
@@ -269,7 +269,7 @@
           "parallax",
           "secondaryMotion"
         ],
-        "feel": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper."
+        "feel": "A paper rail unrolls across the top while the stage card rises like a lit table."
       },
       "threeD": null,
       "transitions": {
@@ -287,7 +287,7 @@
           {
             "cue": "paper",
             "word": "family",
-            "moment": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper."
+            "moment": "A paper rail unrolls across the top while the stage card rises like a lit table."
           }
         ],
         "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
@@ -296,36 +296,36 @@
         {
           "word": "family",
           "rule": "noun",
-          "visual": "wall"
+          "visual": "rail"
         },
         {
           "word": "meet",
           "rule": "noun",
-          "visual": "seven-portrait"
+          "visual": "stage-card"
         },
         {
           "word": "type",
           "rule": "punch",
-          "visual": "spotlight-frame-1"
+          "visual": "seven-chip"
         }
       ],
-      "wowFactor": "The lone seven becomes a family portrait hung on a wall of twelve frames.",
+      "wowFactor": "The lone seven shrinks into a rail of twelve chips while a lit stage rises for the family.",
       "complexity": "high",
       "status": "planned",
       "plan": {
         "compositionStart": "A single huge ink numeral seven stands on a white card centre stage with a soft shadow and an orange halo, and three pills unfold in a row beneath it, each with a tiny icon: a handful of dots for counting, a ruler tick for measuring and calculator keys for calculating.",
-        "compositionEnd": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty white picture frames in a four-by-three grid unrolls behind them; a warm orange spotlight rests on the first frame, waiting.",
+        "compositionEnd": "The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the top, and a large white stage card rises centre-screen under a warm orange spotlight, waiting for the first family member.",
         "elements": [
           {
-            "id": "wall",
+            "id": "rail",
             "type": "shape",
             "position": {
               "x": 960,
-              "y": 480
+              "y": 130
             },
             "size": {
-              "width": 1560,
-              "height": 740
+              "width": 1620,
+              "height": 110
             },
             "layer": 1,
             "depth": 0,
@@ -335,21 +335,21 @@
             "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
             "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
             "timing": "Lands on “family”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper.",
+            "secondary": "A paper rail unrolls across the top while the stage card rises like a lit table.",
             "trigger": {
               "word": "family"
             }
           },
           {
-            "id": "seven-portrait",
+            "id": "stage-card",
             "type": "shape",
             "position": {
-              "x": 1565,
-              "y": 730
+              "x": 960,
+              "y": 540
             },
             "size": {
-              "width": 380,
-              "height": 230
+              "width": 1120,
+              "height": 640
             },
             "layer": 2,
             "depth": 12,
@@ -359,21 +359,21 @@
             "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
             "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
             "timing": "Lands on “meet”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper.",
+            "secondary": "A paper rail unrolls across the top while the stage card rises like a lit table.",
             "trigger": {
               "word": "meet"
             }
           },
           {
-            "id": "spotlight-frame-1",
+            "id": "seven-chip",
             "type": "shape",
             "position": {
-              "x": 395,
-              "y": 230
+              "x": 1660,
+              "y": 130
             },
             "size": {
-              "width": 380,
-              "height": 230
+              "width": 120,
+              "height": 90
             },
             "layer": 3,
             "depth": 24,
@@ -383,7 +383,7 @@
             "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
             "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
             "timing": "Lands on “type”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper.",
+            "secondary": "A paper rail unrolls across the top while the stage card rises like a lit table.",
             "trigger": {
               "word": "type"
             }
@@ -397,7 +397,7 @@
             },
             "layer": "close tactile foley",
             "relativeDb": -23,
-            "motionLink": "A canvas gallery wall unrolls from behind the numeral like a long roll of paper."
+            "motionLink": "A paper rail unrolls across the top while the stage card rises like a lit table."
           }
         ],
         "motifs": {
@@ -411,7 +411,7 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "The numeral seven and the three purpose pills stay on screen, shrinking into the caption strip and the twelfth frame."
+        "carries": "The numeral seven and the three purpose pills stay on screen, shrinking into the twelfth chip and the caption strip."
       },
       "background": "parallaxPlanes",
       "focusMoment": "spotlightCone"
@@ -424,7 +424,7 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with three dots to say forever, while the frame's border turns orange for the moment it is named.",
+        "description": "On the stage, titled Natural, five round mint tokens drop into a row printed one to five and a thin arrow with three dots trails off the right edge of the card to say forever, while the stage border glows orange for the moment it is named.",
         "drawOrder": [
           "natural-title",
           "natural-numerals",
@@ -439,7 +439,7 @@
           "push"
         ],
         "when": "On “Natural”.",
-        "why": "The push into frame one makes the numerals in the first frame large enough to read on a phone."
+        "why": "The push makes the numerals large enough to read on a phone."
       },
       "motion": {
         "techniques": [
@@ -495,19 +495,19 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty white picture frames in a four-by-three grid unrolls behind them; a warm orange spotlight rests on the first frame, waiting.",
-        "compositionEnd": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with three dots to say forever, while the frame's border turns orange for the moment it is named.",
+        "compositionStart": "The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the top, and a large white stage card rises centre-screen under a warm orange spotlight, waiting for the first family member.",
+        "compositionEnd": "On the stage, titled Natural, five round mint tokens drop into a row printed one to five and a thin arrow with three dots trails off the right edge of the card to say forever, while the stage border glows orange for the moment it is named.",
         "elements": [
           {
             "id": "natural-title",
             "type": "text",
             "position": {
-              "x": 395,
-              "y": 148
+              "x": 960,
+              "y": 300
             },
             "size": {
-              "width": 340,
-              "height": 48
+              "width": 800,
+              "height": 70
             },
             "layer": 1,
             "depth": 0,
@@ -526,12 +526,12 @@
             "id": "natural-numerals",
             "type": "equation",
             "position": {
-              "x": 395,
-              "y": 232
+              "x": 960,
+              "y": 470
             },
             "size": {
-              "width": 350,
-              "height": 84
+              "width": 1000,
+              "height": 120
             },
             "layer": 2,
             "depth": 0,
@@ -550,12 +550,12 @@
             "id": "natural-arrow",
             "type": "shape",
             "position": {
-              "x": 395,
-              "y": 310
+              "x": 960,
+              "y": 650
             },
             "size": {
-              "width": 330,
-              "height": 44
+              "width": 900,
+              "height": 90
             },
             "layer": 3,
             "depth": 24,
@@ -600,7 +600,7 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "The three pills shrink into a caption strip along the top while the seven slides down and left to become a small portrait, and a gallery wall of twelve empty wh"
+        "carries": "The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the "
       },
       "background": "reactiveGrid",
       "focusMoment": "dimHold"
@@ -613,7 +613,7 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks into place before the one, and a thin bracket labelled plus zero joins it to the row.",
+        "description": "The Natural content shrinks into the first chip on the rail; on the stage, titled Whole, the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks in before the one, and a bracket labelled plus zero joins it to the row.",
         "drawOrder": [
           "whole-title",
           "whole-numerals",
@@ -628,7 +628,7 @@
           "follow"
         ],
         "when": "On “Whole”.",
-        "why": "The camera follows the spotlight from frame one to frame two, so the viewer sees that whole numbers start where natural numbers start, plus one more."
+        "why": "The camera follows the Natural content up to its chip, then settles back on the stage."
       },
       "motion": {
         "techniques": [
@@ -679,19 +679,19 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with three dots to say forever, while the frame's border turns orange for the moment it is named.",
-        "compositionEnd": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks into place before the one, and a thin bracket labelled plus zero joins it to the row.",
+        "compositionStart": "On the stage, titled Natural, five round mint tokens drop into a row printed one to five and a thin arrow with three dots trails off the right edge of the card to say forever, while the stage border glows orange for the moment it is named.",
+        "compositionEnd": "The Natural content shrinks into the first chip on the rail; on the stage, titled Whole, the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks in before the one, and a bracket labelled plus zero joins it to the row.",
         "elements": [
           {
             "id": "whole-title",
             "type": "text",
             "position": {
-              "x": 785,
-              "y": 148
+              "x": 960,
+              "y": 300
             },
             "size": {
-              "width": 340,
-              "height": 48
+              "width": 800,
+              "height": 70
             },
             "layer": 1,
             "depth": 0,
@@ -710,12 +710,12 @@
             "id": "whole-numerals",
             "type": "equation",
             "position": {
-              "x": 785,
-              "y": 232
+              "x": 960,
+              "y": 470
             },
             "size": {
-              "width": 350,
-              "height": 84
+              "width": 1000,
+              "height": 120
             },
             "layer": 2,
             "depth": 0,
@@ -734,12 +734,12 @@
             "id": "whole-zero-ring",
             "type": "shape",
             "position": {
-              "x": 785,
-              "y": 310
+              "x": 960,
+              "y": 650
             },
             "size": {
-              "width": 330,
-              "height": 44
+              "width": 900,
+              "height": 90
             },
             "layer": 3,
             "depth": 24,
@@ -775,7 +775,7 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "The camera leans into frame one, titled Natural; five round mint tokens drop into a row printed one to five and a thin arrow trails off the right edge with thre"
+        "carries": "On the stage, titled Natural, five round mint tokens drop into a row printed one to five and a thin arrow with three dots trails off the right edge of the card "
       },
       "background": "reactiveGrid",
       "focusMoment": "dimHold"
@@ -788,7 +788,7 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, then a blue pulse runs to the left, so both directions are lit.",
+        "description": "The Whole content shrinks into the second chip; on the stage, titled Integers, a horizontal line with zero at its centre and a fine arrow at each end is drawn outward from the middle, then an orange pulse runs to the right and a blue pulse runs to the left, so both directions are lit.",
         "drawOrder": [
           "integers-title",
           "integers-line",
@@ -803,7 +803,7 @@
           "push"
         ],
         "when": "On “Integers”.",
-        "why": "A push into frame three frames the two-way line so both ends stay on screen."
+        "why": "A push into the stage keeps both ends of the two-way line on screen."
       },
       "motion": {
         "techniques": [
@@ -854,19 +854,19 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks into place before the one, and a thin bracket labelled plus zero joins it to the row.",
-        "compositionEnd": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, then a blue pulse runs to the left, so both directions are lit.",
+        "compositionStart": "The Natural content shrinks into the first chip on the rail; on the stage, titled Whole, the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks in before the one, and a bracket labelled plus zero joins it to the row.",
+        "compositionEnd": "The Whole content shrinks into the second chip; on the stage, titled Integers, a horizontal line with zero at its centre and a fine arrow at each end is drawn outward from the middle, then an orange pulse runs to the right and a blue pulse runs to the left, so both directions are lit.",
         "elements": [
           {
             "id": "integers-title",
             "type": "text",
             "position": {
-              "x": 1175,
-              "y": 148
+              "x": 960,
+              "y": 300
             },
             "size": {
-              "width": 340,
-              "height": 48
+              "width": 800,
+              "height": 70
             },
             "layer": 1,
             "depth": 0,
@@ -885,12 +885,12 @@
             "id": "integers-line",
             "type": "shape",
             "position": {
-              "x": 1175,
-              "y": 290
+              "x": 960,
+              "y": 520
             },
             "size": {
-              "width": 330,
-              "height": 60
+              "width": 1000,
+              "height": 90
             },
             "layer": 2,
             "depth": 12,
@@ -909,12 +909,12 @@
             "id": "integers-pulses",
             "type": "shape",
             "position": {
-              "x": 1175,
-              "y": 330
+              "x": 960,
+              "y": 600
             },
             "size": {
-              "width": 330,
-              "height": 30
+              "width": 1000,
+              "height": 40
             },
             "layer": 3,
             "depth": 24,
@@ -951,7 +951,7 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "The camera slides along the wall to frame two, titled Whole; the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clic"
+        "carries": "The Natural content shrinks into the first chip on the rail; on the stage, titled Whole, the same row of tokens appears but a hollow orange ring marked zero rol"
       },
       "background": "reactiveGrid",
       "focusMoment": "dimHold"
@@ -964,7 +964,7 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
+        "description": "A thin waterline appears along the line; seven tokens sit along it from negative three to three, the negative ones blue tokens dipping below the waterline, zero an orange ring on the waterline, and the positive ones mint tokens above it, each labelled with its signed numeral.",
         "drawOrder": [
           "integers-waterline",
           "integers-numerals",
@@ -1035,18 +1035,18 @@
       "complexity": "high",
       "status": "planned",
       "plan": {
-        "compositionStart": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, then a blue pulse runs to the left, so both directions are lit.",
-        "compositionEnd": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
+        "compositionStart": "The Whole content shrinks into the second chip; on the stage, titled Integers, a horizontal line with zero at its centre and a fine arrow at each end is drawn outward from the middle, then an orange pulse runs to the right and a blue pulse runs to the left, so both directions are lit.",
+        "compositionEnd": "A thin waterline appears along the line; seven tokens sit along it from negative three to three, the negative ones blue tokens dipping below the waterline, zero an orange ring on the waterline, and the positive ones mint tokens above it, each labelled with its signed numeral.",
         "elements": [
           {
             "id": "integers-waterline",
             "type": "shape",
             "position": {
-              "x": 1175,
-              "y": 268
+              "x": 960,
+              "y": 560
             },
             "size": {
-              "width": 330,
+              "width": 1000,
               "height": 36
             },
             "layer": 1,
@@ -1066,12 +1066,12 @@
             "id": "integers-numerals",
             "type": "equation",
             "position": {
-              "x": 1175,
-              "y": 232
+              "x": 960,
+              "y": 470
             },
             "size": {
-              "width": 350,
-              "height": 84
+              "width": 1000,
+              "height": 120
             },
             "layer": 2,
             "depth": 0,
@@ -1091,12 +1091,12 @@
             "id": "integers-positives",
             "type": "shape",
             "position": {
-              "x": 1175,
-              "y": 342
+              "x": 960,
+              "y": 680
             },
             "size": {
-              "width": 330,
-              "height": 36
+              "width": 1000,
+              "height": 60
             },
             "layer": 3,
             "depth": 24,
@@ -1142,7 +1142,7 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "Frame three, titled Integers, shows a horizontal line with zero at its centre and a fine arrow at each end; an orange pulse leaves zero and runs to the right, t"
+        "carries": "The Whole content shrinks into the second chip; on the stage, titled Integers, a horizontal line with zero at its centre and a fine arrow at each end is drawn o"
       },
       "background": "reactiveGrid",
       "focusMoment": "dimHold"
@@ -1155,7 +1155,7 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a mint tick appears beside each pair.",
+        "description": "The Integers content shrinks into the third chip; on the stage, titled Even, the tokens two, four, six and eight each sit in matching pairs of dots in two neat columns so no dot is left over, with a mint tick beside each pair.",
         "drawOrder": [
           "even-title",
           "even-numerals",
@@ -1170,7 +1170,7 @@
           "follow"
         ],
         "when": "On “Even”.",
-        "why": "The camera follows the spotlight across to frame four on the right edge."
+        "why": "The camera follows the finished content up to its chip on the rail."
       },
       "motion": {
         "techniques": [
@@ -1231,19 +1231,19 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the waterline, and the positive ones are mint tokens above it, each labelled with its signed numeral.",
-        "compositionEnd": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a mint tick appears beside each pair.",
+        "compositionStart": "A thin waterline appears along the line; seven tokens sit along it from negative three to three, the negative ones blue tokens dipping below the waterline, zero an orange ring on the waterline, and the positive ones mint tokens above it, each labelled with its signed numeral.",
+        "compositionEnd": "The Integers content shrinks into the third chip; on the stage, titled Even, the tokens two, four, six and eight each sit in matching pairs of dots in two neat columns so no dot is left over, with a mint tick beside each pair.",
         "elements": [
           {
             "id": "even-title",
             "type": "text",
             "position": {
-              "x": 1565,
-              "y": 148
+              "x": 960,
+              "y": 300
             },
             "size": {
-              "width": 340,
-              "height": 48
+              "width": 800,
+              "height": 70
             },
             "layer": 1,
             "depth": 0,
@@ -1262,12 +1262,12 @@
             "id": "even-numerals",
             "type": "equation",
             "position": {
-              "x": 1565,
-              "y": 232
+              "x": 960,
+              "y": 470
             },
             "size": {
-              "width": 350,
-              "height": 84
+              "width": 1000,
+              "height": 120
             },
             "layer": 2,
             "depth": 0,
@@ -1286,12 +1286,12 @@
             "id": "even-pairs",
             "type": "shape",
             "position": {
-              "x": 1565,
-              "y": 310
+              "x": 960,
+              "y": 650
             },
             "size": {
-              "width": 330,
-              "height": 44
+              "width": 900,
+              "height": 150
             },
             "layer": 3,
             "depth": 24,
@@ -1345,7 +1345,7 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "Seven tokens sit along the line from negative three to three; the negative ones are blue tokens dipping below a thin waterline, zero is an orange ring on the wa"
+        "carries": "A thin waterline appears along the line; seven tokens sit along it from negative three to three, the negative ones blue tokens dipping below the waterline, zero"
       },
       "background": "reactiveGrid",
       "focusMoment": "dimHold"
@@ -1358,7 +1358,7 @@
       "energy": "medium",
       "signatureMoment": false,
       "visuals": {
-        "description": "Frame five, titled Odd, shows tokens one, three, five and seven, each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
+        "description": "The Even content shrinks into the fourth chip; on the stage, titled Odd, the tokens one, three, five and seven are each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
         "drawOrder": [
           "odd-title",
           "odd-numerals",
@@ -1373,7 +1373,7 @@
           "rackFocus"
         ],
         "when": "On “Odd”.",
-        "why": "Focus racks from the finished even frame to the odd frame so the contrast reads at once."
+        "why": "Focus racks from the finished even content to the odd content so the contrast reads at once."
       },
       "motion": {
         "techniques": [
@@ -1434,19 +1434,19 @@
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a mint tick appears beside each pair.",
-        "compositionEnd": "Frame five, titled Odd, shows tokens one, three, five and seven, each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
+        "compositionStart": "The Integers content shrinks into the third chip; on the stage, titled Even, the tokens two, four, six and eight each sit in matching pairs of dots in two neat columns so no dot is left over, with a mint tick beside each pair.",
+        "compositionEnd": "The Even content shrinks into the fourth chip; on the stage, titled Odd, the tokens one, three, five and seven are each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
         "elements": [
           {
             "id": "odd-title",
             "type": "text",
             "position": {
-              "x": 395,
-              "y": 398
+              "x": 960,
+              "y": 300
             },
             "size": {
-              "width": 340,
-              "height": 48
+              "width": 800,
+              "height": 70
             },
             "layer": 1,
             "depth": 0,
@@ -1465,12 +1465,12 @@
             "id": "odd-numerals",
             "type": "equation",
             "position": {
-              "x": 395,
-              "y": 482
+              "x": 960,
+              "y": 470
             },
             "size": {
-              "width": 350,
-              "height": 84
+              "width": 1000,
+              "height": 120
             },
             "layer": 2,
             "depth": 0,
@@ -1489,12 +1489,12 @@
             "id": "odd-leftover",
             "type": "shape",
             "position": {
-              "x": 395,
-              "y": 560
+              "x": 960,
+              "y": 650
             },
             "size": {
-              "width": 330,
-              "height": 44
+              "width": 900,
+              "height": 150
             },
             "layer": 3,
             "depth": 24,
@@ -1548,17 +1548,17 @@
       },
       "boundary": {
         "type": "continuation",
-        "carries": "Frame four, titled Even, shows the tokens two, four, six and eight, each token sitting in matching pairs of dots in two neat columns so no dot is left over; a m"
+        "carries": "The Integers content shrinks into the third chip; on the stage, titled Even, the tokens two, four, six and eight each sit in matching pairs of dots in two neat "
       },
       "background": "reactiveGrid",
       "focusMoment": "blurDesat"
     }
   ],
   "continuity": {
-    "visualLanguage": "A pale workbench carrying a gallery wall of twelve white picture frames in a four-by-three grid; each number type is hung in its own frame with a title, a specimen row of large numerals and a small illustrated prop.",
-    "motifs": "The numeral seven is the opening hero and returns in the twelfth frame; orange marks the frame being named, blue marks a completed frame; frames only accumulate and never clear.",
+    "visualLanguage": "A pale workbench with a large white stage card centre-screen and a rail of twelve small chips along the top; each number type is shown large on the stage with a title, a row of big numerals and an illustrated prop, then shrinks into its chip on the rail.",
+    "motifs": "The numeral seven is the opening hero and returns in the twelfth frame; orange marks the frame being named, blue marks a completed frame; chips only accumulate on the rail and never clear.",
     "palette": "Pale #F4F5F7, white frames, ink #151517 numerals, orange #FF7038 spotlight, blue #427BFF finished frames, mint #65D79D tokens.",
-    "onScreen": "The wall with the first five frames filled (natural, whole, integers, even, odd), the seven portrait in the twelfth frame, and the purpose pills as a caption strip.",
-    "handoff": "Carry the whole wall into chunk two; the spotlight travels from the odd frame to the sixth frame for prime numbers."
+    "onScreen": "The rail with five filled chips (natural, whole, integers, even, odd), the seven in the twelfth chip, the purpose pills as a caption strip, and the odd content large on the stage card.",
+    "handoff": "Carry the rail and stage card into chunk two; the odd content shrinks into its chip and prime numbers fill the stage."
   }
 }
