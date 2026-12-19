@@ -36,7 +36,7 @@ export function SyntaxRail({a={},s={},w,h}) {
     <rect x={x(2)-138} y={roleY-54} width={276} height={76} rx={14} fill={theme.surface} stroke={theme.gold} strokeWidth={4} strokeDasharray={flip>=1?undefined:'9 8'}/>
     {text(flip<.5?'NOUN':'VERB',x(2),roleY+6,48,flip<.5?theme.muted:theme.ink)}
   </g>;};
-  const numbers=<g>{WORDS.map((word,i)=>text(String(i+1),x(i),numY,40,theme.muted))}</g>;
+  const numbers=<g>{WORDS.map((word,i)=><g key={i}>{text(String(i+1),x(i),numY,40,theme.muted)}</g>)}</g>;
   const own=[theme.teal,theme.teal,theme.gold,theme.green,theme.green];
   const guidesAt=(u)=><g>{WORDS.map((word,i)=>{const k=clamp(u*5-i*.8);return <g key={i} opacity={k}>
     <rect data-role="owner-tint" x={x(i)-cell/2} y={y-79} width={cell} height={133} rx={18} fill={own[i]} opacity={.16}/>

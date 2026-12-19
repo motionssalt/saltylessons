@@ -371,8 +371,14 @@ export function checkBlueprintCoverage(bp, lesson, format = 'long') {
           }),
         );
       });
+      const MODERN_CAMERA_MODES = new Set(['whipPan', 'dollyZoom', 'rackFocus', 'handheld', 'punchIn']);
+      const plannedModern = beat.camera.moves.filter((m) => MODERN_CAMERA_MODES.has(m));
+      const builtModes = new Set(mapped.map(({ scene }) => (typeof scene.camera === 'object' ? scene.camera?.mode : scene.camera)).filter(Boolean));
+      const missingModern = plannedModern.filter((m) => !builtModes.has(m));
       if (!hasCam) {
         errors.push(`coverage: beat ${beat.id} plans camera move [${beat.camera.moves.join(', ')}] but mapped scene has static camera and no zoom/orbit keyframes`);
+      } else if (missingModern.length) {
+        errors.push(`coverage: beat ${beat.id} plans modern camera mode [${missingModern.join(', ')}] but mapped scene uses [${[...builtModes].join(', ') || 'none'}]`);
       } else {
         mappedCounts.cameraChecked++;
       }

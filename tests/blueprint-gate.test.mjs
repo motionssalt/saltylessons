@@ -267,3 +267,28 @@ test('built timeline: continuation must keep every element and carry no transiti
   const sameScene = { formats: { long: [{ ...bScene('B1', 'k', 'originIris', 'none'), beatIds: ['B1', 'B2', 'B3'] }] } };
   assert.match(checkBoundaries(bp, sameScene).join('\n'), /shares scene 1 with an earlier beat/);
 });
+
+test('coverage: modern camera moves (whipPan, dollyZoom, rackFocus, handheld, punchIn) must match built scene camera.mode', () => {
+  const bp = {
+    version: 2,
+    beats: [
+      { id: 'B001', narration: 'Reveal', camera: { moves: ['whipPan'] }, threeD: null, sound: { sfx: [] }, status: 'built', boundary: { type: 'scene_change', reason: 'New setting arrives urgently' }, transitions: { in: { type: 'originIris' } } },
+    ],
+  };
+  const mismatch = {
+    sfx: 'foley',
+    formats: {
+      long: [{ heading: 'H', beatIds: ['B001'], camera: { mode: 'pan' }, transitionIn: 'originIris', transitionOut: 'none', actions: [{ kind: 'visual', beatId: 'B001' }] }],
+    },
+  };
+  const matched = {
+    sfx: 'foley',
+    formats: {
+      long: [{ heading: 'H', beatIds: ['B001'], camera: { mode: 'whipPan', dir: 'right' }, transitionIn: 'originIris', transitionOut: 'none', actions: [{ kind: 'visual', beatId: 'B001' }] }],
+    },
+  };
+  const badErrs = checkBlueprintCoverage(bp, mismatch, 'long').errors;
+  assert.ok(badErrs.some((e) => /modern camera mode \[whipPan\]/i.test(e)), badErrs.join('\n'));
+  const goodErrs = checkBlueprintCoverage(bp, matched, 'long').errors;
+  assert.ok(!goodErrs.some((e) => /modern camera mode/i.test(e)), goodErrs.join('\n'));
+});
