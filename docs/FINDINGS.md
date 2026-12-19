@@ -624,3 +624,6 @@ About to: rework syntax-rail phase 13 (owner-coloured tile tints, staggered guid
 
 ### 2026-12-19 (resume agent, pass 2) — Preview runs 50462265863/50462267365 failed in the test step
 Root cause: my new `enacts` text for scene 13 was 213 characters; schema limit is 180 (`/formats/long/13/actions/0/enacts`). Job logs redirect to a host the sandbox cannot reach (HTTP 302), so reproduce locally. Working command, run BEFORE every dispatch: `npm test && node scripts/validate.mjs && python3 tests/validate_research.py && python3 -m unittest discover -s tests -p "test_*.py"`.
+
+### 2026-12-19 (resume agent, pass 2) — chunk-01 re-reviewed; chunk-02 preview blocked by design
+Chunk-02 preview run 50462437866 stopped at chunk-review.mjs: "chunk-01: review must identify the Actions run and current scene/plan hashes" because scene 0's camera changed. This is the gate working (earlier chunks must be re-reviewed after edits). Chunk-01 re-rendered in run 50462436673, stills read cold, REVIEW.json rewritten. Re-dispatching chunk-02. Tip: the real error of a failed Actions job is readable from the check-run annotations endpoint (api.github.com/repos/.../check-runs/<job id>/annotations) when raw logs redirect to an unreachable host.
