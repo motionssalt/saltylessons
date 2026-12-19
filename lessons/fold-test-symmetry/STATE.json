@@ -44,14 +44,14 @@
   },
   "approvals": {
     "long": {
-      "lessonSha256": "2211df81adff70d363f50059e52062b7d86760d3dec8e8331f8092f1ef821b3e",
-      "draftRun": "50458197603",
+      "lessonSha256": "3fcc40f96918e496b55ac16c3c3c35fc4d6f3e2419be38cd42d77048392afc42",
+      "draftRun": "50475478239",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
       "sync": true,
-      "notes": "Full draft 50458197603 after boundary re-plan (10 continuations, 5 scene changes): 94.2 s, 154 words, mix -14.27 LUFS, TP -2.72 dBFS, music -22.8 dB under speech, sfx 15 events at -19 dB vs voice peak, voice from cache. Cold-read chunk stills (runs 50457313508 and 50456537300): legible, continuations start on prior end pose, kinetic NOTCH and WHOLE clear of the kite. Weak: canvas largely empty, scene 15 stillness 3.53 s (target 3.5)."
+      "notes": "Full draft 50475478239 with whipPan on scene 11 (B012) and rackFocus with defocusIn on scene 14 (B015), matching the blueprint. 94.2 s, mix -14.27 LUFS, TP -2.72 dBTP, music -22.8 dB under speech, sfx -19.0 dB vs voice peak, 11 kinetic words, 3 impacts, longest stillness 3.53 s vs 3.5 target, no mix errors. Chunk-02 previews read cold (runs 50473909033, 50474783617); first rack-focus attempt was invisible on a continuation and was fixed in the engine. Weak: triangle staging small, lower third empty."
     }
   },
   "round6": {

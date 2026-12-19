@@ -657,3 +657,6 @@ B012 planned whipPan and B015 planned rackFocus, but scenes 11 and 14 rendered a
 
 ### 2026-12-19 (pass 3 agent) — Rack focus invisible on a continuation (root cause) and fix
 Symmetry chunk-02 preview 50473909033: B012 whipPan reads correctly (blurred edge-on kite slides in, settles). B015 rackFocus showed no blur in the start/mid/end stills. Root cause: scene 14 is a continuation, board.jsx blends the camera from the previous scene's final pose over 0.5 s, so the stage started sharp and the blend cancelled most of the blur. Fix: stage blur is no longer blended on continuations (cam0.blur), and rackFocus gets optional defocusIn (soften from sharp over N s, then pull focus) so it does not pop. Garden-path output is unchanged (its rackFocus is on a scene_change). Test added (124 pass). Re-dispatching symmetry chunk-02.
+
+### 2026-12-19 (pass 3 agent) — Symmetry draft 50475478239 approved; final dispatched
+Measured: 94.2 s, -14.27 LUFS, TP -2.72, sfx -19.0 dB vs voice peak, stillness 3.53 s (was 4.4 s in the earlier final), 11 kinetic words, 3 impacts, motion report shows whipPan scene 11 and rackFocus scene 14.
