@@ -1,0 +1,5147 @@
+{
+  "title": "Mathematics from zero: Level three, geometry and measurement",
+  "theme": "light",
+  "accent": "emberGold",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "adrian",
+  "voice_choice_reason": "Adrian brings steady spatial clarity suited to geometric proofs, angle classification, three dimensional solids, Pythagoras, and coordinate formulas.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 1
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Basic geometric shapes",
+        "concept": "Basic geometric shapes",
+        "beatIds": [
+          "B001",
+          "B002",
+          "B003",
+          "B004",
+          "B005",
+          "B006"
+        ],
+        "seconds": 39.49,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wooden-drafting-stencil-board",
+          "why_this_visual": "Architectural stencil templates snap sides and vertices cleanly onto a drafting board."
+        },
+        "beats": [
+          {
+            "text": "Geometry studies shapes, sizes, positions, and the spaces between objects.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          },
+          {
+            "text": "Picture a wooden drafting board laid out with clean flat stencil templates.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          },
+          {
+            "text": "A triangle has three straight sides meeting at three sharp corners.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          },
+          {
+            "text": "A square has four equal sides and four square corners, while a rectangle matches opposite sides.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          },
+          {
+            "text": "A circle is a smooth round plane shape where every rim point matches the center.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B005"
+            ]
+          },
+          {
+            "text": "Count up further: a pentagon has five sides, a hexagon has six, and an octagon has eight.",
+            "actions": [
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Shapes and space",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "shapes"
+            ],
+            "beatId": "B001",
+            "cue": {
+              "word": "shapes",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights shapes crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B001",
+            "cue": {
+              "word": "shapes",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "Crisp luminous outlines bloom across a dark draf",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s0-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Crisp luminous outlines bloom across a dark drafting table.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B002",
+            "cue": {
+              "word": "templates",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "Flat matte geometric templates arrange neatly al",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s0-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Flat matte geometric templates arrange neatly along an airy pale grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B003",
+            "cue": {
+              "word": "triangle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "Three crisp triangle edges snap closed around th",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s0-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three crisp triangle edges snap closed around three glowing vertices.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "3\\text{ sides}",
+            "steady": true,
+            "beatId": "B003",
+            "cue": {
+              "word": "triangle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as triangle is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B004",
+            "cue": {
+              "word": "rectangle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "A square locks beside a stretched rectangle mark",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s0-b3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A square locks beside a stretched rectangle marking opposite equal edges.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B005",
+            "cue": {
+              "word": "circle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "A compass sweeps an exact radius around one cent",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s0-b4",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A compass sweeps an exact radius around one center pin.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B006",
+            "cue": {
+              "word": "octagon",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "Pentagon, hexagon, and octagon tiles snap neatly",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s0-b5",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Pentagon, hexagon, and octagon tiles snap neatly into a row with crisp side counts.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Counting sides on common polygons",
+        "concept": "Basic geometric shapes",
+        "step": true,
+        "beatIds": [
+          "B007",
+          "B008"
+        ],
+        "seconds": 12.7,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "wooden-drafting-stencil-board",
+          "why_this_visual": "Architectural stencil templates snap sides and vertices cleanly onto a drafting board."
+        },
+        "beats": [
+          {
+            "text": "From three sides up to eight, naming polygons simply counts their straight edges.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B007"
+            ]
+          },
+          {
+            "text": "Once you see the sides and corners, every shape obeys clear predictable rules.",
+            "actions": [
+              2
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Count the sides",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "sides"
+            ],
+            "beatId": "B007",
+            "cue": {
+              "word": "edges",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights edges crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "B007",
+            "cue": {
+              "word": "edges",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "Labeled polygon pills light left to right by edg",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s1-b0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Labeled polygon pills light left to right by edge count.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B008",
+            "cue": {
+              "word": "rules",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "BASIC GEOMETRIC SHAPES",
+              "title": "A bright sweep highlights all seven stencil shap",
+              "items": [
+                "Triangle 3",
+                "Square 4",
+                "Pentagon 5",
+                "Octagon 8"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s1-b1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "A bright sweep highlights all seven stencil shapes glowing in harmony.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "lightSweep",
+          "start": 6.85,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Angles",
+        "concept": "Angles",
+        "beatIds": [
+          "B009",
+          "B010",
+          "B011",
+          "B012",
+          "B013",
+          "B014"
+        ],
+        "seconds": 36.72,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "zoomFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "brass-surveyor-protractor-gate",
+          "why_this_visual": "A hinged brass arm opening around a center pin turns every angle type into an exact sweep of degrees."
+        },
+        "beats": [
+          {
+            "text": "An angle is formed the exact moment two straight rays meet at a shared point.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          },
+          {
+            "text": "Imagine a brass surveyor arm sweeping clockwise around a circular protractor.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          },
+          {
+            "text": "An acute angle is narrower than ninety degrees, sharp and closed.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B011"
+            ]
+          },
+          {
+            "text": "A right angle lands at exactly ninety degrees, forming a clean square corner.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B012"
+            ]
+          },
+          {
+            "text": "An obtuse angle swings wider than ninety degrees yet stays under one eighty.",
+            "actions": [
+              7,
+              8
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          },
+          {
+            "text": "A straight angle opens completely flat at exactly one hundred eighty degrees.",
+            "actions": [
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B014"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Two rays meet",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "meet"
+            ],
+            "beatId": "B009",
+            "cue": {
+              "word": "straight",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights straight crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B009",
+            "cue": {
+              "word": "straight",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "Two crisp lines hinge from one bright vertex pin",
+              "items": [
+                "Acute <90°",
+                "Right 90°",
+                "Obtuse",
+                "Full 360°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s2-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two crisp lines hinge from one bright vertex pin as an arc marks the gap.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B010",
+            "cue": {
+              "word": "protractor",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "A sweeping pointer glides around crisp tick mark",
+              "items": [
+                "Acute <90°",
+                "Right 90°",
+                "Obtuse",
+                "Full 360°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s2-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A sweeping pointer glides around crisp tick marks from zero to three sixty.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B011",
+            "cue": {
+              "word": "acute",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "The sweeping brass arm closes tightly inside the",
+              "items": [
+                "Acute <90°",
+                "Right 90°",
+                "Obtuse",
+                "Full 360°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s2-b2",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "The sweeping brass arm closes tightly inside the sharp ninety-degree wedge.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "< 90^\\circ",
+            "steady": true,
+            "beatId": "B011",
+            "cue": {
+              "word": "acute",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as acute is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B012",
+            "cue": {
+              "word": "right",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "Spotlight brackets lock a crisp square symbol on",
+              "items": [
+                "Acute <90°",
+                "Right 90°",
+                "Obtuse",
+                "Full 360°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s2-b3",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Spotlight brackets lock a crisp square symbol onto the ninety-degree corner.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "90^\\circ",
+            "steady": true,
+            "beatId": "B012",
+            "cue": {
+              "word": "right",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as right is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "visual",
+            "gen": "turn",
+            "beatId": "B013",
+            "cue": {
+              "word": "obtuse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "min": 0,
+              "max": 360,
+              "val": 135,
+              "label": "Obtuse angle"
+            },
+            "init": {
+              "angle": 90,
+              "val": 90,
+              "show": 1
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "obtuse",
+                  "rule": "noun"
+                },
+                "set": {
+                  "angle": 135,
+                  "val": 135,
+                  "show": 1
+                }
+              }
+            ],
+            "carryId": "math-course-level-3-geometry-l-s2-b4",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "The sweeping arm opens past vertical into the obtuse zone.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "90^\\circ < \\theta < 180^\\circ",
+            "steady": true,
+            "beatId": "B013",
+            "cue": {
+              "word": "obtuse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as obtuse is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B014",
+            "cue": {
+              "word": "straight",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "Both rays lock flat into one smooth horizontal r",
+              "items": [
+                "Acute <90°",
+                "Right 90°",
+                "Obtuse",
+                "Full 360°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s2-b5",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Both rays lock flat into one smooth horizontal rule reading 180°.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 18.63,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Completing the full angle turn",
+        "concept": "Angles",
+        "step": true,
+        "beatIds": [
+          "B015",
+          "B016"
+        ],
+        "seconds": 14.08,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "zoomFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "brass-surveyor-protractor-gate",
+          "why_this_visual": "A hinged brass arm opening around a center pin turns every angle type into an exact sweep of degrees."
+        },
+        "beats": [
+          {
+            "text": "A reflex angle bends past one hundred eighty degrees yet stops short of three sixty.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B015"
+            ]
+          },
+          {
+            "text": "One complete angle swings all the way home to exactly three hundred sixty degrees.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Past 180 degrees",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "degrees"
+            ],
+            "beatId": "B015",
+            "cue": {
+              "word": "reflex",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights reflex crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B015",
+            "cue": {
+              "word": "reflex",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "A glowing outer arc curves past the bottom half ",
+              "items": [
+                "Acute <90°",
+                "Right 90°",
+                "Obtuse",
+                "Full 360°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s3-b0",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A glowing outer arc curves past the bottom half marking reflex angles.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "visual",
+            "gen": "turn",
+            "beatId": "B016",
+            "cue": {
+              "word": "complete",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "min": 0,
+              "max": 360,
+              "val": 360,
+              "label": "Complete 360°"
+            },
+            "init": {
+              "angle": 180,
+              "val": 180,
+              "show": 1
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "complete",
+                  "rule": "punch"
+                },
+                "set": {
+                  "angle": 360,
+                  "val": 360,
+                  "show": 1
+                }
+              }
+            ],
+            "carryId": "math-course-level-3-geometry-l-s3-b1",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "The circular arc closes neatly at a glowing 360° full turn.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "360^\\circ",
+            "steady": true,
+            "beatId": "B016",
+            "cue": {
+              "word": "complete",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as complete is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 7.77,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Triangles",
+        "concept": "Triangles",
+        "beatIds": [
+          "B017",
+          "B018",
+          "B019",
+          "B020",
+          "B021"
+        ],
+        "seconds": 32.67,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "bridge-truss-steel-frames",
+          "why_this_visual": "Steel truss frames lock triangular silhouettes so side equality and angle types read instantly."
+        },
+        "beats": [
+          {
+            "text": "Triangles are the strongest simple frames in geometry, built from just three sides.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B017"
+            ]
+          },
+          {
+            "text": "An equilateral triangle has three equal sides and three matching angles.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B018"
+            ]
+          },
+          {
+            "text": "An isosceles triangle keeps two equal sides, while a scalene triangle has none equal.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B019"
+            ]
+          },
+          {
+            "text": "By angle, triangles are acute, right angled, or obtuse depending on their widest corner.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B020"
+            ]
+          },
+          {
+            "text": "Every flat triangle hides one golden rule: its three interior angles sum to one eighty.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B021"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Classify every triangle",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "every"
+            ],
+            "beatId": "B017",
+            "cue": {
+              "word": "triangles",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights triangles crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B017",
+            "cue": {
+              "word": "triangles",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Three rigid steel struts lock firmly into a bala",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s4-b0",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three rigid steel struts lock firmly into a balanced triangle.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B018",
+            "cue": {
+              "word": "equilateral",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Triple tick marks flash identically on all three",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s4-b1",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Triple tick marks flash identically on all three edges.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B019",
+            "cue": {
+              "word": "isosceles",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Two-tick isosceles contrasts cleanly against thr",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s4-b2",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two-tick isosceles contrasts cleanly against three-different-length scalene.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B020",
+            "cue": {
+              "word": "corner",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Three miniature frames highlight acute, ninety-d",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s4-b3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three miniature frames highlight acute, ninety-degree square, and wide obtuse corners.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B021",
+            "cue": {
+              "word": "interior",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Three torn corner wedges swing smoothly together",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s4-b4",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Three torn corner wedges swing smoothly together forming one straight 180° line.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A + B + C = 180^\\circ",
+            "steady": true,
+            "beatId": "B021",
+            "cue": {
+              "word": "interior",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as interior is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 25.9,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Triangle area from half a rectangle",
+        "concept": "Triangles",
+        "step": true,
+        "beatIds": [
+          "B022",
+          "B023",
+          "B024"
+        ],
+        "seconds": 17.67,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "curious",
+        "metaphor": {
+          "id": "bridge-truss-steel-frames",
+          "why_this_visual": "Steel truss frames lock triangular silhouettes so side equality and angle types read instantly."
+        },
+        "beats": [
+          {
+            "text": "Slice any rectangle diagonally in half and you see the area of a triangle.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B022"
+            ]
+          },
+          {
+            "text": "That is why area equals one half times base times height.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B023"
+            ]
+          },
+          {
+            "text": "Remember height always meets the base at a true right angle.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Half base times height",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "times"
+            ],
+            "beatId": "B022",
+            "cue": {
+              "word": "diagonally",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights diagonally crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "visual",
+            "gen": "fractionbar",
+            "beatId": "B022",
+            "cue": {
+              "word": "diagonally",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "cuts": 2,
+              "label": "1/2 × base × height"
+            },
+            "init": {
+              "cuts": 1,
+              "shaded": 0,
+              "draw": 1
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "diagonally",
+                  "rule": "noun"
+                },
+                "set": {
+                  "cuts": 2,
+                  "shaded": 1,
+                  "draw": 1
+                }
+              }
+            ],
+            "carryId": "math-course-level-3-geometry-l-s5-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A crisp diagonal slices a glowing rectangle into two matching right triangles.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B023",
+            "cue": {
+              "word": "height",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Base and vertical height rulers frame the shaded",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s5-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "pencil",
+            "enacts": "Base and vertical height rulers frame the shaded triangle cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{Area}=\\frac{1}{2}bh",
+            "steady": true,
+            "beatId": "B023",
+            "cue": {
+              "word": "height",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as height is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B024",
+            "cue": {
+              "word": "right",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "A bright right-angle square locks where the perp",
+              "items": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene",
+                "Sum 180°"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s5-b2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A bright right-angle square locks where the perpendicular altitude touches the base.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Perimeter and area",
+        "concept": "Perimeter and area",
+        "beatIds": [
+          "B025",
+          "B026",
+          "B027",
+          "B028"
+        ],
+        "seconds": 25.4,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "originIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fenced-garden-grass-sod",
+          "why_this_visual": "A perimeter fence walks the outside rim while sod tiles fill the flat interior surface."
+        },
+        "beats": [
+          {
+            "text": "Perimeter walks the total distance around the outside edge of a shape.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B025"
+            ]
+          },
+          {
+            "text": "Area measures the flat amount of surface covered cleanly inside that border.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B026"
+            ]
+          },
+          {
+            "text": "For a square, perimeter equals four times side, and area equals side squared.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B027"
+            ]
+          },
+          {
+            "text": "For a rectangle, perimeter is twice length plus width, while area is length times width.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B028"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Edge versus surface",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "versus"
+            ],
+            "beatId": "B025",
+            "cue": {
+              "word": "perimeter",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights perimeter crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B025",
+            "cue": {
+              "word": "perimeter",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "An orange glowing thread traces the entire outer",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s6-b0",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "An orange glowing thread traces the entire outer border of a garden plot.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B026",
+            "cue": {
+              "word": "area",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "Mint square sod tiles snap cleanly inside the ou",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s6-b1",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Mint square sod tiles snap cleanly inside the outlined frame.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B027",
+            "cue": {
+              "word": "square",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "Four side labels sum around the rim while the in",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s6-b2",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Four side labels sum around the rim while the interior lights s squared.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "P=4s,\\;A=s^2",
+            "steady": true,
+            "beatId": "B027",
+            "cue": {
+              "word": "square",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as square is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B028",
+            "cue": {
+              "word": "rectangle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "Opposite length and width edges pair cleanly aro",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s6-b3",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Opposite length and width edges pair cleanly around the grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "P=2(l+w),\\;A=lw",
+            "steady": true,
+            "beatId": "B028",
+            "cue": {
+              "word": "rectangle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as rectangle is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Circumference and area of a circle",
+        "concept": "Perimeter and area",
+        "step": true,
+        "beatIds": [
+          "B029",
+          "B030",
+          "B031",
+          "B032"
+        ],
+        "seconds": 21.71,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "cornerIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "fenced-garden-grass-sod",
+          "why_this_visual": "A perimeter fence walks the outside rim while sod tiles fill the flat interior surface."
+        },
+        "beats": [
+          {
+            "text": "For a circle, the distance around the rim is called its circumference.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B029"
+            ]
+          },
+          {
+            "text": "Circumference equals two pi r, measuring one full lap around the edge.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B030"
+            ]
+          },
+          {
+            "text": "And the area inside equals pi r squared.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B031"
+            ]
+          },
+          {
+            "text": "Length counts edges in centimeters; area counts flat squares in square centimeters.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B032"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Circle formulas",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "formulas"
+            ],
+            "beatId": "B029",
+            "cue": {
+              "word": "circumference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights circumference crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B029",
+            "cue": {
+              "word": "circumference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "A circular hoop marks radius r from center to ri",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s7-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A circular hoop marks radius r from center to rim.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B030",
+            "cue": {
+              "word": "lap",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "The rim unrolls flat beside the formula two pi r",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s7-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "The rim unrolls flat beside the formula two pi r.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "C = 2\\pi r",
+            "steady": true,
+            "beatId": "B030",
+            "cue": {
+              "word": "lap",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as lap is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B031",
+            "cue": {
+              "word": "inside",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "Glowing concentric rings fill the interior clean",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s7-b2",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing concentric rings fill the interior cleanly reading A = πr².",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A = \\pi r^2",
+            "steady": true,
+            "beatId": "B031",
+            "cue": {
+              "word": "inside",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as inside is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B032",
+            "cue": {
+              "word": "squares",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PERIMETER AND AREA",
+              "title": "Side-by-side badges contrast cm distance against",
+              "items": [
+                "Square 4s / s²",
+                "Rect 2(l+w)",
+                "Tri 1/2 bh",
+                "Circle 2πr / πr²"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s7-b3",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Side-by-side badges contrast cm distance against cm² surface tiles.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 12.28,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Volume and surface area",
+        "concept": "Volume and surface area",
+        "beatIds": [
+          "B033",
+          "B034",
+          "B035",
+          "B036"
+        ],
+        "seconds": 24.48,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "cornerIris",
+        "transitionOut": "cornerDrift",
+        "mood": "curious",
+        "metaphor": {
+          "id": "glass-display-museum-solids",
+          "why_this_visual": "True 3D glass solids rotating softly in space show volume fills the inside while surface area wraps the skin."
+        },
+        "beats": [
+          {
+            "text": "Volume measures how much three dimensional space a solid object occupies.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B033"
+            ]
+          },
+          {
+            "text": "For a cube, multiply side by side by side to get side cubed.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B034"
+            ]
+          },
+          {
+            "text": "A cube has six matching square faces, so its surface area is six times side squared.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B035"
+            ]
+          },
+          {
+            "text": "For a cuboid, simply multiply length times width times height.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B036"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Step into 3D space",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "space"
+            ],
+            "beatId": "B033",
+            "cue": {
+              "word": "volume",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights volume crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "cube",
+            "beatId": "B033",
+            "cue": {
+              "word": "volume",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "A crisp glass cube rotates smoothly inside studio fog.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "scene3d",
+            "shape": "cube",
+            "beatId": "B034",
+            "cue": {
+              "word": "cube",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "Length, width, and height edges glow along the rotating 3D cube.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "V = s^3",
+            "steady": true,
+            "beatId": "B034",
+            "cue": {
+              "word": "cube",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cube is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B035",
+            "cue": {
+              "word": "faces",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VOLUME AND SURFACE AREA",
+              "title": "Six unfolded flat square panels fan smoothly acr",
+              "items": [
+                "Cube s³",
+                "Cuboid lwh",
+                "Cylinder πr²h",
+                "Sphere 4/3πr³"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s8-b2",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Six unfolded flat square panels fan smoothly across the canvas.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "SA = 6s^2",
+            "steady": true,
+            "beatId": "B035",
+            "cue": {
+              "word": "faces",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as faces is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B036",
+            "cue": {
+              "word": "cuboid",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VOLUME AND SURFACE AREA",
+              "title": "Rectangular box dimensions align along three cri",
+              "items": [
+                "Cube s³",
+                "Cuboid lwh",
+                "Cylinder πr²h",
+                "Sphere 4/3πr³"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s8-b3",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Rectangular box dimensions align along three crisp axes.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "V = lwh",
+            "steady": true,
+            "beatId": "B036",
+            "cue": {
+              "word": "cuboid",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cuboid is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Cylinders and spheres in 3D",
+        "concept": "Volume and surface area",
+        "step": true,
+        "beatIds": [
+          "B037",
+          "B038",
+          "B039",
+          "B040"
+        ],
+        "seconds": 25.4,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "followActive",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "cornerDrift",
+        "transitionOut": "graphOrigin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "glass-display-museum-solids",
+          "why_this_visual": "True 3D glass solids rotating softly in space show volume fills the inside while surface area wraps the skin."
+        },
+        "beats": [
+          {
+            "text": "Stack circular discs straight up to build a cylinder with volume pi r squared h.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B037"
+            ]
+          },
+          {
+            "text": "Notice how multiplying base area by height unifies prisms and cylinders cleanly.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B038"
+            ]
+          },
+          {
+            "text": "And a perfectly round sphere holds volume four thirds pi r cubed.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B039"
+            ]
+          },
+          {
+            "text": "Volume counts tiny cubic units inside, while surface area wraps the outer skin.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B040"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Curved 3D solids",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "solids"
+            ],
+            "beatId": "B037",
+            "cue": {
+              "word": "cylinder",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights cylinder crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "cylinder",
+            "beatId": "B037",
+            "cue": {
+              "word": "cylinder",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "chime",
+            "enacts": "A 3D cylinder rotates calmly displaying its circular base and vertical height.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "V = \\pi r^2 h",
+            "steady": true,
+            "beatId": "B037",
+            "cue": {
+              "word": "cylinder",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cylinder is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "scene3d",
+            "shape": "cylinder",
+            "beatId": "B038",
+            "cue": {
+              "word": "height",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "Horizontal slice disc rises cleanly from bottom face to top rim.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "scene3d",
+            "shape": "sphere",
+            "beatId": "B039",
+            "cue": {
+              "word": "sphere",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.14,
+              "y": 0.18,
+              "w": 0.72,
+              "h": 0.46
+            },
+            "allowOverlap": true,
+            "sfx": "chime",
+            "enacts": "A translucent 3D sphere rotates smoothly highlighting radius r from core to shell.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "V = \\frac{4}{3}\\pi r^3",
+            "steady": true,
+            "beatId": "B039",
+            "cue": {
+              "word": "sphere",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sphere is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B040",
+            "cue": {
+              "word": "skin",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "VOLUME AND SURFACE AREA",
+              "title": "Split summary contrasts interior 3D cubic units ",
+              "items": [
+                "Cube s³",
+                "Cuboid lwh",
+                "Cylinder πr²h",
+                "Sphere 4/3πr³"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s9-b3",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Split summary contrasts interior 3D cubic units against outer wrapping area.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Pythagoras theorem",
+        "concept": "Pythagoras theorem",
+        "beatIds": [
+          "B041",
+          "B042",
+          "B043"
+        ],
+        "seconds": 20.89,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "graphOrigin",
+        "transitionOut": "focusPin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "carpenters-three-square-bench",
+          "why_this_visual": "Physical squares built directly on the three sides of a 3-4-5 right triangle prove a² + b² = c² visually."
+        },
+        "beats": [
+          {
+            "text": "Pythagoras theorem belongs strictly to right angled triangles.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B041"
+            ]
+          },
+          {
+            "text": "The two shorter sides are called a and b, while the longest side opposite the corner is the hypotenuse c.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B042"
+            ]
+          },
+          {
+            "text": "Build a square off each edge: a squared plus b squared always equals c squared.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B043"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "a squared plus b squared",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "plus"
+            ],
+            "beatId": "B041",
+            "cue": {
+              "word": "right",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights right crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B041",
+            "cue": {
+              "word": "right",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "A sharp right triangle gleams on a carpenter ben",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s10-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A sharp right triangle gleams on a carpenter bench with a bright 90° corner.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B042",
+            "cue": {
+              "word": "hypotenuse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "Sides a and b glow blue while slanted hypotenuse",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s10-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Sides a and b glow blue while slanted hypotenuse c lights bright orange.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B043",
+            "cue": {
+              "word": "equals",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "Three luminous squares expand off all three edge",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s10-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Three luminous squares expand off all three edges cleanly showing area balance.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "a^2 + b^2 = c^2",
+            "steady": true,
+            "beatId": "B043",
+            "cue": {
+              "word": "equals",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as equals is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 14.12,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Solving the 3 4 5 triangle",
+        "concept": "Pythagoras theorem",
+        "step": true,
+        "beatIds": [
+          "B044",
+          "B045",
+          "B046",
+          "B047",
+          "B048"
+        ],
+        "seconds": 27.59,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "slashForward",
+        "mood": "curious",
+        "metaphor": {
+          "id": "carpenters-three-square-bench",
+          "why_this_visual": "Physical squares built directly on the three sides of a 3-4-5 right triangle prove a² + b² = c² visually."
+        },
+        "beats": [
+          {
+            "text": "Set the shorter sides to three and four.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B044"
+            ]
+          },
+          {
+            "text": "Square them both: three squared gives nine, and four squared gives sixteen.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B045"
+            ]
+          },
+          {
+            "text": "Add nine and sixteen together to reach twenty five.",
+            "actions": [
+              5,
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B046"
+            ]
+          },
+          {
+            "text": "Take the square root of twenty five to reveal the hypotenuse equals five.",
+            "actions": [
+              7,
+              8
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B047"
+            ]
+          },
+          {
+            "text": "That exact three four five rule keeps corners square in buildings around the world.",
+            "actions": [
+              9
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B048"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "3, 4, 5 proof",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "proof"
+            ],
+            "beatId": "B044",
+            "cue": {
+              "word": "four",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights four crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B044",
+            "cue": {
+              "word": "four",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "A 3x3 square (9 tiles) and a 4x4 square (16 tile",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s11-b0",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A 3x3 square (9 tiles) and a 4x4 square (16 tiles) anchor to the legs.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "a=3,\\;b=4",
+            "steady": true,
+            "beatId": "B044",
+            "cue": {
+              "word": "four",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as four is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B045",
+            "cue": {
+              "word": "sixteen",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "Counts lock cleanly inside each leg square readi",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s11-b1",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Counts lock cleanly inside each leg square reading 9 and 16.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "c^2 = 3^2 + 4^2 = 9 + 16",
+            "steady": true,
+            "beatId": "B045",
+            "cue": {
+              "word": "sixteen",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sixteen is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B046",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "Both tile sets flow smoothly together filling th",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s11-b2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Both tile sets flow smoothly together filling the 5x5 hypotenuse grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "c^2 = 25",
+            "steady": true,
+            "beatId": "B046",
+            "cue": {
+              "word": "twenty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as twenty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B047",
+            "cue": {
+              "word": "five",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "Hypotenuse glows cleanly labelled c = 5 beside i",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s11-b3",
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Hypotenuse glows cleanly labelled c = 5 beside its 25-tile square.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "c = \\sqrt{25} = 5",
+            "steady": true,
+            "beatId": "B047",
+            "cue": {
+              "word": "five",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as five is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B048",
+            "cue": {
+              "word": "buildings",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "PYTHAGORAS THEOREM",
+              "title": "Carpenter square snaps into the glowing 90° corn",
+              "items": [
+                "a² + b² = c²",
+                "9 + 16 = 25",
+                "√25 = 5",
+                "Right triangle"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s11-b4",
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Carpenter square snaps into the glowing 90° corner confirming perfect alignment.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 14.93,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#65D79D",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "Coordinate geometry",
+        "concept": "Coordinate geometry",
+        "beatIds": [
+          "B049",
+          "B050",
+          "B051"
+        ],
+        "seconds": 19.97,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "slashBack",
+        "mood": "curious",
+        "metaphor": {
+          "id": "city-street-grid-beacon",
+          "why_this_visual": "Walking right along avenues and up along streets turns ordered pairs, distance, and midpoint into simple map moves."
+        },
+        "beats": [
+          {
+            "text": "A coordinate plane pins every flat position with an exact pair of numbers.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B049"
+            ]
+          },
+          {
+            "text": "Write a point as x comma y: across first, then straight up or down.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B050"
+            ]
+          },
+          {
+            "text": "Notice how moving across and up forms a neat right triangle with the origin.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B051"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Pin any point on earth",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "earth"
+            ],
+            "beatId": "B049",
+            "cue": {
+              "word": "coordinate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights coordinate crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "B049",
+            "cue": {
+              "word": "coordinate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "Crisp perpendicular x and y axes cross softly at",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s12-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Crisp perpendicular x and y axes cross softly at origin zero.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "B050",
+            "cue": {
+              "word": "across",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "A glowing route walks three units right and four",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s12-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "A glowing route walks three units right and four units up to pin (3, 4).",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "(3, 4)",
+            "steady": true,
+            "beatId": "B050",
+            "cue": {
+              "word": "across",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as across is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B051",
+            "cue": {
+              "word": "triangle",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "Right triangle legs connect (0,0), (3,0), and (3",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s12-b2",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Right triangle legs connect (0,0), (3,0), and (3,4) cleanly.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Distance and midpoint between two points",
+        "concept": "Coordinate geometry",
+        "step": true,
+        "beatIds": [
+          "B052",
+          "B053",
+          "B054",
+          "B055",
+          "B056"
+        ],
+        "seconds": 31.3,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "slashBack",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "city-street-grid-beacon",
+          "why_this_visual": "Walking right along avenues and up along streets turns ordered pairs, distance, and midpoint into simple map moves."
+        },
+        "beats": [
+          {
+            "text": "That triangle lets Pythagoras measure straight distance between any two points.",
+            "actions": [
+              0,
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "hard_step",
+            "beatIds": [
+              "B052"
+            ]
+          },
+          {
+            "text": "Subtract the x values, subtract the y values, square both, add, and take the root.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B053"
+            ]
+          },
+          {
+            "text": "And the exact halfway point between them is simply the midpoint.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B054"
+            ]
+          },
+          {
+            "text": "Average the two x numbers and average the two y numbers to land right in the middle.",
+            "actions": [
+              6
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "B055"
+            ]
+          },
+          {
+            "text": "With shapes, angles, solids, and coordinates unlocked, trigonometry comes next.",
+            "actions": [
+              7
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "B056"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Distance & midpoint",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "distance"
+            ],
+            "beatId": "B052",
+            "cue": {
+              "word": "distance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.06,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights distance crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B052",
+            "cue": {
+              "word": "distance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "A straight ruler stretches cleanly between two p",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s13-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A straight ruler stretches cleanly between two pinned beacons on the grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}",
+            "steady": true,
+            "beatId": "B052",
+            "cue": {
+              "word": "distance",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as distance is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "B053",
+            "cue": {
+              "word": "subtract",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "Delta-x and delta-y callouts glow along the hori",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s13-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Delta-x and delta-y callouts glow along the horizontal and vertical legs.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B054",
+            "cue": {
+              "word": "midpoint",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "A glowing pin snaps straight onto the exact cent",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s13-b2",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "A glowing pin snaps straight onto the exact center between both beacons.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)",
+            "steady": true,
+            "beatId": "B054",
+            "cue": {
+              "word": "midpoint",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as midpoint is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "B055",
+            "cue": {
+              "word": "average",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "Twin midpoint averages lock cleanly above the ce",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s13-b3",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Twin midpoint averages lock cleanly above the center pin.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B056",
+            "cue": {
+              "word": "trigonometry",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.46
+            },
+            "props": {
+              "label": "COORDINATE GEOMETRY",
+              "title": "Luminous closing card celebrates Level 3 Geometr",
+              "items": [
+                "(x, y)",
+                "(3, 4)",
+                "Distance d",
+                "Midpoint M"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-l-s13-b4",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card celebrates Level 3 Geometry complete and previews Level 4.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 26.83,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ],
+    "teaser": [
+      {
+        "heading": "See shapes in three dimensions",
+        "concept": "See shapes in three dimensions",
+        "beatIds": [
+          "T001"
+        ],
+        "seconds": 5.43,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "reverseSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-3-geometry-teaser-s1",
+          "why_this_visual": "Glowing geometric outlines unfold on a dark studio stage."
+        },
+        "beats": [
+          {
+            "text": "Geometry turns numbers into things you can see, measure, and build.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "T001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "See and measure maths",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "measure"
+            ],
+            "beatId": "T001",
+            "cue": {
+              "word": "measure",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights measure crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "fringedHook",
+            "beatId": "T001",
+            "cue": {
+              "word": "measure",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LEVEL 3 GEOMETRY",
+              "title": "Glowing geometric outlines unfold on a dark ",
+              "items": [
+                "LEVEL 3 GEOMETRY"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s0-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Glowing geometric outlines unfold on a dark studio stage.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "See shapes in three dimensions",
+        "concept": "See shapes in three dimensions",
+        "beatIds": [
+          "T002",
+          "T003"
+        ],
+        "seconds": 12.7,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-3-geometry-teaser-s2",
+          "why_this_visual": "Seven clean polygon cards fan across the vertical portrait frame."
+        },
+        "beats": [
+          {
+            "text": "Count sides from triangles up to octagons on one tidy stencil board.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T002"
+            ]
+          },
+          {
+            "text": "Sweep a brass arm around a protractor to spot acute, right, and obtuse angles.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T003"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "T002",
+            "cue": {
+              "word": "octagons",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "BASIC SHAPES",
+              "title": "Seven clean polygon cards fan across the ver",
+              "items": [
+                "BASIC SHAPES"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s1-b0",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Seven clean polygon cards fan across the vertical portrait frame.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "T003",
+            "cue": {
+              "word": "protractor",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "ANGLES",
+              "title": "Hinged arm opens smoothly through ninety and",
+              "items": [
+                "ANGLES"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s1-b1",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Hinged arm opens smoothly through ninety and one eighty degrees.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "90^\\circ,\\;180^\\circ,\\;360^\\circ",
+            "steady": true,
+            "beatId": "T003",
+            "cue": {
+              "word": "protractor",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as protractor is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "See shapes in three dimensions",
+        "concept": "See shapes in three dimensions",
+        "beatIds": [
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "seconds": 19.05,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-3-geometry-teaser-s4",
+          "why_this_visual": "Three triangle corners snap flat onto 180 degrees."
+        },
+        "beats": [
+          {
+            "text": "Every flat triangle hides one quiet law: its inside angles sum to one eighty.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.4,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "T004"
+            ]
+          },
+          {
+            "text": "Perimeter walks the outside fence while area covers the flat ground inside.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T005"
+            ]
+          },
+          {
+            "text": "Spin flat circles into circumference two pi r and area pi r squared.",
+            "actions": [
+              3,
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T004",
+            "cue": {
+              "word": "angles",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "TRIANGLES",
+              "title": "Three triangle corners snap flat onto 180 de",
+              "items": [
+                "TRIANGLES"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s2-b0",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Three triangle corners snap flat onto 180 degrees.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "A+B+C=180^\\circ",
+            "steady": true,
+            "beatId": "T004",
+            "cue": {
+              "word": "angles",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as angles is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "T005",
+            "cue": {
+              "word": "fence",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "PERIMETER & AREA",
+              "title": "Glowing border contrasts clearly against fil",
+              "items": [
+                "PERIMETER & AREA"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s2-b1",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Glowing border contrasts clearly against filled mint sod tiles.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "visual",
+            "gen": "turn",
+            "beatId": "T006",
+            "cue": {
+              "word": "circumference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "min": 0,
+              "max": 360,
+              "val": 360,
+              "label": "Full circle 2πr"
+            },
+            "init": {
+              "angle": 0,
+              "val": 0,
+              "show": 1
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "circumference",
+                  "rule": "noun"
+                },
+                "set": {
+                  "angle": 360,
+                  "val": 360,
+                  "show": 1
+                }
+              }
+            ],
+            "carryId": "math-course-level-3-geometry-t-s2-b2",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Circle rim unrolls beside radius r and interior shading.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "C=2\\pi r,\\;A=\\pi r^2",
+            "steady": true,
+            "beatId": "T006",
+            "cue": {
+              "word": "circumference",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as circumference is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      },
+      {
+        "heading": "See shapes in three dimensions",
+        "concept": "See shapes in three dimensions",
+        "beatIds": [
+          "T007",
+          "T008"
+        ],
+        "seconds": 11.32,
+        "focusMode": "all",
+        "background": "depthFog",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-3-geometry-teaser-s7",
+          "why_this_visual": "A 3D cube rotates cleanly inside studio depth fog."
+        },
+        "beats": [
+          {
+            "text": "Then lift flat shapes into three dimensional cubes, cylinders, and spheres.",
+            "actions": [
+              0
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T007"
+            ]
+          },
+          {
+            "text": "Measure every cubic unit inside and every square unit wrapping the skin.",
+            "actions": [
+              1,
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "cube",
+            "beatId": "T007",
+            "cue": {
+              "word": "cubes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "A 3D cube rotates cleanly inside studio depth fog.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "scene3d",
+            "shape": "sphere",
+            "beatId": "T008",
+            "cue": {
+              "word": "cubic",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "allowOverlap": true,
+            "sfx": "paper",
+            "enacts": "A 3D sphere rotates softly highlighting radius r.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "math",
+            "tex": "V=\\frac{4}{3}\\pi r^3",
+            "steady": true,
+            "beatId": "T008",
+            "cue": {
+              "word": "cubic",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as cubic is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "See shapes in three dimensions",
+        "concept": "See shapes in three dimensions",
+        "beatIds": [
+          "T009",
+          "T010"
+        ],
+        "seconds": 10.4,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-3-geometry-teaser-s9",
+          "why_this_visual": "3x3 and 4x4 squares fill the 5x5 hypotenuse grid."
+        },
+        "beats": [
+          {
+            "text": "Watch Pythagoras come alive as nine plus sixteen fills twenty five.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
+          },
+          {
+            "text": "That single theorem keeps corners perfectly square in real buildings.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T010"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "T009",
+            "cue": {
+              "word": "sixteen",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "PYTHAGORAS",
+              "title": "3x3 and 4x4 squares fill the 5x5 hypotenuse ",
+              "items": [
+                "PYTHAGORAS"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s4-b0",
+            "allowOverlap": true,
+            "entrance": "orbitDock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "3x3 and 4x4 squares fill the 5x5 hypotenuse grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "3^2+4^2=5^2",
+            "steady": true,
+            "beatId": "T009",
+            "cue": {
+              "word": "sixteen",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as sixteen is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "T010",
+            "cue": {
+              "word": "corners",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "3-4-5 PROOF",
+              "title": "Right-angle badge locks cleanly on the three",
+              "items": [
+                "3-4-5 PROOF"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s4-b1",
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Right-angle badge locks cleanly on the three four five corner.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "See shapes in three dimensions",
+        "concept": "See shapes in three dimensions",
+        "beatIds": [
+          "T011",
+          "T012",
+          "T013",
+          "T014",
+          "T015",
+          "T016"
+        ],
+        "seconds": 32.11,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "emberGold",
+        "camera": {
+          "mode": "rackFocus",
+          "fromBlur": 8,
+          "dur": 0.6
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-3-geometry-teaser-s11",
+          "why_this_visual": "Glowing marker pins (3, 4) across clean street axes."
+        },
+        "beats": [
+          {
+            "text": "Drop any triangle onto a city coordinate grid using x and y pairs.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "T011"
+            ]
+          },
+          {
+            "text": "Find straight line distance and exact halfway midpoints in seconds.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T012"
+            ]
+          },
+          {
+            "text": "Every flat rule links straight into spatial intuition you can remember.",
+            "actions": [
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T013"
+            ]
+          },
+          {
+            "text": "Next up: connect right triangles directly to sine, cosine, and tangent.",
+            "actions": [
+              4
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T014"
+            ]
+          },
+          {
+            "text": "Seven vivid geometry lessons wait right inside Level three.",
+            "actions": [
+              5
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T015"
+            ]
+          },
+          {
+            "text": "Step inside Level three and watch geometry lift off the page.",
+            "actions": [
+              6,
+              7
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "mapArrival",
+            "beatId": "T011",
+            "cue": {
+              "word": "coordinate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "COORDINATES",
+              "title": "Glowing marker pins (3, 4) across clean stre",
+              "items": [
+                "COORDINATES"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s5-b0",
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Glowing marker pins (3, 4) across clean street axes.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "(x, y)",
+            "steady": true,
+            "beatId": "T011",
+            "cue": {
+              "word": "coordinate",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The steady equation holds cleanly on screen as coordinate is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "visual",
+            "gen": "graph2",
+            "beatId": "T012",
+            "cue": {
+              "word": "midpoints",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "fn": "x",
+              "xr": [
+                -1,
+                5
+              ],
+              "yr": [
+                -1,
+                5
+              ],
+              "focus": [
+                1.5,
+                2
+              ],
+              "curveColor": "#FF7038"
+            },
+            "init": {
+              "draw": 0,
+              "zoom": 1,
+              "x": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "midpoints",
+                  "rule": "noun"
+                },
+                "set": {
+                  "draw": 1,
+                  "zoom": 1.8,
+                  "x": 3
+                }
+              }
+            ],
+            "carryId": "math-course-level-3-geometry-t-s5-b1",
+            "allowOverlap": true,
+            "entrance": "hingeUnfold",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Two pins wire cleanly together highlighting the midpoint.",
+            "keepBright": true,
+            "seconds": 1
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "T013",
+            "cue": {
+              "word": "intuition",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "7 CORE LESSONS",
+              "title": "Level 3 shape cards rise warmly across the f",
+              "items": [
+                "7 CORE LESSONS"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s5-b2",
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Level 3 shape cards rise warmly across the frame.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "T014",
+            "cue": {
+              "word": "tangent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LOOKING AHEAD",
+              "title": "Angle theta highlights opposite, adjacent, a",
+              "items": [
+                "LOOKING AHEAD"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s5-b3",
+            "allowOverlap": true,
+            "entrance": "stampSnap",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Angle theta highlights opposite, adjacent, and hypotenuse.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "T015",
+            "cue": {
+              "word": "seven",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LEVEL 3 ROADMAP",
+              "title": "All seven lesson pills glow neatly in sequen",
+              "items": [
+                "LEVEL 3 ROADMAP"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s5-b4",
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "All seven lesson pills glow neatly in sequence.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Lift off the page",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "page"
+            ],
+            "beatId": "T016",
+            "cue": {
+              "word": "page",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Highlights page crisply on stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T016",
+            "cue": {
+              "word": "page",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "START LEVEL 3",
+              "title": "Luminous closing card invites viewers into L",
+              "items": [
+                "START LEVEL 3"
+              ]
+            },
+            "carryId": "math-course-level-3-geometry-t-s5-b5",
+            "allowOverlap": true,
+            "entrance": "ribbonSweep",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Luminous closing card invites viewers into Level 3 Geometry.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ],
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 27.18,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#FFB020",
+          "intensity": 0.88,
+          "target": {
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.72,
+            "h": 0.34
+          }
+        }
+      }
+    ]
+  }
+}
