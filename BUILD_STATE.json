@@ -618,8 +618,8 @@
       {
         "id": "C5",
         "title": "Docs and site prompt",
-        "status": "in_progress",
-        "notes": "Prompt, four-field form behavior and authenticated generation verified. Production deployment of the unified commit is tracked in run 50425108777."
+        "status": "done",
+        "notes": "Production deployment and authenticated prompt verification passed in Actions 50425108777. Browser-runtime token fixture passed; four-field form unchanged."
       },
       {
         "id": "C6",
