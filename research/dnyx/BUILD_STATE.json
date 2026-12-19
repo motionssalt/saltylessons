@@ -12,8 +12,15 @@
     "dimensions_1_to_14": "complete",
     "deep_teardowns": "complete",
     "synthesis": "complete",
-    "social_coverage": "limited_source_access"
+    "social_coverage": "limited_source_access",
+    "backup_release_asset": "not_published"
   },
-  "blockers": ["TikTok profile exposed no iterable post catalogue and the individual showcase delivered HTML rather than playable video; a first-party portfolio and Shorts supply an alternative corpus, not a full social-era or popularity sample."],
-  "decisions": ["Studio portfolio pieces qualify as finished work, not how-to videos.", "Two carrier posts were used only for finished edit segments and excluded from standalone counts.", "Keep task-specific state and findings inside research/dnyx; leave shared workflow and root state untouched."]
+  "blockers": [
+    "TikTok profile exposed no iterable post catalogue and the individual showcase delivered HTML rather than playable video; a first-party portfolio and Shorts supply an alternative corpus, not a full social-era or popularity sample."
+  ],
+  "decisions": [
+    "Studio portfolio pieces qualify as finished work, not how-to videos.",
+    "Two carrier posts were used only for finished edit segments and excluded from standalone counts.",
+    "Keep task-specific state and findings inside research/dnyx; leave shared workflow and root state untouched."
+  ]
 }
