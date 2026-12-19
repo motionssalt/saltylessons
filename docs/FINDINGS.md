@@ -648,3 +648,6 @@ Stills read cold: B006 whip shows true motion blur then settles; B008 rack focus
 
 ### 2026-12-19 (pass 3 agent) — Draft 50472114873 approved; final dispatched
 Camera modes confirmed in the draft motion report (punchIn, whipPan x2, rackFocus). Audio identical to the previous draft (cache hits 16, 0 API calls). Approval recorded against the new lesson.json SHA. Note: each shell call is limited to 300 s, so poll Actions in slices of under 4 minutes; a single long poll loop killed one call but the pushed work and the dispatched run were unaffected.
+
+### 2026-12-19 (pass 3 agent) — Garden-path final with new cameras released
+Run 50472846389 succeeded (6.1 render min): release lesson-the-garden-path-parser-50472846389-1, 99.4 s, mix -14.2 LUFS, TP -2.99 dBTP, music -24.6 dB under speech, sfx -18.5 dB vs voice peak, no mix errors, motion report lists punchIn/whipPan/rackFocus/whipPan on scenes 4-8, 10 kinetic words, 2 impacts. Longest stillness unchanged at 4.33 s (events per scene; cameras do not count as events). I did not watch the final MP4 end to end (sandbox cannot decode it here); verification rests on the passing gates, the motion/mix reports and the chunk stills read cold. Next: same chain for fold-test-symmetry.
