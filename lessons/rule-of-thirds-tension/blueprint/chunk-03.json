@@ -1,0 +1,1147 @@
+{
+  "continuity": {
+    "visualLanguage": "Clean pale #F4F5F7 editorial frame overlaid with crisp viewfinder thirds guides.",
+    "motifs": "Minimal lighthouse silhouette, calm horizon line, and luminous violet-cyan intersection dots.",
+    "palette": "Pale #F4F5F7 base, dark #111114 power-point reveal, violetCyan accent preset.",
+    "onScreen": "Generous viewport around the photo frame so bottom 18% stays totally clear.",
+    "handoff": "Hands cleanly across the 3 chunks with matching thirds grid geometry."
+  },
+  "beats": [
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Wait: does that mean dead center is always wrong in every picture?",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "focusMoment": null,
+      "recipe": "typoShuffle",
+      "visuals": {
+        "description": "Bold question shuffles onto the pale stage beside a pausing blinking viewfinder reticle.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "Move smoothly around wrong and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "snap"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to wrong."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "wrong",
+            "moment": "Subtle foley cue landing softly under wrong while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "wrong",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on wrong."
+        }
+      ],
+      "wowFactor": "Honest reversal keeps students engaged instead of memorizing a sterile slogan.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B019",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce rules serve feeling, never cages beat B019."
+      },
+      "transitions": {
+        "in": {
+          "type": "slashForward",
+          "motivation": "Enter B019 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Bridge B019 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic paleDrift stage frames the anchor entering beat B019.",
+        "compositionEnd": "Bold question shuffles onto the pale stage beside a pausing blinking viewfinder reticle.",
+        "elements": [
+          {
+            "id": "stage-b019",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Clear at cut.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrive on wrong.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "wrong"
+            }
+          },
+          {
+            "id": "label-b019",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after wrong.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "wrong"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "wrong"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on wrong."
+          }
+        ],
+        "motifs": {
+          "paperReturn": "Recurring editorial motif paperReturn unifies movement rhythm across the three lesson chunks.",
+          "inkLift": "Recurring editorial motif inkLift unifies movement rhythm across the three lesson chunks.",
+          "paperSlip": "Recurring editorial motif paperSlip unifies movement rhythm across the three lesson chunks.",
+          "inkRise": "Recurring editorial motif inkRise unifies movement rhythm across the three lesson chunks.",
+          "breath": "Recurring editorial motif breath unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Not at all\u2014a bridge corridor or mirror reflection wants deliberate symmetry.",
+      "emotion": "surprising",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "focusMoment": "darkGlow",
+      "recipe": "radialConvergence",
+      "visuals": {
+        "description": "Symmetrical corridor arches converge dead center on a dark #111114 stage with crisp cyan glow.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Move smoothly around symmetry and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to symmetry."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "symmetry",
+            "moment": "Subtle foley cue landing softly under symmetry while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "symmetry",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on symmetry."
+        }
+      ],
+      "wowFactor": "Breaking the rule on screen delivers a memorable visual payoff.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B020",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B020."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter B020 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "gutterOpen",
+          "motivation": "Bridge B020 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic darkStage stage frames the anchor entering beat B020.",
+        "compositionEnd": "Symmetrical corridor arches converge dead center on a dark #111114 stage with crisp cyan glow.",
+        "elements": [
+          {
+            "id": "stage-b020",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Clear at cut.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrive on symmetry.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "symmetry"
+            }
+          },
+          {
+            "id": "label-b020",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after symmetry.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "symmetry"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "symmetry"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on symmetry."
+          }
+        ],
+        "motifs": {
+          "softFocus": "Recurring editorial motif softFocus unifies movement rhythm across the three lesson chunks.",
+          "softenAway": "Recurring editorial motif softenAway unifies movement rhythm across the three lesson chunks.",
+          "reverseRail": "Recurring editorial motif reverseRail unifies movement rhythm across the three lesson chunks.",
+          "lean": "Recurring editorial motif lean unifies movement rhythm across the three lesson chunks.",
+          "counterSlide": "Recurring editorial motif counterSlide unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Centering says calm, authority, and stillness; off-center says momentum and curiosity.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "splitContrast",
+      "focusMoment": null,
+      "recipe": "cardFlip",
+      "visuals": {
+        "description": "Dual cards flip cleanly side by side contrasting centered Monument against off-center Story.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "Move smoothly around stillness and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "morph"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to stillness."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "stillness",
+            "moment": "Subtle foley cue landing softly under stillness while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "stillness",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on stillness."
+        }
+      ],
+      "wowFactor": "Clean binary pairing turns composition into expressive emotional language.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B021",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce rules serve feeling, never cages beat B021."
+      },
+      "transitions": {
+        "in": {
+          "type": "gutterOpen",
+          "motivation": "Enter B021 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Bridge B021 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic splitContrast stage frames the anchor entering beat B021.",
+        "compositionEnd": "Dual cards flip cleanly side by side contrasting centered Monument against off-center Story.",
+        "elements": [
+          {
+            "id": "stage-b021",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Clear at cut.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrive on stillness.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "stillness"
+            }
+          },
+          {
+            "id": "label-b021",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after stillness.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "stillness"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "stillness"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on stillness."
+          }
+        ],
+        "motifs": {
+          "baselineLower": "Recurring editorial motif baselineLower unifies movement rhythm across the three lesson chunks.",
+          "railApproach": "Recurring editorial motif railApproach unifies movement rhythm across the three lesson chunks.",
+          "railDepart": "Recurring editorial motif railDepart unifies movement rhythm across the three lesson chunks.",
+          "nudge": "Recurring editorial motif nudge unifies movement rhythm across the three lesson chunks.",
+          "baselineLock": "Recurring editorial motif baselineLock unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Think of the grid as a tuning dial between tension and peace, not a strict wall.",
+      "emotion": "playful",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "geometricField",
+      "focusMoment": null,
+      "recipe": "ringToIcon",
+      "visuals": {
+        "description": "Circular framing dial sweeps smoothly between Stillness and Momentum icons.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "Move smoothly around dial and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to dial."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "dial",
+            "moment": "Subtle foley cue landing softly under dial while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "dial",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on dial."
+        }
+      ],
+      "wowFactor": "Playful dial metaphor keeps composition flexible and inventive.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B022",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B022."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter B022 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "lensStretch",
+          "motivation": "Bridge B022 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic geometricField stage frames the anchor entering beat B022.",
+        "compositionEnd": "Circular framing dial sweeps smoothly between Stillness and Momentum icons.",
+        "elements": [
+          {
+            "id": "stage-b022",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Clear at cut.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrive on dial.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "dial"
+            }
+          },
+          {
+            "id": "label-b022",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after dial.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "dial"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "dial"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on dial."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "Recurring editorial motif hingeUnfold unifies movement rhythm across the three lesson chunks.",
+          "arcAway": "Recurring editorial motif arcAway unifies movement rhythm across the three lesson chunks.",
+          "hingeShut": "Recurring editorial motif hingeShut unifies movement rhythm across the three lesson chunks.",
+          "arcingLift": "Recurring editorial motif arcingLift unifies movement rhythm across the three lesson chunks.",
+          "tickShake": "Recurring editorial motif tickShake unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Before you tap the shutter, test where the subject lands against the four intersections.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "focusMoment": null,
+      "recipe": "cursorConfirm",
+      "visuals": {
+        "description": "Crisp viewfinder cursor taps an intersection dot and gently clicks the composition into lock.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Move smoothly around shutter and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to shutter."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "shutter",
+            "moment": "Subtle foley cue landing softly under shutter while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "shutter",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on shutter."
+        }
+      ],
+      "wowFactor": "Practical action step bridges theory straight into everyday phone photography.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B023",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce rules serve feeling, never cages beat B023."
+      },
+      "transitions": {
+        "in": {
+          "type": "lensStretch",
+          "motivation": "Enter B023 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Bridge B023 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic reactiveDots stage frames the anchor entering beat B023.",
+        "compositionEnd": "Crisp viewfinder cursor taps an intersection dot and gently clicks the composition into lock.",
+        "elements": [
+          {
+            "id": "stage-b023",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Clear at cut.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrive on shutter.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "shutter"
+            }
+          },
+          {
+            "id": "label-b023",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after shutter.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "shutter"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "shutter"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on shutter."
+          }
+        ],
+        "motifs": {
+          "rubberRelease": "Recurring editorial motif rubberRelease unifies movement rhythm across the three lesson chunks.",
+          "rubberPull": "Recurring editorial motif rubberPull unifies movement rhythm across the three lesson chunks.",
+          "squashTap": "Recurring editorial motif squashTap unifies movement rhythm across the three lesson chunks.",
+          "stampRecoil": "Recurring editorial motif stampRecoil unifies movement rhythm across the three lesson chunks.",
+          "stampSnap": "Recurring editorial motif stampSnap unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Ask one fast question: should this moment feel locked still, or ready to move?",
+      "emotion": "reflective",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "grainField",
+      "focusMoment": "dimHold",
+      "recipe": "taskHighlight",
+      "visuals": {
+        "description": "Subtle dimHold quiets the periphery while two crisp choices glow cleanly side by side.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "static"
+        ],
+        "when": "Move smoothly around question and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to question."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "question",
+            "moment": "Subtle foley cue landing softly under question while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "question",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on question."
+        }
+      ],
+      "wowFactor": "Calm focused hold frames the single memorable decision rule.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B024",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B024."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter B024 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "chevronCarry",
+          "motivation": "Bridge B024 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic grainField stage frames the anchor entering beat B024.",
+        "compositionEnd": "Subtle dimHold quiets the periphery while two crisp choices glow cleanly side by side.",
+        "elements": [
+          {
+            "id": "stage-b024",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Clear at cut.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Arrive on question.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "question"
+            }
+          },
+          {
+            "id": "label-b024",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after question.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "question"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "question"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on question."
+          }
+        ],
+        "motifs": {
+          "foldedFall": "Recurring editorial motif foldedFall unifies movement rhythm across the three lesson chunks.",
+          "orbitDock": "Recurring editorial motif orbitDock unifies movement rhythm across the three lesson chunks.",
+          "foldedDrop": "Recurring editorial motif foldedDrop unifies movement rhythm across the three lesson chunks.",
+          "orbitRelease": "Recurring editorial motif orbitRelease unifies movement rhythm across the three lesson chunks.",
+          "arcEcho": "Recurring editorial motif arcEcho unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "Shift one third when you want a story; center up when you want a monument.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": false,
+      "background": "colorFlood",
+      "focusMoment": null,
+      "recipe": "fragmentTitle",
+      "visuals": {
+        "description": "Bold kinetic pairing locks cleanly above a split centered/off-center emblem on bright color flood.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "Move smoothly around monument and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to monument."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "monument",
+            "moment": "Subtle foley cue landing softly under monument while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "monument",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on monument."
+        }
+      ],
+      "wowFactor": "Quotable creative takeaway lands with crisp punch and zero fluff.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B025",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Shift the visual stage cleanly to introduce rules serve feeling, never cages beat B025."
+      },
+      "transitions": {
+        "in": {
+          "type": "chevronCarry",
+          "motivation": "Enter B025 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Bridge B025 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic colorFlood stage frames the anchor entering beat B025.",
+        "compositionEnd": "Bold kinetic pairing locks cleanly above a split centered/off-center emblem on bright color flood.",
+        "elements": [
+          {
+            "id": "stage-b025",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Clear at cut.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrive on monument.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "monument"
+            }
+          },
+          {
+            "id": "label-b025",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "buoyantLift",
+            "exit": "buoyantDrift",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after monument.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "monument"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "monument"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on monument."
+          }
+        ],
+        "motifs": {
+          "buoyantLift": "Recurring editorial motif buoyantLift unifies movement rhythm across the three lesson chunks.",
+          "buoyantDrift": "Recurring editorial motif buoyantDrift unifies movement rhythm across the three lesson chunks.",
+          "breath": "Recurring editorial motif breath unifies movement rhythm across the three lesson chunks.",
+          "perspectiveRetreat": "Recurring editorial motif perspectiveRetreat unifies movement rhythm across the three lesson chunks.",
+          "perspectiveRush": "Recurring editorial motif perspectiveRush unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    },
+    {
+      "concept": "Rules serve feeling, never cages",
+      "narration": "That quiet pocket of empty space is doing half the talking in every great frame.",
+      "emotion": "reflective",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "focusMoment": null,
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "Final frame lingers peacefully on a wide pale canvas balanced by one crisp off-center dot.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "kinetic cue annotation"
+        ],
+        "palette": "Pale #F4F5F7 default base, dark #111114 focus stage, ink #151517, violetCyan accent preset.",
+        "sizes": "Active visuals span 1100 px; body >= 26 px, labels >= 36 px, strokes >= 3 px.",
+        "readabilityNote": "Bottom 18% and side 8% margins stay clear for captions and phone readability."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "Move smoothly around empty and settle gently for reading.",
+        "why": "Guide eye directly onto the rules serve feeling, never cages anchor without distracting jitter."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial spring easing synced tightly to empty."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "empty",
+            "moment": "Subtle foley cue landing softly under empty while continuous music flows."
+          }
+        ],
+        "music": "Single continuous 48 kHz music bed flows uninterrupted beneath speech with zero hard cuts."
+      },
+      "sync": [
+        {
+          "word": "empty",
+          "rule": "noun",
+          "visual": "Reveal or focus the key element on empty."
+        }
+      ],
+      "wowFactor": "Quiet poetic image closes the lesson with breathing room.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B026",
+      "boundary": {
+        "type": "continuation",
+        "carries": "Keep the primary visual anchor and dynamic background alive on screen into B026."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Enter B026 cleanly from the preceding visual state."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Bridge B026 cleanly toward the next visual beat."
+        }
+      },
+      "plan": {
+        "compositionStart": "Dynamic paleDrift stage frames the anchor entering beat B026.",
+        "compositionEnd": "Final frame lingers peacefully on a wide pale canvas balanced by one crisp off-center dot.",
+        "elements": [
+          {
+            "id": "stage-b026",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 465
+            },
+            "size": {
+              "width": 1120,
+              "height": 540
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Clear at cut.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrive on empty.",
+            "secondary": "Ambient parallax drift tracks camera motion.",
+            "trigger": {
+              "word": "empty"
+            }
+          },
+          {
+            "id": "label-b026",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 200
+            },
+            "size": {
+              "width": 660,
+              "height": 84
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Clear at cut.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Hold steady after empty.",
+            "secondary": "Crisp breathing rhythm on active cue.",
+            "trigger": {
+              "word": "empty"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "empty"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "Punctuates the primary arrival on empty."
+          }
+        ],
+        "motifs": {
+          "ribbonPeel": "Recurring editorial motif ribbonPeel unifies movement rhythm across the three lesson chunks.",
+          "ribbonSweep": "Recurring editorial motif ribbonSweep unifies movement rhythm across the three lesson chunks.",
+          "pressAway": "Recurring editorial motif pressAway unifies movement rhythm across the three lesson chunks.",
+          "letterpress": "Recurring editorial motif letterpress unifies movement rhythm across the three lesson chunks.",
+          "lean": "Recurring editorial motif lean unifies movement rhythm across the three lesson chunks."
+        }
+      }
+    }
+  ]
+}
