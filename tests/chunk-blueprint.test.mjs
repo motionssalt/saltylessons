@@ -61,3 +61,15 @@ test('chunk history rejects multiple chunks added in one commit', (t) => {
   f.add(0); f.add(1); f.chunks.forEach(c=>c.status='reviewed'); f.manifest(); f.commit('Batch both chunks');
   assert.throws(()=>verifyChunkHistory(f.repo,f.path,f.assemble().sources),/separate commit/);
 });
+
+test('chunk preview accepts only contiguous, explicitly owned scenes', async () => {
+  const {selectChunkScenes}=await import('../scripts/chunk-review.mjs');
+  const {inputs}=await import('../scripts/inputs.mjs');
+  const beats=[{id:'B001'},{id:'B002'}];
+  const scenes=[{beatIds:['B001']},{actions:[{beatId:'B002'}]},{beatIds:['B003']}];
+  assert.deepEqual(selectChunkScenes(scenes,beats),scenes.slice(0,2));
+  assert.throws(()=>selectChunkScenes([scenes[0],scenes[2],scenes[1]],beats),/contiguous/);
+  assert.throws(()=>selectChunkScenes([{beatIds:['B001','B003']},scenes[1]],beats),/multiple chunks/);
+  assert.equal(inputs('a-lesson','long','draft','chunk-01').chunk,'chunk-01');
+  assert.throws(()=>inputs('a-lesson','long','final','chunk-01'),/draft quality/);
+});
