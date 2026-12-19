@@ -44,14 +44,14 @@
   },
   "approvals": {
     "long": {
-      "lessonSha256": "3d17e07c2de2719e01b6fc6c6b609e6893b06f7155e9e07832836665fd2707e8",
-      "draftRun": "50449458528",
+      "lessonSha256": "4b1b015da66455c03eda6a016cb0eae3a6754b57dee1651cb16436e65e9ba5b6",
+      "draftRun": "50453718985",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
       "sync": true,
-      "notes": "All 16 beats inspected cold from chunk previews and the full draft 50449458528; sync, blur and mix checks passed. Known weaknesses are listed in BLUEPRINT_REPORT.md."
+      "notes": "Cold-read stills of kinetic scenes B008, B012, B015, B016 from draft 50453718985: kinetic terms legible and clear of the kite; mix -14.27 LUFS, TP -2.72; longest stillness 3.53 s (target 3.5). Weak: kites shrunk in kinetic scenes and lower third is empty."
     }
   },
   "round6": {

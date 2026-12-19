@@ -44,14 +44,14 @@
   },
   "approvals": {
     "long": {
-      "lessonSha256": "bef231d8aeb50c10f646821efcb9a3b993ffae3c9b617dbce15f3382c8a99a49",
-      "draftRun": "50449460074",
+      "lessonSha256": "a8384ee151d7657165920ab71d5174280c44ea4b9f83550c27ae633a7c3fdb6b",
+      "draftRun": "50452723053",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
       "sync": true,
-      "notes": "All 16 beats inspected cold from chunk previews and the full draft 50449460074; sync, blur and mix checks passed. Known weaknesses are listed in BLUEPRINT_REPORT.md."
+      "notes": "Cold-read stills of B005, B008, B016 from draft 50452723053: kinetic terms legible and clear of the tiles. Weak: lower third empty in kinetic scenes; longest stillness 4.33 s (scenes 0,1,4,5,7) not fixed; one impact dropped by the 20 s limiter."
     }
   },
   "round6": {

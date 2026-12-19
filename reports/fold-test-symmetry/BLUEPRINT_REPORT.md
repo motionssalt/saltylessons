@@ -21,3 +21,6 @@ Each chunk was reviewed cold against its chunk blueprint from the preview stills
 
 ## Beats that fell short of their blueprint (honest list)
 Both kites use one blue/lilac palette and the shape stays small on a mostly empty canvas. B010 and B011 end on near-identical frames, and the paper-fold motion has no visible follow-through once contact lands. No kinetic words or impact hits were produced (0 kinetic words, 0 impacts). These were logged in the chunk reviews and not substituted: the teaching is correct and legible, but the boldness the blueprint asked for is only partly delivered. Both proof lessons are also short (about 95 to 100 seconds, two chunks) compared with a typical long lesson.
+
+## Round 6 follow-up
+Added kinetic key terms and impacts, shrank the main visual in those scenes. Remaining weak spots: empty lower third in kinetic scenes; stillness above 3.5 s (symmetry 3.53 s, garden-path 4.33 s); camera vocabulary still limited to the six engine modes (no whip pan, dolly zoom or rack focus implemented); SFX-motion sync unmeasured.
