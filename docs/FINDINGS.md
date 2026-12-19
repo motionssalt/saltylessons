@@ -493,3 +493,7 @@ Version 2 preserves existing v1 release contracts. Assembly consumes reviewed ch
 ### 2026-12-19T01:04:18Z — Round 6 CI diagnosis
 
 Run 50422558574 failed at G4 with `spawnSync ffmpeg ENOENT`; the no-render workflow now installs FFmpeg if absent because existing picture-quality unit tests still need it. Local `npm test` passed 102 tests and `node scripts/validate.mjs` passed.
+
+### 2026-12-19T01:09:32Z — Round 6 integration checkpoint
+
+The v2 detail gate and chunk evidence path are committed. Local unit tests: 107 passing, plus `node scripts/validate.mjs` across 22 existing lesson directories. GitHub verification passed at 4b5751a (run 50423007311). Cloudflare preview deployment succeeded and returned HTTP 200 for `/`; `/api/session`, `/api/template`, and `/api/login` returned 503 because preview lacks `SITE_PASSCODE` and `SESSION_SECRET`. Production remains unchanged; scoped preview CI will bind those names and test authenticated generation. No lesson renders or proof releases are claimed.

@@ -594,37 +594,44 @@
       {
         "id": "C1",
         "title": "Chunked blueprint writing",
-        "status": "in_progress"
+        "status": "done",
+        "notes": "Deterministic v2 assembly and manifest recovery; fresh-clone fixture and distinct history checkpoints tested. Git cannot attest separate network pushes."
       },
       {
         "id": "C2",
         "title": "Motion language and showcase",
-        "status": "pending"
+        "status": "in_progress",
+        "notes": "Source/report teardown, 42 trajectories, named scene transitions, instrumented showcase CI running. Teaching-proof performance and expanded camera language are not verified."
       },
       {
         "id": "C3",
         "title": "Detailed beat and transition plans",
-        "status": "pending"
+        "status": "in_progress",
+        "notes": "Added v2 beat detail, chunk music, named transitions, cues and variety checks; not verified on a complete authored lesson."
       },
       {
         "id": "C4",
         "title": "Chunk build fidelity",
-        "status": "pending"
+        "status": "in_progress",
+        "notes": "Draft chunk selection and final evidence gate implemented and unit-tested, not verified through a narrated proof render."
       },
       {
         "id": "C5",
         "title": "Docs and site prompt",
-        "status": "pending"
+        "status": "in_progress",
+        "notes": "Client token persistence/insertion tested with a fixture, preview deployed; preview initially lacked authentication bindings (503). Scoped CI verification added; production unchanged."
       },
       {
         "id": "C6",
         "title": "Two proof lessons",
-        "status": "pending"
+        "status": "pending",
+        "notes": "Neither teaching proof lesson rendered or released. Cold-start test is a Git fixture, not a proof lesson."
       }
     ],
     "decisions": [
       "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials."
     ],
-    "render_minutes_so_far": 0
+    "render_minutes_so_far": 0,
+    "last_updated": "2026-12-19T01:09:32Z"
   }
 }
