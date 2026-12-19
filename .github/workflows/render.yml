@@ -134,6 +134,18 @@ jobs:
         with:
           name: lesson-render
           path: out/
+      - name: Upload failure debug info
+        if: failure() && steps.request.outputs.lesson != 'smoke'
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-failure-debug
+          path: |
+            verify.log
+            render.log
+            out/*-blur-report.json
+            out/*-alignment.json
+            out/*-continuity-report.json
+            out/*-mix-report.json
           if-no-files-found: error
           retention-days: 3
   release:

@@ -299,7 +299,16 @@ function buildThreeScene(a, s, objColor, accentColor) {
   // Optional 3D vectors (supports live linear transform interpolation via vec.to2 + s.matrixT)
   const vScale = Math.max(0.05, Math.min(1, s.vectorScale ?? 1));
   const matrixT = Math.max(0, Math.min(1, s.matrixT ?? 0));
-  for (const vec of a.vectors ?? []) {
+  const sceneVectors = a.vectors?.length
+    ? a.vectors
+    : a.shape === 'vectors'
+      ? [
+          { from: [0, 0, 0], to: [1.35, 0, 0], color: 'teal' },
+          { from: [1.35, 0, 0], to: [1.35, 1.5, 0], color: 'teal' },
+          { from: [0, 0, 0], to: [1.35, 1.5, 0], color: 'gold', eigen: true },
+        ]
+      : [];
+  for (const vec of sceneVectors) {
     const from = new THREE.Vector3(...(vec.from ?? [0, 0, 0]));
     const toA = new THREE.Vector3(...vec.to);
     const toB = vec.to2 ? new THREE.Vector3(...vec.to2) : toA;
@@ -475,6 +484,44 @@ function WebGLScene({ a, s, w, h }) {
           ))}
         </g>
       )}
+
+      {/* Bold SVG vector arrows for phone legibility when shape === 'vectors' lacks explicit vectors */}
+      {a.shape === 'vectors' && !(a.vectors?.length) && (() => {
+        const defaultVecs = [
+          { from: [0, 0, 0], to: [1.35, 0, 0], col: resolveHex('teal', accentColor), w: 8 },
+          { from: [1.35, 0, 0], to: [1.35, 1.5, 0], col: resolveHex('teal', accentColor), w: 8 },
+          { from: [0, 0, 0], to: [1.35, 1.5, 0], col: theme.gold ?? '#FF7038', w: 12 },
+        ];
+        const cardStroke = theme.isLight ? '#151517' : '#FAFAFA';
+        const cardFill = theme.isLight ? '#FFFFFF' : '#111114';
+        return (
+          <g>
+            <rect x={16} y={16} width={w - 32} height={h3d - 32} rx={26} fill={cardFill} stroke={cardStroke} strokeWidth={5} />
+            {axes2d.map((ax) => (
+              <line key={`vax-${ax.key}`} x1={ax.p0.x} y1={ax.p0.y} x2={ax.p1.x} y2={ax.p1.y} stroke={theme.isLight ? '#383C45' : '#D5D9E2'} strokeWidth={4} opacity={0.75} />
+            ))}
+            {defaultVecs.map((vc, idx) => {
+              const p0 = proj(new THREE.Vector3(...vc.from), true);
+              const p1 = proj(new THREE.Vector3(...vc.to), true);
+              const dx = p1.x - p0.x;
+              const dy = p1.y - p0.y;
+              const ln = Math.max(1, Math.hypot(dx, dy));
+              const ux = dx / ln;
+              const uy = dy / ln;
+              const ah = vc.w * 2.1;
+              const aw = vc.w * 1.15;
+              const bx = p1.x - ux * ah;
+              const by = p1.y - uy * ah;
+              return (
+                <g key={idx}>
+                  <line x1={p0.x} y1={p0.y} x2={bx} y2={by} stroke={vc.col} strokeWidth={vc.w} strokeLinecap="round" />
+                  <polygon points={`${p1.x.toFixed(1)},${p1.y.toFixed(1)} ${(bx - uy * aw).toFixed(1)},${(by + ux * aw).toFixed(1)} ${(bx + uy * aw).toFixed(1)},${(by - ux * aw).toFixed(1)}`} fill={vc.col} />
+                </g>
+              );
+            })}
+          </g>
+        );
+      })()}
 
       {/* Crisp phone-readable cross-section outline */}
       {slicePath && (
