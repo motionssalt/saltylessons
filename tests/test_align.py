@@ -31,6 +31,12 @@ class AlignTests(unittest.TestCase):
         self.assertTrue(all(x["end"] <= y["start"] + 1e-9 for x, y in zip(e, e[1:])))
         self.assertFalse(any(w["matched"] for w in e)); self.assertAlmostEqual(e[-1]["end"], 3.0, places=2)
 
+
+    def test_expand_algebra_terms(self):
+        asr = [("3x", 0.0, 0.4), ("2x²", 0.4, 0.9), ("x²", 0.9, 1.3), ("GCF", 1.3, 1.8), ("AC", 1.8, 2.2), ("xy", 2.2, 2.6), ("-3y", 2.6, 3.0)]
+        words = [w for w, _, _ in align.expand_asr(asr)]
+        self.assertEqual(words, ["three", "x", "two", "x", "squared", "x", "squared", "g", "c", "f", "a", "c", "x", "y", "minus", "three", "y"])
+
 if __name__ == "__main__":
     unittest.main()
 

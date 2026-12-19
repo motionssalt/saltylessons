@@ -40,6 +40,18 @@ _CURRENCY = re.compile(r"^\$(\d{1,6})(?:\.(\d{1,2}))?$")
 _PERCENT = re.compile(r"^(\d{1,6})(?:\.(\d{1,4}))?%$")
 _CENTS = re.compile(r"^(\d{1,6})¢$")
 _NUM = re.compile(r"^([+\-\u2212\u2013])?(\d{1,6})(?:[.,](\d+))?$")
+_ALG = re.compile(r"^([+\-\u2212\u2013])?(\d{1,4})([xyabcmnz])([\u00b2\u00b3])?$", re.I)
+_POW = re.compile(r"^([xyabcmnz])([\u00b2\u00b3])$", re.I)
+_ALG_TOKENS = {
+    "gcf": ["g", "c", "f"],
+    "ac": ["a", "c"],
+    "xy": ["x", "y"],
+    "ax": ["a", "x"],
+    "ay": ["a", "y"],
+    "bx": ["b", "x"],
+    "by": ["b", "y"],
+    "ab": ["a", "b"],
+}
 
 
 def _split_timed(words: list[str], st: float, en: float):
@@ -85,6 +97,25 @@ def expand_asr(asr):
             c = int(mce.group(1))
             words = number_words(c) + ["cent" if c == 1 else "cents"]
             out.extend(_split_timed(words, st, en))
+            continue
+        ma = _ALG.match(raw)
+        if ma:
+            words = []
+            if ma.group(1):
+                words.append("plus" if ma.group(1) == "+" else "minus")
+            words += number_words(int(ma.group(2))) + [ma.group(3).lower()]
+            if ma.group(4):
+                words.append("squared" if ma.group(4) == "\u00b2" else "cubed")
+            out.extend(_split_timed(words, st, en))
+            continue
+        mpow = _POW.match(raw)
+        if mpow:
+            words = [mpow.group(1).lower(), "squared" if mpow.group(2) == "\u00b2" else "cubed"]
+            out.extend(_split_timed(words, st, en))
+            continue
+        tok_exp = _ALG_TOKENS.get(raw.lower())
+        if tok_exp and (raw.isupper() or raw.lower() != "ac"):
+            out.extend(_split_timed(tok_exp, st, en))
             continue
         m = _NUM.match(raw)
         if m:
