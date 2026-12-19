@@ -592,7 +592,8 @@
           {
             "text": "A line of symmetry makes the whole shape match when folded.",
             "actions": [
-              0
+              0,
+              1
             ],
             "pause": 1.65,
             "prePause": 0.08,
@@ -616,9 +617,9 @@
             },
             "pos": {
               "x": 0.17,
-              "y": 0.04,
+              "y": 0.3,
               "w": 0.66,
-              "h": 0.82
+              "h": 0.56
             },
             "init": {
               "foldDeg": 0,
@@ -643,6 +644,29 @@
               }
             ],
             "enacts": "The full wing outline glows at once, and the crease label stays readable for a deliberate pause."
+          },
+          {
+            "kind": "kinetic",
+            "text": "A LINE of SYMMETRY",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "LINE",
+              "SYMMETRY"
+            ],
+            "accentColor": "teal",
+            "impact": "reveal",
+            "beatId": "B008",
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "cue": {
+              "word": "symmetry",
+              "rule": "punch"
+            },
+            "enacts": "Slams the term onto the page as the word is spoken, with a decaying camera punch."
           }
         ]
       },
@@ -915,7 +939,8 @@
           {
             "text": "The left wing has a small notch, right here.",
             "actions": [
-              0
+              0,
+              1
             ],
             "pause": 0.58,
             "prePause": 0.08,
@@ -940,9 +965,9 @@
             },
             "pos": {
               "x": 0.17,
-              "y": 0.04,
+              "y": 0.3,
               "w": 0.66,
-              "h": 0.82
+              "h": 0.56
             },
             "init": {
               "foldDeg": 0,
@@ -968,6 +993,28 @@
               }
             ],
             "enacts": "The notch is isolated; its two short edges trace in terracotta while the wing stays fixed."
+          },
+          {
+            "kind": "kinetic",
+            "text": "One small NOTCH",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "NOTCH"
+            ],
+            "accentColor": "rose",
+            "impact": "mistake",
+            "beatId": "B012",
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "cue": {
+              "word": "notch",
+              "rule": "punch"
+            },
+            "enacts": "Pops the mismatch word with a short mistake shake as the notch is named."
           }
         ]
       },
@@ -1235,7 +1282,8 @@
             "text": "Next time, don't just match two points. Check the whole shape.",
             "actions": [
               0,
-              1
+              1,
+              2
             ],
             "pause": 1.65,
             "prePause": 0.08,
@@ -1260,9 +1308,9 @@
             },
             "pos": {
               "x": 0.03,
-              "y": 0.04,
+              "y": 0.3,
               "w": 0.44,
-              "h": 0.82
+              "h": 0.56
             },
             "init": {
               "foldDeg": 0,
@@ -1304,9 +1352,9 @@
             },
             "pos": {
               "x": 0.53,
-              "y": 0.04,
+              "y": 0.3,
               "w": 0.44,
-              "h": 0.82
+              "h": 0.56
             },
             "init": {
               "foldDeg": 180,
@@ -1332,6 +1380,28 @@
               }
             ],
             "enacts": "The matching kite outline and the unpaired patch share the frame, each with a still label."
+          },
+          {
+            "kind": "kinetic",
+            "text": "Check the WHOLE shape",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "WHOLE"
+            ],
+            "accentColor": "gold",
+            "impact": "reveal",
+            "beatId": "B016",
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "cue": {
+              "word": "whole",
+              "rule": "punch"
+            },
+            "enacts": "Slides the takeaway up from a mask, then the camera pulls back on the finished shape."
           }
         ]
       }

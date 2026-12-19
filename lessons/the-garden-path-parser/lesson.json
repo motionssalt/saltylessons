@@ -343,7 +343,8 @@
           {
             "text": "But now the boats arrives, and that structure has no main verb.",
             "actions": [
-              0
+              0,
+              1
             ],
             "pause": 0.58,
             "prePause": 0.08,
@@ -368,9 +369,9 @@
             },
             "pos": {
               "x": 0.08,
-              "y": 0.07,
+              "y": 0.3,
               "w": 0.84,
-              "h": 0.78
+              "h": 0.56
             },
             "init": {
               "progress": 0
@@ -393,6 +394,28 @@
               }
             ],
             "enacts": "A hinged verb socket opens empty beneath the join. One brief impact ripples through the outline, not the text."
+          },
+          {
+            "kind": "kinetic",
+            "text": "NO main verb!",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "NO"
+            ],
+            "accentColor": "rose",
+            "impact": "mistake",
+            "beatId": "B005",
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "cue": {
+              "word": "main",
+              "rule": "punch"
+            },
+            "enacts": "Slams the failure of the first reading with a mistake shake."
           }
         ]
       },
@@ -575,7 +598,8 @@
           {
             "text": "This is a garden path: a plausible commitment that later words overturn.",
             "actions": [
-              0
+              0,
+              1
             ],
             "pause": 1.35,
             "prePause": 0.08,
@@ -600,9 +624,9 @@
             },
             "pos": {
               "x": 0.08,
-              "y": 0.07,
+              "y": 0.3,
               "w": 0.84,
-              "h": 0.78
+              "h": 0.56
             },
             "init": {
               "progress": 0
@@ -625,6 +649,29 @@
               }
             ],
             "enacts": "The bracket lifts as a rigid hinged latch; its right end stays tethered to the pin; the sentence remains readable above it."
+          },
+          {
+            "kind": "kinetic",
+            "text": "a GARDEN PATH",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "GARDEN",
+              "PATH"
+            ],
+            "accentColor": "teal",
+            "impact": "reveal",
+            "beatId": "B008",
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "cue": {
+              "word": "garden",
+              "rule": "punch"
+            },
+            "enacts": "Pops the term in as it is defined."
           }
         ]
       },
@@ -1189,7 +1236,8 @@
           {
             "text": "When a sentence stalls, test an earlier boundary before blaming the final word.",
             "actions": [
-              0
+              0,
+              1
             ],
             "pause": 1.35,
             "prePause": 0.08,
@@ -1214,9 +1262,9 @@
             },
             "pos": {
               "x": 0.08,
-              "y": 0.07,
+              "y": 0.3,
               "w": 0.84,
-              "h": 0.78
+              "h": 0.56
             },
             "init": {
               "progress": 0
@@ -1239,6 +1287,28 @@
               }
             ],
             "enacts": "Both lines stay on screen as a ring pulses at the relocated pin and a ghost of the old pin fades in beside it."
+          },
+          {
+            "kind": "kinetic",
+            "text": "Test an EARLIER boundary",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "EARLIER"
+            ],
+            "accentColor": "gold",
+            "impact": "reveal",
+            "beatId": "B016",
+            "pos": {
+              "x": 0.08,
+              "y": 0.04,
+              "w": 0.84,
+              "h": 0.22
+            },
+            "cue": {
+              "word": "earlier",
+              "rule": "punch"
+            },
+            "enacts": "Slides the takeaway up as the advice is spoken."
           }
         ]
       }

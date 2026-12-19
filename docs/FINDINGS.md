@@ -582,3 +582,6 @@ Decision: the proof lessons are only two chunks (~95-100 s). Accepted as proofs 
 
 ### 2026-12-19T06:04:29Z — Round 6 status reconciled (final agent)
 Finals released: symmetry 94.2 s, 17.96 render min; garden-path 99.4 s, 5.72 render min (release links in BUILD_STATE.json C6). BUILD_STATE was stale (still listed a Fish blocker and C6 in_progress); corrected. C1 and C5 done. C2, C3, C4 are partial: kinetic words and impacts are 0 in both proofs, stillness exceeds 3.5 s, the full camera vocabulary is not shown in a narrated lesson, and SFX-motion sync is unmeasured. C6 done with caveats: lessons are two chunks and ~95-100 s each. Note: GET /repos/motionssalt/saltylessons returned private:false, although the brief calls the repo private; flagged for Victor.
+
+### 2026-12-19T06:09:35Z — Adding kinetic key terms and impacts to both proofs
+About to: add 3 kinetic slam/pop/mask actions with impacts (mistake/reveal, spaced >20 s) to each proof, shrink the main visual to y0.30 h0.56 in those scenes, render drafts. Narration unchanged so the voice cache still applies. Lesson learned: beats must list the new action index in beats[0].actions or validate fails.
