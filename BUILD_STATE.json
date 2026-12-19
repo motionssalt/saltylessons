@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T21:42:00.896Z",
+  "last_updated": "2026-12-19T21:46:12.147Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -811,20 +811,20 @@
       {
         "id": "E2",
         "title": "Undo the round 7 motion changes",
-        "status": "in_progress",
-        "notes": "Reverting code & library, gate & constants, palette & theme, docs, and site prompt in order."
+        "status": "done",
+        "notes": "Restored exact 0f75c36 baseline for engine/board.jsx, engine/index.jsx, engine/presets.mjs, engine/theme.mjs, scripts/motion-plan.mjs, scripts/visual-review.mjs, scripts/legibility-check.mjs, lessons/blueprint.schema.json, lessons/lesson.schema.json, tests/generators.test.mjs, tests/motion-plan.test.mjs, tests/presets.test.mjs, tests/theme.test.mjs. Removed engine/backgrounds.jsx, engine/dnyx-recipes.jsx, engine/round7-dnyx-showcase.jsx, scripts/render-dnyx-showcase.mjs, .github/workflows/round-7-showcase.yml, tests/round7-dnyx.test.mjs, tests/board-slot-swap.test.mjs, docs/LIMITS_AUDIT.md, docs/PALETTE.md. Merged mixed files hunk-by-hunk: scripts/render.mjs (kept D1 music stem & continuity gate), scripts/docs-gate.mjs (kept AUDIO_ARCHITECTURE.md), scripts/blueprint-gate.mjs (restored D2 errors, removed D3 R7 block, kept teaser commit-order fix), engine/scene3d.jsx (kept default vectors with Round 6 theme colors). Restored 7 core docs + site/template.md to Round 6 plus kept D1 music rule & D7 superseded notices. Cleaned rejected docs from 8 archived STATE.json docs_read lists."
       },
       {
         "id": "E3",
         "title": "Teaching-first guardrail (so this cannot drift again)",
-        "status": "pending",
-        "notes": ""
+        "status": "done",
+        "notes": "Added \"This is educational content\" guardrail section to docs/START_HERE.md, docs/VIDEO_CRAFT_GUIDE.md, and docs/BLUEPRINT_GUIDE.md. Created docs/DECISIONS.md. Added scripts/round7-guard.mjs + tests/round7-guard.test.mjs wired into scripts/validate.mjs (no new motion limits). Verified locally: 133/133 Node tests pass, validate.mjs passes 23/23 active lessons (8 archived Round 7 lessons explicitly skipped), validate_research.py 4/4 pass, round7-guard PASSED, visual-review garden-path errors=0, blueprint-gate plan PASSED for both Round 6 proofs."
       },
       {
         "id": "E4",
         "title": "Prove the revert",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Site deployed automatically by deploy-site.yml (run 50543447157, HTTP 200 on saltylessons.pages.dev). Local prompt generator test PASSED. Dispatching render.yml for the-garden-path-parser (long, final) to compare frames vs original Release lesson-the-garden-path-parser-50472846389-1 and verify audio continuity."
       }
     ]
   }
