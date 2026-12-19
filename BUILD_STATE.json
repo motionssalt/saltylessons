@@ -586,5 +586,45 @@
       "T002": "Draw the four pairwise multiplication arcs over the area pieces."
     },
     "next_step": "Finish the listed choreography and extend narration if the entire workbook must be spoken. After explicit media-generation confirmation, run separate draft jobs; inspect frames and reports before approval and final release."
+  },
+  "fix_round_6": {
+    "status": "in_progress",
+    "queue": [
+      {
+        "id": "C1",
+        "title": "Resumable chunked blueprints",
+        "status": "in_progress"
+      },
+      {
+        "id": "C2",
+        "title": "Motion language and showcase",
+        "status": "pending"
+      },
+      {
+        "id": "C3",
+        "title": "Complete beat planning and transitions",
+        "status": "pending"
+      },
+      {
+        "id": "C4",
+        "title": "Chunk build and fidelity checks",
+        "status": "pending"
+      },
+      {
+        "id": "C5",
+        "title": "Docs and site prompt",
+        "status": "pending"
+      },
+      {
+        "id": "C6",
+        "title": "Two end-to-end proof lessons",
+        "status": "pending"
+      }
+    ],
+    "decisions": [
+      "Do not modify host-frontend; this environment does not require it.",
+      "docs/DECISIONS.md is absent; record decisions here and in FINDINGS.md.",
+      "Preserve version 1 lesson compatibility while gating new blueprints."
+    ]
   }
 }

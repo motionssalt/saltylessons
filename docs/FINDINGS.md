@@ -481,3 +481,7 @@ Run 50373244507 released tag `differentiation`: 165.9 s vs T_expected 133 s (1.2
 - Repo-owned render primitives now support text-only numbered checklists and rigid quarter-turn area cuts; tile swaps start at the beginning of the arc. New tests exercise the checklist, the rigid turn, both scripts and word cues, and all workbook chapters and exam numbering. Layout review initially flagged low equation boxes and overlaps; sizing and portrait formula length were corrected.
 - Both formats have source scenes (26 landscape and 5 portrait, with 19 and 3 built respectively); nine beats have partial choreography and stay planned. The source build still has 9 incomplete visual beats. No draft or final render was triggered: Fish Audio s3-pro-free voice and video generation require explicit confirmation before starting. No render-based approval, metrics or release assets are available.
 - Configured only, not measured: long 550.76 s versus 537.28 s expected; teaser 72.25 s. No measured sync, frame quality, energy score, mix, or render-minute data is available.
+
+## 2026-12-19 — Round 6 kickoff
+
+- Authorized repository API check returned HTTP 200; HTTPS git clone succeeded. HEAD at kickoff: `9b7b436`. No standalone `docs/DECISIONS.md`; decisions go in findings and state. Host frontend untouched. Brief retained without credential values. Next: inspect the existing gate before introducing chunk verification.
