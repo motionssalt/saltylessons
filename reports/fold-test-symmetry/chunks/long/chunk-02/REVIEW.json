@@ -1,8 +1,8 @@
 {
-  "draftRun": "50457313508",
-  "sceneSha256": "d727e682daf49c0d3fe2c49be462b223b9751d41d7225667e3c7d35e29d20355",
+  "draftRun": "50474783617",
+  "sceneSha256": "508dd22eb0fe2b7520fdaac95602a4b6b64bb0fc2ffe1f0a0370e260415bbe1c",
   "blueprintSha256": "bc9164c63497e2992b8e20b4a0d7ed42c53da1d10eab4e11f911ac4ad6cefcb6",
-  "previewSha256": "a85a373a9f5903f9954aff47e65b4d5f98c51def4b3424b51b1eae48e38ec44b",
+  "previewSha256": "9a1cc717cf108b6211693d38fb8f3c3dcd89c4573e3083c3e3c1ab057ff2ba41",
   "beats": {
     "B009": {
       "result": "matched",
@@ -17,8 +17,8 @@
       "notes": "Continuation: folded kite stays, the lower edge closes with a visible corner. Weak: the start and end differ only by a small sliver, so the beat reads as a hold."
     },
     "B012": {
-      "result": "matched",
-      "notes": "Scene change (shutterSplit): narrow sliver opens to the kite while the kinetic key word NOTCH slams in above it. The word is legible and does not overlap the shape. Strongest beat of the chunk."
+      "result": "fixed",
+      "notes": "Camera is now a real whipPan from the right (run 50473909033): start still shows the kite edge-on and motion-blurred sliding in, mid and end are sharp with NOTCH kinetic text legible. Matches the planned whipPan."
     },
     "B013": {
       "result": "matched",
@@ -29,8 +29,8 @@
       "notes": "Continuation: full kite folds to the half triangle and the caption 'paper with no partner' appears with the patch marker. Clear. Weak: caption is small for 1080p."
     },
     "B015": {
-      "result": "matched",
-      "notes": "Folded half stays on screen and the red phrase 'not a line of symmetry' is added at left, as a continuation should. Weak: the shape is off-centre with empty space to the right."
+      "result": "fixed",
+      "notes": "Camera is now rackFocus with defocusIn (run 50474783617). Sampled frames from the preview at 33.7, 34.0, 34.3 s: sharp, soft, then sharp again as the label arrives; the first attempt (run 50473909033) showed no blur because the continuation blend cancelled it, fixed in engine. Matches the planned rackFocus. Triangle staging is still small and the lower third is empty (known)."
     },
     "B016": {
       "result": "matched",
