@@ -114,3 +114,31 @@ test('site form contains only the 4 required fields and browser keeps token loca
   assert.ok(js.includes("apiGetTemplate()"));
   assert.ok(!js.includes("apiPost('prompt'"));
 });
+
+test('browser prompt restores, persists, and inserts a fixture token without sending it', async () => {
+  const {runInNewContext} = await import('node:vm');
+  const template=(await import('../site/template.generated.mjs')).default;
+  const storage = new Map([['saltylessons_github_pat','previous-fixture']]);
+  const calls=[], nodes=new Map();
+  const node=id=>{
+    if (!nodes.has(id)) nodes.set(id,{value:'',checked:false,events:{},addEventListener(name,fn){this.events[name]=fn;},querySelector(){return null;},scrollIntoView(){},removeAttribute(){}});
+    return nodes.get(id);
+  };
+  runInNewContext(readFileSync('site/public/app.js','utf8'),{
+    document:{getElementById:node}, localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},
+    fetch:async (url,req)=>{calls.push([url,req]);return {ok:true,json:async()=>url==='/api/template'?{template}:{}};},URL,Blob,
+  });
+  const event=id=>({preventDefault(){},currentTarget:node(id)});
+  await node('unlock').events.submit(event('unlock'));
+  assert.equal(node('github-token').value,'previous-fixture');
+  node('github-token').value='new-test-fixture-not-a-real-token';
+  node('github-token').events.input();
+  assert.equal(storage.get('saltylessons_github_pat'),'new-test-fixture-not-a-real-token');
+  node('content').value='A shape and its shadow.'; node('level').value='Primary';
+  await node('brief').events.submit(event('brief'));
+  assert.match(node('output').value,/new-test-fixture-not-a-real-token/);
+  assert.match(node('output').value,/blueprint\/CHUNKS\.json/);
+  assert.equal(calls.at(-1)[0],'/api/template');
+  assert.equal(calls.at(-1)[1].method,'GET');
+  assert.ok(!JSON.stringify(calls).includes('new-test-fixture-not-a-real-token'));
+});
