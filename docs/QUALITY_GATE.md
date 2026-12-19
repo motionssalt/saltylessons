@@ -54,7 +54,7 @@ A `final` render (`1920×1080` / `1080×1920`) is additionally blocked if any of
 | **Video stream & dimensions** | Wrong resolution (`1920×1080` / `1080×1920` for `final`; half for `draft`), missing audio stream, duration mismatch, or unparseable MP4. |
 | **Programme loudness** | Final muxed audio outside **`-15.5` to `-12.5 LUFS`**, or true peak **`> -1.0 dBTP`**. |
 | **Voice stem loudness** | Voice stem outside **`-14 ± 1 LUFS`**. |
-| **Music ducking balance** | Ambient music louder than **`-20 dB`** vs voice during speech (target `-27` to `-20 dB`), or failing to mute during countdowns. |
+| **Music ducking balance** | Ambient music louder than **`-20 dB`** vs voice during speech (target `-27` to `-20 dB`), or dropping below `-9 dB` relative to nominal bed level outside `music.plannedSilences` / final fade. |
 | **SFX peak limit** | Any foley stem exceeding **`-20.0 dBFS`** peak (mixer limits to `-20.5 dBFS`). |
 | **Phone blur legibility** | `scripts/blur-check.py` flags illegible text/strokes on sampled frames downscaled to ~400 px width. |
 | **Visual contact-sheet & cold blueprint pass** | Agent must visually inspect draft contact sheets + beat frame grabs against `BLUEPRINT.md` cold, fix weaker beats, and record findings in `reports/<slug>/BLUEPRINT_REPORT.md` before setting `approvals.<format>.visual = true`. |
@@ -91,8 +91,8 @@ Canonical assembly checks every chunk’s narration against its final script spa
   node scripts/verify-sfx-sync.mjs --dir <dir> --slug <slug> --format long --release <tag> --out-json reports/<slug>/SFX_SYNC_REPORT.json --out-md reports/<slug>/SFX_SYNC_REPORT.md
   ```
 
-## Round 7 Gate Updates
-- **NEW — Audio Continuity Gate (`scripts/check-audio-continuity.py`):** runs automatically inside `scripts/render.mjs` on **both** the isolated music stem (`<base>-music.wav`) and final MP4 audio. Fails on duration mismatch, opening silence, unplanned dropouts outside `music.plannedSilences` & final fade, unplanned restarts (cross-correlation >= `0.72`), or clicks (`>= 0.08 FS`). `tests/audio-continuity.test.mjs` also verifies zero `<Audio>` tags exist anywhere in `engine/`.
-- **Relaxed to non-blocking warnings (`docs/LIMITS_AUDIT.md`):** `groups > 6`, `cadenceCheck` hold `> 4.5 s`, blueprint camera/motion/emotion variety quotas & `> 65%` share, sibling overlap `> 28%`, and `SHAKE.minGapSec` forced stripping.
-- **Kept strict:** word-level sync (`syncVersion: 3`), full-length script gate, phone legibility & contrast of active working text, safe bottom 18% zone for copy, two signature voices, fresh metaphors, no recap cards, and scene-change-only transitions.
-- **`docs_read` for Round 7 lessons (`ROUND_7_DOCS`):** adds `docs/LIMITS_AUDIT.md`, `docs/PALETTE.md`, and `docs/AUDIO_ARCHITECTURE.md`.
+### Audio Continuity Gate (Kept From Round 7 / D1)
+
+- **`scripts/check-audio-continuity.py`:** runs automatically inside `scripts/render.mjs` on **both** the isolated music stem (`<base>-music.wav`) and the final MP4/mix audio (`<slug>-<format>.mp4`). Fails on duration mismatch, opening silence, unplanned dropouts outside `music.plannedSilences` and the final fade, unplanned restarts (cross-correlation `>= 0.72`), or seam clicks (`>= 0.08 FS`).
+- **`tests/audio-continuity.test.mjs`:** asserts zero `<Audio>` tags exist anywhere in `engine/` and verifies the continuity rules.
+- **`docs_read`:** `scripts/docs-gate.mjs` includes `docs/AUDIO_ARCHITECTURE.md` for new lessons (`CURRENT_DOCS`).

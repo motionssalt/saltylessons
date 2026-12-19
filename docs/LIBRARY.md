@@ -179,23 +179,16 @@ Animate `foldDeg` from 0° (open) to 180° (closed) via a word-bound key. `orbit
 
 `whipPan`, `dollyZoom`, `rackFocus`, `handheld`, `punchIn` join `static`, `followActive`, `pushIn`, `pan`, `pullBack`, `zoomFocus` in `computeCamera()`. Extra output channels: `roll`, `blur`, `bgZoom`, `bgBlur`. Parameters and when-to-use are in `docs/MOTION_LANGUAGE.md` under "Camera and depth". Unit tests: `tests/motion.test.mjs` ("Round 6 camera language").
 
-## Round 7 Library Additions — Dynamic Backgrounds, Focus Moments & 42 DNYX Recipes
-### Dynamic Backgrounds (`engine/backgrounds.jsx`, `scene.background`)
-`paleDrift`, `reactiveDots`, `reactiveGrid`, `parallaxPlanes`, `lightLeaks`, `grainField`, `geometricField`, `depthFog`, `colorFlood`, `scanStrip`, `darkStage`, `splitContrast`, `env3d`.
-Accepts string shorthand (`"darkStage"`) or object (`{ type, accent, accent2, color, grain, grainOpacity, split, opacity, hideArcs }`).
+## Audio Architecture (Kept From Round 7 / D1)
 
-### Focus Moments (`engine/backgrounds.jsx`, `scene.focusMoment` / `scene.focusMoments`)
-`darkGlow` *(signature: dims background to `#111114`, glows hero)*, `spotlightCone`, `vignetteClose`, `blurDesat`, `colorWash`, `lightSweep`, `pulseRing`, `depthPush`, `dimHold`.
-Shape: `{ type, start, inDur?, hold?, outDur?, glowColor?, intensity?, target?: { x, y, w, h } | "active" }`.
+- Music is **one continuous offline bed** assembled by `scripts/mixer.py` from 48 kHz integer-bar seamless loops (`public/music/*.mp3`), never mounted inside scene components. See `docs/AUDIO_ARCHITECTURE.md` and `scripts/check-audio-continuity.py`.
 
-### DNYX-Style Recipes (`engine/dnyx-recipes.jsx`, `kind: "recipe"`)
-All 42 recipes from `research/dnyx/DNYX_STYLE_REPORT.md` implemented as pure-frame SVG components:
-`iconToPill`, `toolbarExtension`, `cursorConfirm`, `promptTyping`, `submitToLoader`, `cardFan`, `lateralCards`, `gridExpansion`, `spotlightPush`, `focusBrackets`, `contactMontage`, `darkBrightReset`, `splitLightDark`, `traySlide`, `textHighlight`, `contextMenuPop`, `typedMenuResult`, `taskHighlight`, `mapArrival`, `routeTrace`, `nodeWiring`, `metricCountUp`, `barReorientation`, `donutWipe`, `chatCascade`, `collabCursors`, `drawerSlide`, `apertureCallouts`, `notificationMosaic`, `hoverIsolate`, `reactionBurst`, `ringToIcon`, `radialConvergence`, `platePivot`, `perspectiveGag`, `cardFlip`, `typoShuffle`, `fragmentTitle`, `scanBehindCopy`, `bodyReplay`, `luminousTag`, `fringedHook`.
-Params: `{ recipe, title?, label?, items?, text?, color?, color2?, glowColor?, value?, suffix?, pct?, glyph?, icon?, focusIndex? }`.
+## Superseded / Rejected Round 7 Releases (Do Not Use as Reference)
 
-## Round 7 DNYX Showcase Reel
+The following GitHub Releases remain published for history only. They were produced under the **rejected Round 7 style** (flashy DNYX-inspired UI motion, dynamic backgrounds, pale palette) and are **not reference material** for new lessons:
 
-All 42 `kind: "recipe"` components, dynamic backgrounds, focus moments (including `darkGlow`), and the pale `#F4F5F7` DNYX palette rendered together with continuous 48 kHz music (`check-audio-continuity.py`: `ok: true`, `0` dropouts):
+- **Showcase reel (superseded):** `round7-dnyx-showcase-50483892007-1`
+- **Round 7 proof lessons (rejected style):** `standing-wave-nodes` (`lesson-standing-wave-nodes-50490205619-1`), `rule-of-thirds-tension` (`lesson-rule-of-thirds-tension-50491402447-1`)
+- **Post-Round-7 math course lessons (built on the rejected Round 7 engine):** `math-course-level-1-foundations` through `math-course-level-6-advanced`
 
-- Release: https://github.com/motionssalt/saltylessons/releases/tag/round7-dnyx-showcase-50483892007-1
-- Assets: `round7-dnyx-showcase.mp4`, `round7-dnyx-pale.png`, `round7-dnyx-darkglow.png`, `round7-dnyx-cardfan.png`, `round7-dnyx-luminoustag.png`, `round7-dnyx-continuity.json`
+**Kept reference (audio fix only):** `the-garden-path-parser` audio retest (`lesson-the-garden-path-parser-50484476269-1`, see `reports/audio-bug/garden-path-retest.json`).

@@ -43,7 +43,7 @@ Every sentence or teaching idea is one beat with **all** of these fields:
 | `concept` | Matching concept id from `SCRIPT.md`. Every concept needs **at least one** `signatureMoment: true` beat with a strong `wowFactor`. |
 | `narration` | Exact spoken line(s) for this beat. |
 | `emotion` / `energy` | `curious`, `building`, `surprising`, `calm`, `triumphant`, `playful`, `tense`, or `reflective`; energy `low` / `medium` / `high` / `peak`. |
-| `visuals` | `description`, `drawOrder` (exact reveal sequence), `palette` (ink/orange/blue/mint on `#F4F5F7` pale default or dark `#111114` stage), `sizes` (honoring phone floors). |
+| `visuals` | `description`, `drawOrder` (exact reveal sequence), `palette` (ink/terracotta/cobalt/rose on `#FAF7F2` cream), `sizes` (honoring phone floors). |
 | `camera` | `moves` (`push`, `pull`, `pan`, `tilt`, `orbit`, `rackFocus`, `zoom`, `follow`, `whipPan`, `static`), `when`, and `why`. If narration says "zoom in", the camera **really zooms in**. |
 | `motion` | `techniques` (`editorial`, `bounce`, `overshoot`, `snap`, `stagger`, `kineticType`, `parallax`, `secondaryMotion`, `squashStretch`, `impactShake`, `arcCarry`, `morph`, `drawLive`, `particleBurst`) and `feel`. |
 | `threeD` | `null` OR `{ object, material, action, angle, why3dBeats2d }`. Required whenever 3D spatial geometry helps intuition. |
@@ -66,7 +66,7 @@ Every sentence or teaching idea is one beat with **all** of these fields:
 - **Concept:** `odd_squares` · **Signature moment:** no · **Complexity:** `medium` · **Emotion:** `curious` (`medium`)
 - **Visuals:** Clean cream paper (`#FAF7F2`). Charcoal ink `#1A1A1A` writes `1 + 3 + 5 + 7 = ?` large (`>= 72 px`). One terracotta tile (`#E75E2E`) drops from above and lands with a soft dust ring at center-left; a glowing question mark breathes beside it.
   - Draw order: (1) headline kinetic sweep, (2) single `1` square drop, (3) `3` L-shell hovering ghost, (4) `?` pulse.
-  - Palette: pale base `#F4F5F7`, dark stage `#111114`, ink `#151517`, orange `#FF7038`, blue `#427BFF`, mint `#65D79D`.
+  - Palette: cream paper `#FAF7F2`, charcoal `#1A1A1A`, terracotta `#E75E2E`, cobalt `#2E50E9`.
 - **Camera:** `push` slowly (`1.00 -> 1.07`) right as `"surprise"` lands, locking attention onto the growing corner.
 - **Motion:** `kineticType` (`beatPop`), `bounce` (11% overshoot), `squashStretch` on tile landing, `parallax` dot-grid drift. Feel: weighted wooden letterpress block dropping onto thick rag paper.
 - **3D:** none yet (saved for the spatial turn in B003 so 3D earns its reveal).
@@ -130,10 +130,6 @@ Once `BLUEPRINT.md` and `blueprint.json` are committed and pushed:
    - Round 4 motion-energy summary (`avgEnergyScore`, `longestStillnessSec`, `kineticWordsTotal`, per-scene highlights).
    - Second-look cold comparison table noting weaker beats found and fixes made (or honest remaining gaps).
 
-## Round 7 Additions — Background Plan, Focus Moments & DNYX Recipes
-Every blueprint beat now plans:
-- **`background`:** one of the 13 dynamic types (`paleDrift`, `reactiveDots`, `reactiveGrid`, `parallaxPlanes`, `lightLeaks`, `grainField`, `geometricField`, `depthFog`, `colorFlood`, `scanStrip`, `darkStage`, `splitContrast`, `env3d`) — backgrounds evolve per beat/scene.
-- **`focusMoment` (where emphasis belongs):** one of 9 variants (`darkGlow`, `spotlightCone`, `vignetteClose`, `blurDesat`, `colorWash`, `lightSweep`, `pulseRing`, `depthPush`, `dimHold`) synced to the narration word cue and SFX. Signature move: background dims to `#111114` and highlighted hero glows.
-- **`recipe` (DNYX physical-UI pattern):** pick from the 42 recipes in `engine/dnyx-recipes.jsx` (`iconToPill`, `cardFan`, `focusBrackets`, `nodeWiring`, `splitLightDark`, `routeTrace`, `luminousTag`, etc.).
-- **Music:** one continuous bed across the whole lesson. Only list true silences under `music.plannedSilences` with a reason; never use `musicMute: true` to cut music.
-- **No motion caps (`docs/LIMITS_AUDIT.md`):** plan bold camera moves, layered overlaps, glow, blur, grain, bounce, and dense result fields freely; keep active working text steady and readable on a phone.
+## Audio Continuity (Kept From Round 7 / D1)
+
+- **Music is one continuous bed built offline (`docs/AUDIO_ARCHITECTURE.md`).** Never mount audio inside a scene, and never use `musicMute: true` to cut music to silence. List only intentional silences under `music.plannedSilences` with a `reason`. Final renders run `scripts/check-audio-continuity.py` on both the isolated music stem and the final MP4.
