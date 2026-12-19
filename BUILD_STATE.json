@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T21:41:09.008Z",
+  "last_updated": "2026-12-19T21:42:00.896Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -805,14 +805,14 @@
       {
         "id": "E1",
         "title": "Map exactly what round 7 changed",
-        "status": "in_progress",
-        "notes": "Analyzing 0f75c36..b54f295 and b54f295..HEAD to build docs/ROUND7_REVERT.md."
+        "status": "done",
+        "notes": "Mapped all files across 0f75c36..b54f295 (Round 7) and b54f295..b5310e2 (post-R7 math course) in docs/ROUND7_REVERT.md. Baseline commit: 0f75c36. D1 audio fix, D8 secret scan, research/dnyx/, voice.py retry (975e4bf), align.py fixes, and CI debug logs kept; D2-D7 style/limits/background/palette/recipe/docs/site changes scheduled for clean revert."
       },
       {
         "id": "E2",
         "title": "Undo the round 7 motion changes",
-        "status": "pending",
-        "notes": ""
+        "status": "in_progress",
+        "notes": "Reverting code & library, gate & constants, palette & theme, docs, and site prompt in order."
       },
       {
         "id": "E3",
