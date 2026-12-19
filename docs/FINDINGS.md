@@ -621,3 +621,6 @@ Approvals recorded against the current lesson.json SHA (drafts 50458197603 / 504
 
 ### 2026-12-19 (resume agent, pass 2) — Fix garden-path B013/B014 and static cameras
 About to: rework syntax-rail phase 13 (owner-coloured tile tints, staggered guides with dots, 1.5 s sweep instead of 0.3 s), lengthen B013 number settle to 0.9 s, replace the two `static` cameras (scenes 0, 13) with pushIn / zoomFocus, then render chunk-01 and chunk-02 previews. Cause of the invisible B014 highlight: guides were 4 px muted dotted lines fading in over 0.3 s. Note: lesson.json was rewritten with 2-space indent so the git diff is large; content change is only the 5 fields above. Stillness is driven by events per scene (not camera), so it is not padded with fake keys.
+
+### 2026-12-19 (resume agent, pass 2) — Preview runs 50462265863/50462267365 failed in the test step
+Root cause: my new `enacts` text for scene 13 was 213 characters; schema limit is 180 (`/formats/long/13/actions/0/enacts`). Job logs redirect to a host the sandbox cannot reach (HTTP 302), so reproduce locally. Working command, run BEFORE every dispatch: `npm test && node scripts/validate.mjs && python3 tests/validate_research.py && python3 -m unittest discover -s tests -p "test_*.py"`.
