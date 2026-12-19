@@ -16,12 +16,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "46770208e0212dcbf0988a11d8fe85a1534fc9236cb41f49b776245d8d644943",
-      "jsonSha256": "985d232bf970d0f35dc4350a82923818726addb9a15613daf5752e47b990df5b"
+      "jsonSha256": "6d209b065c415dc9e5561f29ddadb88f1367fa57b7350c44f25d1b5a4d98bcff"
     },
     {
       "id": "chunk-02",
       "mdSha256": "54a39f2de993f486fd0f96456966f96e9e4602c0c6129184b029c8f7eeeb723a",
-      "jsonSha256": "0182b23f108946a576e34f1ff437404c73b1ec6979a3782f20221a58cb7a99db"
+      "jsonSha256": "2ad47b9c1a57c8dc7a88fe1f0ce461839176d7edc4e9c48069aeeaff774d5593"
     }
   ],
   "beats": [
@@ -1107,8 +1107,7 @@
         },
         "out": {
           "type": "offsetWindow",
-          "durationSec": 0.35,
-          "why": "Clean chunk boundary exit leading into T009."
+          "motivation": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {
@@ -1246,8 +1245,7 @@
       "transitions": {
         "in": {
           "type": "offsetWindow",
-          "durationSec": 0.35,
-          "why": "Fresh scene entry matches chunk-01 exit transition."
+          "motivation": "Fresh scene entry matching chunk-01 exit transition."
         },
         "out": {
           "type": "none",

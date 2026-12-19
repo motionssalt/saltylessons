@@ -1089,8 +1089,7 @@
         },
         "out": {
           "type": "offsetWindow",
-          "durationSec": 0.35,
-          "why": "Clean chunk boundary exit leading into T009."
+          "motivation": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {

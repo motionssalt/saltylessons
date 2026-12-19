@@ -16,12 +16,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "a006531bc4b9826d1eb4851ed55ea3abd2e024b268a6c0b256ef247bd8032110",
-      "jsonSha256": "11de324999212e18cae10bbcc517637e84e0b3c98577646b2251efe6152974ff"
+      "jsonSha256": "0ba1da38f10a50411c68ce0aa24ac2459ddd9febd1c18af9cc5778e12df9eea0"
     },
     {
       "id": "chunk-02",
       "mdSha256": "7080a48997828ab07c6b4a0d4bd23130d5f234c959747cba69863165aa82fdde",
-      "jsonSha256": "6504402bf585a71cb825d0b41c7eb611f52bc784243ce520e5d5c6918916de59"
+      "jsonSha256": "891f442ecf2d35635f298b0331ba5df77b66e7462c07289838ce0b7763aec6d0"
     }
   ],
   "beats": [
@@ -1101,8 +1101,7 @@
         },
         "out": {
           "type": "marginSweep",
-          "durationSec": 0.35,
-          "why": "Clean chunk boundary exit leading into T009."
+          "motivation": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {
@@ -1240,8 +1239,7 @@
       "transitions": {
         "in": {
           "type": "marginSweep",
-          "durationSec": 0.35,
-          "why": "Fresh scene entry matches chunk-01 exit transition."
+          "motivation": "Fresh scene entry matching chunk-01 exit transition."
         },
         "out": {
           "type": "ledgerSplit",

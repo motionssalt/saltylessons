@@ -16,12 +16,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "d816172632f5734dabdc5f98342dae2579418e0aa8375c0a7eb2fcc9f951d133",
-      "jsonSha256": "7368fb3dac9092465c7ec146d92e829eb74752bcd6717b1527c33492d43c170b"
+      "jsonSha256": "8de33443f5d0eb2f0c6a104f4def1922a074e2ef2bbb6fd4d5c14952604e5087"
     },
     {
       "id": "chunk-02",
       "mdSha256": "69b97614145b7e1ef37d64e7b75239f765a28d4d2299acaaad5105691042163b",
-      "jsonSha256": "c60d7665d5573863d7fc881e2485bcf870586cd0b643ba8c5a111e43ea5e239b"
+      "jsonSha256": "ab8cd6e6118c10dd940fff65bc6038906599e59f2a8d5c968d8309c761b5a29e"
     }
   ],
   "beats": [
@@ -1101,8 +1101,7 @@
         },
         "out": {
           "type": "reverseSweep",
-          "durationSec": 0.35,
-          "why": "Clean chunk boundary exit leading into T009."
+          "motivation": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {
@@ -1240,8 +1239,7 @@
       "transitions": {
         "in": {
           "type": "reverseSweep",
-          "durationSec": 0.35,
-          "why": "Fresh scene entry matches chunk-01 exit transition."
+          "motivation": "Fresh scene entry matching chunk-01 exit transition."
         },
         "out": {
           "type": "shutterSplit",
