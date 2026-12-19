@@ -1,0 +1,1155 @@
+{
+  "continuity": {
+    "visualLanguage": "Vertical 1080x1920 pale #F4F5F7 editorial stage with #111114 dark focus glows and emeraldSlate accents.",
+    "motifs": "Crisp vertical card and rail motifs unify the math-course-level-5-statistics-probability teaser.",
+    "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, emeraldSlate preset.",
+    "onScreen": "Luminous closing card invites learners into Level 5.",
+    "handoff": "End of teaser inviting learners into the full unit."
+  },
+  "beats": [
+    {
+      "id": "T009",
+      "concept": "Turn data into clarity",
+      "narration": "Pick from six crisp charts: bar, pie, histogram, table, line, or polygon.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "gridExpansion",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Six gallery chart cards fan neatly into view.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On charts.",
+        "why": "Guide the learner cleanly onto charts."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "charts",
+            "moment": "Soft tactile paper accompanies charts."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "charts",
+          "rule": "noun",
+          "visual": "Six gallery chart cards fan neatly into view."
+        }
+      ],
+      "wowFactor": "Physical gridExpansion metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Teaser visual shift for DATA DISPLAY."
+      },
+      "transitions": {
+        "in": {
+          "type": "shutterSplit",
+          "motivation": "Teaser visual shift for DATA DISPLAY."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Six gallery chart cards fan neatly into view.",
+        "elements": [
+          {
+            "id": "hero-t009",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on charts.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "charts"
+            }
+          },
+          {
+            "id": "label-t009",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on charts for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "charts"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "charts"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with charts."
+          }
+        ],
+        "motifs": {
+          "orbitDock": "orbitDock repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "orbitRelease": "orbitRelease mirrors orbitDock cleanly across scene handoffs.",
+          "paperSlip": "paperSlip rotates across label entrances for readable calm variety.",
+          "paperReturn": "paperReturn pairs with paperSlip on label exits.",
+          "squashTap": "squashTap is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T010",
+      "concept": "Turn data into clarity",
+      "narration": "Match every chart directly to the question you want your audience to see.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "donutWipe",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Crisp pie and bar pairs sweep into harmony.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On question.",
+        "why": "Guide the learner cleanly onto question."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "question",
+            "moment": "Soft tactile paper accompanies question."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "question",
+          "rule": "noun",
+          "visual": "Crisp pie and bar pairs sweep into harmony."
+        }
+      ],
+      "wowFactor": "Physical donutWipe metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "ledgerSplit",
+          "motivation": "Teaser visual shift for FACTORIALS."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Crisp pie and bar pairs sweep into harmony.",
+        "elements": [
+          {
+            "id": "hero-t010",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on question.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "question"
+            }
+          },
+          {
+            "id": "label-t010",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on question for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "question"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "question"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with question."
+          }
+        ],
+        "motifs": {
+          "perspectiveRush": "perspectiveRush repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "perspectiveRetreat": "perspectiveRetreat mirrors perspectiveRush cleanly across scene handoffs.",
+          "counterSlide": "counterSlide rotates across label entrances for readable calm variety.",
+          "reverseRail": "reverseRail pairs with counterSlide on label exits.",
+          "lean": "lean is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T011",
+      "concept": "Turn data into clarity",
+      "narration": "Multiply downward for factorials, so five factorial equals one hundred twenty.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "metricCountUp",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Factorial strip multiplies rapidly to 120.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On factorials.",
+        "why": "Guide the learner cleanly onto factorials."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "factorials",
+            "moment": "Soft tactile paper accompanies factorials."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "factorials",
+          "rule": "noun",
+          "visual": "Factorial strip multiplies rapidly to 120."
+        }
+      ],
+      "wowFactor": "Physical metricCountUp metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Teaser visual shift for FACTORIALS."
+      },
+      "transitions": {
+        "in": {
+          "type": "ledgerSplit",
+          "motivation": "Teaser visual shift for FACTORIALS."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Factorial strip multiplies rapidly to 120.",
+        "elements": [
+          {
+            "id": "hero-t011",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Exits as the next scene takes over.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Enters on factorials.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "factorials"
+            }
+          },
+          {
+            "id": "label-t011",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on factorials for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "factorials"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "factorials"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with factorials."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "arcAway": "arcAway mirrors arcingLift cleanly across scene handoffs.",
+          "softFocus": "softFocus rotates across label entrances for readable calm variety.",
+          "softenAway": "softenAway pairs with softFocus on label exits.",
+          "arcEcho": "arcEcho is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T012",
+      "concept": "Turn data into clarity",
+      "narration": "Use permutations when podium order matters, combinations when picking a team.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "splitLightDark",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Ranked podium contrasts neatly beside a flat team huddle.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On podium.",
+        "why": "Guide the learner cleanly onto podium."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "podium",
+            "moment": "Soft tactile paper accompanies podium."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "podium",
+          "rule": "noun",
+          "visual": "Ranked podium contrasts neatly beside a flat team huddle."
+        }
+      ],
+      "wowFactor": "Physical splitLightDark metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Ranked podium contrasts neatly beside a flat team huddle.",
+        "elements": [
+          {
+            "id": "hero-t012",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Enters on podium.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "podium"
+            }
+          },
+          {
+            "id": "label-t012",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on podium for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "podium"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "podium"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with podium."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "hingeShut": "hingeShut mirrors hingeUnfold cleanly across scene handoffs.",
+          "baselineLock": "baselineLock rotates across label entrances for readable calm variety.",
+          "baselineLower": "baselineLower pairs with baselineLock on label exits.",
+          "hold": "hold is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T013",
+      "concept": "Turn data into clarity",
+      "narration": "One quick question separates every counting problem before you compute.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "cursorConfirm",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Order switch toggles cleanly between P and C.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On separates.",
+        "why": "Guide the learner cleanly onto separates."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "separates",
+            "moment": "Soft tactile paper accompanies separates."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "separates",
+          "rule": "noun",
+          "visual": "Order switch toggles cleanly between P and C."
+        }
+      ],
+      "wowFactor": "Physical cursorConfirm metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Order switch toggles cleanly between P and C.",
+        "elements": [
+          {
+            "id": "hero-t013",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Enters on separates.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "separates"
+            }
+          },
+          {
+            "id": "label-t013",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on separates for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "separates"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "separates"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with separates."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "rubberRelease": "rubberRelease mirrors rubberPull cleanly across scene handoffs.",
+          "railApproach": "railApproach rotates across label entrances for readable calm variety.",
+          "railDepart": "railDepart pairs with railApproach on label exits.",
+          "breath": "breath is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T014",
+      "concept": "Turn data into clarity",
+      "narration": "Six clear lessons bridge everyday data straight into advanced calculus.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "colorFlood",
+      "recipe": "cardFan",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Six glowing Level 5 cards bloom upward.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On calculus.",
+        "why": "Guide the learner cleanly onto calculus."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "calculus",
+            "moment": "Soft tactile paper accompanies calculus."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "calculus",
+          "rule": "noun",
+          "visual": "Six glowing Level 5 cards bloom upward."
+        }
+      ],
+      "wowFactor": "Physical cardFan metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Six glowing Level 5 cards bloom upward.",
+        "elements": [
+          {
+            "id": "hero-t014",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Enters on calculus.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "calculus"
+            }
+          },
+          {
+            "id": "label-t014",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on calculus for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "calculus"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "calculus"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with calculus."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "stampRecoil": "stampRecoil mirrors stampSnap cleanly across scene handoffs.",
+          "letterpress": "letterpress rotates across label entrances for readable calm variety.",
+          "pressAway": "pressAway pairs with letterpress on label exits.",
+          "nudge": "nudge is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T015",
+      "concept": "Turn data into clarity",
+      "narration": "Read charts critically, spot real patterns, and estimate odds with ease.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "nodeWiring",
+      "focusMoment": null,
+      "visuals": {
+        "description": "Connected insight web links odds, averages, and visuals.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On patterns.",
+        "why": "Guide the learner cleanly onto patterns."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "patterns",
+            "moment": "Soft tactile paper accompanies patterns."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "patterns",
+          "rule": "noun",
+          "visual": "Connected insight web links odds, averages, and visuals."
+        }
+      ],
+      "wowFactor": "Physical nodeWiring metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "medium",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: next beat carries the same elements forward."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Connected insight web links odds, averages, and visuals.",
+        "elements": [
+          {
+            "id": "hero-t015",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Enters on patterns.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "patterns"
+            }
+          },
+          {
+            "id": "label-t015",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on patterns for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "patterns"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "patterns"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft paper hit lands right with patterns."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "foldedFall": "foldedFall mirrors foldedDrop cleanly across scene handoffs.",
+          "inkRise": "inkRise rotates across label entrances for readable calm variety.",
+          "inkLift": "inkLift pairs with inkRise on label exits.",
+          "squashTap": "squashTap is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    },
+    {
+      "id": "T016",
+      "concept": "Turn data into clarity",
+      "narration": "Step inside Level five and let the numbers tell their true story.",
+      "emotion": "triumphant",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "recipe": "luminousTag",
+      "focusMoment": {
+        "variant": "darkGlow",
+        "cue": {
+          "word": "story",
+          "rule": "punch"
+        },
+        "color": "#34D399",
+        "intensity": 0.88
+      },
+      "visuals": {
+        "description": "Luminous closing card invites learners into Level 5.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, dark #111114 focus glows, accent preset emeraldSlate.",
+        "sizes": "1080x1920 safe zone: hero 880px wide; body >= 26px, labels >= 36px, kinetic >= 42px, equations >= 64px, strokes >= 3px.",
+        "readabilityNote": "Keep 8% side margins and bottom 18% clear of working copy; hold equations steady while read."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On story.",
+        "why": "Guide the learner cleanly onto story."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp physical-UI easing with lively prop motion while working text stays calm and phone-legible."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "story",
+            "moment": "Soft tactile chime accompanies story."
+          }
+        ],
+        "music": "One continuous ambient music bed under narration with gentle dips and zero hard mutes."
+      },
+      "sync": [
+        {
+          "word": "story",
+          "rule": "punch",
+          "visual": "Luminous closing card invites learners into Level 5."
+        }
+      ],
+      "wowFactor": "Physical luminousTag metaphor lets learners see Turn data into clarity in action.",
+      "complexity": "high",
+      "status": "planned",
+      "boundary": {
+        "type": "continuation",
+        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "No transition: keeps active elements on screen."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "Final beat holds calmly into the two-second tail fade."
+        }
+      },
+      "plan": {
+        "compositionStart": "Previous stage holds cleanly ready for the next cue.",
+        "compositionEnd": "Luminous closing card invites learners into Level 5.",
+        "elements": [
+          {
+            "id": "hero-t016",
+            "type": "shape",
+            "position": {
+              "x": 540,
+              "y": 780
+            },
+            "size": {
+              "width": 880,
+              "height": 640
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Carries forward into the next beat.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Enters on story.",
+            "secondary": "Subtle parallax background and focus glow accompany the cue.",
+            "trigger": {
+              "word": "story"
+            }
+          },
+          {
+            "id": "label-t016",
+            "type": "label",
+            "position": {
+              "x": 540,
+              "y": 360
+            },
+            "size": {
+              "width": 820,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady throughout the spoken line.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Locks cleanly on story for steady phone reading.",
+            "secondary": "Crisp accent rule anchors the active heading.",
+            "trigger": {
+              "word": "story"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "story"
+            },
+            "layer": "foley",
+            "relativeDb": -22,
+            "motionLink": "Soft chime hit lands right with story."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep repeats deliberately as part of the unit's crisp physical-UI entrance rhythm.",
+          "ribbonPeel": "ribbonPeel mirrors ribbonSweep cleanly across scene handoffs.",
+          "paperSlip": "paperSlip rotates across label entrances for readable calm variety.",
+          "paperReturn": "paperReturn pairs with paperSlip on label exits.",
+          "lean": "lean is a shared ambient motion motif connecting beats in this unit."
+        }
+      }
+    }
+  ]
+}
