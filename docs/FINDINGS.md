@@ -651,3 +651,6 @@ Camera modes confirmed in the draft motion report (punchIn, whipPan x2, rackFocu
 
 ### 2026-12-19 (pass 3 agent) — Garden-path final with new cameras released
 Run 50472846389 succeeded (6.1 render min): release lesson-the-garden-path-parser-50472846389-1, 99.4 s, mix -14.2 LUFS, TP -2.99 dBTP, music -24.6 dB under speech, sfx -18.5 dB vs voice peak, no mix errors, motion report lists punchIn/whipPan/rackFocus/whipPan on scenes 4-8, 10 kinetic words, 2 impacts. Longest stillness unchanged at 4.33 s (events per scene; cameras do not count as events). I did not watch the final MP4 end to end (sandbox cannot decode it here); verification rests on the passing gates, the motion/mix reports and the chunk stills read cold. Next: same chain for fold-test-symmetry.
+
+### 2026-12-19 (pass 3 agent) — Symmetry: build now matches planned cameras
+B012 planned whipPan and B015 planned rackFocus, but scenes 11 and 14 rendered a gentle pan and a zoomFocus (plan/build mismatch the gate did not catch because it only checks non-static). Set scene 11 to whipPan right and scene 14 to rackFocus. Only chunk-02 scenes changed, so chunk-01 review stays valid. Idea for the gate: compare planned camera move names against scene camera modes where the plan names a modern mode.
