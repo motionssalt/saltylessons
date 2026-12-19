@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "version": 2,
+    "round": 7,
+    "slug": "math-course-level-6-advanced",
+    "format": "teaser",
+    "aspect": "1080x1920",
+    "title": "Mathematics from zero: Level six teaser",
+    "level": "Any level",
+    "voice": "adrian",
+    "theme": "light",
+    "accent": "orangeBlue",
+    "imaginationRuleAcknowledged": true,
+    "verticalLayout": "Vertical 1080x1920 portrait framing: hero centered in middle third (y=520..1120, width 880 px), steady headings above (y=260..460), keeping 8% side margins and bottom 18% completely clear."
+  },
+  "chunks": [
+    {
+      "id": "chunk-01",
+      "scriptSpan": {
+        "start": 5,
+        "end": 12
+      },
+      "durationSeconds": 40,
+      "emotionalArc": "Sets, functions, sequences, and limits sweep smoothly into calculus slope and area.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Soft lift on the opening hook and mid-teaser reveal.",
+        "ducks": "Continuous curious bed under adrian.",
+        "drops": "No hard mutes; seamless bed across both chunks.",
+        "keyChanges": "Matches the long lesson key."
+      }
+    },
+    {
+      "id": "chunk-02",
+      "scriptSpan": {
+        "start": 13,
+        "end": 20
+      },
+      "durationSeconds": 40,
+      "emotionalArc": "Matrices, 3D vectors, and complex numbers close the entire 44-lesson journey.",
+      "status": "pending",
+      "musicPlan": {
+        "swells": "Smooth bloom on the closing horizon tag.",
+        "ducks": "Continuous curious bed under adrian.",
+        "drops": "Two-second cosine tail fade at the end only.",
+        "keyChanges": "Calm harmonic lift on the closing line."
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "math-course-level-6-advanced",
+  "round": 7,
+  "docs_read": {
+    "docs/START_HERE.md": {
+      "sha256": "baed88ddca404f66cd1d016374196dc052d82e1213e80419bdfe27fd4d9360c5",
+      "takeaway": "Follow ordered docs, chunked blueprints before lesson.json, gates, draft review, and final render."
+    },
+    "docs/BLUEPRINT_GUIDE.md": {
+      "sha256": "daa6a2bfea6eba63202258690a06bfb2254aaca2c220e4a3225795bddcf9c45a",
+      "takeaway": "Imagination Rule: design the most vivid physical teaching beat before building it faithfully."
+    },
+    "docs/VIDEO_CRAFT_GUIDE.md": {
+      "sha256": "7bb5623607da0129036c6cec360ace58edc60f335ad77bcd9a392c0e31c72542",
+      "takeaway": "Use word-bound sync, phone-legible floors, 8% side margins, clear bottom 18%, and kinetic emphasis."
+    },
+    "docs/SKILLS_DIGEST.md": {
+      "sha256": "c6d56a5c69bab98f573bfe6c9134579b04d8013066f1a12709c19a63d273b4dd",
+      "takeaway": "Frame-pure deterministic motion with cause-and-effect editorial easing."
+    },
+    "docs/LIBRARY.md": {
+      "sha256": "e3b7ac8e51012a1cc1dc4f96e01bd9ae0d964e5b5cc442619df6cf9ce22b4f7c",
+      "takeaway": "Reuse action kinds, visual generators, scene3d shapes, and all 42 DNYX recipes."
+    },
+    "docs/VOICES.md": {
+      "sha256": "74d6e6a49e8d61a9fac43c20dcd699ab859f30d33595a5367b197c59c140b61a",
+      "takeaway": "Only adrian or sarah with s3-pro-free; pick by subject/level and state voice_choice_reason."
+    },
+    "docs/QUALITY_GATE.md": {
+      "sha256": "96ce7ee6b45c30e9d4cd4a6f8c16a7dc43947101028137d1fa5547aaaabdce87",
+      "takeaway": "All script, sync, legibility, blueprint, docs, audio continuity, and release gates must pass."
+    },
+    "docs/ROUND_6_CHUNKS.md": {
+      "sha256": "e7423703e8ffddbbb67f94f451f6eedc0fdb753e08f7519850977097f32ee574",
+      "takeaway": "Plan CHUNKS.json first, write and review chunks separately, assemble, then build and verify."
+    },
+    "docs/MOTION_LANGUAGE.md": {
+      "sha256": "a5aa1f9371306c6f73a8c4638777f0ac05fbb20cd22a52427c7968f8b7407986",
+      "takeaway": "Pair motion with meaning and vary entrances, exits, and camera moves across beats."
+    },
+    "docs/TRANSITIONS.md": {
+      "sha256": "6f7efac12a0ee017f81bd368eb37810da2b4ee0feb3b930e4ad94ceb3c563da7",
+      "takeaway": "Transitions mark real scene changes only; continuations hold active elements with none."
+    },
+    "docs/LIMITS_AUDIT.md": {
+      "sha256": "7c19dcd93d2562b4e81dd4fa881abd3042f82387a56a34e2b03cc9e2696237c2",
+      "takeaway": "Motion caps removed; teaching safeguards (sync, length, legibility, music continuity) stay strict."
+    },
+    "docs/PALETTE.md": {
+      "sha256": "547b6c9904e5c4b0728cbf4eb9649b7187f582f1b394336fcdf28632104a73d5",
+      "takeaway": "Clean pale #F4F5F7 base, #151517 ink, #111114 dark focus stages, per-lesson accent preset."
+    },
+    "docs/AUDIO_ARCHITECTURE.md": {
+      "sha256": "97fc9c411ea14db9beecfb2024c81b68e48fc02bcc92b8e685cf4f705e8be5b8",
+      "takeaway": "One continuous offline music bed verified by check-audio-continuity, never hard-muted."
+    }
+  },
+  "approvals": {},
+  "stage": "script_done_blueprint_pending",
+  "decisions": [
+    "Voice set to adrian: Adrian provides calm, grounded authority ideally suited to calculus, matrices, vectors, complex numbers, and the complete course capstone.",
+    "Accent preset set to orangeBlue with crisp pale #F4F5F7 base and #111114 dark glow focus scenes."
+  ]
+}
