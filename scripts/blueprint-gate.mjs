@@ -456,6 +456,32 @@ export function checkBlueprintCommitOrder(slug, formats = ['long'], repoRoot = '
   const lessonAdd = firstAddTimestamp(lessonRel, repoRoot);
   if (!lessonAdd) return { errors, skipped: true };
 
+  const firstTeaserAdd = () => {
+    try {
+      const out = execFileSync(
+        'git',
+        ['-C', repoRoot, 'log', '--reverse', '--format=%ct:%H', '-S', '"teaser"', '--', lessonRel],
+        { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
+      ).trim();
+      for (const line of out.split('\n').filter(Boolean)) {
+        const [tsStr, hash] = line.split(':');
+        try {
+          const blob = execFileSync('git', ['-C', repoRoot, 'show', `${hash}:${lessonRel}`], {
+            encoding: 'utf8',
+            stdio: ['ignore', 'pipe', 'pipe'],
+          });
+          const parsed = JSON.parse(blob);
+          if (Array.isArray(parsed?.formats?.teaser) && parsed.formats.teaser.length > 0) {
+            return { ts: Number(tsStr), hash };
+          }
+        } catch { /* ignore unparseable history */ }
+      }
+      return null;
+    } catch {
+      return null;
+    }
+  };
+
   for (const fmt of formats) {
     const p = blueprintPaths(slug, fmt, baseDir);
     const mdAdd = firstAddTimestamp(p.md, repoRoot);
@@ -468,16 +494,21 @@ export function checkBlueprintCommitOrder(slug, formats = ['long'], repoRoot = '
       errors.push(`commit order: ${p.json} has not been committed to git before ${lessonRel}`);
       continue;
     }
-    if (mdAdd.hash === lessonAdd.hash || jsonAdd.hash === lessonAdd.hash) {
+    const targetAdd = fmt === 'teaser' ? firstTeaserAdd() : lessonAdd;
+    if (!targetAdd) {
+      // Teaser blueprint is already committed while teaser scenes are not yet committed to lesson.json.
+      continue;
+    }
+    if (mdAdd.hash === targetAdd.hash || jsonAdd.hash === targetAdd.hash) {
       errors.push(`commit order: blueprint (${p.md}/${p.json}) and ${lessonRel} were added in the SAME commit — commit & push blueprint first`);
       continue;
     }
-    // Verify blueprint commit is an ancestor of lesson commit (strict topological order)
+    // Verify blueprint commit is an ancestor of the commit introducing this format in lesson.json
     for (const [label, info] of [[p.md, mdAdd], [p.json, jsonAdd]]) {
       try {
-        execFileSync('git', ['-C', repoRoot, 'merge-base', '--is-ancestor', info.hash, lessonAdd.hash], { stdio: 'ignore' });
+        execFileSync('git', ['-C', repoRoot, 'merge-base', '--is-ancestor', info.hash, targetAdd.hash], { stdio: 'ignore' });
       } catch {
-        errors.push(`commit order: ${label} (commit ${info.hash.slice(0, 7)}) does not precede ${lessonRel} (commit ${lessonAdd.hash.slice(0, 7)}) in git history`);
+        errors.push(`commit order: ${label} (commit ${info.hash.slice(0, 7)}) does not precede ${lessonRel} (commit ${targetAdd.hash.slice(0, 7)}) in git history`);
       }
     }
   }

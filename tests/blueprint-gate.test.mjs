@@ -292,3 +292,30 @@ test('coverage: modern camera moves (whipPan, dollyZoom, rackFocus, handheld, pu
   const goodErrs = checkBlueprintCoverage(bp, matched, 'long').errors;
   assert.ok(!goodErrs.some((e) => /modern camera mode/i.test(e)), goodErrs.join('\n'));
 });
+
+test("git commit order check allows teaser blueprint added after long-only lesson.json when before teaser scenes", () => {
+  const dir = mkdtempSync(join(tmpdir(), "salty-bp-teaser-"));
+  try {
+    execFileSync("git", ["init", "-b", "main"], { cwd: dir });
+    execFileSync("git", ["config", "user.name", "Test"], { cwd: dir });
+    execFileSync("git", ["config", "user.email", "test@local"], { cwd: dir });
+    mkdirSync(join(dir, "lessons", "demo"), { recursive: true });
+    writeFileSync(join(dir, "lessons", "demo", "BLUEPRINT.md"), VALID_MD);
+    writeFileSync(join(dir, "lessons", "demo", "blueprint.json"), JSON.stringify(makeBlueprint({ slug: "demo" })));
+    execFileSync("git", ["add", "."], { cwd: dir });
+    execFileSync("git", ["commit", "-m", "long bp"], { cwd: dir });
+    writeFileSync(join(dir, "lessons", "demo", "lesson.json"), JSON.stringify({ formats: { long: [{}] } }));
+    execFileSync("git", ["add", "."], { cwd: dir });
+    execFileSync("git", ["commit", "-m", "long lesson"], { cwd: dir });
+    writeFileSync(join(dir, "lessons", "demo", "BLUEPRINT.teaser.md"), VALID_MD);
+    writeFileSync(join(dir, "lessons", "demo", "blueprint.teaser.json"), JSON.stringify(makeBlueprint({ slug: "demo", format: "teaser" })));
+    execFileSync("git", ["add", "."], { cwd: dir });
+    execFileSync("git", ["commit", "-m", "teaser bp"], { cwd: dir });
+    writeFileSync(join(dir, "lessons", "demo", "lesson.json"), JSON.stringify({ formats: { long: [{}], teaser: [{}] } }));
+    execFileSync("git", ["add", "."], { cwd: dir });
+    execFileSync("git", ["commit", "-m", "teaser scenes"], { cwd: dir });
+    assert.deepEqual(checkBlueprintCommitOrder("demo", ["long", "teaser"], dir, "lessons").errors, []);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

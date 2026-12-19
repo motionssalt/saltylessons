@@ -9684,6 +9684,1571 @@
           }
         ]
       }
+    ],
+    "teaser": [
+      {
+        "heading": "Start here",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T001"
+        ],
+        "seconds": 4.5,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.08,
+          "focusX": 0.5
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.8,
+          "inDur": 0.35,
+          "hold": 2,
+          "outDur": 0.5,
+          "glowColor": "#65D79D",
+          "intensity": 0.9,
+          "target": {
+            "x": 0.5,
+            "y": 0.44,
+            "w": 0.72,
+            "h": 0.34
+          }
+        },
+        "metaphor": {
+          "id": "vertical-luminous-doorway",
+          "why_this_visual": "A bright doorway opening inside a dark stage instantly invites anxious beginners to take one step inside."
+        },
+        "beats": [
+          {
+            "text": "Maths feels hard only when nobody shows you where to start.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.35,
+            "prePause": 0.1,
+            "delivery": "hook",
+            "beatIds": [
+              "T001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Start right here",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "start"
+            ],
+            "beatId": "T001",
+            "cue": {
+              "word": "start",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.09,
+              "w": 0.8,
+              "h": 0.11
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights start crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "fringedHook",
+            "beatId": "T001",
+            "cue": {
+              "word": "start",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.24,
+              "w": 0.8,
+              "h": 0.42
+            },
+            "props": {
+              "label": "MATHS FROM ZERO",
+              "title": "One doorway opens the whole map",
+              "items": [
+                "Level 1",
+                "Foundations"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "A glowing doorway opens on a dark stage to invite the viewer into mathematics from zero.",
+            "keepBright": true,
+            "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "The number families",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T002",
+          "T003",
+          "T004"
+        ],
+        "seconds": 14.5,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "pan",
+          "fromX": -24,
+          "toX": 24,
+          "zoom": 1.04
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "focusMoment": {
+          "type": "lightSweep",
+          "start": 9.5,
+          "inDur": 0.4,
+          "hold": 2.2,
+          "outDur": 0.5,
+          "glowColor": "#427BFF",
+          "intensity": 0.78,
+          "target": {
+            "x": 0.5,
+            "y": 0.45,
+            "w": 0.8,
+            "h": 0.34
+          }
+        },
+        "metaphor": {
+          "id": "vertical-card-fan-number-rail",
+          "why_this_visual": "Fanned finger cards lock onto one continuous rail so zero and negatives read naturally as directions."
+        },
+        "beats": [
+          {
+            "text": "So start right here, with the numbers you already count on your fingers.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T002"
+            ]
+          },
+          {
+            "text": "One, two, three, then zero, then the negatives stretching backwards forever.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T003"
+            ]
+          },
+          {
+            "text": "Put those together and you have built the integers.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.35,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Count on your fingers",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "fingers"
+            ],
+            "beatId": "T002",
+            "cue": {
+              "word": "fingers",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights fingers crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "T002",
+            "cue": {
+              "word": "fingers",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "NATURAL NUMBERS",
+              "title": "Five cards fan like fingers",
+              "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Five tactile number cards fan open across the portrait canvas.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "T003",
+            "cue": {
+              "word": "zero",
+              "rule": "count"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "NUMBER RAIL",
+              "title": "Zero pivots positive and negative",
+              "items": [
+                "-3",
+                "-2",
+                "-1",
+                "0",
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "A crisp rail traces positive steps right, snaps zero, and sweeps negatives left.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\ldots -2, -1, 0, 1, 2 \\ldots",
+            "steady": true,
+            "beatId": "T003",
+            "cue": {
+              "word": "negatives",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression ldots -2, -1, 0, 1, 2 ldots holds steady on screen as negatives is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "T004",
+            "cue": {
+              "word": "integers",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "INTEGERS",
+              "title": "Negatives, zero and positives unite",
+              "items": [
+                "Negatives",
+                "0",
+                "Positives"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "A split dark/light panel sweeps behind the rail to unite negatives and positives into integers.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Together: the integers",
+            "kineticStyle": "reveal",
+            "emphasis": [
+              "integers"
+            ],
+            "beatId": "T004",
+            "cue": {
+              "word": "integers",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.12
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights integers crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          }
+        ]
+      },
+      {
+        "heading": "Four tools and one rule",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T005",
+          "T006",
+          "T007"
+        ],
+        "seconds": 15.5,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "theme": "light",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "rackFocus",
+          "fromBlur": 8,
+          "dur": 0.6
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "curious",
+        "focusMoment": {
+          "type": "spotlightCone",
+          "start": 5.5,
+          "inDur": 0.35,
+          "hold": 2.2,
+          "outDur": 0.5,
+          "glowColor": "#FF7038",
+          "intensity": 0.82,
+          "target": {
+            "x": 0.5,
+            "y": 0.44,
+            "w": 0.78,
+            "h": 0.36
+          }
+        },
+        "metaphor": {
+          "id": "vertical-operator-dock-priority",
+          "why_this_visual": "Physical operator switches turn abstract rules into buttons that obey a single priority bracket."
+        },
+        "beats": [
+          {
+            "text": "Add, subtract, multiply and divide are the four tools that move between them.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T005"
+            ]
+          },
+          {
+            "text": "One rule keeps every calculation honest: multiplication beats addition.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T006"
+            ]
+          },
+          {
+            "text": "So eight plus four times two equals sixteen, never twenty four.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.35,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T007"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Four core tools",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "tools"
+            ],
+            "beatId": "T005",
+            "cue": {
+              "word": "tools",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights tools crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "toolbarExtension",
+            "beatId": "T005",
+            "cue": {
+              "word": "tools",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "OPERATIONS",
+              "title": "Press any tool to move numbers",
+              "items": [
+                "+ Add",
+                "− Sub",
+                "× Mul",
+                "÷ Div"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pencil",
+            "enacts": "Four floating operator pills snap out along a crisp toolbar dock.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "T006",
+            "cue": {
+              "word": "multiplication",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "PRIORITY RULE",
+              "title": "Multiplication beats addition",
+              "items": [
+                "Brackets",
+                "Orders",
+                "× / ÷",
+                "+ / −"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Orange brackets lock onto multiplication above addition on the priority stack.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Multiply first",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "multiplication"
+            ],
+            "beatId": "T006",
+            "cue": {
+              "word": "multiplication",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.12
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights multiplication crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T007",
+            "cue": {
+              "word": "sixteen",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "BODMAS WIN",
+              "title": "4 × 2 = 8 first, then + 8 = 16",
+              "items": [
+                "8 + (4 × 2)",
+                "= 16"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "A luminous tag celebrates sixteen while the trap answer fades behind it.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "8 + 4 \\times 2 = 16",
+            "steady": true,
+            "beatId": "T007",
+            "cue": {
+              "word": "sixteen",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression 8 + 4 times 2 = 16 holds steady on screen as sixteen is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Factors and multiples",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T008",
+          "T009"
+        ],
+        "seconds": 9.5,
+        "focusMode": "all",
+        "background": "geometricField",
+        "theme": "light",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "zoomFocus",
+          "fromZoom": 1,
+          "toZoom": 1.07,
+          "focusX": 0.5,
+          "focusY": 0.45
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "marginSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "vertical-factor-node-wiring",
+          "why_this_visual": "Wiring nodes underneath a number exposes its factors and multiples like hidden circuit lines."
+        },
+        "beats": [
+          {
+            "text": "Look underneath any number and you find its factors and its multiples.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T008"
+            ]
+          },
+          {
+            "text": "They unlock the highest common factor and the lowest common multiple.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.35,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T009"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Factors underneath",
+            "kineticStyle": "wave",
+            "emphasis": [
+              "factors"
+            ],
+            "beatId": "T008",
+            "cue": {
+              "word": "factors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights factors crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "T008",
+            "cue": {
+              "word": "factors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "INSIDE TWELVE",
+              "title": "Factor roots and multiple hops",
+              "items": [
+                "1, 2, 3",
+                "4, 6, 12"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Lines wire cleanly from twelve down into its factors and forward along multiples.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "T009",
+            "cue": {
+              "word": "multiple",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "HCF & LCM",
+              "title": "Shared peak and first meeting",
+              "items": [
+                "HCF = 6",
+                "LCM = 12"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Twin factor and multiple rings converge smoothly onto HCF six and LCM twelve.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\text{HCF}=6,\\;\\text{LCM}=12",
+            "steady": true,
+            "beatId": "T009",
+            "cue": {
+              "word": "multiple",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.08,
+              "y": 0.65,
+              "w": 0.84,
+              "h": 0.15
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression text{HCF}=6 quad text{LCM}=12 holds steady on screen as multiple is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Slices, ruler and grid",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T010",
+          "T011",
+          "T012"
+        ],
+        "seconds": 13.5,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "gutterOpen",
+        "mood": "curious",
+        "metaphor": {
+          "id": "vertical-bar-ruler-grid-morph",
+          "why_this_visual": "Keeping one shaded quantity visible across bar, ruler, and grid proves fractions, decimals, and percentages are identical."
+        },
+        "beats": [
+          {
+            "text": "Now slice one whole bar into equal pieces and meet fractions.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T010"
+            ]
+          },
+          {
+            "text": "Slide along a ruler to read the same piece as a decimal.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T011"
+            ]
+          },
+          {
+            "text": "Light up a hundred square grid and it turns into a percentage.",
+            "actions": [
+              4,
+              5
+            ],
+            "pause": 0.35,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T012"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Slice into equal parts",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "fractions"
+            ],
+            "beatId": "T010",
+            "cue": {
+              "word": "fractions",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights fractions crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "visual",
+            "gen": "fractionbar",
+            "beatId": "T010",
+            "cue": {
+              "word": "fractions",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.24,
+              "w": 0.8,
+              "h": 0.36
+            },
+            "props": {
+              "cuts": 4,
+              "label": "3 / 4"
+            },
+            "init": {
+              "cuts": 1,
+              "shaded": 0,
+              "draw": 0
+            },
+            "keys": [
+              {
+                "cue": {
+                  "word": "slice",
+                  "rule": "noun"
+                },
+                "set": {
+                  "draw": 1,
+                  "cuts": 1,
+                  "shaded": 0
+                }
+              },
+              {
+                "cue": {
+                  "word": "equal",
+                  "rule": "noun"
+                },
+                "set": {
+                  "draw": 1,
+                  "cuts": 4,
+                  "shaded": 0
+                }
+              },
+              {
+                "cue": {
+                  "word": "fractions",
+                  "rule": "noun"
+                },
+                "set": {
+                  "draw": 1,
+                  "cuts": 4,
+                  "shaded": 3
+                }
+              }
+            ],
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "pencil",
+            "enacts": "A whole bar draws across the stage, slices cleanly into four equal parts, and shades three quarters as fractions is spoken.",
+            "keepBright": true,
+            "seconds": 1.4
+          },
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "T011",
+            "cue": {
+              "word": "decimal",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "DECIMALS",
+              "title": "A ruler slides below the slices",
+              "items": [
+                "0.25",
+                "0.50",
+                "0.75"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "A calibrated decimal tray slides underneath the bar to align 3/4 with 0.75.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "\\frac{3}{4} = 0.75",
+            "steady": true,
+            "beatId": "T011",
+            "cue": {
+              "word": "decimal",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression frac{3}{4} = 0.75 holds steady on screen as decimal is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "T012",
+            "cue": {
+              "word": "percentage",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "PERCENTAGES",
+              "title": "Parts out of one hundred",
+              "items": [
+                "50 / 100",
+                "50%"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "The shaded measure expands into a glowing 10x10 percentage grid.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "50\\% = \\frac{50}{100}",
+            "steady": true,
+            "beatId": "T012",
+            "cue": {
+              "word": "percentage",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression 50% = frac{50}{100} holds steady on screen as percentage is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Three outfits, one idea",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T013",
+          "T014"
+        ],
+        "seconds": 10.5,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.07,
+          "focusX": 0.5
+        },
+        "transitionIn": "gutterOpen",
+        "transitionOut": "chevronCarry",
+        "mood": "curious",
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 0.6,
+          "inDur": 0.35,
+          "hold": 2.5,
+          "outDur": 0.5,
+          "glowColor": "#65D79D",
+          "intensity": 0.9,
+          "target": {
+            "x": 0.5,
+            "y": 0.45,
+            "w": 0.78,
+            "h": 0.34
+          }
+        },
+        "metaphor": {
+          "id": "vertical-three-outfits-medallion",
+          "why_this_visual": "One glowing medallion swapping between 1/2, 0.5, and 50% cements equivalence immediately on a dark stage."
+        },
+        "beats": [
+          {
+            "text": "Half, zero point five, and fifty percent are three outfits for one idea.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T013"
+            ]
+          },
+          {
+            "text": "Twenty percent of two hundred is forty, and you can check it fast.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.35,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T014"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Three outfits, one idea",
+            "kineticStyle": "slam",
+            "emphasis": [
+              "outfits"
+            ],
+            "beatId": "T013",
+            "cue": {
+              "word": "outfits",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights outfits crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "typoShuffle",
+            "beatId": "T013",
+            "cue": {
+              "word": "outfits",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "ONE QUANTITY",
+              "title": "Swap costumes, keep value",
+              "items": [
+                "1/2",
+                "0.5",
+                "50%"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Three glowing labels cycle around one central medallion proving they match.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "T014",
+            "cue": {
+              "word": "forty",
+              "rule": "count"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "QUICK CHECK",
+              "title": "20% of 200 lands on 40",
+              "items": [
+                "20",
+                "+ 20",
+                "= 40"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "tick",
+            "enacts": "Twin twenty-square strips add smoothly up to forty.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "20\\% \\times 200 = 40",
+            "steady": true,
+            "beatId": "T014",
+            "cue": {
+              "word": "forty",
+              "rule": "count"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression 20% times 200 = 40 holds steady on screen as forty is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Ratios and rounding",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T015",
+          "T016"
+        ],
+        "seconds": 10.5,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "theme": "light",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.08
+        },
+        "transitionIn": "chevronCarry",
+        "transitionOut": "slashForward",
+        "mood": "curious",
+        "metaphor": {
+          "id": "vertical-ratio-plates-signpost",
+          "why_this_visual": "Side-by-side comparison trays and a rounding ridge turn ratios and estimates into everyday physical sense."
+        },
+        "beats": [
+          {
+            "text": "Compare two quantities side by side to see ratios and proportions.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T015"
+            ]
+          },
+          {
+            "text": "Round off messy digits on a hillside signpost to make quick estimates.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.35,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T016"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Compare side by side",
+            "kineticStyle": "maskSlide",
+            "emphasis": [
+              "ratios"
+            ],
+            "beatId": "T015",
+            "cue": {
+              "word": "ratios",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights ratios crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "T015",
+            "cue": {
+              "word": "ratios",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "RATIO & PROPORTION",
+              "title": "10 : 5 simplifies to 2 : 1",
+              "items": [
+                "10 : 5",
+                "2 : 1"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Paired quantity plates pivot into balance showing 10:5 equals 2:1.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "T016",
+            "cue": {
+              "word": "estimates",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "ROUNDING",
+              "title": "Tip past five toward the next ten",
+              "items": [
+                "42 -> 40",
+                "47 -> 50"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "pop",
+            "enacts": "Aperture callouts spotlight 47 rolling over the ridge toward signpost 50.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "math",
+            "tex": "47 \\approx 50 \\quad 42 \\approx 40",
+            "steady": true,
+            "beatId": "T016",
+            "cue": {
+              "word": "estimates",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.14
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "The expression 47 approx 50 quad 42 approx 40 holds steady on screen as estimates is spoken.",
+            "keepBright": true,
+            "seconds": 0.55
+          }
+        ]
+      },
+      {
+        "heading": "Ready for forty more",
+        "concept": "Every number has a family",
+        "beatIds": [
+          "T017",
+          "T018"
+        ],
+        "seconds": 10.5,
+        "focusMode": "all",
+        "background": "darkStage",
+        "theme": "dark",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.06,
+          "focusX": 0.5
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "none",
+        "mood": "resolve",
+        "focusMoment": {
+          "type": "darkGlow",
+          "start": 4.5,
+          "inDur": 0.4,
+          "hold": 3.5,
+          "outDur": 0.6,
+          "glowColor": "#65D79D",
+          "intensity": 0.92,
+          "target": {
+            "x": 0.5,
+            "y": 0.44,
+            "w": 0.78,
+            "h": 0.36
+          }
+        },
+        "metaphor": {
+          "id": "vertical-nine-block-horizon",
+          "why_this_visual": "Nine glowing Level 1 blocks lift the entire 44-lesson roadmap cleanly into view on a calm dark stage."
+        },
+        "beats": [
+          {
+            "text": "Learn these nine building blocks and forty more lessons unlock before you.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T017"
+            ]
+          },
+          {
+            "text": "Algebra, geometry, trigonometry and calculus all stand on this quiet foundation.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.4,
+            "prePause": 0.05,
+            "delivery": "reveal",
+            "beatIds": [
+              "T018"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "kinetic",
+            "text": "Nine blocks unlock forty",
+            "kineticStyle": "beatPop",
+            "emphasis": [
+              "unlock"
+            ],
+            "beatId": "T017",
+            "cue": {
+              "word": "unlock",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights unlock crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          },
+          {
+            "kind": "recipe",
+            "recipe": "reactionBurst",
+            "beatId": "T017",
+            "cue": {
+              "word": "unlock",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "LEVEL 1 COMPLETE",
+              "title": "Forty more lessons open above",
+              "items": [
+                "Algebra",
+                "Geometry",
+                "Trig",
+                "Calculus"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "Nine foundation tiles snap into place and launch a burst of upcoming lesson cards.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "T018",
+            "cue": {
+              "word": "foundation",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.22,
+              "w": 0.8,
+              "h": 0.4
+            },
+            "props": {
+              "label": "COMPLETE MATHS COURSE",
+              "title": "Build from zero, one step at a time",
+              "items": [
+                "Start Level 1"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "chime",
+            "enacts": "A luminous closing tag glows warmly on the calm dark studio stage.",
+            "keepBright": true,
+            "seconds": 0.65
+          },
+          {
+            "kind": "kinetic",
+            "text": "Start Level 1 today",
+            "kineticStyle": "reveal",
+            "emphasis": [
+              "foundation"
+            ],
+            "beatId": "T018",
+            "cue": {
+              "word": "foundation",
+              "rule": "punch"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.66,
+              "w": 0.8,
+              "h": 0.12
+            },
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "The phrase highlights foundation crisply on the vertical stage as it is spoken.",
+            "keepBright": true,
+            "seconds": 0.6
+          }
+        ]
+      }
     ]
   }
 }
