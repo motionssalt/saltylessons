@@ -752,3 +752,13 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
   3. `traySlide`, `focusBrackets`, `splitLightDark`, and `cardFan` needed bolder ink borders/header bars on `paleDrift`/`lightLeaks`.
 - Fix: upgraded `engine/dnyx-recipes.jsx` (17 targeted contrast/reveal edits across `SoftCard`, `luminousTag`, `fringedHook`, `nodeWiring`, `apertureCallouts`, `traySlide`, `splitLightDark`, `focusBrackets`, `cardFan`, and delayed-child recipes), tightened `FocusMomentOverlay` glow falloff in `engine/backgrounds.jsx` (`0.32/0.10` + calmer `0.16/0.08` ambient blobs), extended `shouldSwapSlot` cross-fade to frames `+2..+10` in `engine/board.jsx`, and protected `kinetic` headlines from `darkGlow` neighbor dimming.
 - Verified locally: `136/136` Node tests (new regression test in `tests/board-slot-swap.test.mjs`), `validate.mjs` (31 lessons), `validate_research.py` (4/4). Zero spoken `beats[].text` changes (TTS cache preserved).
+
+## Fix Round 8 — Undo Round 7 Motion Style, Keep Music Fix (2026-12-19)
+
+- **Kickoff:** GitHub API `GET /repos/motionssalt/saltylessons` returned HTTP 200 (public repo, full push access). Cloudflare API `/pages/projects` returned HTTP 200 (`saltylessons` -> `https://saltylessons.pages.dev`).
+- **Working git method:** HTTPS clone + push using `git -c credential.helper` reading `$GITHUB_PAT` from environment (never written to disk or remote URL).
+- **Host frontend:** `host-frontend/index.html` already exists; left untouched in repo and mirrored verbatim into the AI Studio host wrapper.
+- **Redacted prompt:** Saved to `docs/FIX_ROUND_8_PROMPT.md` with all credential values replaced by placeholders.
+- **Baseline commit:** `0f75c36` (`Finalize Round 6 BUILD_STATE.json and FINDINGS.md with verified closeout metrics`, immediate parent of first Round 7 commit `86223e9`).
+- **Post-Round-7 state discovered:** HEAD is `b5310e2` (not `b54f295`). Between `b54f295` and `b5310e2` a Complete Mathematics Course (6 levels) was built on top of Round 7. We will map both `0f75c36..b54f295` and `b54f295..b5310e2` in `docs/ROUND7_REVERT.md` and preserve useful non-style fixes (e.g. `scripts/voice.py` self-heal retry from `975e4bf`, `scripts/align.py` metric units, `.github/workflows/render.yml` debug logs, `engine/scene3d.jsx` default vectors) while restoring Round 6 motion/palette/backgrounds/docs/gate/site prompt and keeping D1 audio fix + D8 secret scan + inert `research/dnyx/`.
+- **Next:** Complete E1 (`docs/ROUND7_REVERT.md`).

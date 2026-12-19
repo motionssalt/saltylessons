@@ -42,7 +42,7 @@
       "Include all 9 regular uploads because the channel exposed only 7 clearly long-form items; classify the 2 short visual regular uploads explicitly rather than substituting another channel.",
       "Use the built-in audiovisual analyzer after YouTube transcript and direct-page access were blocked; do not infer content from titles or thumbnails.",
       "Treat public views as a packaging signal only; do not claim private retention causes.",
-      "Use the channel page\u2019s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
+      "Use the channel page’s displayed 1.1K/1.6K-style counts where available and preserve unknown where the Shorts catalog did not expose stable values."
     ],
     "known_issues": [
       "YouTube transcript requests were blocked by IP restriction.",
@@ -121,7 +121,7 @@
       "eSpeak NG is the offline fallback, not a natural voice.",
       "Production has a random test passcode; replace it with a private owner-chosen value in the Dashboard.",
       "MathJax uses an ordered SVG reveal rather than per-glyph pen strokes. Equation term carry is an overlay and can cross existing text mid-flight.",
-      "The slope final ran 80.53 s, over the generated brief\u2019s 45\u201365 s target. The deployed template now requires measuring against the target before final."
+      "The slope final ran 80.53 s, over the generated brief’s 45–65 s target. The deployed template now requires measuring against the target before final."
     ],
     "deployment": {
       "urls": {
@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T11:53:04Z",
+  "last_updated": "2026-12-19T21:41:09.008Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -788,5 +788,44 @@
     ],
     "blockers": [],
     "last_updated": "2026-12-19T16:32:05.376039Z"
+  },
+  "fix_round_8": {
+    "started": "2026-12-19T21:41:09.008Z",
+    "status": "in_progress",
+    "baseline_commit": "0f75c36",
+    "round7_end_commit": "b54f295",
+    "notes": "Undo round 7 motion/style changes (D2-D7) while keeping the continuous music bed fix (D1), secret scan (D8), and inert research/dnyx/. Note: post-round-7 math_course commits (b54f295..HEAD) exist on main; their non-style improvements are being reviewed carefully.",
+    "decisions": [
+      "Saved redacted prompt to docs/FIX_ROUND_8_PROMPT.md with credential placeholders only.",
+      "host-frontend/index.html already exists in repo; used as-is for the Google AI Studio host placeholder.",
+      "Identified baseline commit 0f75c36 (parent of first Round 7 commit 86223e9). Normal commits only; never rewrite git history or delete Releases.",
+      "Detected math_course commits on main after round 7 end (b54f295..HEAD=b5310e2). Keeping non-style bugfixes (CI debug logs, align cm/cm2 expansion, TTS cache self-heal in 975e4bf, scene3d default vectors, shouldSwapSlot cross-fade) while removing DNYX style/backgrounds/focus-moments/palette/limits-audit changes."
+    ],
+    "queue": [
+      {
+        "id": "E1",
+        "title": "Map exactly what round 7 changed",
+        "status": "in_progress",
+        "notes": "Analyzing 0f75c36..b54f295 and b54f295..HEAD to build docs/ROUND7_REVERT.md."
+      },
+      {
+        "id": "E2",
+        "title": "Undo the round 7 motion changes",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "E3",
+        "title": "Teaching-first guardrail (so this cannot drift again)",
+        "status": "pending",
+        "notes": ""
+      },
+      {
+        "id": "E4",
+        "title": "Prove the revert",
+        "status": "pending",
+        "notes": ""
+      }
+    ]
   }
 }
