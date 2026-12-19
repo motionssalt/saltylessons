@@ -601,13 +601,13 @@
         "id": "C2",
         "title": "Motion language and showcase",
         "status": "in_progress",
-        "notes": "Source/report teardown, 42 trajectories, named scene transitions, instrumented showcase CI running. Teaching-proof performance and expanded camera language are not verified."
+        "notes": "42 trajectories and 27 transition names; successful 1080p catalogue showcase. Expanded camera treatment and narrated teaching quality remain unverified."
       },
       {
         "id": "C3",
         "title": "Detailed beat and transition plans",
         "status": "in_progress",
-        "notes": "Added v2 beat detail, chunk music, named transitions, cues and variety checks; not verified on a complete authored lesson."
+        "notes": "Verified the v2 detailed beat plan, transition boundaries, planned SFX and variety gates on the assembled 16-beat symmetry blueprint. In-lesson renderer fidelity not yet verified."
       },
       {
         "id": "C4",
@@ -619,19 +619,20 @@
         "id": "C5",
         "title": "Docs and site prompt",
         "status": "in_progress",
-        "notes": "Client token persistence/insertion tested with a fixture, preview deployed; preview initially lacked authentication bindings (503). Scoped CI verification added; production unchanged."
+        "notes": "Authenticated preview generation verified in Actions 50423278222; browser-side token behavior verified with fixtures. Production untouched while teaching proof pipeline is incomplete."
       },
       {
         "id": "C6",
         "title": "Two proof lessons",
-        "status": "pending",
-        "notes": "Neither teaching proof lesson rendered or released. Cold-start test is a Git fixture, not a proof lesson."
+        "status": "in_progress",
+        "notes": "Two original scripts pushed. Symmetry: cold remote clone resumed chunk-01, both chunks reviewed and canonical 16-beat assembly passed the plan gate. Garden-path: script and two planned chunks only. Neither lesson has a published MP4."
       }
     ],
     "decisions": [
       "Work on round-6 before integrating to main; preserve previous rounds. Never commit credentials."
     ],
-    "render_minutes_so_far": 0,
-    "last_updated": "2026-12-19T01:09:32Z"
+    "render_minutes_so_far": 2,
+    "last_updated": "2026-12-19T01:11:53Z",
+    "next_step": "Implement the paper-hinge and notch scenes, render and review the symmetry chunks via workflow, then author/build/render the garden-path chunks; greenlight production after both proofs pass."
   }
 }
