@@ -489,3 +489,7 @@ Authenticated repository read returned HTTP 200; cloned the project. Starting ch
 ### 2026-12-19T01:02:58Z — Round 6 chunk checkpoint
 
 Version 2 preserves existing v1 release contracts. Assembly consumes reviewed checkpoints and embeds SHA-256 provenance; history verifies ancestry and distinct chunk-add commits. Git cannot retrospectively prove separate network pushes, so agents must still push each review checkpoint as they go. `node scripts/chunk-blueprint.mjs <slug> long next` distinguishes written-but-unreviewed work from a new chunk.
+
+### 2026-12-19T01:04:18Z — Round 6 CI diagnosis
+
+Run 50422558574 failed at G4 with `spawnSync ffmpeg ENOENT`; the no-render workflow now installs FFmpeg if absent because existing picture-quality unit tests still need it. Local `npm test` passed 102 tests and `node scripts/validate.mjs` passed.
