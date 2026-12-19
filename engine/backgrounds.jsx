@@ -140,8 +140,8 @@ export function DynamicBackground({
   return (
     <g style={bgFilter} pointerEvents="none" data-role="accent">
       <defs>
-        <radialGradient id={`${uid}-glow`} cx={`${50 + Math.sin(t * 0.25 + sceneIndex) * 14}%`} cy={`${44 + Math.cos(t * 0.21 + sceneIndex) * 12}%`} r="68%">
-          <stop offset="0%" stopColor={darkBase ? '#20222C' : '#FFFFFF'} stopOpacity={darkBase ? 0.9 : 0.95} />
+        <radialGradient id={`${uid}-glow`} cx={`${50 + Math.sin(t * 0.25 + sceneIndex) * 14}%`} cy={`${44 + Math.cos(t * 0.21 + sceneIndex) * 12}%`} r="62%">
+          <stop offset="0%" stopColor={darkBase ? '#17181E' : '#FCFCFE'} stopOpacity={darkBase ? 0.72 : 0.65} />
           <stop offset="100%" stopColor={baseColor} stopOpacity="1" />
         </radialGradient>
         <radialGradient id={`${uid}-blob1`} cx="50%" cy="50%" r="50%">
@@ -373,8 +373,8 @@ export function DynamicBackground({
 
         {type === 'darkStage' && (
           <>
-            <circle cx={width * (0.5 + 0.1 * Math.sin(t * 0.3))} cy={height * 0.45} r={Math.min(width, height) * 0.42} fill={`url(#${uid}-blob1)`} opacity={0.35} />
-            <circle cx={width * (0.35 + 0.12 * Math.cos(t * 0.22))} cy={height * 0.65} r={Math.min(width, height) * 0.34} fill={`url(#${uid}-blob2)`} opacity={0.25} />
+            <circle cx={width * (0.5 + 0.1 * Math.sin(t * 0.3))} cy={height * 0.45} r={Math.min(width, height) * 0.38} fill={`url(#${uid}-blob1)`} opacity={0.22} />
+            <circle cx={width * (0.35 + 0.12 * Math.cos(t * 0.22))} cy={height * 0.65} r={Math.min(width, height) * 0.30} fill={`url(#${uid}-blob2)`} opacity={0.16} />
             {Array.from({ length: 24 }).map((_, i) => {
               const px = (hash(i * 5 + sceneIndex) * width + t * (10 + hash(i) * 18)) % width;
               const py = (hash(i * 11 + sceneIndex) * height - t * (6 + hash(i + 3) * 14) + height) % height;
