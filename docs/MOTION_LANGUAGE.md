@@ -80,3 +80,33 @@ Implemented in `computeCamera()` (`engine/motion.mjs`), applied in `engine/board
 | `punchIn` | emphasis | A key word lands: fast overshoot in, hold, slow release. | `at` (s), `zoom`, `hold` | reel segment 6 |
 
 Rules: a whip pan only opens a `scene_change` beat. A dolly zoom is a once-per-lesson device. Keep working equations steady (use `static` or `handheld` at low amount) while the voice works through them. Rack focus and dolly zoom are claimed only when these modes are used, never for a plain opacity or scale change.
+
+## Preview reels & live narrated proof coverage
+
+- **42-move & 27-transition showcase reel:** [round6-motion-showcase.mp4](https://github.com/motionssalt/saltylessons/releases/download/round6-motion-showcase-50423007256-1/round6-motion-showcase.mp4) (`round6-motion-showcase-50423007256-1`).
+- **Camera language reel (11 modes):** [round6-camera-reel.mp4](https://github.com/motionssalt/saltylessons/releases/download/round6-camera-reel-50469087164-1/round6-camera-reel.mp4) (`round6-camera-reel-50469087164-1`).
+- **Narrated proof coverage for modern camera modes:**
+  - `the-garden-path-parser` (`lesson-the-garden-path-parser-50472846389-1`): `punchIn` (scene 4), `whipPan` (scenes 5 & 8), `rackFocus` (scene 7).
+  - `fold-test-symmetry` (`lesson-fold-test-symmetry-50476208797-1`): `whipPan` (scene 11), `rackFocus` with `defocusIn` (scene 14).
+  - `dollyZoom` and `handheld`: implemented in `computeCamera()` (`engine/motion.mjs`), unit-tested, and verified in `round6-camera-reel-50469087164-1` (not yet used in a narrated proof lesson).
+
+## Per-element-type catalogue (>= 6 entrances, >= 6 exits each)
+
+Every element type maps to at least 6 distinct entrance moves and 6 distinct exit moves implemented in `engine/round6-motion.mjs` (42 total moves: 18 entrances, 18 exits, 6 accents). Working text and equations stay within `STEADY_CAPABLE` so readability never drops during explanation.
+
+| Element type | Entrances (>= 6) | Exits (>= 6) | Recommended accents |
+| --- | --- | --- | --- |
+| **Text (body / kinetic)** | `inkRise`, `paperSlip`, `counterSlide`, `softFocus`, `baselineLock`, `railApproach`, `letterpress` | `inkLift`, `paperReturn`, `reverseRail`, `softenAway`, `baselineLower`, `railDepart`, `pressAway` | `breath`, `nudge`, `tickShake` |
+| **Equations (steady)** | `inkRise`, `paperSlip`, `counterSlide`, `softFocus`, `baselineLock`, `railApproach` | `inkLift`, `paperReturn`, `reverseRail`, `softenAway`, `baselineLower`, `railDepart` | `breath` (only when idle), keep steady during derivation |
+| **Shapes & diagrams** | `arcingLift`, `hingeUnfold`, `rubberPull`, `stampSnap`, `foldedDrop`, `ribbonSweep`, `softLanding` | `arcAway`, `hingeShut`, `rubberRelease`, `stampRecoil`, `foldedFall`, `ribbonPeel`, `settleUnder` | `squashTap`, `lean`, `arcEcho` |
+| **Graphs & plots** | `railApproach`, `baselineLock`, `paperSlip`, `ribbonSweep`, `softFocus`, `buoyantLift` | `railDepart`, `baselineLower`, `paperReturn`, `ribbonPeel`, `softenAway`, `buoyantDrift` | `nudge`, `arcEcho` |
+| **3D objects (`scene3d`)** | `orbitDock`, `perspectiveRush`, `hingeUnfold`, `foldedDrop`, `arcingLift`, `softLanding` | `orbitRelease`, `perspectiveRetreat`, `hingeShut`, `foldedFall`, `arcAway`, `settleUnder` | `lean`, `breath`, `arcEcho` |
+| **Labels & callouts** | `springPin`, `stampSnap`, `letterpress`, `baselineLock`, `counterSlide`, `inkRise` | `pinRelease`, `stampRecoil`, `pressAway`, `baselineLower`, `reverseRail`, `inkLift` | `tickShake`, `squashTap`, `nudge` |
+
+## Classic principles, depth, kinetic typography & variety rule
+
+- **Classic principles:** anticipation (`rubberPull`, `foldedDrop`), squash & stretch (`scaleX/scaleY` independent deltas on `rubberPull`, `buoyantLift`, `squashTap`, `letterpress`), overshoot & settle (`snap` quintic settle and `stampSnap`), follow-through & overlapping action (staggered cues across elements via `cue: { word, rule }`), curved arcs (`bow` sine offset on `arcingLift`, `orbitDock`, `ribbonSweep`), staging (1 primary region moving at a time, quiet background layers), exaggeration (props only, never working equations), secondary motion (subtle parallax drift, travelling guides, persistent `carryId` bridges).
+- **Depth:** 3-layer parallax (`bgZoom` / `bgBlur` separate from stage in `engine/board.jsx`), perspective (`scene3d` rigid hinges & depth sorting), soft shadows on elevated props, rack-focus blur channel.
+- **Kinetic typography:** `kind: "kinetic"` (`beatPop`, `maskSlide`, `slam`, `reveal`, `wave`) at `>= 42 px` for hooks, definitions, and emphasis terms, timed to the spoken word.
+- **Impact & rhythm:** impact hits (`impactsKept`), micro-shake (`tickShake`), hit-stops, and word-bound foley verified by `scripts/verify-sfx-sync.mjs`.
+- **Variety rule:** no move is used more than twice in a lesson unless declared as a deliberate motif, and consecutive beats may not share the same entrance.
