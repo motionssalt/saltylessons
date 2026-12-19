@@ -10,7 +10,7 @@
 
 **Motion:** Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening.
 
-**In / out:** originIris → shutterSplit.
+**Boundary:** scene_change. Opening: the lesson’s first canvas arrives from the fold axis. Transition in: originIris; out: none.
 
 **Sound:** stroke at “fold,” 20 dB under voice.
 
@@ -22,7 +22,7 @@
 
 **Motion:** Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target. Rotate the left half about its vertical hinge toward the fixed right half.
 
-**In / out:** shutterSplit → lensStretch.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** paper at “turns,” 20 dB under voice.
 
@@ -34,7 +34,7 @@
 
 **Motion:** Hold the landing long enough for a young viewer to see the two rings become one.
 
-**In / out:** lensStretch → focusPin.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** hit at “lands,” 20 dB under voice.
 
@@ -46,7 +46,7 @@
 
 **Motion:** Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal.
 
-**In / out:** focusPin → slashForward.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** tick at “edge,” 20 dB under voice.
 
@@ -58,7 +58,7 @@
 
 **Motion:** Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks.
 
-**In / out:** slashForward → floorRise.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** tick at “corners,” 20 dB under voice.
 
@@ -70,7 +70,7 @@
 
 **Motion:** Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view. Open the folded left half around the same crease until both wings share a plane.
 
-**In / out:** floorRise → ledgerSplit.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** paper at “Unfold,” 20 dB under voice.
 
@@ -82,7 +82,7 @@
 
 **Motion:** Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape.
 
-**In / out:** ledgerSplit → graphOrigin.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: diamondBloom).
 
 **Sound:** stroke at “equally,” 20 dB under voice.
 
@@ -94,7 +94,7 @@
 
 **Motion:** Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite.
 
-**In / out:** graphOrigin → cornerDrift.
+**Boundary:** scene_change. The test resolves into a named idea: a new staged canvas with a title, so the kite is re-framed rather than continued. Transition in: diamondBloom; out: slashForward.
 
 **Sound:** Let the definition land without adding a second impact.
 

@@ -1,1002 +1,1034 @@
 {
-  "beats": [
-    {
-      "id": "B009",
-      "concept": "A near miss is not a match",
-      "narration": "Try the same fold on this second paper kite.",
-      "emotion": "curious",
-      "energy": "medium",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Park a new, seemingly matching kite over the same hinge track. Keep a hint of its left-edge irregularity in view at full size.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "replacement wing"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "pan"
-        ],
-        "when": "Track into second, then hold room for inspection.",
-        "why": "The old outline and new paper shape stay aligned around the crease while the new example takes over."
-      },
-      "motion": {
-        "techniques": [
-          "parallax"
-        ],
-        "feel": "The old outline and new paper shape stay aligned around the crease while the new example takes over."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "cornerDrift",
-          "motivation": "Preserve the geometry of the preceding view as replacement wing becomes readable."
-        },
-        "out": {
-          "type": "marginSweep",
-          "motivation": "The old outline and new paper shape stay aligned around the crease while the new example takes over."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "paper",
-            "word": "second",
-            "moment": "Tie the quiet paper cue to second."
-          }
-        ],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "second",
-          "rule": "noun",
-          "visual": "Present replacement wing as the cue word lands."
-        }
-      ],
-      "wowFactor": "The old outline and new paper shape stay aligned around the crease while the new example takes over.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "Carry the stout crease and bottom-right hook from the last view.",
-        "compositionEnd": "Park a new, seemingly matching kite over the same hinge track. Keep a hint of its left-edge irregularity in view at full size.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "second"
-            }
-          },
-          {
-            "id": "compare-1",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 455
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 2,
-            "depth": 10,
-            "entrance": "paperSlip",
-            "exit": "paperReturn",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "steady editorial timing",
-            "timing": "Start on second; hold the visual evidence at the end.",
-            "secondary": "Hold the surface and labels while the evidence becomes readable.",
-            "trigger": {
-              "word": "second"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "paper",
-            "trigger": {
-              "word": "second"
-            },
-            "layer": "tactile foley",
-            "relativeDb": -21,
-            "motionLink": "Sound reads as contact from replacement wing."
-          }
-        ]
-      }
+ "beats": [
+  {
+   "id": "B009",
+   "concept": "A near miss is not a match",
+   "narration": "Try the same fold on this second paper kite.",
+   "emotion": "curious",
+   "energy": "medium",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Park a new, seemingly matching kite over the same hinge track. Keep a hint of its left-edge irregularity in view at full size.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "replacement wing"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "pan"
+    ],
+    "when": "Track into second, then hold room for inspection.",
+    "why": "The old outline and new paper shape stay aligned around the crease while the new example takes over."
+   },
+   "motion": {
+    "techniques": [
+     "parallax"
+    ],
+    "feel": "The old outline and new paper shape stay aligned around the crease while the new example takes over."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "slashForward",
+     "motivation": "A different notched kite replaces the first: a new test subject on a new sheet of paper."
     },
-    {
-      "id": "B010",
-      "concept": "A near miss is not a match",
-      "narration": "Its two tips still meet, which looks promising.",
-      "emotion": "building",
-      "energy": "high",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "The first registration rings cross on the hinge path and land together; do not light the whole outline.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "two registration rings"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "push"
-        ],
-        "when": "Track into tips, then hold room for inspection.",
-        "why": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation."
-      },
-      "motion": {
-        "techniques": [
-          "overshoot"
-        ],
-        "feel": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "marginSweep",
-          "motivation": "Preserve the geometry of the preceding view as two registration rings becomes readable."
-        },
-        "out": {
-          "type": "diamondBloom",
-          "motivation": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "tick",
-            "word": "tips",
-            "moment": "Tie the quiet paper cue to tips."
-          }
-        ],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "tips",
-          "rule": "noun",
-          "visual": "Present two registration rings as the cue word lands."
-        }
-      ],
-      "wowFactor": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "Both wing tips sit at equal distances from the hinge.",
-        "compositionEnd": "The first registration rings cross on the hinge path and land together; do not light the whole outline.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "tips"
-            }
-          },
-          {
-            "id": "compare-2",
-            "type": "shape",
-            "position": {
-              "x": 1300,
-              "y": 460
-            },
-            "size": {
-              "width": 96,
-              "height": 96
-            },
-            "layer": 2,
-            "depth": 10,
-            "entrance": "rubberPull",
-            "exit": "rubberRelease",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "steady editorial timing",
-            "timing": "Start on tips; hold the visual evidence at the end.",
-            "secondary": "Hold the surface and labels while the evidence becomes readable.",
-            "trigger": {
-              "word": "tips"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "tick",
-            "trigger": {
-              "word": "tips"
-            },
-            "layer": "tactile foley",
-            "relativeDb": -21,
-            "motionLink": "Sound reads as contact from two registration rings."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B011",
-      "concept": "A near miss is not a match",
-      "narration": "But freeze the fold just before it closes.",
-      "emotion": "tense",
-      "energy": "high",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Stop the physical wing ten degrees from contact; the shadow shows the gap between the two wings.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "pre-contact hinge pose"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "orbit"
-        ],
-        "when": "Track into freeze, then hold room for inspection.",
-        "why": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional."
-      },
-      "motion": {
-        "techniques": [
-          "arcCarry"
-        ],
-        "feel": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional."
-      },
-      "threeD": {
-        "object": "Notched paper kite with pinned vertical hinge",
-        "material": "Cobalt matte card over cream paper with terracotta underside",
-        "action": "Ease the move to a hold ten degrees before contact with the fixed wing.",
-        "angle": "Oblique table view holds the visible wing gap in the image.",
-        "why3dBeats2d": "A real rotation exposes the gap and shadow without suggesting that the shape is stretching."
-      },
-      "transitions": {
-        "in": {
-          "type": "diamondBloom",
-          "motivation": "Preserve the geometry of the preceding view as pre-contact hinge pose becomes readable."
-        },
-        "out": {
-          "type": "gutterOpen",
-          "motivation": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional."
-        }
-      },
-      "sound": {
-        "sfx": [],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "freeze",
-          "rule": "noun",
-          "visual": "Present pre-contact hinge pose as the cue word lands."
-        }
-      ],
-      "wowFactor": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional.",
-      "complexity": "high",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The blue wing is halfway through the fold.",
-        "compositionEnd": "Stop the physical wing ten degrees from contact; the shadow shows the gap between the two wings.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "freeze"
-            }
-          },
-          {
-            "id": "compare-3",
-            "type": "3d",
-            "position": {
-              "x": 985,
-              "y": 460
-            },
-            "size": {
-              "width": 540,
-              "height": 550
-            },
-            "layer": 2,
-            "depth": 70,
-            "entrance": "orbitDock",
-            "exit": "orbitRelease",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "slow into the pinned contact pose",
-            "timing": "Start on freeze; hold the visual evidence at the end.",
-            "secondary": "Contact shadow settles after the visible wing pose.",
-            "trigger": {
-              "word": "freeze"
-            }
-          }
-        ],
-        "sfx": [],
-        "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
-      }
-    },
-    {
-      "id": "B012",
-      "concept": "A near miss is not a match",
-      "narration": "The left wing has a small notch, right here.",
-      "emotion": "surprising",
-      "energy": "peak",
-      "signatureMoment": true,
-      "visuals": {
-        "description": "Isolate the notch and trace its two short edges in terracotta; the wing stays fixed.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "triangular notch tracer"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "whipPan"
-        ],
-        "when": "Track into notch, then hold room for inspection.",
-        "why": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout."
-      },
-      "motion": {
-        "techniques": [
-          "snap"
-        ],
-        "feel": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "gutterOpen",
-          "motivation": "Preserve the geometry of the preceding view as triangular notch tracer becomes readable."
-        },
-        "out": {
-          "type": "slashBack",
-          "motivation": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "paper",
-            "word": "notch",
-            "moment": "Tie the quiet paper cue to notch."
-          }
-        ],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "notch",
-          "rule": "noun",
-          "visual": "Present triangular notch tracer as the cue word lands."
-        }
-      ],
-      "wowFactor": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "Follow the rim of the blue wing until a small triangular gap interrupts it.",
-        "compositionEnd": "Isolate the notch and trace its two short edges in terracotta; the wing stays fixed.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "notch"
-            }
-          },
-          {
-            "id": "compare-4",
-            "type": "shape",
-            "position": {
-              "x": 693,
-              "y": 426
-            },
-            "size": {
-              "width": 140,
-              "height": 180
-            },
-            "layer": 2,
-            "depth": 10,
-            "entrance": "ribbonSweep",
-            "exit": "ribbonPeel",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "steady editorial timing",
-            "timing": "Start on notch; hold the visual evidence at the end.",
-            "secondary": "Hold the surface and labels while the evidence becomes readable.",
-            "trigger": {
-              "word": "notch"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "paper",
-            "trigger": {
-              "word": "notch"
-            },
-            "layer": "tactile foley",
-            "relativeDb": -21,
-            "motionLink": "Sound reads as contact from triangular notch tracer."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B013",
-      "concept": "A near miss is not a match",
-      "narration": "At the matching distance, the other wing has no notch.",
-      "emotion": "building",
-      "energy": "high",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Draw the two equal guide distances; the right guide reaches a straight uncut edge.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "paired distance guides"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "follow"
-        ],
-        "when": "Track into distance, then hold room for inspection.",
-        "why": "A steady comparison answers the tempting question of whether the notch simply moved out of view."
-      },
-      "motion": {
-        "techniques": [
-          "drawLive"
-        ],
-        "feel": "A steady comparison answers the tempting question of whether the notch simply moved out of view."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "slashBack",
-          "motivation": "Preserve the geometry of the preceding view as paired distance guides becomes readable."
-        },
-        "out": {
-          "type": "ledgerSplit",
-          "motivation": "A steady comparison answers the tempting question of whether the notch simply moved out of view."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "stroke",
-            "word": "distance",
-            "moment": "Tie the quiet paper cue to distance."
-          }
-        ],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "distance",
-          "rule": "noun",
-          "visual": "Present paired distance guides as the cue word lands."
-        }
-      ],
-      "wowFactor": "A steady comparison answers the tempting question of whether the notch simply moved out of view.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The notch is stable at left, with its height marked relative to the crease.",
-        "compositionEnd": "Draw the two equal guide distances; the right guide reaches a straight uncut edge.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "distance"
-            }
-          },
-          {
-            "id": "compare-5",
-            "type": "shape",
-            "position": {
-              "x": 965,
-              "y": 450
-            },
-            "size": {
-              "width": 450,
-              "height": 120
-            },
-            "layer": 2,
-            "depth": 10,
-            "entrance": "counterSlide",
-            "exit": "reverseRail",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "steady editorial timing",
-            "timing": "Start on distance; hold the visual evidence at the end.",
-            "secondary": "Hold the surface and labels while the evidence becomes readable.",
-            "trigger": {
-              "word": "distance"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "stroke",
-            "trigger": {
-              "word": "distance"
-            },
-            "layer": "tactile foley",
-            "relativeDb": -21,
-            "motionLink": "Sound reads as contact from paired distance guides."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B014",
-      "concept": "A near miss is not a match",
-      "narration": "The fold exposes a little patch of paper with no partner.",
-      "emotion": "surprising",
-      "energy": "peak",
-      "signatureMoment": true,
-      "visuals": {
-        "description": "Close the fold and make the unpaired triangle visible as exposed terracotta paper.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "exposed paper triangle"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "orbit"
-        ],
-        "when": "Track into patch, then hold room for inspection.",
-        "why": "Let only the unmatched patch catch the warm highlight, not the entire wing."
-      },
-      "motion": {
-        "techniques": [
-          "squashStretch"
-        ],
-        "feel": "Let only the unmatched patch catch the warm highlight, not the entire wing."
-      },
-      "threeD": {
-        "object": "Notched paper kite with pinned vertical hinge",
-        "material": "Cobalt matte card over cream paper with terracotta underside",
-        "action": "Close the hinged wing onto the fixed one so the unmatched triangle remains exposed.",
-        "angle": "Oblique table view holds the visible wing gap in the image.",
-        "why3dBeats2d": "A real rotation exposes the gap and shadow without suggesting that the shape is stretching."
-      },
-      "transitions": {
-        "in": {
-          "type": "ledgerSplit",
-          "motivation": "Preserve the geometry of the preceding view as exposed paper triangle becomes readable."
-        },
-        "out": {
-          "type": "focusPin",
-          "motivation": "Let only the unmatched patch catch the warm highlight, not the entire wing."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "hit",
-            "word": "patch",
-            "moment": "Tie the quiet paper cue to patch."
-          }
-        ],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "patch",
-          "rule": "noun",
-          "visual": "Present exposed paper triangle as the cue word lands."
-        }
-      ],
-      "wowFactor": "Let only the unmatched patch catch the warm highlight, not the entire wing.",
-      "complexity": "high",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The partially folded wings hold their ninety percent overlap.",
-        "compositionEnd": "Close the fold and make the unpaired triangle visible as exposed terracotta paper.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "patch"
-            }
-          },
-          {
-            "id": "compare-6",
-            "type": "3d",
-            "position": {
-              "x": 968,
-              "y": 470
-            },
-            "size": {
-              "width": 170,
-              "height": 165
-            },
-            "layer": 2,
-            "depth": 70,
-            "entrance": "softLanding",
-            "exit": "settleUnder",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "slow into the pinned contact pose",
-            "timing": "Start on patch; hold the visual evidence at the end.",
-            "secondary": "Contact shadow settles after the visible wing pose.",
-            "trigger": {
-              "word": "patch"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "hit",
-            "trigger": {
-              "word": "patch"
-            },
-            "layer": "tactile foley",
-            "relativeDb": -21,
-            "motionLink": "Sound reads as contact from exposed paper triangle."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B015",
-      "concept": "A near miss is not a match",
-      "narration": "One mismatch is enough: this line is not a line of symmetry.",
-      "emotion": "reflective",
-      "energy": "low",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Trace the crease once in muted ink and add the verdict next to, not over, the patch.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "verdict and highlighted region"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "rackFocus"
-        ],
-        "when": "Track into mismatch, then hold room for inspection.",
-        "why": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text."
-      },
-      "motion": {
-        "techniques": [
-          "stagger"
-        ],
-        "feel": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "focusPin",
-          "motivation": "Preserve the geometry of the preceding view as verdict and highlighted region becomes readable."
-        },
-        "out": {
-          "type": "horizonStretch",
-          "motivation": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text."
-        }
-      },
-      "sound": {
-        "sfx": [],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "mismatch",
-          "rule": "noun",
-          "visual": "Present verdict and highlighted region as the cue word lands."
-        }
-      ],
-      "wowFactor": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The mismatched patch holds in the focal area.",
-        "compositionEnd": "Trace the crease once in muted ink and add the verdict next to, not over, the patch.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "mismatch"
-            }
-          },
-          {
-            "id": "compare-7",
-            "type": "label",
-            "position": {
-              "x": 1140,
-              "y": 530
-            },
-            "size": {
-              "width": 430,
-              "height": 100
-            },
-            "layer": 2,
-            "depth": 10,
-            "entrance": "foldedDrop",
-            "exit": "foldedFall",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "steady editorial timing",
-            "timing": "Start on mismatch; hold the visual evidence at the end.",
-            "secondary": "Hold the surface and labels while the evidence becomes readable.",
-            "trigger": {
-              "word": "mismatch"
-            }
-          }
-        ],
-        "sfx": [],
-        "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
-      }
-    },
-    {
-      "id": "B016",
-      "concept": "A near miss is not a match",
-      "narration": "Next time, don't just match two points. Check the whole shape.",
-      "emotion": "calm",
-      "energy": "medium",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Let the matching outline and unpaired patch share the frame; keep both labels still.",
-        "drawOrder": [
-          "stationary paper surface",
-          "crease registered on both wings",
-          "two labeled kite silhouettes"
-        ],
-        "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
-        "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
-        "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
-      },
-      "camera": {
-        "moves": [
-          "pull"
-        ],
-        "when": "Track into whole, then hold room for inspection.",
-        "why": "The pullback turns one comparison into a reusable check: trace the whole folded edge."
-      },
-      "motion": {
-        "techniques": [
-          "kineticType"
-        ],
-        "feel": "The pullback turns one comparison into a reusable check: trace the whole folded edge."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "horizonStretch",
-          "motivation": "Preserve the geometry of the preceding view as two labeled kite silhouettes becomes readable."
-        },
-        "out": {
-          "type": "fade",
-          "motivation": "Fade after a full quiet reading hold because the explanation is complete."
-        }
-      },
-      "sound": {
-        "sfx": [],
-        "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
-      },
-      "sync": [
-        {
-          "word": "whole",
-          "rule": "noun",
-          "visual": "Present two labeled kite silhouettes as the cue word lands."
-        }
-      ],
-      "wowFactor": "The pullback turns one comparison into a reusable check: trace the whole folded edge.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "Set the same two kites against the crease line in adjacent positions.",
-        "compositionEnd": "Let the matching outline and unpaired patch share the frame; keep both labels still.",
-        "elements": [
-          {
-            "id": "crease-plane",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 760,
-              "height": 540
-            },
-            "layer": 0,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Hold crease registration until the comparison ends.",
-            "motion": "hold",
-            "easing": "linear",
-            "timing": "The crease stays on the stage as context.",
-            "secondary": "Do not move the comparison surface independently.",
-            "trigger": {
-              "word": "whole"
-            }
-          },
-          {
-            "id": "compare-8",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 455
-            },
-            "size": {
-              "width": 1100,
-              "height": 470
-            },
-            "layer": 2,
-            "depth": 10,
-            "entrance": "softFocus",
-            "exit": "softenAway",
-            "exitTiming": "After the held observation, on the outgoing boundary.",
-            "motion": "hold",
-            "easing": "steady editorial timing",
-            "timing": "Start on whole; hold the visual evidence at the end.",
-            "secondary": "Hold the surface and labels while the evidence becomes readable.",
-            "trigger": {
-              "word": "whole"
-            }
-          }
-        ],
-        "sfx": [],
-        "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
-      }
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
     }
-  ],
-  "continuity": {
-    "visualLanguage": "Register both tabletop views to the same crease and reading direction.",
-    "motifs": "The rings still land; only full-edge tracing uncovers the mismatch.",
-    "palette": "Cream, cobalt and charcoal with terracotta isolating the unpaired triangle.",
-    "onScreen": "Two whole kites and the matching versus unmatched final evidence.",
-    "handoff": "Hold the whole-shape comparison through the final line, then fade to cream."
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "paper",
+      "word": "second",
+      "moment": "Tie the quiet paper cue to second."
+     }
+    ],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "second",
+     "rule": "noun",
+     "visual": "Present replacement wing as the cue word lands."
+    }
+   ],
+   "wowFactor": "The old outline and new paper shape stay aligned around the crease while the new example takes over.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "Carry the stout crease and bottom-right hook from the last view.",
+    "compositionEnd": "Park a new, seemingly matching kite over the same hinge track. Keep a hint of its left-edge irregularity in view at full size.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "second"
+      }
+     },
+     {
+      "id": "compare-1",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 455
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 2,
+      "depth": 10,
+      "entrance": "paperSlip",
+      "exit": "paperReturn",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "steady editorial timing",
+      "timing": "Start on second; hold the visual evidence at the end.",
+      "secondary": "Hold the surface and labels while the evidence becomes readable.",
+      "trigger": {
+       "word": "second"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "paper",
+      "trigger": {
+       "word": "second"
+      },
+      "layer": "tactile foley",
+      "relativeDb": -21,
+      "motionLink": "Sound reads as contact from replacement wing."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "scene_change",
+    "reason": "A different notched kite replaces the first: a new test subject on a new sheet of paper."
+   }
+  },
+  {
+   "id": "B010",
+   "concept": "A near miss is not a match",
+   "narration": "Its two tips still meet, which looks promising.",
+   "emotion": "building",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "The first registration rings cross on the hinge path and land together; do not light the whole outline.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "two registration rings"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "push"
+    ],
+    "when": "Track into tips, then hold room for inspection.",
+    "why": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation."
+   },
+   "motion": {
+    "techniques": [
+     "overshoot"
+    ],
+    "feel": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same notched kite and its crease stay on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "tick",
+      "word": "tips",
+      "moment": "Tie the quiet paper cue to tips."
+     }
+    ],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "tips",
+     "rule": "noun",
+     "visual": "Present two registration rings as the cue word lands."
+    }
+   ],
+   "wowFactor": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "Both wing tips sit at equal distances from the hinge.",
+    "compositionEnd": "The first registration rings cross on the hinge path and land together; do not light the whole outline.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "tips"
+      }
+     },
+     {
+      "id": "compare-2",
+      "type": "shape",
+      "position": {
+       "x": 1300,
+       "y": 460
+      },
+      "size": {
+       "width": 96,
+       "height": 96
+      },
+      "layer": 2,
+      "depth": 10,
+      "entrance": "rubberPull",
+      "exit": "rubberRelease",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "steady editorial timing",
+      "timing": "Start on tips; hold the visual evidence at the end.",
+      "secondary": "Hold the surface and labels while the evidence becomes readable.",
+      "trigger": {
+       "word": "tips"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick",
+      "trigger": {
+       "word": "tips"
+      },
+      "layer": "tactile foley",
+      "relativeDb": -21,
+      "motionLink": "Sound reads as contact from two registration rings."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same notched kite and its crease stay on screen."
+   }
+  },
+  {
+   "id": "B011",
+   "concept": "A near miss is not a match",
+   "narration": "But freeze the fold just before it closes.",
+   "emotion": "tense",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Stop the physical wing ten degrees from contact; the shadow shows the gap between the two wings.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "pre-contact hinge pose"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "orbit"
+    ],
+    "when": "Track into freeze, then hold room for inspection.",
+    "why": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional."
+   },
+   "motion": {
+    "techniques": [
+     "arcCarry"
+    ],
+    "feel": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional."
+   },
+   "threeD": {
+    "object": "Notched paper kite with pinned vertical hinge",
+    "material": "Cobalt matte card over cream paper with terracotta underside",
+    "action": "Ease the move to a hold ten degrees before contact with the fixed wing.",
+    "angle": "Oblique table view holds the visible wing gap in the image.",
+    "why3dBeats2d": "A real rotation exposes the gap and shadow without suggesting that the shape is stretching."
+   },
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same notched kite and its crease stay on screen."
+    },
+    "out": {
+     "type": "shutterSplit",
+     "motivation": "The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption."
+    }
+   },
+   "sound": {
+    "sfx": [],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "freeze",
+     "rule": "noun",
+     "visual": "Present pre-contact hinge pose as the cue word lands."
+    }
+   ],
+   "wowFactor": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional.",
+   "complexity": "high",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The blue wing is halfway through the fold.",
+    "compositionEnd": "Stop the physical wing ten degrees from contact; the shadow shows the gap between the two wings.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "freeze"
+      }
+     },
+     {
+      "id": "compare-3",
+      "type": "3d",
+      "position": {
+       "x": 985,
+       "y": 460
+      },
+      "size": {
+       "width": 540,
+       "height": 550
+      },
+      "layer": 2,
+      "depth": 70,
+      "entrance": "orbitDock",
+      "exit": "orbitRelease",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "slow into the pinned contact pose",
+      "timing": "Start on freeze; hold the visual evidence at the end.",
+      "secondary": "Contact shadow settles after the visible wing pose.",
+      "trigger": {
+       "word": "freeze"
+      }
+     }
+    ],
+    "sfx": [],
+    "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same notched kite and its crease stay on screen."
+   }
+  },
+  {
+   "id": "B012",
+   "concept": "A near miss is not a match",
+   "narration": "The left wing has a small notch, right here.",
+   "emotion": "surprising",
+   "energy": "peak",
+   "signatureMoment": true,
+   "visuals": {
+    "description": "Isolate the notch and trace its two short edges in terracotta; the wing stays fixed.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "triangular notch tracer"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "whipPan"
+    ],
+    "when": "Track into notch, then hold room for inspection.",
+    "why": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout."
+   },
+   "motion": {
+    "techniques": [
+     "snap"
+    ],
+    "feel": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "shutterSplit",
+     "motivation": "The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption."
+    },
+    "out": {
+     "type": "ledgerSplit",
+     "motivation": "Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "paper",
+      "word": "notch",
+      "moment": "Tie the quiet paper cue to notch."
+     }
+    ],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "notch",
+     "rule": "noun",
+     "visual": "Present triangular notch tracer as the cue word lands."
+    }
+   ],
+   "wowFactor": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "Follow the rim of the blue wing until a small triangular gap interrupts it.",
+    "compositionEnd": "Isolate the notch and trace its two short edges in terracotta; the wing stays fixed.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "notch"
+      }
+     },
+     {
+      "id": "compare-4",
+      "type": "shape",
+      "position": {
+       "x": 693,
+       "y": 426
+      },
+      "size": {
+       "width": 140,
+       "height": 180
+      },
+      "layer": 2,
+      "depth": 10,
+      "entrance": "ribbonSweep",
+      "exit": "ribbonPeel",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "steady editorial timing",
+      "timing": "Start on notch; hold the visual evidence at the end.",
+      "secondary": "Hold the surface and labels while the evidence becomes readable.",
+      "trigger": {
+       "word": "notch"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "paper",
+      "trigger": {
+       "word": "notch"
+      },
+      "layer": "tactile foley",
+      "relativeDb": -21,
+      "motionLink": "Sound reads as contact from triangular notch tracer."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "scene_change",
+    "reason": "The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption."
+   }
+  },
+  {
+   "id": "B013",
+   "concept": "A near miss is not a match",
+   "narration": "At the matching distance, the other wing has no notch.",
+   "emotion": "building",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Draw the two equal guide distances; the right guide reaches a straight uncut edge.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "paired distance guides"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "follow"
+    ],
+    "when": "Track into distance, then hold room for inspection.",
+    "why": "A steady comparison answers the tempting question of whether the notch simply moved out of view."
+   },
+   "motion": {
+    "techniques": [
+     "drawLive"
+    ],
+    "feel": "A steady comparison answers the tempting question of whether the notch simply moved out of view."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "ledgerSplit",
+     "motivation": "Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "stroke",
+      "word": "distance",
+      "moment": "Tie the quiet paper cue to distance."
+     }
+    ],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "distance",
+     "rule": "noun",
+     "visual": "Present paired distance guides as the cue word lands."
+    }
+   ],
+   "wowFactor": "A steady comparison answers the tempting question of whether the notch simply moved out of view.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The notch is stable at left, with its height marked relative to the crease.",
+    "compositionEnd": "Draw the two equal guide distances; the right guide reaches a straight uncut edge.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "distance"
+      }
+     },
+     {
+      "id": "compare-5",
+      "type": "shape",
+      "position": {
+       "x": 965,
+       "y": 450
+      },
+      "size": {
+       "width": 450,
+       "height": 120
+      },
+      "layer": 2,
+      "depth": 10,
+      "entrance": "counterSlide",
+      "exit": "reverseRail",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "steady editorial timing",
+      "timing": "Start on distance; hold the visual evidence at the end.",
+      "secondary": "Hold the surface and labels while the evidence becomes readable.",
+      "trigger": {
+       "word": "distance"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "stroke",
+      "trigger": {
+       "word": "distance"
+      },
+      "layer": "tactile foley",
+      "relativeDb": -21,
+      "motionLink": "Sound reads as contact from paired distance guides."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "scene_change",
+    "reason": "Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas."
+   }
+  },
+  {
+   "id": "B014",
+   "concept": "A near miss is not a match",
+   "narration": "The fold exposes a little patch of paper with no partner.",
+   "emotion": "surprising",
+   "energy": "peak",
+   "signatureMoment": true,
+   "visuals": {
+    "description": "Close the fold and make the unpaired triangle visible as exposed terracotta paper.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "exposed paper triangle"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "orbit"
+    ],
+    "when": "Track into patch, then hold room for inspection.",
+    "why": "Let only the unmatched patch catch the warm highlight, not the entire wing."
+   },
+   "motion": {
+    "techniques": [
+     "squashStretch"
+    ],
+    "feel": "Let only the unmatched patch catch the warm highlight, not the entire wing."
+   },
+   "threeD": {
+    "object": "Notched paper kite with pinned vertical hinge",
+    "material": "Cobalt matte card over cream paper with terracotta underside",
+    "action": "Close the hinged wing onto the fixed one so the unmatched triangle remains exposed.",
+    "angle": "Oblique table view holds the visible wing gap in the image.",
+    "why3dBeats2d": "A real rotation exposes the gap and shadow without suggesting that the shape is stretching."
+   },
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same notched kite and its distance guides stay on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "hit",
+      "word": "patch",
+      "moment": "Tie the quiet paper cue to patch."
+     }
+    ],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "patch",
+     "rule": "noun",
+     "visual": "Present exposed paper triangle as the cue word lands."
+    }
+   ],
+   "wowFactor": "Let only the unmatched patch catch the warm highlight, not the entire wing.",
+   "complexity": "high",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The partially folded wings hold their ninety percent overlap.",
+    "compositionEnd": "Close the fold and make the unpaired triangle visible as exposed terracotta paper.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "patch"
+      }
+     },
+     {
+      "id": "compare-6",
+      "type": "3d",
+      "position": {
+       "x": 968,
+       "y": 470
+      },
+      "size": {
+       "width": 170,
+       "height": 165
+      },
+      "layer": 2,
+      "depth": 70,
+      "entrance": "softLanding",
+      "exit": "settleUnder",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "slow into the pinned contact pose",
+      "timing": "Start on patch; hold the visual evidence at the end.",
+      "secondary": "Contact shadow settles after the visible wing pose.",
+      "trigger": {
+       "word": "patch"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit",
+      "trigger": {
+       "word": "patch"
+      },
+      "layer": "tactile foley",
+      "relativeDb": -21,
+      "motionLink": "Sound reads as contact from exposed paper triangle."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same notched kite and its distance guides stay on screen."
+   }
+  },
+  {
+   "id": "B015",
+   "concept": "A near miss is not a match",
+   "narration": "One mismatch is enough: this line is not a line of symmetry.",
+   "emotion": "reflective",
+   "energy": "low",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Trace the crease once in muted ink and add the verdict next to, not over, the patch.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "verdict and highlighted region"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "rackFocus"
+    ],
+    "when": "Track into mismatch, then hold room for inspection.",
+    "why": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text."
+   },
+   "motion": {
+    "techniques": [
+     "stagger"
+    ],
+    "feel": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same notched kite and its distance guides stay on screen."
+    },
+    "out": {
+     "type": "horizonStretch",
+     "motivation": "The two kites finally share one canvas for the verdict: a genuinely new composition."
+    }
+   },
+   "sound": {
+    "sfx": [],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "mismatch",
+     "rule": "noun",
+     "visual": "Present verdict and highlighted region as the cue word lands."
+    }
+   ],
+   "wowFactor": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The mismatched patch holds in the focal area.",
+    "compositionEnd": "Trace the crease once in muted ink and add the verdict next to, not over, the patch.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "mismatch"
+      }
+     },
+     {
+      "id": "compare-7",
+      "type": "label",
+      "position": {
+       "x": 1140,
+       "y": 530
+      },
+      "size": {
+       "width": 430,
+       "height": 100
+      },
+      "layer": 2,
+      "depth": 10,
+      "entrance": "foldedDrop",
+      "exit": "foldedFall",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "steady editorial timing",
+      "timing": "Start on mismatch; hold the visual evidence at the end.",
+      "secondary": "Hold the surface and labels while the evidence becomes readable.",
+      "trigger": {
+       "word": "mismatch"
+      }
+     }
+    ],
+    "sfx": [],
+    "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same notched kite and its distance guides stay on screen."
+   }
+  },
+  {
+   "id": "B016",
+   "concept": "A near miss is not a match",
+   "narration": "Next time, don't just match two points. Check the whole shape.",
+   "emotion": "calm",
+   "energy": "medium",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Let the matching outline and unpaired patch share the frame; keep both labels still.",
+    "drawOrder": [
+     "stationary paper surface",
+     "crease registered on both wings",
+     "two labeled kite silhouettes"
+    ],
+    "palette": "Cream and cobalt carry through; terracotta only marks the mismatch.",
+    "sizes": "Kite model 760 px wide; notch 108 px in its zoomed detail; body label 56 px.",
+    "readabilityNote": "Any verdict label remains still and clear of the bottom caption-safe area."
+   },
+   "camera": {
+    "moves": [
+     "pull"
+    ],
+    "when": "Track into whole, then hold room for inspection.",
+    "why": "The pullback turns one comparison into a reusable check: trace the whole folded edge."
+   },
+   "motion": {
+    "techniques": [
+     "kineticType"
+    ],
+    "feel": "The pullback turns one comparison into a reusable check: trace the whole folded edge."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "horizonStretch",
+     "motivation": "The two kites finally share one canvas for the verdict: a genuinely new composition."
+    },
+    "out": {
+     "type": "fade",
+     "motivation": "Fade after a full quiet reading hold because the explanation is complete."
+    }
+   },
+   "sound": {
+    "sfx": [],
+    "music": "Take the pulse down at freeze and mute before the exposed-paper evidence."
+   },
+   "sync": [
+    {
+     "word": "whole",
+     "rule": "noun",
+     "visual": "Present two labeled kite silhouettes as the cue word lands."
+    }
+   ],
+   "wowFactor": "The pullback turns one comparison into a reusable check: trace the whole folded edge.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "Set the same two kites against the crease line in adjacent positions.",
+    "compositionEnd": "Let the matching outline and unpaired patch share the frame; keep both labels still.",
+    "elements": [
+     {
+      "id": "crease-plane",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 470
+      },
+      "size": {
+       "width": 760,
+       "height": 540
+      },
+      "layer": 0,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Hold crease registration until the comparison ends.",
+      "motion": "hold",
+      "easing": "linear",
+      "timing": "The crease stays on the stage as context.",
+      "secondary": "Do not move the comparison surface independently.",
+      "trigger": {
+       "word": "whole"
+      }
+     },
+     {
+      "id": "compare-8",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 455
+      },
+      "size": {
+       "width": 1100,
+       "height": 470
+      },
+      "layer": 2,
+      "depth": 10,
+      "entrance": "softFocus",
+      "exit": "softenAway",
+      "exitTiming": "After the held observation, on the outgoing boundary.",
+      "motion": "hold",
+      "easing": "steady editorial timing",
+      "timing": "Start on whole; hold the visual evidence at the end.",
+      "secondary": "Hold the surface and labels while the evidence becomes readable.",
+      "trigger": {
+       "word": "whole"
+      }
+     }
+    ],
+    "sfx": [],
+    "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
+   },
+   "boundary": {
+    "type": "scene_change",
+    "reason": "The two kites finally share one canvas for the verdict: a genuinely new composition."
+   }
   }
+ ],
+ "continuity": {
+  "visualLanguage": "Register both tabletop views to the same crease and reading direction.",
+  "motifs": "The rings still land; only full-edge tracing uncovers the mismatch.",
+  "palette": "Cream, cobalt and charcoal with terracotta isolating the unpaired triangle.",
+  "onScreen": "Two whole kites and the matching versus unmatched final evidence.",
+  "handoff": "Hold the whole-shape comparison through the final line, then fade to cream."
+ }
 }

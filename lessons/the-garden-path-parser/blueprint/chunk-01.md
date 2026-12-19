@@ -10,7 +10,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** static on *once*. The visor uncovers the rail on once, then stops moving before the quoted sentence begins. railApproach → railDepart.
 
-**Boundary:** skylight. A top-down reveal narrows from all five tiles to the provisional annotation.
+**Boundary:** scene_change. Opening: the sentence rail arrives from the margin. Transition in: marginSweep; out: none.
 
 **Sound:** paper at −23 dB relative to voice on “once”.
 
@@ -22,7 +22,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** push on *noun*. The camera closes in just enough to reveal that the noun stamp is tentative, not an answer. springPin → pinRelease.
 
-**Boundary:** focusPin. Iris toward the next bracket origin so the audience looks for the grouping, not a new sentence.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** tick at −23 dB relative to voice on “noun”.
 
@@ -34,7 +34,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** pan on *fit*. Track the thread from the determiner to the noun so the group closes on man, not on old. ribbonSweep → ribbonPeel.
 
-**Boundary:** ledgerSplit. Divide the frame at the band that contains the phrase and reveal its provisional tag.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** stroke at −23 dB relative to voice on “fit”.
 
@@ -46,7 +46,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** pull on *before*. Pull back to keep the unassigned tiles in the same frame as the provisional label. paperSlip → paperReturn.
 
-**Boundary:** offsetWindow. Open a small window onto the missing-verb space before the whole rail returns.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: focusPin).
 
 **Sound:** paper at −23 dB relative to voice on “before”.
 
@@ -58,7 +58,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** push on *verb*. Let the empty space be the reveal; arrest the camera before the viewer has to reread the sentence. stampSnap → stampRecoil.
 
-**Boundary:** gutterOpen. Open the gutter around the empty socket to shift from surprise to a countable check.
+**Boundary:** scene_change. The missing main verb gets a titled stage; the rail is re-framed smaller beneath a kinetic caption. Transition in: focusPin; out: reverseSweep.
 
 **Sound:** hit at −23 dB relative to voice on “verb”.
 
@@ -70,7 +70,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** pan on *added*. Use the side glide along the five dots to draw attention to what did not change. counterSlide → reverseRail.
 
-**Boundary:** reverseSweep. Reverse toward the earlier choice instead of advancing toward the last word.
+**Boundary:** scene_change. Back to the full-size rail for counting: the same words are tallied on a clear canvas. Transition in: reverseSweep; out: none.
 
 **Sound:** tick at −23 dB relative to voice on “added”.
 
@@ -82,7 +82,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** zoom on *boundary*. Centre the gap, not the final word, and allow one small pin recoil before it settles. baselineLock → baselineLower.
 
-**Boundary:** slashForward. Carry the raised latch edge into the first diagonal of the next frame.
+**Boundary:** continuation. The same word rail and its counts stay on screen. No transition (in: none, out: diamondBloom).
 
 **Sound:** tick at −23 dB relative to voice on “boundary”.
 
@@ -94,7 +94,7 @@ Smooth reading runs into an unexpected syntactic dead end.
 
 **Choreography:** pull on *overturn*. The raised latch creates a real open question: which earlier gap can take the pin? hingeUnfold → hingeShut.
 
-**Boundary:** chevronReturn. Follow the same backward pin motion across the chunk break without moving the words.
+**Boundary:** scene_change. The bracket opening is named on a titled stage; the rail is re-framed beneath the caption. Transition in: diamondBloom; out: chevronReturn.
 
 **Sound:** paper at −23 dB relative to voice on “overturn”.
 

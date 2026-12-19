@@ -249,3 +249,21 @@ test('git commit order check rejects same-commit and late blueprint, passes blue
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+import { checkBoundaries } from '../scripts/blueprint-gate.mjs';
+const bScene = (h, carry, tIn, tOut, extra = []) => ({ heading: h, beatIds: [h], transitionIn: tIn, transitionOut: tOut, actions: [{ kind: 'visual', ...(carry ? { carryId: carry } : {}) }, ...extra] });
+const bBeat = (id, type, tin) => ({ id, boundary: { type }, transitions: { in: { type: tin } } });
+
+test('built timeline: continuation must keep every element and carry no transition', () => {
+  const bp = { version: 2, beats: [bBeat('B1', 'scene_change', 'originIris'), bBeat('B2', 'continuation', 'none'), bBeat('B3', 'scene_change', 'focusPin')] };
+  const good = { formats: { long: [bScene('B1', 'k', 'originIris', 'none'), bScene('B2', 'k', 'none', 'focusPin'), bScene('B3', null, 'focusPin', 'fade')] } };
+  assert.deepEqual(checkBoundaries(bp, good), []);
+  const replaced = structuredClone(good); replaced.formats.long[1].actions[0].carryId = 'other';
+  assert.match(checkBoundaries(bp, replaced).join('\n'), /continuation but 1 of 1 on-screen elements/);
+  const withFx = structuredClone(good); withFx.formats.long[1].transitionIn = 'fade'; withFx.formats.long[0].transitionOut = 'fade';
+  assert.match(checkBoundaries(bp, withFx).join('\n'), /still carry a transition/);
+  const unchanged = structuredClone(good); unchanged.formats.long[2].actions[0].carryId = 'k';
+  assert.match(checkBoundaries(bp, unchanged).join('\n'), /scene_change but the on-screen element set is unchanged/);
+  const sameScene = { formats: { long: [{ ...bScene('B1', 'k', 'originIris', 'none'), beatIds: ['B1', 'B2', 'B3'] }] } };
+  assert.match(checkBoundaries(bp, sameScene).join('\n'), /shares scene 1 with an earlier beat/);
+});

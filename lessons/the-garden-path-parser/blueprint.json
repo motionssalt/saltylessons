@@ -11,13 +11,13 @@
   "sources": [
     {
       "id": "chunk-01",
-      "mdSha256": "385769d90d07a0be35e2e3887d25c6b44979a45c5ceaf0fc7dfdf85ec231ddb8",
-      "jsonSha256": "0a903b61dd53fd4f65023294566626272b9c9977d24f34feec31456706e56c72"
+      "mdSha256": "68a6302ce8cdb81214f4e706e02906b7b51b4379bc7c3aece23ed544423d3333",
+      "jsonSha256": "c8e810050cd12fc186634604d23925ae33497ec5a31b44d255ceaa49c7962ce8"
     },
     {
       "id": "chunk-02",
-      "mdSha256": "b79bb2643e0d1c7aca82c6f36ad68382a117d1355c90539777bb723fc37323e9",
-      "jsonSha256": "b11d8a9bb382d71a8eaf5a2852b9fb5f855ac8a450819413d5dc8b5bc08d364a"
+      "mdSha256": "9311db909f2b6104fa1c693fce6976906f81176ebbf10675271e8ed23d98f42c",
+      "jsonSha256": "4c1e341cab27dd945a66ef4f0060e0f82d7098f21a090c2f63d1d742e137365c"
     }
   ],
   "beats": [
@@ -55,11 +55,11 @@
       "transitions": {
         "in": {
           "type": "marginSweep",
-          "motivation": "The opening wipe borrows the visor edge without offering a grouping clue."
+          "motivation": "Opening: the sentence rail arrives from the margin."
         },
         "out": {
-          "type": "skylight",
-          "motivation": "A top-down reveal narrows from all five tiles to the provisional annotation."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -146,6 +146,10 @@
             "motionLink": "The reading visor supplies the audible paper at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Opening: the sentence rail arrives from the margin."
       }
     },
     {
@@ -181,12 +185,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "skylight",
-          "motivation": "A top-down reveal narrows from all five tiles to the provisional annotation."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "focusPin",
-          "motivation": "Iris toward the next bracket origin so the audience looks for the grouping, not a new sentence."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -273,6 +277,10 @@
             "motionLink": "The noun stamp supplies the audible tick at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -308,12 +316,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "focusPin",
-          "motivation": "Iris toward the next bracket origin so the audience looks for the grouping, not a new sentence."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "ledgerSplit",
-          "motivation": "Divide the frame at the band that contains the phrase and reveal its provisional tag."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -400,6 +408,10 @@
             "motionLink": "The three-word bracket supplies the audible stroke at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -435,12 +447,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "ledgerSplit",
-          "motivation": "Divide the frame at the band that contains the phrase and reveal its provisional tag."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "offsetWindow",
-          "motivation": "Open a small window onto the missing-verb space before the whole rail returns."
+          "type": "focusPin",
+          "motivation": "The missing main verb gets a titled stage; the rail is re-framed smaller beneath a kinetic caption."
         }
       },
       "sound": {
@@ -527,6 +539,10 @@
             "motionLink": "The provisional tag supplies the audible paper at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -562,12 +578,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "offsetWindow",
-          "motivation": "Open a small window onto the missing-verb space before the whole rail returns."
+          "type": "focusPin",
+          "motivation": "The missing main verb gets a titled stage; the rail is re-framed smaller beneath a kinetic caption."
         },
         "out": {
-          "type": "gutterOpen",
-          "motivation": "Open the gutter around the empty socket to shift from surprise to a countable check."
+          "type": "reverseSweep",
+          "motivation": "Back to the full-size rail for counting: the same words are tallied on a clear canvas."
         }
       },
       "sound": {
@@ -654,6 +670,10 @@
             "motionLink": "The empty verb socket supplies the audible hit at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The missing main verb gets a titled stage; the rail is re-framed smaller beneath a kinetic caption."
       }
     },
     {
@@ -689,12 +709,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "gutterOpen",
-          "motivation": "Open the gutter around the empty socket to shift from surprise to a countable check."
+          "type": "reverseSweep",
+          "motivation": "Back to the full-size rail for counting: the same words are tallied on a clear canvas."
         },
         "out": {
-          "type": "reverseSweep",
-          "motivation": "Reverse toward the earlier choice instead of advancing toward the last word."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -781,6 +801,10 @@
             "motionLink": "The five-slot checksum supplies the audible tick at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Back to the full-size rail for counting: the same words are tallied on a clear canvas."
       }
     },
     {
@@ -816,12 +840,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "reverseSweep",
-          "motivation": "Reverse toward the earlier choice instead of advancing toward the last word."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail and its counts stay on screen."
         },
         "out": {
-          "type": "slashForward",
-          "motivation": "Carry the raised latch edge into the first diagonal of the next frame."
+          "type": "diamondBloom",
+          "motivation": "The bracket opening is named on a titled stage; the rail is re-framed beneath the caption."
         }
       },
       "sound": {
@@ -908,6 +932,10 @@
             "motionLink": "The removable boundary pin supplies the audible tick at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail and its counts stay on screen."
       }
     },
     {
@@ -943,12 +971,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "slashForward",
-          "motivation": "Carry the raised latch edge into the first diagonal of the next frame."
+          "type": "diamondBloom",
+          "motivation": "The bracket opening is named on a titled stage; the rail is re-framed beneath the caption."
         },
         "out": {
           "type": "chevronReturn",
-          "motivation": "Follow the same backward pin motion across the chunk break without moving the words."
+          "motivation": "The lesson backs up one word on a clear full-size canvas to revise the structure."
         }
       },
       "sound": {
@@ -1035,6 +1063,10 @@
             "motionLink": "The raised bracket latch supplies the audible paper at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The bracket opening is named on a titled stage; the rail is re-framed beneath the caption."
       }
     },
     {
@@ -1071,11 +1103,11 @@
       "transitions": {
         "in": {
           "type": "chevronReturn",
-          "motivation": "Follow the same backward pin motion across the chunk break without moving the words."
+          "motivation": "The lesson backs up one word on a clear full-size canvas to revise the structure."
         },
         "out": {
-          "type": "floorRise",
-          "motivation": "Rise from the relocated pin into the subject bracket underneath the first pair."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1162,6 +1194,10 @@
             "motionLink": "The relocated boundary pin supplies the audible tick at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The lesson backs up one word on a clear full-size canvas to revise the structure."
       }
     },
     {
@@ -1197,12 +1233,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "floorRise",
-          "motivation": "Rise from the relocated pin into the subject bracket underneath the first pair."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "shutterSplit",
-          "motivation": "Open on both sides of MAN so the new role flips in its original slot."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1289,6 +1325,10 @@
             "motionLink": "The subject bracket supplies the audible stroke at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -1324,12 +1364,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "shutterSplit",
-          "motivation": "Open on both sides of MAN so the new role flips in its original slot."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "diamondBloom",
-          "motivation": "Expand from the role token out to the two words now governed by the verb."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1416,6 +1456,10 @@
             "motionLink": "The double-sided role token supplies the audible hit at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -1451,12 +1495,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "diamondBloom",
-          "motivation": "Expand from the role token out to the two words now governed by the verb."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "chevronCarry",
-          "motivation": "Carry the object bracket end into the numbered comparison row."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1543,6 +1587,10 @@
             "motionLink": "The object bracket supplies the audible tick at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -1578,12 +1626,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "chevronCarry",
-          "motivation": "Carry the object bracket end into the numbered comparison row."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "lensStretch",
-          "motivation": "Expand around the still-registered sentence to show its new group ownership."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1655,6 +1703,10 @@
         ],
         "sfx": [],
         "silenceReason": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -1690,12 +1742,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "lensStretch",
-          "motivation": "Expand around the still-registered sentence to show its new group ownership."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "horizonStretch",
-          "motivation": "Stretch across the sentence to align the gloss below the original word groups."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1782,6 +1834,10 @@
             "motionLink": "The ownership guides supplies the audible tick at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -1817,12 +1873,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "horizonStretch",
-          "motivation": "Stretch across the sentence to align the gloss below the original word groups."
+          "type": "none",
+          "motivation": "Continues without a transition: The same word rail stays on screen."
         },
         "out": {
-          "type": "originIris",
-          "motivation": "Open from the middle of the sentence to revisit the earlier boundary."
+          "type": "cornerDrift",
+          "motivation": "The closing test of an earlier boundary is titled on a new stage with the rail re-framed."
         }
       },
       "sound": {
@@ -1909,6 +1965,10 @@
             "motionLink": "The aligned paraphrase line supplies the audible chime at the cue, never over the spoken consonant."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same word rail stays on screen."
       }
     },
     {
@@ -1944,8 +2004,8 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "originIris",
-          "motivation": "Open from the middle of the sentence to revisit the earlier boundary."
+          "type": "cornerDrift",
+          "motivation": "The closing test of an earlier boundary is titled on a new stage with the rail re-framed."
         },
         "out": {
           "type": "cornerDrift",
@@ -2021,6 +2081,10 @@
         ],
         "sfx": [],
         "silenceReason": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The closing test of an earlier boundary is titled on a new stage with the rail re-framed."
       }
     }
   ]

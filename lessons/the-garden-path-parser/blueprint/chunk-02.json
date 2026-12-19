@@ -1,997 +1,1029 @@
 {
-  "beats": [
-    {
-      "id": "B009",
-      "concept": "Revise the structure, not the words",
-      "narration": "Back up one word and place the boundary after old.",
-      "emotion": "building",
-      "energy": "high",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.",
-        "drawOrder": [
-          "printed word rail",
-          "relocated boundary pin"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "pan"
-        ],
-        "when": "Start at old; settle before the reading hold.",
-        "why": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement."
-      },
-      "motion": {
-        "techniques": [
-          "arcCarry"
-        ],
-        "feel": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "chevronReturn",
-          "motivation": "Follow the same backward pin motion across the chunk break without moving the words."
-        },
-        "out": {
-          "type": "floorRise",
-          "motivation": "Rise from the relocated pin into the subject bracket underneath the first pair."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "tick",
-            "word": "old",
-            "moment": "The relocated boundary pin supplies the audible tick at the cue, never over the spoken consonant."
-          }
-        ],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "old",
-          "rule": "noun",
-          "visual": "relocated boundary pin"
-        }
-      ],
-      "wowFactor": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The first bracket latch is raised and its pin remains after MAN.",
-        "compositionEnd": "The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "old"
-            }
-          },
-          {
-            "id": "annotation-9",
-            "type": "shape",
-            "position": {
-              "x": 890,
-              "y": 454
-            },
-            "size": {
-              "width": 52,
-              "height": 234
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "orbitDock",
-            "exit": "orbitRelease",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201cold\u201d; allow the unchanged words to be reread.",
-            "secondary": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
-            "trigger": {
-              "word": "old"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "tick",
-            "trigger": {
-              "word": "old"
-            },
-            "layer": "close tactile foley",
-            "relativeDb": -23,
-            "motionLink": "The relocated boundary pin supplies the audible tick at the cue, never over the spoken consonant."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B010",
-      "concept": "Revise the structure, not the words",
-      "narration": "The old now means the older people, the subject.",
-      "emotion": "curious",
-      "energy": "medium",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "A cobalt bracket under the first two tiles inks in with SUBJECT at its centre.",
-        "drawOrder": [
-          "printed word rail",
-          "subject bracket"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "push"
-        ],
-        "when": "Start at subject; settle before the reading hold.",
-        "why": "Enter at the new boundary and travel left to reveal exactly which words make up the subject."
-      },
-      "motion": {
-        "techniques": [
-          "drawLive"
-        ],
-        "feel": "Enter at the new boundary and travel left to reveal exactly which words make up the subject."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "floorRise",
-          "motivation": "Rise from the relocated pin into the subject bracket underneath the first pair."
-        },
-        "out": {
-          "type": "shutterSplit",
-          "motivation": "Open on both sides of MAN so the new role flips in its original slot."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "stroke",
-            "word": "subject",
-            "moment": "The subject bracket supplies the audible stroke at the cue, never over the spoken consonant."
-          }
-        ],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "subject",
-          "rule": "noun",
-          "visual": "subject bracket"
-        }
-      ],
-      "wowFactor": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The reseated boundary pin separates THE OLD from MAN.",
-        "compositionEnd": "A cobalt bracket under the first two tiles inks in with SUBJECT at its centre.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "subject"
-            }
-          },
-          {
-            "id": "annotation-10",
-            "type": "label",
-            "position": {
-              "x": 618,
-              "y": 522
-            },
-            "size": {
-              "width": 525,
-              "height": 105
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "inkRise",
-            "exit": "inkLift",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201csubject\u201d; allow the unchanged words to be reread.",
-            "secondary": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
-            "trigger": {
-              "word": "subject"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "stroke",
-            "trigger": {
-              "word": "subject"
-            },
-            "layer": "close tactile foley",
-            "relativeDb": -23,
-            "motionLink": "The subject bracket supplies the audible stroke at the cue, never over the spoken consonant."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B011",
-      "concept": "Revise the structure, not the words",
-      "narration": "Man is now the verb, meaning to crew.",
-      "emotion": "surprising",
-      "energy": "peak",
-      "signatureMoment": true,
-      "visuals": {
-        "description": "A double-sided role token hinges from NOUN to VERB; CREW sits beneath it as a gloss. The MAN tile does not move.",
-        "drawOrder": [
-          "printed word rail",
-          "double-sided role token"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "zoom"
-        ],
-        "when": "Start at verb; settle before the reading hold.",
-        "why": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn."
-      },
-      "motion": {
-        "techniques": [
-          "morph"
-        ],
-        "feel": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "shutterSplit",
-          "motivation": "Open on both sides of MAN so the new role flips in its original slot."
-        },
-        "out": {
-          "type": "diamondBloom",
-          "motivation": "Expand from the role token out to the two words now governed by the verb."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "hit",
-            "word": "verb",
-            "moment": "The double-sided role token supplies the audible hit at the cue, never over the spoken consonant."
-          }
-        ],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "verb",
-          "rule": "noun",
-          "visual": "double-sided role token"
-        }
-      ],
-      "wowFactor": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
-      "complexity": "high",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "An old NOUN impression sits faint below MAN beside the solid SUBJECT bracket.",
-        "compositionEnd": "A double-sided role token hinges from NOUN to VERB; CREW sits beneath it as a gloss. The MAN tile does not move.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "verb"
-            }
-          },
-          {
-            "id": "annotation-11",
-            "type": "label",
-            "position": {
-              "x": 1044,
-              "y": 554
-            },
-            "size": {
-              "width": 205,
-              "height": 138
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "foldedDrop",
-            "exit": "foldedFall",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201cverb\u201d; allow the unchanged words to be reread.",
-            "secondary": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
-            "trigger": {
-              "word": "verb"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "hit",
-            "trigger": {
-              "word": "verb"
-            },
-            "layer": "close tactile foley",
-            "relativeDb": -23,
-            "motionLink": "The double-sided role token supplies the audible hit at the cue, never over the spoken consonant."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B012",
-      "concept": "Revise the structure, not the words",
-      "narration": "The boats becomes the object of that verb.",
-      "emotion": "building",
-      "energy": "high",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
-        "drawOrder": [
-          "printed word rail",
-          "object bracket"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "pan"
-        ],
-        "when": "Start at object; settle before the reading hold.",
-        "why": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later."
-      },
-      "motion": {
-        "techniques": [
-          "stagger"
-        ],
-        "feel": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "diamondBloom",
-          "motivation": "Expand from the role token out to the two words now governed by the verb."
-        },
-        "out": {
-          "type": "chevronCarry",
-          "motivation": "Carry the object bracket end into the numbered comparison row."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "tick",
-            "word": "object",
-            "moment": "The object bracket supplies the audible tick at the cue, never over the spoken consonant."
-          }
-        ],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "object",
-          "rule": "noun",
-          "visual": "object bracket"
-        }
-      ],
-      "wowFactor": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "Solid SUBJECT and VERB annotations anchor the left half of the rail.",
-        "compositionEnd": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "object"
-            }
-          },
-          {
-            "id": "annotation-12",
-            "type": "label",
-            "position": {
-              "x": 1378,
-              "y": 522
-            },
-            "size": {
-              "width": 555,
-              "height": 105
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "arcingLift",
-            "exit": "arcAway",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201cobject\u201d; allow the unchanged words to be reread.",
-            "secondary": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
-            "trigger": {
-              "word": "object"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "tick",
-            "trigger": {
-              "word": "object"
-            },
-            "layer": "close tactile foley",
-            "relativeDb": -23,
-            "motionLink": "The object bracket supplies the audible tick at the cue, never over the spoken consonant."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B013",
-      "concept": "Revise the structure, not the words",
-      "narration": "Notice that the spoken order hasn't changed at all.",
-      "emotion": "calm",
-      "energy": "low",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Five numbered registration marks settle below their original tiles. Give the viewer a quiet side-by-side mental comparison.",
-        "drawOrder": [
-          "printed word rail",
-          "numbered registration row"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "pull"
-        ],
-        "when": "Start at order; settle before the reading hold.",
-        "why": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen."
-      },
-      "motion": {
-        "techniques": [
-          "editorial"
-        ],
-        "feel": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "chevronCarry",
-          "motivation": "Carry the object bracket end into the numbered comparison row."
-        },
-        "out": {
-          "type": "lensStretch",
-          "motivation": "Expand around the still-registered sentence to show its new group ownership."
-        }
-      },
-      "sound": {
-        "sfx": [],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "order",
-          "rule": "noun",
-          "visual": "numbered registration row"
-        }
-      ],
-      "wowFactor": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The three syntactic roles are legible beneath the same printed sentence.",
-        "compositionEnd": "Five numbered registration marks settle below their original tiles. Give the viewer a quiet side-by-side mental comparison.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "order"
-            }
-          },
-          {
-            "id": "annotation-13",
-            "type": "shape",
-            "position": {
-              "x": 961,
-              "y": 662
-            },
-            "size": {
-              "width": 1394,
-              "height": 78
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "railApproach",
-            "exit": "railDepart",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201corder\u201d; allow the unchanged words to be reread.",
-            "secondary": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen.",
-            "trigger": {
-              "word": "order"
-            }
-          }
-        ],
-        "sfx": [],
-        "silenceReason": "Pull back to fit the whole comparison; silence here lets the speaker\u2019s claim be checked against the screen."
-      }
-    },
-    {
-      "id": "B014",
-      "concept": "Revise the structure, not the words",
-      "narration": "What changed is which group owns each word.",
-      "emotion": "reflective",
-      "energy": "medium",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
-        "drawOrder": [
-          "printed word rail",
-          "ownership guides"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "static"
-        ],
-        "when": "Start at owns; settle before the reading hold.",
-        "why": "Set the guides down with a shallow deceleration and let their loose tips catch up last."
-      },
-      "motion": {
-        "techniques": [
-          "secondaryMotion"
-        ],
-        "feel": "Set the guides down with a shallow deceleration and let their loose tips catch up last."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "lensStretch",
-          "motivation": "Expand around the still-registered sentence to show its new group ownership."
-        },
-        "out": {
-          "type": "horizonStretch",
-          "motivation": "Stretch across the sentence to align the gloss below the original word groups."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "tick",
-            "word": "owns",
-            "moment": "The ownership guides supplies the audible tick at the cue, never over the spoken consonant."
-          }
-        ],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "owns",
-          "rule": "noun",
-          "visual": "ownership guides"
-        }
-      ],
-      "wowFactor": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The five numbered references remain low-contrast below the three syntax roles.",
-        "compositionEnd": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "owns"
-            }
-          },
-          {
-            "id": "annotation-14",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 600
-            },
-            "size": {
-              "width": 1296,
-              "height": 105
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "softLanding",
-            "exit": "settleUnder",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201cowns\u201d; allow the unchanged words to be reread.",
-            "secondary": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
-            "trigger": {
-              "word": "owns"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "tick",
-            "trigger": {
-              "word": "owns"
-            },
-            "layer": "close tactile foley",
-            "relativeDb": -23,
-            "motionLink": "The ownership guides supplies the audible tick at the cue, never over the spoken consonant."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B015",
-      "concept": "Revise the structure, not the words",
-      "narration": "Read it once more: the older people crew the boats.",
-      "emotion": "triumphant",
-      "energy": "high",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "The older people / crew / the boats appears directly beneath the matching original groups in cobalt and ink.",
-        "drawOrder": [
-          "printed word rail",
-          "aligned paraphrase line"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "push"
-        ],
-        "when": "Start at crew; settle before the reading hold.",
-        "why": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text."
-      },
-      "motion": {
-        "techniques": [
-          "kineticType"
-        ],
-        "feel": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "horizonStretch",
-          "motivation": "Stretch across the sentence to align the gloss below the original word groups."
-        },
-        "out": {
-          "type": "originIris",
-          "motivation": "Open from the middle of the sentence to revisit the earlier boundary."
-        }
-      },
-      "sound": {
-        "sfx": [
-          {
-            "cue": "chime",
-            "word": "crew",
-            "moment": "The aligned paraphrase line supplies the audible chime at the cue, never over the spoken consonant."
-          }
-        ],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "crew",
-          "rule": "noun",
-          "visual": "aligned paraphrase line"
-        }
-      ],
-      "wowFactor": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "The reorganized roles remain above an empty comparison line.",
-        "compositionEnd": "The older people / crew / the boats appears directly beneath the matching original groups in cobalt and ink.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "carry",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "crew"
-            }
-          },
-          {
-            "id": "annotation-15",
-            "type": "label",
-            "position": {
-              "x": 960,
-              "y": 681
-            },
-            "size": {
-              "width": 1380,
-              "height": 96
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "baselineLock",
-            "exit": "baselineLower",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201ccrew\u201d; allow the unchanged words to be reread.",
-            "secondary": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
-            "trigger": {
-              "word": "crew"
-            }
-          }
-        ],
-        "sfx": [
-          {
-            "type": "chime",
-            "trigger": {
-              "word": "crew"
-            },
-            "layer": "close tactile foley",
-            "relativeDb": -23,
-            "motionLink": "The aligned paraphrase line supplies the audible chime at the cue, never over the spoken consonant."
-          }
-        ]
-      }
-    },
-    {
-      "id": "B016",
-      "concept": "Revise the structure, not the words",
-      "narration": "When a sentence stalls, test an earlier boundary before blaming the final word.",
-      "emotion": "reflective",
-      "energy": "low",
-      "signatureMoment": false,
-      "visuals": {
-        "description": "A single short halo fixes attention on the relocated boundary; all text is stable for the last reading hold.",
-        "drawOrder": [
-          "printed word rail",
-          "earlier-boundary beacon"
-        ],
-        "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-        "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
-        "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
-      },
-      "camera": {
-        "moves": [
-          "pull"
-        ],
-        "when": "Start at earlier; settle before the reading hold.",
-        "why": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
-      },
-      "motion": {
-        "techniques": [
-          "editorial"
-        ],
-        "feel": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
-      },
-      "threeD": null,
-      "transitions": {
-        "in": {
-          "type": "originIris",
-          "motivation": "Open from the middle of the sentence to revisit the earlier boundary."
-        },
-        "out": {
-          "type": "cornerDrift",
-          "motivation": "Close away from the highlighted gap only after the final whole-frame reading hold."
-        }
-      },
-      "sound": {
-        "sfx": [],
-        "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
-      },
-      "sync": [
-        {
-          "word": "earlier",
-          "rule": "noun",
-          "visual": "earlier-boundary beacon"
-        }
-      ],
-      "wowFactor": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
-      "complexity": "medium",
-      "status": "verified",
-      "plan": {
-        "compositionStart": "Both readings are separated into a top sample and an aligned gloss.",
-        "compositionEnd": "A single short halo fixes attention on the relocated boundary; all text is stable for the last reading hold.",
-        "elements": [
-          {
-            "id": "word-rail",
-            "type": "text",
-            "position": {
-              "x": 960,
-              "y": 340
-            },
-            "size": {
-              "width": 1440,
-              "height": 150
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "carry",
-            "exit": "paperReturn",
-            "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
-            "motion": "hold",
-            "easing": "settled once printed",
-            "timing": "The word positions do not change during any interpretation.",
-            "secondary": "Only the annotation band changes when the syntax changes.",
-            "trigger": {
-              "word": "earlier"
-            }
-          },
-          {
-            "id": "annotation-16",
-            "type": "shape",
-            "position": {
-              "x": 888,
-              "y": 468
-            },
-            "size": {
-              "width": 92,
-              "height": 105
-            },
-            "layer": 2,
-            "depth": 12,
-            "entrance": "softFocus",
-            "exit": "softenAway",
-            "motion": "hold",
-            "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
-            "easing": "Accelerate into the gesture, then settle with a reading hold.",
-            "timing": "Land the change on \u201cearlier\u201d; allow the unchanged words to be reread.",
-            "secondary": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
-            "trigger": {
-              "word": "earlier"
-            }
-          }
-        ],
-        "sfx": [],
-        "silenceReason": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
-      }
-    }
-  ],
-  "continuity": {
-    "visualLanguage": "The original six-word line stays fixed while a gloss aligns under syntax groups.",
-    "motifs": "The old provisional pin becomes the new evidence; numbers establish unchanged order.",
+ "beats": [
+  {
+   "id": "B009",
+   "concept": "Revise the structure, not the words",
+   "narration": "Back up one word and place the boundary after old.",
+   "emotion": "building",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.",
+    "drawOrder": [
+     "printed word rail",
+     "relocated boundary pin"
+    ],
     "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
-    "onScreen": "Original sentence, settled subject\u2013verb\u2013object labels, aligned gloss, and a faint halo over the new gap.",
-    "handoff": "End only after a clean reread, then close through cornerDrift without introducing a new claim."
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "pan"
+    ],
+    "when": "Start at old; settle before the reading hold.",
+    "why": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement."
+   },
+   "motion": {
+    "techniques": [
+     "arcCarry"
+    ],
+    "feel": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "chevronReturn",
+     "motivation": "The lesson backs up one word on a clear full-size canvas to revise the structure."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "tick",
+      "word": "old",
+      "moment": "The relocated boundary pin supplies the audible tick at the cue, never over the spoken consonant."
+     }
+    ],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "old",
+     "rule": "noun",
+     "visual": "relocated boundary pin"
+    }
+   ],
+   "wowFactor": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The first bracket latch is raised and its pin remains after MAN.",
+    "compositionEnd": "The pin lifts from the old slot, travels back across MAN on a shallow arc, and seats after OLD.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "old"
+      }
+     },
+     {
+      "id": "annotation-9",
+      "type": "shape",
+      "position": {
+       "x": 890,
+       "y": 454
+      },
+      "size": {
+       "width": 52,
+       "height": 234
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "orbitDock",
+      "exit": "orbitRelease",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “old”; allow the unchanged words to be reread.",
+      "secondary": "Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement.",
+      "trigger": {
+       "word": "old"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick",
+      "trigger": {
+       "word": "old"
+      },
+      "layer": "close tactile foley",
+      "relativeDb": -23,
+      "motionLink": "The relocated boundary pin supplies the audible tick at the cue, never over the spoken consonant."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "scene_change",
+    "reason": "The lesson backs up one word on a clear full-size canvas to revise the structure."
+   }
+  },
+  {
+   "id": "B010",
+   "concept": "Revise the structure, not the words",
+   "narration": "The old now means the older people, the subject.",
+   "emotion": "curious",
+   "energy": "medium",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "A cobalt bracket under the first two tiles inks in with SUBJECT at its centre.",
+    "drawOrder": [
+     "printed word rail",
+     "subject bracket"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "push"
+    ],
+    "when": "Start at subject; settle before the reading hold.",
+    "why": "Enter at the new boundary and travel left to reveal exactly which words make up the subject."
+   },
+   "motion": {
+    "techniques": [
+     "drawLive"
+    ],
+    "feel": "Enter at the new boundary and travel left to reveal exactly which words make up the subject."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same word rail stays on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "stroke",
+      "word": "subject",
+      "moment": "The subject bracket supplies the audible stroke at the cue, never over the spoken consonant."
+     }
+    ],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "subject",
+     "rule": "noun",
+     "visual": "subject bracket"
+    }
+   ],
+   "wowFactor": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The reseated boundary pin separates THE OLD from MAN.",
+    "compositionEnd": "A cobalt bracket under the first two tiles inks in with SUBJECT at its centre.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "subject"
+      }
+     },
+     {
+      "id": "annotation-10",
+      "type": "label",
+      "position": {
+       "x": 618,
+       "y": 522
+      },
+      "size": {
+       "width": 525,
+       "height": 105
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "inkRise",
+      "exit": "inkLift",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “subject”; allow the unchanged words to be reread.",
+      "secondary": "Enter at the new boundary and travel left to reveal exactly which words make up the subject.",
+      "trigger": {
+       "word": "subject"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "stroke",
+      "trigger": {
+       "word": "subject"
+      },
+      "layer": "close tactile foley",
+      "relativeDb": -23,
+      "motionLink": "The subject bracket supplies the audible stroke at the cue, never over the spoken consonant."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same word rail stays on screen."
+   }
+  },
+  {
+   "id": "B011",
+   "concept": "Revise the structure, not the words",
+   "narration": "Man is now the verb, meaning to crew.",
+   "emotion": "surprising",
+   "energy": "peak",
+   "signatureMoment": true,
+   "visuals": {
+    "description": "A double-sided role token hinges from NOUN to VERB; CREW sits beneath it as a gloss. The MAN tile does not move.",
+    "drawOrder": [
+     "printed word rail",
+     "double-sided role token"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "zoom"
+    ],
+    "when": "Start at verb; settle before the reading hold.",
+    "why": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn."
+   },
+   "motion": {
+    "techniques": [
+     "morph"
+    ],
+    "feel": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same word rail stays on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "hit",
+      "word": "verb",
+      "moment": "The double-sided role token supplies the audible hit at the cue, never over the spoken consonant."
+     }
+    ],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "verb",
+     "rule": "noun",
+     "visual": "double-sided role token"
+    }
+   ],
+   "wowFactor": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
+   "complexity": "high",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "An old NOUN impression sits faint below MAN beside the solid SUBJECT bracket.",
+    "compositionEnd": "A double-sided role token hinges from NOUN to VERB; CREW sits beneath it as a gloss. The MAN tile does not move.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "verb"
+      }
+     },
+     {
+      "id": "annotation-11",
+      "type": "label",
+      "position": {
+       "x": 1044,
+       "y": 554
+      },
+      "size": {
+       "width": 205,
+       "height": 138
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "foldedDrop",
+      "exit": "foldedFall",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “verb”; allow the unchanged words to be reread.",
+      "secondary": "Crop attention around MAN without cropping adjacent words during the halfway edge-on turn.",
+      "trigger": {
+       "word": "verb"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit",
+      "trigger": {
+       "word": "verb"
+      },
+      "layer": "close tactile foley",
+      "relativeDb": -23,
+      "motionLink": "The double-sided role token supplies the audible hit at the cue, never over the spoken consonant."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same word rail stays on screen."
+   }
+  },
+  {
+   "id": "B012",
+   "concept": "Revise the structure, not the words",
+   "narration": "The boats becomes the object of that verb.",
+   "emotion": "building",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
+    "drawOrder": [
+     "printed word rail",
+     "object bracket"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "pan"
+    ],
+    "when": "Start at object; settle before the reading hold.",
+    "why": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later."
+   },
+   "motion": {
+    "techniques": [
+     "stagger"
+    ],
+    "feel": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same word rail stays on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "tick",
+      "word": "object",
+      "moment": "The object bracket supplies the audible tick at the cue, never over the spoken consonant."
+     }
+    ],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "object",
+     "rule": "noun",
+     "visual": "object bracket"
+    }
+   ],
+   "wowFactor": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "Solid SUBJECT and VERB annotations anchor the left half of the rail.",
+    "compositionEnd": "Two endpoints curve up beneath THE BOATS, join, and present the single OBJECT label to the right of the stationary VERB token.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "object"
+      }
+     },
+     {
+      "id": "annotation-12",
+      "type": "label",
+      "position": {
+       "x": 1378,
+       "y": 522
+      },
+      "size": {
+       "width": 555,
+       "height": 105
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "arcingLift",
+      "exit": "arcAway",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “object”; allow the unchanged words to be reread.",
+      "secondary": "Lead with the edge nearest the verb and allow the far edge to answer a few frames later.",
+      "trigger": {
+       "word": "object"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick",
+      "trigger": {
+       "word": "object"
+      },
+      "layer": "close tactile foley",
+      "relativeDb": -23,
+      "motionLink": "The object bracket supplies the audible tick at the cue, never over the spoken consonant."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same word rail stays on screen."
+   }
+  },
+  {
+   "id": "B013",
+   "concept": "Revise the structure, not the words",
+   "narration": "Notice that the spoken order hasn't changed at all.",
+   "emotion": "calm",
+   "energy": "low",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Five numbered registration marks settle below their original tiles. Give the viewer a quiet side-by-side mental comparison.",
+    "drawOrder": [
+     "printed word rail",
+     "numbered registration row"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "pull"
+    ],
+    "when": "Start at order; settle before the reading hold.",
+    "why": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+   },
+   "motion": {
+    "techniques": [
+     "editorial"
+    ],
+    "feel": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same word rail stays on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "order",
+     "rule": "noun",
+     "visual": "numbered registration row"
+    }
+   ],
+   "wowFactor": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The three syntactic roles are legible beneath the same printed sentence.",
+    "compositionEnd": "Five numbered registration marks settle below their original tiles. Give the viewer a quiet side-by-side mental comparison.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "order"
+      }
+     },
+     {
+      "id": "annotation-13",
+      "type": "shape",
+      "position": {
+       "x": 961,
+       "y": 662
+      },
+      "size": {
+       "width": 1394,
+       "height": 78
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "railApproach",
+      "exit": "railDepart",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “order”; allow the unchanged words to be reread.",
+      "secondary": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen.",
+      "trigger": {
+       "word": "order"
+      }
+     }
+    ],
+    "sfx": [],
+    "silenceReason": "Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen."
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same word rail stays on screen."
+   }
+  },
+  {
+   "id": "B014",
+   "concept": "Revise the structure, not the words",
+   "narration": "What changed is which group owns each word.",
+   "emotion": "reflective",
+   "energy": "medium",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
+    "drawOrder": [
+     "printed word rail",
+     "ownership guides"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "static"
+    ],
+    "when": "Start at owns; settle before the reading hold.",
+    "why": "Set the guides down with a shallow deceleration and let their loose tips catch up last."
+   },
+   "motion": {
+    "techniques": [
+     "secondaryMotion"
+    ],
+    "feel": "Set the guides down with a shallow deceleration and let their loose tips catch up last."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same word rail stays on screen."
+    },
+    "out": {
+     "type": "none",
+     "motivation": "The next beat continues on the same screen, so no transition fires."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "tick",
+      "word": "owns",
+      "moment": "The ownership guides supplies the audible tick at the cue, never over the spoken consonant."
+     }
+    ],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "owns",
+     "rule": "noun",
+     "visual": "ownership guides"
+    }
+   ],
+   "wowFactor": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The five numbered references remain low-contrast below the three syntax roles.",
+    "compositionEnd": "Short separators connect each bracket to the tiles it governs; retain a small gap so none cross printed letters.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "owns"
+      }
+     },
+     {
+      "id": "annotation-14",
+      "type": "shape",
+      "position": {
+       "x": 960,
+       "y": 600
+      },
+      "size": {
+       "width": 1296,
+       "height": 105
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "softLanding",
+      "exit": "settleUnder",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “owns”; allow the unchanged words to be reread.",
+      "secondary": "Set the guides down with a shallow deceleration and let their loose tips catch up last.",
+      "trigger": {
+       "word": "owns"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick",
+      "trigger": {
+       "word": "owns"
+      },
+      "layer": "close tactile foley",
+      "relativeDb": -23,
+      "motionLink": "The ownership guides supplies the audible tick at the cue, never over the spoken consonant."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same word rail stays on screen."
+   }
+  },
+  {
+   "id": "B015",
+   "concept": "Revise the structure, not the words",
+   "narration": "Read it once more: the older people crew the boats.",
+   "emotion": "triumphant",
+   "energy": "high",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "The older people / crew / the boats appears directly beneath the matching original groups in cobalt and ink.",
+    "drawOrder": [
+     "printed word rail",
+     "aligned paraphrase line"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "push"
+    ],
+    "when": "Start at crew; settle before the reading hold.",
+    "why": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text."
+   },
+   "motion": {
+    "techniques": [
+     "kineticType"
+    ],
+    "feel": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "none",
+     "motivation": "Continues without a transition: The same word rail stays on screen."
+    },
+    "out": {
+     "type": "cornerDrift",
+     "motivation": "The closing test of an earlier boundary is titled on a new stage with the rail re-framed."
+    }
+   },
+   "sound": {
+    "sfx": [
+     {
+      "cue": "chime",
+      "word": "crew",
+      "moment": "The aligned paraphrase line supplies the audible chime at the cue, never over the spoken consonant."
+     }
+    ],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "crew",
+     "rule": "noun",
+     "visual": "aligned paraphrase line"
+    }
+   ],
+   "wowFactor": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "The reorganized roles remain above an empty comparison line.",
+    "compositionEnd": "The older people / crew / the boats appears directly beneath the matching original groups in cobalt and ink.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "carry",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "crew"
+      }
+     },
+     {
+      "id": "annotation-15",
+      "type": "label",
+      "position": {
+       "x": 960,
+       "y": 681
+      },
+      "size": {
+       "width": 1380,
+       "height": 96
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "baselineLock",
+      "exit": "baselineLower",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “crew”; allow the unchanged words to be reread.",
+      "secondary": "Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text.",
+      "trigger": {
+       "word": "crew"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "type": "chime",
+      "trigger": {
+       "word": "crew"
+      },
+      "layer": "close tactile foley",
+      "relativeDb": -23,
+      "motionLink": "The aligned paraphrase line supplies the audible chime at the cue, never over the spoken consonant."
+     }
+    ]
+   },
+   "boundary": {
+    "type": "continuation",
+    "carries": "The same word rail stays on screen."
+   }
+  },
+  {
+   "id": "B016",
+   "concept": "Revise the structure, not the words",
+   "narration": "When a sentence stalls, test an earlier boundary before blaming the final word.",
+   "emotion": "reflective",
+   "energy": "low",
+   "signatureMoment": false,
+   "visuals": {
+    "description": "A single short halo fixes attention on the relocated boundary; all text is stable for the last reading hold.",
+    "drawOrder": [
+     "printed word rail",
+     "earlier-boundary beacon"
+    ],
+    "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+    "sizes": "Word tile lettering at least 56 px; annotations at least 42 px; no drawing below y=810.",
+    "readabilityNote": "Keep the five word tiles on the same baseline and clear of the subtitle area."
+   },
+   "camera": {
+    "moves": [
+     "pull"
+    ],
+    "when": "Start at earlier; settle before the reading hold.",
+    "why": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
+   },
+   "motion": {
+    "techniques": [
+     "editorial"
+    ],
+    "feel": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
+   },
+   "threeD": null,
+   "transitions": {
+    "in": {
+     "type": "cornerDrift",
+     "motivation": "The closing test of an earlier boundary is titled on a new stage with the rail re-framed."
+    },
+    "out": {
+     "type": "cornerDrift",
+     "motivation": "Close away from the highlighted gap only after the final whole-frame reading hold."
+    }
+   },
+   "sound": {
+    "sfx": [],
+    "music": "Restore the bed after the pin seats; lift under the paraphrase and drop for the final hold."
+   },
+   "sync": [
+    {
+     "word": "earlier",
+     "rule": "noun",
+     "visual": "earlier-boundary beacon"
+    }
+   ],
+   "wowFactor": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
+   "complexity": "medium",
+   "status": "verified",
+   "plan": {
+    "compositionStart": "Both readings are separated into a top sample and an aligned gloss.",
+    "compositionEnd": "A single short halo fixes attention on the relocated boundary; all text is stable for the last reading hold.",
+    "elements": [
+     {
+      "id": "word-rail",
+      "type": "text",
+      "position": {
+       "x": 960,
+       "y": 340
+      },
+      "size": {
+       "width": 1440,
+       "height": 150
+      },
+      "layer": 1,
+      "depth": 0,
+      "entrance": "carry",
+      "exit": "paperReturn",
+      "exitTiming": "Preserve the rail through every reasoning boundary and clear it after the last reading hold.",
+      "motion": "hold",
+      "easing": "settled once printed",
+      "timing": "The word positions do not change during any interpretation.",
+      "secondary": "Only the annotation band changes when the syntax changes.",
+      "trigger": {
+       "word": "earlier"
+      }
+     },
+     {
+      "id": "annotation-16",
+      "type": "shape",
+      "position": {
+       "x": 888,
+       "y": 468
+      },
+      "size": {
+       "width": 92,
+       "height": 105
+      },
+      "layer": 2,
+      "depth": 12,
+      "entrance": "softFocus",
+      "exit": "softenAway",
+      "motion": "hold",
+      "exitTiming": "Clear the moving accent at the selected outgoing transition; carry its settled registration when the next frame needs it.",
+      "easing": "Accelerate into the gesture, then settle with a reading hold.",
+      "timing": "Land the change on “earlier”; allow the unchanged words to be reread.",
+      "secondary": "Leave both lines visible and land the final method in silence: revisit the earlier choice.",
+      "trigger": {
+       "word": "earlier"
+      }
+     }
+    ],
+    "sfx": [],
+    "silenceReason": "Leave both lines visible and land the final method in silence: revisit the earlier choice."
+   },
+   "boundary": {
+    "type": "scene_change",
+    "reason": "The closing test of an earlier boundary is titled on a new stage with the rail re-framed."
+   }
   }
+ ],
+ "continuity": {
+  "visualLanguage": "The original six-word line stays fixed while a gloss aligns under syntax groups.",
+  "motifs": "The old provisional pin becomes the new evidence; numbers establish unchanged order.",
+  "palette": "Cream paper, dark ink words, cobalt confirmed structure and terracotta predicted or revised boundaries.",
+  "onScreen": "Original sentence, settled subject–verb–object labels, aligned gloss, and a faint halo over the new gap.",
+  "handoff": "End only after a clean reread, then close through cornerDrift without introducing a new claim."
+ }
 }

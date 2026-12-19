@@ -18,7 +18,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening.
 
-**In / out:** originIris → shutterSplit.
+**Boundary:** scene_change. Opening: the lesson’s first canvas arrives from the fold axis. Transition in: originIris; out: none.
 
 **Sound:** stroke at “fold,” 20 dB under voice.
 
@@ -30,7 +30,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target. Rotate the left half about its vertical hinge toward the fixed right half.
 
-**In / out:** shutterSplit → lensStretch.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** paper at “turns,” 20 dB under voice.
 
@@ -42,7 +42,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Hold the landing long enough for a young viewer to see the two rings become one.
 
-**In / out:** lensStretch → focusPin.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** hit at “lands,” 20 dB under voice.
 
@@ -54,7 +54,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal.
 
-**In / out:** focusPin → slashForward.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** tick at “edge,” 20 dB under voice.
 
@@ -66,7 +66,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks.
 
-**In / out:** slashForward → floorRise.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** tick at “corners,” 20 dB under voice.
 
@@ -78,7 +78,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view. Open the folded left half around the same crease until both wings share a plane.
 
-**In / out:** floorRise → ledgerSplit.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** paper at “Unfold,” 20 dB under voice.
 
@@ -90,7 +90,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape.
 
-**In / out:** ledgerSplit → graphOrigin.
+**Boundary:** continuation. The same blue kite and its crease stay on screen. No transition (in: none, out: diamondBloom).
 
 **Sound:** stroke at “equally,” 20 dB under voice.
 
@@ -102,7 +102,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite.
 
-**In / out:** graphOrigin → cornerDrift.
+**Boundary:** scene_change. The test resolves into a named idea: a new staged canvas with a title, so the kite is re-framed rather than continued. Transition in: diamondBloom; out: slashForward.
 
 **Sound:** Let the definition land without adding a second impact.
 
@@ -132,7 +132,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** The old outline and new paper shape stay aligned around the crease while the new example takes over.
 
-**In / out:** cornerDrift → marginSweep.
+**Boundary:** scene_change. A different notched kite replaces the first: a new test subject on a new sheet of paper. Transition in: slashForward; out: none.
 
 **Sound:** paper at “second,” 21 dB under voice.
 
@@ -144,7 +144,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation.
 
-**In / out:** marginSweep → diamondBloom.
+**Boundary:** continuation. The same notched kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** tick at “tips,” 21 dB under voice.
 
@@ -156,7 +156,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional. Ease the move to a hold ten degrees before contact with the fixed wing.
 
-**In / out:** diamondBloom → gutterOpen.
+**Boundary:** continuation. The same notched kite and its crease stay on screen. No transition (in: none, out: shutterSplit).
 
 **Sound:** Remove competing sound so the eye and voice can inspect the evidence.
 
@@ -168,7 +168,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Follow the already visible paper edge into the notch instead of jumping to an unconnected callout.
 
-**In / out:** gutterOpen → slashBack.
+**Boundary:** scene_change. The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption. Transition in: shutterSplit; out: ledgerSplit.
 
 **Sound:** paper at “notch,” 21 dB under voice.
 
@@ -180,7 +180,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** A steady comparison answers the tempting question of whether the notch simply moved out of view.
 
-**In / out:** slashBack → ledgerSplit.
+**Boundary:** scene_change. Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas. Transition in: ledgerSplit; out: none.
 
 **Sound:** stroke at “distance,” 21 dB under voice.
 
@@ -192,7 +192,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** Let only the unmatched patch catch the warm highlight, not the entire wing. Close the hinged wing onto the fixed one so the unmatched triangle remains exposed.
 
-**In / out:** ledgerSplit → focusPin.
+**Boundary:** continuation. The same notched kite and its distance guides stay on screen. No transition (in: none, out: none).
 
 **Sound:** hit at “patch,” 21 dB under voice.
 
@@ -204,7 +204,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text.
 
-**In / out:** focusPin → horizonStretch.
+**Boundary:** continuation. The same notched kite and its distance guides stay on screen. No transition (in: none, out: horizonStretch).
 
 **Sound:** Remove competing sound so the eye and voice can inspect the evidence.
 
@@ -216,7 +216,7 @@ Plan the best teaching sequence first, with no regard for difficulty.
 
 **Motion:** The pullback turns one comparison into a reusable check: trace the whole folded edge.
 
-**In / out:** horizonStretch → fade.
+**Boundary:** scene_change. The two kites finally share one canvas for the verdict: a genuinely new composition. Transition in: horizonStretch; out: fade.
 
 **Sound:** Remove competing sound so the eye and voice can inspect the evidence.
 

@@ -11,13 +11,13 @@
   "sources": [
     {
       "id": "chunk-01",
-      "mdSha256": "7c89dbd349271d1f85aedafb61178c734bac1d3483c522e8b6ac54616089b1bb",
-      "jsonSha256": "1701bcec182eb92baedcaac89a16df5238245fd62b9aa10d720488e00059e07b"
+      "mdSha256": "e4a0c56edf737e1915bd42fb0db66584d4c42365c7332829d203dfbee667f616",
+      "jsonSha256": "271e8d9c245922992ac211c496fdfa12eb337d58cb03d7203fbe6faf46a0dd48"
     },
     {
       "id": "chunk-02",
-      "mdSha256": "46ba8a16adf7f320542f914206f1504e63120d0de12e6ff3f37558ce50692f37",
-      "jsonSha256": "7842051945f62f2d319023bcb51ebef9e2e97bb547af7568e33d43196d07dfa7"
+      "mdSha256": "4967d86cb8744a11c0cc0ef90e41580bcb40051365b0a58ad84da7ba3e16406f",
+      "jsonSha256": "20104f7506525eb389dc7420c82590eccea2510d48d96ca5a05014c82b4f5181"
     }
   ],
   "beats": [
@@ -56,11 +56,11 @@
       "transitions": {
         "in": {
           "type": "originIris",
-          "motivation": "Start the center axis composition from the anchor of the preceding image."
+          "motivation": "Opening: the lesson’s first canvas arrives from the fold axis."
         },
         "out": {
-          "type": "shutterSplit",
-          "motivation": "Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -147,6 +147,10 @@
             "motionLink": "Treat crease guide as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Opening: the lesson’s first canvas arrives from the fold axis."
       }
     },
     {
@@ -189,12 +193,12 @@
       },
       "transitions": {
         "in": {
-          "type": "shutterSplit",
-          "motivation": "Start the hinge center composition from the anchor of the preceding image."
+          "type": "none",
+          "motivation": "Continues without a transition: The same blue kite and its crease stay on screen."
         },
         "out": {
-          "type": "lensStretch",
-          "motivation": "Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -281,6 +285,10 @@
             "motionLink": "Treat hinged blue wing as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same blue kite and its crease stay on screen."
       }
     },
     {
@@ -317,12 +325,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "lensStretch",
-          "motivation": "Start the outer tip composition from the anchor of the preceding image."
+          "type": "none",
+          "motivation": "Continues without a transition: The same blue kite and its crease stay on screen."
         },
         "out": {
-          "type": "focusPin",
-          "motivation": "Hold the landing long enough for a young viewer to see the two rings become one."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -409,6 +417,10 @@
             "motionLink": "Treat tip registration rings as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same blue kite and its crease stay on screen."
       }
     },
     {
@@ -445,12 +457,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "focusPin",
-          "motivation": "Start the upper edge composition from the anchor of the preceding image."
+          "type": "none",
+          "motivation": "Continues without a transition: The same blue kite and its crease stay on screen."
         },
         "out": {
-          "type": "slashForward",
-          "motivation": "Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -537,6 +549,10 @@
             "motionLink": "Treat matching edge trace as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same blue kite and its crease stay on screen."
       }
     },
     {
@@ -573,12 +589,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "slashForward",
-          "motivation": "Start the lower corners composition from the anchor of the preceding image."
+          "type": "none",
+          "motivation": "Continues without a transition: The same blue kite and its crease stay on screen."
         },
         "out": {
-          "type": "floorRise",
-          "motivation": "Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -665,6 +681,10 @@
             "motionLink": "Treat lower corner registrations as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same blue kite and its crease stay on screen."
       }
     },
     {
@@ -707,12 +727,12 @@
       },
       "transitions": {
         "in": {
-          "type": "floorRise",
-          "motivation": "Start the full plane composition from the anchor of the preceding image."
+          "type": "none",
+          "motivation": "Continues without a transition: The same blue kite and its crease stay on screen."
         },
         "out": {
-          "type": "ledgerSplit",
-          "motivation": "Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -799,6 +819,10 @@
             "motionLink": "Treat flat wing planes as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same blue kite and its crease stay on screen."
       }
     },
     {
@@ -835,12 +859,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "ledgerSplit",
-          "motivation": "Start the midline measuring pair composition from the anchor of the preceding image."
+          "type": "none",
+          "motivation": "Continues without a transition: The same blue kite and its crease stay on screen."
         },
         "out": {
-          "type": "graphOrigin",
-          "motivation": "Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape."
+          "type": "diamondBloom",
+          "motivation": "The test resolves into a named idea: a new staged canvas with a title, so the kite is re-framed rather than continued."
         }
       },
       "sound": {
@@ -927,6 +951,10 @@
             "motionLink": "Treat distance guides and points as the sound source."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same blue kite and its crease stay on screen."
       }
     },
     {
@@ -963,12 +991,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "graphOrigin",
-          "motivation": "Start the whole kite composition from the anchor of the preceding image."
+          "type": "diamondBloom",
+          "motivation": "The test resolves into a named idea: a new staged canvas with a title, so the kite is re-framed rather than continued."
         },
         "out": {
-          "type": "cornerDrift",
-          "motivation": "Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite."
+          "type": "slashForward",
+          "motivation": "A different notched kite replaces the first: a new test subject on a new sheet of paper."
         }
       },
       "sound": {
@@ -1040,6 +1068,10 @@
         ],
         "sfx": [],
         "silenceReason": "Let the definition land without adding a second impact."
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The test resolves into a named idea: a new staged canvas with a title, so the kite is re-framed rather than continued."
       }
     },
     {
@@ -1076,12 +1108,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "cornerDrift",
-          "motivation": "Preserve the geometry of the preceding view as replacement wing becomes readable."
+          "type": "slashForward",
+          "motivation": "A different notched kite replaces the first: a new test subject on a new sheet of paper."
         },
         "out": {
-          "type": "marginSweep",
-          "motivation": "The old outline and new paper shape stay aligned around the crease while the new example takes over."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1168,6 +1200,10 @@
             "motionLink": "Sound reads as contact from replacement wing."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "A different notched kite replaces the first: a new test subject on a new sheet of paper."
       }
     },
     {
@@ -1204,12 +1240,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "marginSweep",
-          "motivation": "Preserve the geometry of the preceding view as two registration rings becomes readable."
+          "type": "none",
+          "motivation": "Continues without a transition: The same notched kite and its crease stay on screen."
         },
         "out": {
-          "type": "diamondBloom",
-          "motivation": "Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1296,6 +1332,10 @@
             "motionLink": "Sound reads as contact from two registration rings."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same notched kite and its crease stay on screen."
       }
     },
     {
@@ -1338,12 +1378,12 @@
       },
       "transitions": {
         "in": {
-          "type": "diamondBloom",
-          "motivation": "Preserve the geometry of the preceding view as pre-contact hinge pose becomes readable."
+          "type": "none",
+          "motivation": "Continues without a transition: The same notched kite and its crease stay on screen."
         },
         "out": {
-          "type": "gutterOpen",
-          "motivation": "Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional."
+          "type": "shutterSplit",
+          "motivation": "The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption."
         }
       },
       "sound": {
@@ -1415,6 +1455,10 @@
         ],
         "sfx": [],
         "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same notched kite and its crease stay on screen."
       }
     },
     {
@@ -1451,12 +1495,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "gutterOpen",
-          "motivation": "Preserve the geometry of the preceding view as triangular notch tracer becomes readable."
+          "type": "shutterSplit",
+          "motivation": "The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption."
         },
         "out": {
-          "type": "slashBack",
-          "motivation": "Follow the already visible paper edge into the notch instead of jumping to an unconnected callout."
+          "type": "ledgerSplit",
+          "motivation": "Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas."
         }
       },
       "sound": {
@@ -1543,6 +1587,10 @@
             "motionLink": "Sound reads as contact from triangular notch tracer."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption."
       }
     },
     {
@@ -1579,12 +1627,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "slashBack",
-          "motivation": "Preserve the geometry of the preceding view as paired distance guides becomes readable."
+          "type": "ledgerSplit",
+          "motivation": "Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas."
         },
         "out": {
-          "type": "ledgerSplit",
-          "motivation": "A steady comparison answers the tempting question of whether the notch simply moved out of view."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1671,6 +1719,10 @@
             "motionLink": "Sound reads as contact from paired distance guides."
           }
         ]
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas."
       }
     },
     {
@@ -1713,12 +1765,12 @@
       },
       "transitions": {
         "in": {
-          "type": "ledgerSplit",
-          "motivation": "Preserve the geometry of the preceding view as exposed paper triangle becomes readable."
+          "type": "none",
+          "motivation": "Continues without a transition: The same notched kite and its distance guides stay on screen."
         },
         "out": {
-          "type": "focusPin",
-          "motivation": "Let only the unmatched patch catch the warm highlight, not the entire wing."
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
         }
       },
       "sound": {
@@ -1805,6 +1857,10 @@
             "motionLink": "Sound reads as contact from exposed paper triangle."
           }
         ]
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same notched kite and its distance guides stay on screen."
       }
     },
     {
@@ -1841,12 +1897,12 @@
       "threeD": null,
       "transitions": {
         "in": {
-          "type": "focusPin",
-          "motivation": "Preserve the geometry of the preceding view as verdict and highlighted region becomes readable."
+          "type": "none",
+          "motivation": "Continues without a transition: The same notched kite and its distance guides stay on screen."
         },
         "out": {
           "type": "horizonStretch",
-          "motivation": "The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text."
+          "motivation": "The two kites finally share one canvas for the verdict: a genuinely new composition."
         }
       },
       "sound": {
@@ -1918,6 +1974,10 @@
         ],
         "sfx": [],
         "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The same notched kite and its distance guides stay on screen."
       }
     },
     {
@@ -1955,7 +2015,7 @@
       "transitions": {
         "in": {
           "type": "horizonStretch",
-          "motivation": "Preserve the geometry of the preceding view as two labeled kite silhouettes becomes readable."
+          "motivation": "The two kites finally share one canvas for the verdict: a genuinely new composition."
         },
         "out": {
           "type": "fade",
@@ -2031,6 +2091,10 @@
         ],
         "sfx": [],
         "silenceReason": "Remove competing sound so the eye and voice can inspect the evidence."
+      },
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The two kites finally share one canvas for the verdict: a genuinely new composition."
       }
     }
   ]

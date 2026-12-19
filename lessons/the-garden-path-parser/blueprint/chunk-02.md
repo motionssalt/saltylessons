@@ -10,7 +10,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** pan on *old*. Follow the pin left while the five printed tiles remain unaltered; this is revision, not rearrangement. orbitDock → orbitRelease.
 
-**Boundary:** floorRise. Rise from the relocated pin into the subject bracket underneath the first pair.
+**Boundary:** scene_change. The lesson backs up one word on a clear full-size canvas to revise the structure. Transition in: chevronReturn; out: none.
 
 **Sound:** tick at −23 dB relative to voice on “old”.
 
@@ -22,7 +22,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** push on *subject*. Enter at the new boundary and travel left to reveal exactly which words make up the subject. inkRise → inkLift.
 
-**Boundary:** shutterSplit. Open on both sides of MAN so the new role flips in its original slot.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** stroke at −23 dB relative to voice on “subject”.
 
@@ -34,7 +34,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** zoom on *verb*. Crop attention around MAN without cropping adjacent words during the halfway edge-on turn. foldedDrop → foldedFall.
 
-**Boundary:** diamondBloom. Expand from the role token out to the two words now governed by the verb.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** hit at −23 dB relative to voice on “verb”.
 
@@ -46,7 +46,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** pan on *object*. Lead with the edge nearest the verb and allow the far edge to answer a few frames later. arcingLift → arcAway.
 
-**Boundary:** chevronCarry. Carry the object bracket end into the numbered comparison row.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** tick at −23 dB relative to voice on “object”.
 
@@ -58,7 +58,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** pull on *order*. Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen. railApproach → railDepart.
 
-**Boundary:** lensStretch. Expand around the still-registered sentence to show its new group ownership.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** Pull back to fit the whole comparison; silence here lets the speaker’s claim be checked against the screen.
 
@@ -70,7 +70,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** static on *owns*. Set the guides down with a shallow deceleration and let their loose tips catch up last. softLanding → settleUnder.
 
-**Boundary:** horizonStretch. Stretch across the sentence to align the gloss below the original word groups.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: none).
 
 **Sound:** tick at −23 dB relative to voice on “owns”.
 
@@ -82,7 +82,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** push on *crew*. Bring the paraphrase up on the same baseline; the semantic payoff is the alignment, not bouncing text. baselineLock → baselineLower.
 
-**Boundary:** originIris. Open from the middle of the sentence to revisit the earlier boundary.
+**Boundary:** continuation. The same word rail stays on screen. No transition (in: none, out: cornerDrift).
 
 **Sound:** chime at −23 dB relative to voice on “crew”.
 
@@ -94,7 +94,7 @@ A visible switch point resolves the ambiguity and transfers the method.
 
 **Choreography:** pull on *earlier*. Leave both lines visible and land the final method in silence: revisit the earlier choice. softFocus → softenAway.
 
-**Boundary:** cornerDrift. Close away from the highlighted gap only after the final whole-frame reading hold.
+**Boundary:** scene_change. The closing test of an earlier boundary is titled on a new stage with the rail re-framed. Transition in: cornerDrift; out: cornerDrift.
 
 **Sound:** Leave both lines visible and land the final method in silence: revisit the earlier choice.
 

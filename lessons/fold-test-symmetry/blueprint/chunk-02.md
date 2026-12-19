@@ -10,7 +10,7 @@
 
 **Motion:** The old outline and new paper shape stay aligned around the crease while the new example takes over.
 
-**In / out:** cornerDrift → marginSweep.
+**Boundary:** scene_change. A different notched kite replaces the first: a new test subject on a new sheet of paper. Transition in: slashForward; out: none.
 
 **Sound:** paper at “second,” 21 dB under voice.
 
@@ -22,7 +22,7 @@
 
 **Motion:** Use the exact previous ring positions to offer the same tempting evidence but withhold the confirmation.
 
-**In / out:** marginSweep → diamondBloom.
+**Boundary:** continuation. The same notched kite and its crease stay on screen. No transition (in: none, out: none).
 
 **Sound:** tick at “tips,” 21 dB under voice.
 
@@ -34,7 +34,7 @@
 
 **Motion:** Pause the hinge and keep its supported shadow alive for a fraction of a second so the freeze is intentional. Ease the move to a hold ten degrees before contact with the fixed wing.
 
-**In / out:** diamondBloom → gutterOpen.
+**Boundary:** continuation. The same notched kite and its crease stay on screen. No transition (in: none, out: shutterSplit).
 
 **Sound:** Remove competing sound so the eye and voice can inspect the evidence.
 
@@ -46,7 +46,7 @@
 
 **Motion:** Follow the already visible paper edge into the notch instead of jumping to an unconnected callout.
 
-**In / out:** gutterOpen → slashBack.
+**Boundary:** scene_change. The notch gets its own titled stage, so the kite is re-framed smaller beneath a kinetic caption. Transition in: shutterSplit; out: ledgerSplit.
 
 **Sound:** paper at “notch,” 21 dB under voice.
 
@@ -58,7 +58,7 @@
 
 **Motion:** A steady comparison answers the tempting question of whether the notch simply moved out of view.
 
-**In / out:** slashBack → ledgerSplit.
+**Boundary:** scene_change. Back from the notch title to the full-size working view: the matching-distance check starts on a clear canvas. Transition in: ledgerSplit; out: none.
 
 **Sound:** stroke at “distance,” 21 dB under voice.
 
@@ -70,7 +70,7 @@
 
 **Motion:** Let only the unmatched patch catch the warm highlight, not the entire wing. Close the hinged wing onto the fixed one so the unmatched triangle remains exposed.
 
-**In / out:** ledgerSplit → focusPin.
+**Boundary:** continuation. The same notched kite and its distance guides stay on screen. No transition (in: none, out: none).
 
 **Sound:** hit at “patch,” 21 dB under voice.
 
@@ -82,7 +82,7 @@
 
 **Motion:** The evidence outlives the animation; use the focus shift to direct the eye rather than moving the verdict text.
 
-**In / out:** focusPin → horizonStretch.
+**Boundary:** continuation. The same notched kite and its distance guides stay on screen. No transition (in: none, out: horizonStretch).
 
 **Sound:** Remove competing sound so the eye and voice can inspect the evidence.
 
@@ -94,7 +94,7 @@
 
 **Motion:** The pullback turns one comparison into a reusable check: trace the whole folded edge.
 
-**In / out:** horizonStretch → fade.
+**Boundary:** scene_change. The two kites finally share one canvas for the verdict: a genuinely new composition. Transition in: horizonStretch; out: fade.
 
 **Sound:** Remove competing sound so the eye and voice can inspect the evidence.
 
