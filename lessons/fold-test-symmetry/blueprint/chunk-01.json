@@ -1,0 +1,1028 @@
+{
+  "beats": [
+    {
+      "id": "B001",
+      "concept": "A mirror makes a match",
+      "narration": "Put an imaginary fold down the middle of this paper kite.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A ruler-straight crease builds from both tips to the center; the wings wait.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "crease guide"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Lead gently into fold, then hold after the gesture.",
+        "why": "Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive"
+        ],
+        "feel": "Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "originIris",
+          "motivation": "Start the center axis composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "shutterSplit",
+          "motivation": "Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "fold",
+            "moment": "Underline the change at fold, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "fold",
+          "rule": "noun",
+          "visual": "Bring in the crease guide by the cue."
+        }
+      ],
+      "wowFactor": "Let the expanding opening land on the fold axis, then hand off to the horizontal shutter split as a hinge opening.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The bold cobalt kite sits across the middle, with a blank crease track.",
+        "compositionEnd": "A ruler-straight crease builds from both tips to the center; the wings wait.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "fold"
+            }
+          },
+          {
+            "id": "detail-1",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 430
+            },
+            "size": {
+              "width": 24,
+              "height": 552
+            },
+            "layer": 2,
+            "depth": 15,
+            "entrance": "inkRise",
+            "exit": "inkLift",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "smooth cubic",
+            "timing": "Launch on fold; hold after the visible outcome.",
+            "secondary": "The paper grain remains steady against the registration cue.",
+            "trigger": {
+              "word": "fold"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "fold"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat crease guide as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B002",
+      "concept": "A mirror makes a match",
+      "narration": "Watch the blue wing travel as the paper turns.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The blue half advances through real depth; its shadow stays anchored to the crease.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "hinged blue wing"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "orbit"
+        ],
+        "when": "Lead gently into turns, then hold after the gesture.",
+        "why": "Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry"
+        ],
+        "feel": "Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target."
+      },
+      "threeD": {
+        "object": "Paper kite with a pinned central crease",
+        "material": "Matte cobalt card and lightweight paper shadow",
+        "action": "Rotate the left half about its vertical hinge toward the fixed right half.",
+        "angle": "Begin with a 20-degree oblique view so the wing never reads as shrinking flat.",
+        "why3dBeats2d": "An actual hinge and its moving shadow distinguish folding a plane from resizing a flat silhouette."
+      },
+      "transitions": {
+        "in": {
+          "type": "shutterSplit",
+          "motivation": "Start the hinge center composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "lensStretch",
+          "motivation": "Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "turns",
+            "moment": "Underline the change at turns, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "turns",
+          "rule": "noun",
+          "visual": "Bring in the hinged blue wing by the cue."
+        }
+      ],
+      "wowFactor": "Make the half look like a plane rotating around the crease, not a scale animation; lens the viewer into the landing target.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The static right wing pins the center; a ghost outline shows its target.",
+        "compositionEnd": "The blue half advances through real depth; its shadow stays anchored to the crease.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "turns"
+            }
+          },
+          {
+            "id": "detail-2",
+            "type": "3d",
+            "position": {
+              "x": 890,
+              "y": 420
+            },
+            "size": {
+              "width": 390,
+              "height": 550
+            },
+            "layer": 2,
+            "depth": 75,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "slow hinge start, clean stop",
+            "timing": "Launch on turns; hold after the visible outcome.",
+            "secondary": "The contact shadow lags to sell depth.",
+            "trigger": {
+              "word": "turns"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "turns"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat hinged blue wing as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B003",
+      "concept": "A mirror makes a match",
+      "narration": "The tip lands exactly on the other tip.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "Hold the landing long enough for a young viewer to see the two rings become one.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "tip registration rings"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "Lead gently into lands, then hold after the gesture."
+      },
+      "motion": {
+        "techniques": [
+          "impactShake"
+        ]
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "lensStretch",
+          "motivation": "Start the outer tip composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "focusPin"
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "The two tips occupy different screen positions but approach one marked landing point.",
+            "word": "lands",
+            "moment": "Underline the change at lands, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "lands",
+          "rule": "noun",
+          "visual": "Bring in the tip registration rings by the cue."
+        }
+      ],
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The tips touch and lock; two registration rings coincide and become one.",
+        "compositionEnd": "Hold the landing long enough for a young viewer to see the two rings become one.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "lands"
+            }
+          },
+          {
+            "id": "detail-3",
+            "type": "shape",
+            "position": {
+              "x": 1315,
+              "y": 425
+            },
+            "size": {
+              "width": 110,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 15,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "smooth cubic",
+            "timing": "Launch on lands; hold after the visible outcome.",
+            "secondary": "The paper grain remains steady against the registration cue.",
+            "trigger": {
+              "word": "lands"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "The two tips occupy different screen positions but approach one marked landing point.",
+            "trigger": {
+              "word": "lands"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat tip registration rings as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B004",
+      "concept": "A mirror makes a match",
+      "narration": "Now check the upper edge, not just the tip.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "A warm trace sweeps upward along the joined edge and stops at the crease.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "matching edge trace"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "Lead gently into edge, then hold after the gesture.",
+        "why": "Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal."
+      },
+      "motion": {
+        "techniques": [
+          "secondaryMotion"
+        ],
+        "feel": "Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "focusPin",
+          "motivation": "Start the upper edge composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "slashForward",
+          "motivation": "Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "edge",
+            "moment": "Underline the change at edge, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "edge",
+          "rule": "noun",
+          "visual": "Bring in the matching edge trace by the cue."
+        }
+      ],
+      "wowFactor": "Shift attention from a dot to the continuous matching edge; carry its slope into the diagonal reveal.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The tip stamp dims while the overlapping upper edge remains visible.",
+        "compositionEnd": "A warm trace sweeps upward along the joined edge and stops at the crease.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "edge"
+            }
+          },
+          {
+            "id": "detail-4",
+            "type": "shape",
+            "position": {
+              "x": 1090,
+              "y": 280
+            },
+            "size": {
+              "width": 330,
+              "height": 130
+            },
+            "layer": 2,
+            "depth": 15,
+            "entrance": "railApproach",
+            "exit": "railDepart",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "smooth cubic",
+            "timing": "Launch on edge; hold after the visible outcome.",
+            "secondary": "The paper grain remains steady against the registration cue.",
+            "trigger": {
+              "word": "edge"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "edge"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat matching edge trace as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B005",
+      "concept": "A mirror makes a match",
+      "narration": "The edges meet, and the bottom corners meet too.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Two lower corner ticks settle together below the kite centerline.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "lower corner registrations"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "Lead gently into corners, then hold after the gesture.",
+        "why": "Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks."
+      },
+      "motion": {
+        "techniques": [
+          "stagger"
+        ],
+        "feel": "Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "slashForward",
+          "motivation": "Start the lower corners composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "floorRise",
+          "motivation": "Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "corners",
+            "moment": "Underline the change at corners, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "corners",
+          "rule": "noun",
+          "visual": "Bring in the lower corner registrations by the cue."
+        }
+      ],
+      "wowFactor": "Complete the top-to-bottom inspection; let the next frame rise out of the lower registration marks.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The upper trace holds its shape while the camera frames both lower corners.",
+        "compositionEnd": "Two lower corner ticks settle together below the kite centerline.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "corners"
+            }
+          },
+          {
+            "id": "detail-5",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 660
+            },
+            "size": {
+              "width": 330,
+              "height": 85
+            },
+            "layer": 2,
+            "depth": 15,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "smooth cubic",
+            "timing": "Launch on corners; hold after the visible outcome.",
+            "secondary": "The paper grain remains steady against the registration cue.",
+            "trigger": {
+              "word": "corners"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "corners"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat lower corner registrations as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B006",
+      "concept": "A mirror makes a match",
+      "narration": "Unfold it, and notice what the crease has done.",
+      "emotion": "calm",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Both wings lie in one flat plane again, with the crease pinning the center.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "flat wing planes"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "Lead gently into Unfold, then hold after the gesture.",
+        "why": "Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view."
+      },
+      "motion": {
+        "techniques": [
+          "arcCarry"
+        ],
+        "feel": "Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view."
+      },
+      "threeD": {
+        "object": "Paper kite with a pinned central crease",
+        "material": "Matte cobalt card and lightweight paper shadow",
+        "action": "Open the folded left half around the same crease until both wings share a plane.",
+        "angle": "Begin with a 20-degree oblique view so the wing never reads as shrinking flat.",
+        "why3dBeats2d": "An actual hinge and its moving shadow distinguish folding a plane from resizing a flat silhouette."
+      },
+      "transitions": {
+        "in": {
+          "type": "floorRise",
+          "motivation": "Start the full plane composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "ledgerSplit",
+          "motivation": "Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "Unfold",
+            "moment": "Underline the change at Unfold, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "Unfold",
+          "rule": "noun",
+          "visual": "Bring in the flat wing planes by the cue."
+        }
+      ],
+      "wowFactor": "Reverse the physical hinge before explaining equal distance; the vertical expansion opens to the measuring view.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The folded wings stand nearly edge-on, leaving the crease visible as a thin ridge.",
+        "compositionEnd": "Both wings lie in one flat plane again, with the crease pinning the center.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "Unfold"
+            }
+          },
+          {
+            "id": "detail-6",
+            "type": "3d",
+            "position": {
+              "x": 920,
+              "y": 428
+            },
+            "size": {
+              "width": 760,
+              "height": 550
+            },
+            "layer": 2,
+            "depth": 75,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "slow hinge start, clean stop",
+            "timing": "Launch on Unfold; hold after the visible outcome.",
+            "secondary": "The contact shadow lags to sell depth.",
+            "trigger": {
+              "word": "Unfold"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "Unfold"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat flat wing planes as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B007",
+      "concept": "A mirror makes a match",
+      "narration": "It pairs each point with a point equally far away.",
+      "emotion": "building",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Two parallel guides reveal equal distances to the crease; the partner dot lights at right.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "distance guides and points"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "Lead gently into equally, then hold after the gesture.",
+        "why": "Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive"
+        ],
+        "feel": "Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "ledgerSplit",
+          "motivation": "Start the midline measuring pair composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "graphOrigin",
+          "motivation": "Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "equally",
+            "moment": "Underline the change at equally, staying under the voice."
+          }
+        ],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "equally",
+          "rule": "noun",
+          "visual": "Bring in the distance guides and points by the cue."
+        }
+      ],
+      "wowFactor": "Hold the guides steady to read the equal-distance evidence; carry their shared origin into the whole shape.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The open kite remains on the crease plane, with one dot highlighted at left.",
+        "compositionEnd": "Two parallel guides reveal equal distances to the crease; the partner dot lights at right.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "equally"
+            }
+          },
+          {
+            "id": "detail-7",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 490
+            },
+            "size": {
+              "width": 460,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 15,
+            "entrance": "baselineLock",
+            "exit": "baselineLower",
+            "exitTiming": "On the outgoing boundary after a clear reading hold.",
+            "motion": "hold",
+            "easing": "smooth cubic",
+            "timing": "Launch on equally; hold after the visible outcome.",
+            "secondary": "The paper grain remains steady against the registration cue.",
+            "trigger": {
+              "word": "equally"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "equally"
+            },
+            "layer": "tactile foley",
+            "relativeDb": -20,
+            "motionLink": "Treat distance guides and points as the sound source."
+          }
+        ]
+      }
+    },
+    {
+      "id": "B008",
+      "concept": "A mirror makes a match",
+      "narration": "A line of symmetry makes the whole shape match when folded.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The full wing outline glows at once, and the crease label stays readable for a deliberate pause.",
+        "drawOrder": [
+          "paper plane",
+          "blue kite silhouette",
+          "complete matching perimeter"
+        ],
+        "palette": "Cream paper, cobalt wing, terracotta registrations.",
+        "sizes": "Kite spans 760 px; cue marks at least 16 px; label 56 px.",
+        "readabilityNote": "No text traverses the lower caption-safe area."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "Lead gently into whole, then hold after the gesture.",
+        "why": "Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType"
+        ],
+        "feel": "Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "graphOrigin",
+          "motivation": "Start the whole kite composition from the anchor of the preceding image."
+        },
+        "out": {
+          "type": "cornerDrift",
+          "motivation": "Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite."
+        }
+      },
+      "sound": {
+        "sfx": [],
+        "music": "Quiet pulse ducks under the thought; drop to room tone at first full registration."
+      },
+      "sync": [
+        {
+          "word": "whole",
+          "rule": "noun",
+          "visual": "Bring in the complete matching perimeter by the cue."
+        }
+      ],
+      "wowFactor": "Keep the proof visible rather than decorating it, then use the bottom-right silhouette hook for the second kite.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Both equal guides and matching dots sit inside the kite silhouette.",
+        "compositionEnd": "The full wing outline glows at once, and the crease label stays readable for a deliberate pause.",
+        "elements": [
+          {
+            "id": "kite-stage",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 458
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 0,
+            "depth": 0,
+            "entrance": "carry",
+            "exit": "carry",
+            "exitTiming": "Carry into the next view at the cut.",
+            "motion": "hold",
+            "easing": "linear",
+            "timing": "Keep the crease registered continuously.",
+            "secondary": "Let camera change carry the contact shadow.",
+            "trigger": {
+              "word": "whole"
+            }
+          },
+          {
+            "id": "detail-8",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 420
+            },
+            "size": {
+              "width": 760,
+              "height": 570
+            },
+            "layer": 2,
+            "depth": 15,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "After the signature hold into the next chunk.",
+            "motion": "hold",
+            "easing": "smooth cubic",
+            "timing": "Launch on whole; hold after the visible outcome.",
+            "secondary": "The paper grain remains steady against the registration cue.",
+            "trigger": {
+              "word": "whole"
+            }
+          }
+        ],
+        "sfx": [],
+        "silenceReason": "Let the definition land without adding a second impact."
+      }
+    }
+  ],
+  "continuity": {
+    "visualLanguage": "Matte paper tabletop with physical crease and registration marks.",
+    "motifs": "Cobalt wing and paired ticks, with a restrained terracotta mismatch color held back.",
+    "palette": "Cream, cobalt, charcoal ink and terracotta emphasis; motion slows for proof.",
+    "onScreen": "A flat kite outline and the pinned central crease, held in a readable frame.",
+    "handoff": "Use the bottom-right silhouette hook and keep the same crease alignment; reveal a new kite with a notch on one side."
+  }
+}
