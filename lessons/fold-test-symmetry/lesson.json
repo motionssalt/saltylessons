@@ -1,0 +1,651 @@
+{
+  "title": "The fold test",
+  "theme": "light",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "sarah",
+  "voice_choice_reason": "Sarah’s measured pace and gentle emphasis give primary learners room to predict where the paper points will land.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 0
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Trace the crease",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B001"
+        ],
+        "seconds": 6.9,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "Put an imaginary fold down the middle of this paper kite.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B001",
+            "cue": {
+              "word": "Put",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "none"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 0,
+              "orbitDeg": 0,
+              "crease": 0,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "fold",
+                  "rule": "noun"
+                },
+                "set": {
+                  "crease": 1
+                },
+                "dur": 0.68,
+                "ease": "editorial",
+                "sfx": "stroke"
+              }
+            ],
+            "enacts": "A ruler-straight crease builds from both tips to the center; the wings wait."
+          }
+        ]
+      },
+      {
+        "heading": "Turn about the hinge",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B002"
+        ],
+        "seconds": 5.5,
+        "focusMode": "all",
+        "camera": "static",
+        "transitionIn": "shutterSplit",
+        "transitionOut": "lensStretch",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "Watch the blue wing travel as the paper turns.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B002",
+            "cue": {
+              "word": "Watch",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "none"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 0,
+              "orbitDeg": 20,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "turns",
+                  "rule": "noun"
+                },
+                "set": {
+                  "foldDeg": 153,
+                  "orbitDeg": 9
+                },
+                "dur": 1.05,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ],
+            "enacts": "The blue half advances through real depth; its shadow stays anchored to the crease."
+          }
+        ]
+      },
+      {
+        "heading": "The tips touch",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B003"
+        ],
+        "seconds": 4.7,
+        "focusMode": "all",
+        "camera": {
+          "mode": "zoomFocus",
+          "focusX": 0.67,
+          "focusY": 0.4,
+          "toZoom": 1.08
+        },
+        "transitionIn": "lensStretch",
+        "transitionOut": "focusPin",
+        "mood": "resolve",
+        "musicMute": true,
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "The tip lands exactly on the other tip.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B003"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B003",
+            "cue": {
+              "word": "The",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "tips"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 153,
+              "orbitDeg": 9,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "lands",
+                  "rule": "count"
+                },
+                "set": {
+                  "foldDeg": 180,
+                  "orbitDeg": 0,
+                  "mark": 1
+                },
+                "dur": 0.4,
+                "ease": "editorial",
+                "sfx": "hit"
+              }
+            ],
+            "enacts": "The tips touch and lock; two registration rings coincide and become one."
+          }
+        ]
+      },
+      {
+        "heading": "Trace the upper edge",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B004"
+        ],
+        "seconds": 5.2,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pan",
+          "fromX": 15,
+          "toX": 0,
+          "zoom": 1.04,
+          "focusY": 0.42
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "slashForward",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "Now check the upper edge, not just the tip.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B004",
+            "cue": {
+              "word": "Now",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "edge"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 180,
+              "orbitDeg": 0,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "edge",
+                  "rule": "noun"
+                },
+                "set": {
+                  "mark": 1
+                },
+                "dur": 0.69,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "A warm trace sweeps upward along the joined edge and stops at the crease."
+          }
+        ]
+      },
+      {
+        "heading": "The lower corners meet",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B005"
+        ],
+        "seconds": 5.6,
+        "focusMode": "all",
+        "camera": {
+          "mode": "followActive",
+          "focusX": 0.5,
+          "focusY": 0.58
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "The edges meet, and the bottom corners meet too.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B005"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B005",
+            "cue": {
+              "word": "The",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "corner"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 180,
+              "orbitDeg": 0,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "corners",
+                  "rule": "noun"
+                },
+                "set": {
+                  "mark": 1
+                },
+                "dur": 0.32,
+                "ease": "editorial",
+                "sfx": "tick"
+              }
+            ],
+            "enacts": "Two lower corner ticks settle together below the kite centerline."
+          }
+        ]
+      },
+      {
+        "heading": "Unfold it",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B006"
+        ],
+        "seconds": 5.7,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.05
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "Unfold it, and notice what the crease has done.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B006",
+            "cue": {
+              "word": "Unfold",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "none"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 180,
+              "orbitDeg": 20,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "Unfold",
+                  "rule": "noun"
+                },
+                "set": {
+                  "foldDeg": 0,
+                  "orbitDeg": 0
+                },
+                "dur": 1.2,
+                "ease": "editorial",
+                "sfx": "paper"
+              }
+            ],
+            "enacts": "Both wings lie in one flat plane again, with the crease pinning the center."
+          }
+        ]
+      },
+      {
+        "heading": "Pair the points",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B007"
+        ],
+        "seconds": 6.2,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusY": 0.49
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "graphOrigin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "It pairs each point with a point equally far away.",
+            "actions": [
+              0
+            ],
+            "pause": 0.58,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B007"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B007",
+            "cue": {
+              "word": "It",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "distance"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 0,
+              "orbitDeg": 0,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "equally",
+                  "rule": "noun"
+                },
+                "set": {
+                  "mark": 1
+                },
+                "dur": 0.69,
+                "ease": "editorial",
+                "sfx": "stroke"
+              }
+            ],
+            "enacts": "Two parallel guides reveal equal distances to the crease; the partner dot lights at right."
+          }
+        ]
+      },
+      {
+        "heading": "The whole shape matches",
+        "concept": "A mirror makes a match",
+        "beatIds": [
+          "B008"
+        ],
+        "seconds": 7.2,
+        "focusMode": "all",
+        "camera": {
+          "mode": "pullBack",
+          "fromZoom": 1.05
+        },
+        "transitionIn": "graphOrigin",
+        "transitionOut": "cornerDrift",
+        "mood": "curious",
+        "metaphor": {
+          "id": "rigid-paper-kite-hinge",
+          "why_this_visual": "A rigid blue paper wing physically rotates about the pinned crease; matched points and edges make the test visible."
+        },
+        "beats": [
+          {
+            "text": "A line of symmetry makes the whole shape match when folded.",
+            "actions": [
+              0
+            ],
+            "pause": 1.65,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "scene3d",
+            "shape": "paperFold",
+            "beatId": "B008",
+            "cue": {
+              "word": "A",
+              "rule": "noun"
+            },
+            "props": {
+              "mark": "outline"
+            },
+            "pos": {
+              "x": 0.17,
+              "y": 0.04,
+              "w": 0.66,
+              "h": 0.82
+            },
+            "init": {
+              "foldDeg": 0,
+              "orbitDeg": 0,
+              "crease": 1,
+              "mark": 0
+            },
+            "entrance": "none",
+            "exit": "none",
+            "sfx": "none",
+            "keys": [
+              {
+                "cue": {
+                  "word": "whole",
+                  "rule": "noun"
+                },
+                "set": {
+                  "mark": 1
+                },
+                "dur": 0.43,
+                "ease": "editorial"
+              }
+            ],
+            "enacts": "The full wing outline glows at once, and the crease label stays readable for a deliberate pause."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -541,3 +541,7 @@ Cold review kept OBJECT to the right of the stationary VERB and allowed a separa
 ### 2026-12-19T01:33:17Z — Bind chunk plans to the final script
 
 Assembly previously checked ordered spans and source hashes without checking the actual narration. It now checks each chunk and full-script coverage. The stricter check exposed incorrect synthetic fixture spans, fixed by matching its two concept paragraphs. Both actual proof plans pass. No-media Actions now checks both plans.
+
+### 2026-12-19T01:34:55Z — Symmetry chunk 01 source checkpoint
+
+Eight scenes implement the first proof chunk. Rigid geometry keeps the crease fixed and lands the tips only at closure. Geometry tests compare distance rather than signed zero; schema and visual review passed (24 sampled SVG frames). Previous source-only Actions run 50425976404 passed both proof plan gates. Do not start the next symmetry source chunk before reviewing the narrated preview.

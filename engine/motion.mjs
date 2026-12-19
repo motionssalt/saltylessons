@@ -51,6 +51,7 @@ export function entranceTransform({
     return { visible: false, opacity: 0, tx: 0, ty: 0, scaleX: 0, scaleY: 0, rotate: 0 };
   }
   const mode = entrance || preset;
+  if (mode === 'none') return {visible:true,opacity:1,tx:0,ty:0,scaleX:1,scaleY:1,rotate:0};
   const named = (!steady || STEADY_CAPABLE.has(mode)) && moveTransform(mode, local, fps, 'enter');
   if (named) return named;
   // Working text, equations and diagrams: editorial ease-out, 12 px rise, 0.42 s, zero bounce (Appendix A)

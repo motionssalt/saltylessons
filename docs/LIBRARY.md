@@ -165,3 +165,7 @@ Hand-typed `start` seconds are rejected. Bind every action and keyframe to a wor
    ```
 5. **Render `draft` & cold second-look review:** Inspect beat frame grabs (`scripts/beat-frames.sh`), contact sheets (`reference/motion-skills/skills/explainer-video/scripts/contact-sheet.sh`), `motion-report.json`, `sync-report.json`, and `mix-report.json` against `BLUEPRINT.md` cold. Fix weaker beats.
 6. **Write `reports/<slug>/BLUEPRINT_REPORT.md`, approve & release `final`:** Record `approvals.<format>` + current `docs_read` hashes in `STATE.json`, append to `lessons/HISTORY.json`, pass `--stage=final`, and trigger `final` (1080p) under a unique release tag.
+
+### Rigid paper hinge (`scene3d` → `paperFold`)
+
+Animate `foldDeg` from 0° (open) to 180° (closed) via a word-bound key. `orbitDeg` controls the oblique camera, `crease` reveals the two strokes, and `props.mark` selects a cue (`tips`, `edge`, `corner`, `distance`, `outline`) via the `mark` key. `props.notched` exposes the missing patch at closure. Use `entrance: "none"` for established stages whose action happens inside the prop; the stage still needs an opening word cue.

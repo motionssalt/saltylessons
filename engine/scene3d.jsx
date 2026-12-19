@@ -1,6 +1,7 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 import * as THREE from 'three';
+import { PaperFold } from './paper-fold.jsx';
 import { FLOORS, FONTS, theme } from './theme.mjs';
 
 let sharedGL = null;
@@ -350,6 +351,10 @@ function buildThreeScene(a, s, objColor, accentColor) {
 }
 
 export function Scene3D({ a = {}, s = {}, w = 800, h = 600 }) {
+  return a.shape === 'paperFold' ? <PaperFold {...{a,s,w,h}} /> : <WebGLScene {...{a,s,w,h}} />;
+}
+
+function WebGLScene({ a, s, w, h }) {
   const canvasRef = useRef(null);
   const [hasWebGL, setHasWebGL] = useState(false);
 

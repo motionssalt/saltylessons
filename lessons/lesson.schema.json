@@ -598,6 +598,7 @@
     },
     "entrance": {
      "enum": [
+      "none",
       "pop",
       "settle",
       "drop",
@@ -947,7 +948,8 @@
       "hill",
       "sinewave",
       "plane",
-      "vectors"
+      "vectors",
+      "paperFold"
      ],
      "description": "3D shape or parametric surface for kind=scene3d"
     },
