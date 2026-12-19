@@ -1,0 +1,44 @@
+{
+  "slug": "standing-wave-nodes",
+  "formats": [
+    "long"
+  ],
+  "quality": "draft",
+  "chunk": "chunk-03",
+  "outputs": [
+    "standing-wave-nodes-long.mp4",
+    "standing-wave-nodes-long-music.wav",
+    "standing-wave-nodes-long-mix-report.json",
+    "standing-wave-nodes-long-continuity-report.json",
+    "standing-wave-nodes-long.srt",
+    "standing-wave-nodes-long.mp3"
+  ],
+  "providers": {
+    "long": [
+      "fish:s3-pro-free:adrian"
+    ]
+  },
+  "voiceStats": {
+    "long": {
+      "fish": {
+        "provider": "fish",
+        "cacheHits": 0,
+        "apiCalls": 8,
+        "retries": 0,
+        "chunks": 8,
+        "errors": []
+      },
+      "gemini": {
+        "provider": "gemini",
+        "cacheHits": 0,
+        "apiCalls": 0,
+        "keyRotations": 0,
+        "usedBackup": false,
+        "keysSucceeded": [],
+        "errors": []
+      }
+    }
+  },
+  "gateInfo": {},
+  "renderMinutes": 3.6
+}
