@@ -484,6 +484,18 @@
                 "dur": 1.2,
                 "ease": "editorial",
                 "sfx": "paper"
+              },
+              {
+                "cue": {
+                  "word": "crease",
+                  "rule": "noun"
+                },
+                "set": {
+                  "orbitDeg": 9
+                },
+                "dur": 1.0,
+                "ease": "editorial",
+                "sfx": "none"
               }
             ],
             "enacts": "Both wings lie in one flat plane again, with the crease pinning the center."
@@ -1250,6 +1262,30 @@
                   "mark": 1
                 },
                 "dur": 0.42,
+                "ease": "editorial",
+                "sfx": "none"
+              },
+              {
+                "cue": {
+                  "word": "enough",
+                  "rule": "noun"
+                },
+                "set": {
+                  "orbitDeg": 10
+                },
+                "dur": 1.1,
+                "ease": "editorial",
+                "sfx": "none"
+              },
+              {
+                "cue": {
+                  "word": "symmetry",
+                  "rule": "noun"
+                },
+                "set": {
+                  "orbitDeg": 0
+                },
+                "dur": 0.9,
                 "ease": "editorial",
                 "sfx": "none"
               }

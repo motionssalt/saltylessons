@@ -585,3 +585,6 @@ Finals released: symmetry 94.2 s, 17.96 render min; garden-path 99.4 s, 5.72 ren
 
 ### 2026-12-19T06:09:35Z — Adding kinetic key terms and impacts to both proofs
 About to: add 3 kinetic slam/pop/mask actions with impacts (mistake/reveal, spaced >20 s) to each proof, shrink the main visual to y0.30 h0.56 in those scenes, render drafts. Narration unchanged so the voice cache still applies. Lesson learned: beats must list the new action index in beats[0].actions or validate fails.
+
+### 2026-12-19T06:20:14Z — Draft check of kinetic/impact edits
+Drafts 50452721507 (symmetry) and 50452723053 (garden-path): kineticWordsTotal 11 and 10, impacts kept 3 and 2 (garden-path dropped 1 by the 1-per-20 s limiter: scenes 4 and 7 are too close, so the scene-7 impact is dropped; kept as kinetic only). Longest stillness 4.42 s and 4.33 s still above 3.5 s. Fix attempted for symmetry: genuine orbitDeg keys in scenes 5 and 14. Garden-path stillness (scenes 0,1,4,5,7) NOT fixed: its 'visual' action has only a progress key and I would not add no-op keys just to satisfy the metric. Release is a prerelease draft; finals need a re-render and re-approval (lesson SHA changed).
