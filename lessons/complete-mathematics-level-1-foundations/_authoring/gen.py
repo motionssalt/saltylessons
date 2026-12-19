@@ -77,6 +77,14 @@ def expand(fmt):
                 nb=c['beats'][bi+1].get('b'); nxt_exists=True
             nxt=True if nxt_exists else None
             exit_clear = nxt is not None and nb is not None
+            def _pos(e):
+                ws=words(b['n']); t=e[6].lower(); k=(e[9] if len(e)>9 else 1); c=0
+                for i,w in enumerate(ws):
+                    if w==t:
+                        c+=1
+                        if c==k: return i
+                return 0
+            b['els']=sorted(b['els'],key=_pos)
             els=[]; used=set()
             for e in b['els']:
                 eid,typ,w,h,x,y,trig=e[:7]; rule=e[7] if len(e)>7 else 'noun'

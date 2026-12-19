@@ -1,0 +1,1594 @@
+{
+  "beats": [
+    {
+      "id": "B009",
+      "concept": "Understanding numbers",
+      "narration": "A prime number is greater than one and has exactly two factors.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The Odd content shrinks into the fifth chip; on the stage, titled Prime, a token seven sits under a gate sign reading greater than one, and exactly two small key tags, one and itself, swing out from it and lock, with a mint counter reading two.",
+        "drawOrder": [
+          "prime-title",
+          "prime-gate",
+          "prime-keys"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “prime”.",
+        "why": "The push locks attention on the two keys that define a prime."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Two key tags swing out of the token and lock with a tiny click."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "exactly",
+            "moment": "Two key tags swing out of the token and lock with a tiny click."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "prime",
+          "rule": "noun",
+          "visual": "prime-title"
+        },
+        {
+          "word": "greater",
+          "rule": "noun",
+          "visual": "prime-gate"
+        },
+        {
+          "word": "exactly",
+          "rule": "punch",
+          "visual": "prime-keys"
+        }
+      ],
+      "wowFactor": "A seven token swings out exactly two keys and locks them.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Even content shrinks into the fourth chip; on the stage, titled Odd, the tokens one, three, five and seven are each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
+        "compositionEnd": "The Odd content shrinks into the fifth chip; on the stage, titled Prime, a token seven sits under a gate sign reading greater than one, and exactly two small key tags, one and itself, swing out from it and lock, with a mint counter reading two.",
+        "elements": [
+          {
+            "id": "prime-title",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 300
+            },
+            "size": {
+              "width": 800,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "railApproach",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “prime”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Two key tags swing out of the token and lock with a tiny click.",
+            "trigger": {
+              "word": "prime"
+            }
+          },
+          {
+            "id": "prime-gate",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 520
+            },
+            "size": {
+              "width": 900,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "rubberPull",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “greater”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Two key tags swing out of the token and lock with a tiny click.",
+            "trigger": {
+              "word": "greater"
+            }
+          },
+          {
+            "id": "prime-keys",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 680
+            },
+            "size": {
+              "width": 900,
+              "height": 150
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "stampSnap",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “exactly”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Two key tags swing out of the token and lock with a tiny click.",
+            "trigger": {
+              "word": "exactly"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "exactly"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Two key tags swing out of the token and lock with a tiny click."
+          }
+        ],
+        "motifs": {
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "railApproach": "Items belonging to a row or list glide along railApproach, reinforcing that they travel on one rail in order.",
+          "rubberPull": "Stretchy bars and ribbons arrive on rubberPull, matching their elastic job of showing how a quantity is stretched or shared.",
+          "stampSnap": "Final results and named categories land on stampSnap, like a rubber stamp confirming the answer.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Even content shrinks into the fourth chip; on the stage, titled Odd, the tokens one, three, five and seven are each made of matching pairs of dots plus a si"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B010",
+      "concept": "Understanding numbers",
+      "narration": "Two, three, five, seven, eleven.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Five orange tokens two, three, five, seven and eleven drop onto the stage in a row; under each, exactly two key tags, one and itself, glow, and a mint tick confirms every token.",
+        "drawOrder": [
+          "prime-numerals",
+          "prime-pairs"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "static"
+        ],
+        "when": "On “Two”.",
+        "why": "The framing holds still while the five primes are read."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "stagger"
+        ],
+        "feel": "Tokens drop in one after another, each wearing the same two keys."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "three",
+            "moment": "Tokens drop in one after another, each wearing the same two keys."
+          },
+          {
+            "cue": "tick",
+            "word": "seven",
+            "moment": "Tokens drop in one after another, each wearing the same two keys."
+          },
+          {
+            "cue": "tick",
+            "word": "eleven",
+            "moment": "Tokens drop in one after another, each wearing the same two keys."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Two",
+          "rule": "count",
+          "visual": "prime-numerals"
+        },
+        {
+          "word": "five",
+          "rule": "noun",
+          "visual": "prime-pairs"
+        }
+      ],
+      "wowFactor": "Each prime wears exactly the same two keys, and a tick confirms it.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Odd content shrinks into the fifth chip; on the stage, titled Prime, a token seven sits under a gate sign reading greater than one, and exactly two small key tags, one and itself, swing out from it and lock, with a mint counter reading two.",
+        "compositionEnd": "Five orange tokens two, three, five, seven and eleven drop onto the stage in a row; under each, exactly two key tags, one and itself, glow, and a mint tick confirms every token.",
+        "elements": [
+          {
+            "id": "prime-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Two”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens drop in one after another, each wearing the same two keys.",
+            "trigger": {
+              "word": "Two"
+            }
+          },
+          {
+            "id": "prime-pairs",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 650
+            },
+            "size": {
+              "width": 900,
+              "height": 150
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "foldedDrop",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “five”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens drop in one after another, each wearing the same two keys.",
+            "trigger": {
+              "word": "five"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "three"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Tokens drop in one after another, each wearing the same two keys."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "seven"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Tokens drop in one after another, each wearing the same two keys."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "eleven"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Tokens drop in one after another, each wearing the same two keys."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "Tokens dropped into a container fall in on foldedDrop, so every drop reads as an item joining a group.",
+          "inkRise": "Working text and equations always rise into place on inkRise, so rising ink tells the learner this line is part of the working.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Odd content shrinks into the fifth chip; on the stage, titled Prime, a token seven sits under a gate sign reading greater than one, and exactly two small ke"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B011",
+      "concept": "Understanding numbers",
+      "narration": "A composite number is greater than one and has more than two factors.",
+      "emotion": "surprising",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The Prime content shrinks into the sixth chip; on the stage, titled Composite, a token twelve swings open like a door into a fan of small factor tags, one, two, three, four, six and twelve, and the key counter overshoots past two up to six.",
+        "drawOrder": [
+          "composite-title",
+          "composite-fan"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “composite”.",
+        "why": "The push follows the door opening so the whole fan stays in frame."
+      },
+      "motion": {
+        "techniques": [
+          "overshoot",
+          "arcCarry"
+        ],
+        "feel": "A door swings open and a fan of tags spills out, like a hand of cards."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "more",
+            "moment": "A door swings open and a fan of tags spills out, like a hand of cards."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "composite",
+          "rule": "noun",
+          "visual": "composite-title"
+        },
+        {
+          "word": "more",
+          "rule": "noun",
+          "visual": "composite-fan"
+        }
+      ],
+      "wowFactor": "A token swings open like a door and a fan of factor tags spills out.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Five orange tokens two, three, five, seven and eleven drop onto the stage in a row; under each, exactly two key tags, one and itself, glow, and a mint tick confirms every token.",
+        "compositionEnd": "The Prime content shrinks into the sixth chip; on the stage, titled Composite, a token twelve swings open like a door into a fan of small factor tags, one, two, three, four, six and twelve, and the key counter overshoots past two up to six.",
+        "elements": [
+          {
+            "id": "composite-title",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 300
+            },
+            "size": {
+              "width": 800,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “composite”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A door swings open and a fan of tags spills out, like a hand of cards.",
+            "trigger": {
+              "word": "composite"
+            }
+          },
+          {
+            "id": "composite-fan",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 560
+            },
+            "size": {
+              "width": 900,
+              "height": 260
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "orbitDock",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “more”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A door swings open and a fan of tags spills out, like a hand of cards.",
+            "trigger": {
+              "word": "more"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "more"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A door swings open and a fan of tags spills out, like a hand of cards."
+          }
+        ],
+        "motifs": {
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "orbitDock": "Objects that join an existing structure dock in on orbitDock, curving into place from outside.",
+          "paperSlip": "New labels and definitions slide in sideways on paperSlip, like a slip of paper pushed across the desk."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Five orange tokens two, three, five, seven and eleven drop onto the stage in a row; under each, exactly two key tags, one and itself, glow, and a mint tick conf"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B012",
+      "concept": "Understanding numbers",
+      "narration": "Four, six, eight, nine, ten.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "Five tokens four, six, eight, nine and ten appear in a row and each one unfolds into a small rectangle of dots, two by two, two by three, two by four, three by three and two by five, proving each has more than two factors.",
+        "drawOrder": [
+          "composite-numerals",
+          "composite-rectangles"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On “Four”.",
+        "why": "The camera follows the unfolding from left to right across the row."
+      },
+      "motion": {
+        "techniques": [
+          "morph",
+          "stagger"
+        ],
+        "feel": "Each token unfolds into a tidy rectangle like a folding ruler."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "eight",
+            "moment": "Each token unfolds into a tidy rectangle like a folding ruler."
+          },
+          {
+            "cue": "tick",
+            "word": "nine",
+            "moment": "Each token unfolds into a tidy rectangle like a folding ruler."
+          },
+          {
+            "cue": "tick",
+            "word": "ten",
+            "moment": "Each token unfolds into a tidy rectangle like a folding ruler."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Four",
+          "rule": "count",
+          "visual": "composite-numerals"
+        },
+        {
+          "word": "six",
+          "rule": "noun",
+          "visual": "composite-rectangles"
+        }
+      ],
+      "wowFactor": "Every composite token unfolds into a rectangle of dots.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Prime content shrinks into the sixth chip; on the stage, titled Composite, a token twelve swings open like a door into a fan of small factor tags, one, two, three, four, six and twelve, and the key counter overshoots past two up to six.",
+        "compositionEnd": "Five tokens four, six, eight, nine and ten appear in a row and each one unfolds into a small rectangle of dots, two by two, two by three, two by four, three by three and two by five, proving each has more than two factors.",
+        "elements": [
+          {
+            "id": "composite-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Four”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Each token unfolds into a tidy rectangle like a folding ruler.",
+            "trigger": {
+              "word": "Four"
+            }
+          },
+          {
+            "id": "composite-rectangles",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 650
+            },
+            "size": {
+              "width": 900,
+              "height": 150
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "perspectiveRush",
+            "exit": "carry",
+            "motion": "breath",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “six”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Each token unfolds into a tidy rectangle like a folding ruler.",
+            "trigger": {
+              "word": "six"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "eight"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Each token unfolds into a tidy rectangle like a folding ruler."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "nine"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Each token unfolds into a tidy rectangle like a folding ruler."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "ten"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Each token unfolds into a tidy rectangle like a folding ruler."
+          }
+        ],
+        "motifs": {
+          "breath": "A slow breath keeps a held prop alive while the narration is explained, without distracting from it.",
+          "counterSlide": "Answers arrive from the right on counterSlide, the opposite side to the question, so the reply feels like a counter-move.",
+          "perspectiveRush": "Big reveals rush forward on perspectiveRush to mark a moment the learner should notice."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Prime content shrinks into the sixth chip; on the stage, titled Composite, a token twelve swings open like a door into a fan of small factor tags, one, two,"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B013",
+      "concept": "Understanding numbers",
+      "narration": "Fractions show parts of a whole. One half, one third, three quarters.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The Composite content shrinks into the seventh chip; on the stage, titled Fractions, a single white bar labelled whole is cut into two equal halves with one shaded orange, then thirds with one shaded, then quarters with three shaded, each printed with its fraction above.",
+        "drawOrder": [
+          "fractions-title",
+          "fractions-bar",
+          "fractions-numerals"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On “Fractions”.",
+        "why": "The camera follows the cuts as the bar is re-sliced."
+      },
+      "motion": {
+        "techniques": [
+          "morph",
+          "snap"
+        ],
+        "feel": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "whole",
+            "moment": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          },
+          {
+            "cue": "tick",
+            "word": "half",
+            "moment": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          },
+          {
+            "cue": "tick",
+            "word": "third",
+            "moment": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          },
+          {
+            "cue": "tick",
+            "word": "quarters",
+            "moment": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Fractions",
+          "rule": "noun",
+          "visual": "fractions-title"
+        },
+        {
+          "word": "whole",
+          "rule": "noun",
+          "visual": "fractions-bar"
+        },
+        {
+          "word": "One",
+          "rule": "count",
+          "visual": "fractions-numerals"
+        }
+      ],
+      "wowFactor": "One bar is re-cut into halves, thirds and quarters right in front of you.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "Five tokens four, six, eight, nine and ten appear in a row and each one unfolds into a small rectangle of dots, two by two, two by three, two by four, three by three and two by five, proving each has more than two factors.",
+        "compositionEnd": "The Composite content shrinks into the seventh chip; on the stage, titled Fractions, a single white bar labelled whole is cut into two equal halves with one shaded orange, then thirds with one shaded, then quarters with three shaded, each printed with its fraction above.",
+        "elements": [
+          {
+            "id": "fractions-title",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 300
+            },
+            "size": {
+              "width": 800,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Fractions”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A chocolate bar is snapped into equal pieces, one clean break at a time.",
+            "trigger": {
+              "word": "Fractions"
+            }
+          },
+          {
+            "id": "fractions-bar",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 650
+            },
+            "size": {
+              "width": 900,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "buoyantLift",
+            "exit": "carry",
+            "motion": "lean",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “whole”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A chocolate bar is snapped into equal pieces, one clean break at a time.",
+            "trigger": {
+              "word": "whole"
+            }
+          },
+          {
+            "id": "fractions-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “One”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A chocolate bar is snapped into equal pieces, one clean break at a time.",
+            "trigger": {
+              "word": "One"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "whole"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "half"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "third"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "quarters"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "A chocolate bar is snapped into equal pieces, one clean break at a time."
+          }
+        ],
+        "motifs": {
+          "baselineLock": "Numerals that sit on a shared baseline lock down with baselineLock so columns line up the way written arithmetic does.",
+          "buoyantLift": "Things that rise or accumulate float up on buoyantLift, matching quantities that grow.",
+          "lean": "A lean points a prop toward the item being named.",
+          "softFocus": "Quiet supporting captions fade up on softFocus so they never compete with the hero object."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "Five tokens four, six, eight, nine and ten appear in a row and each one unfolds into a small rectangle of dots, two by two, two by three, two by four, three by "
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B014",
+      "concept": "Understanding numbers",
+      "narration": "Decimals use a decimal point. Zero point five, one point two five, three point seven five.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The Fractions content shrinks into the eighth chip; on the stage, titled Decimals, a large orange decimal point glows in the middle of the card and an odometer-style drum rolls through zero point five, one point two five and three point seven five, the point staying fixed while the digits roll around it.",
+        "drawOrder": [
+          "decimals-title",
+          "decimal-point",
+          "decimal-numerals"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Decimals”.",
+        "why": "The push settles on the point so the learner sees it never moves."
+      },
+      "motion": {
+        "techniques": [
+          "squashStretch",
+          "secondaryMotion"
+        ],
+        "feel": "An odometer drum rolls the digits around a glowing fixed point."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "point",
+            "moment": "An odometer drum rolls the digits around a glowing fixed point."
+          },
+          {
+            "cue": "tick",
+            "word": "five",
+            "moment": "An odometer drum rolls the digits around a glowing fixed point."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Decimals",
+          "rule": "noun",
+          "visual": "decimals-title"
+        },
+        {
+          "word": "point",
+          "rule": "punch",
+          "visual": "decimal-point"
+        },
+        {
+          "word": "Zero",
+          "rule": "count",
+          "visual": "decimal-numerals"
+        }
+      ],
+      "wowFactor": "The decimal point glows and stays fixed while the digits roll past it.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Composite content shrinks into the seventh chip; on the stage, titled Fractions, a single white bar labelled whole is cut into two equal halves with one shaded orange, then thirds with one shaded, then quarters with three shaded, each printed with its fraction above.",
+        "compositionEnd": "The Fractions content shrinks into the eighth chip; on the stage, titled Decimals, a large orange decimal point glows in the middle of the card and an odometer-style drum rolls through zero point five, one point two five and three point seven five, the point staying fixed while the digits roll around it.",
+        "elements": [
+          {
+            "id": "decimals-title",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 300
+            },
+            "size": {
+              "width": 800,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "railApproach",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Decimals”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "An odometer drum rolls the digits around a glowing fixed point.",
+            "trigger": {
+              "word": "Decimals"
+            }
+          },
+          {
+            "id": "decimal-point",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 650
+            },
+            "size": {
+              "width": 900,
+              "height": 150
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "letterpress",
+            "exit": "carry",
+            "motion": "nudge",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “point”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "An odometer drum rolls the digits around a glowing fixed point.",
+            "trigger": {
+              "word": "point"
+            }
+          },
+          {
+            "id": "decimal-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "inkRise",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Zero”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "An odometer drum rolls the digits around a glowing fixed point.",
+            "trigger": {
+              "word": "Zero"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "point"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "An odometer drum rolls the digits around a glowing fixed point."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "five"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "An odometer drum rolls the digits around a glowing fixed point."
+          }
+        ],
+        "motifs": {
+          "inkRise": "Working text and equations always rise into place on inkRise, so rising ink tells the learner this line is part of the working.",
+          "letterpress": "Rules and key facts press down on letterpress, as if printed into the page permanently.",
+          "nudge": "A nudge says this item has just been counted or compared.",
+          "railApproach": "Items belonging to a row or list glide along railApproach, reinforcing that they travel on one rail in order."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Composite content shrinks into the seventh chip; on the stage, titled Fractions, a single white bar labelled whole is cut into two equal halves with one sha"
+      },
+      "background": "depthFog",
+      "focusMoment": "pulseRing"
+    },
+    {
+      "id": "B015",
+      "concept": "Understanding numbers",
+      "narration": "Rational numbers are numbers that can be written as fractions. One half, three quarters, negative five over two.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The Decimals content shrinks into the ninth chip; on the stage, titled Rational, three number cards, one half, three quarters and negative five over two, slide into envelope slots that each hold a numerator over a denominator, and a blue seal reading fraction stamps every one.",
+        "drawOrder": [
+          "rational-title",
+          "rational-envelopes",
+          "rational-numerals"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On “Rational”.",
+        "why": "Focus racks from the finished decimals to the envelope slots."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Cards slide into envelopes and a seal stamps each one."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "written",
+            "moment": "Cards slide into envelopes and a seal stamps each one."
+          },
+          {
+            "cue": "tick",
+            "word": "quarters",
+            "moment": "Cards slide into envelopes and a seal stamps each one."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Rational",
+          "rule": "noun",
+          "visual": "rational-title"
+        },
+        {
+          "word": "written",
+          "rule": "noun",
+          "visual": "rational-envelopes"
+        },
+        {
+          "word": "One",
+          "rule": "count",
+          "visual": "rational-numerals"
+        }
+      ],
+      "wowFactor": "Every rational number slides into an envelope that holds a top and a bottom.",
+      "complexity": "medium",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Fractions content shrinks into the eighth chip; on the stage, titled Decimals, a large orange decimal point glows in the middle of the card and an odometer-style drum rolls through zero point five, one point two five and three point seven five, the point staying fixed while the digits roll around it.",
+        "compositionEnd": "The Decimals content shrinks into the ninth chip; on the stage, titled Rational, three number cards, one half, three quarters and negative five over two, slide into envelope slots that each hold a numerator over a denominator, and a blue seal reading fraction stamps every one.",
+        "elements": [
+          {
+            "id": "rational-title",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 300
+            },
+            "size": {
+              "width": 800,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "paperSlip",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Rational”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Cards slide into envelopes and a seal stamps each one.",
+            "trigger": {
+              "word": "Rational"
+            }
+          },
+          {
+            "id": "rational-envelopes",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 650
+            },
+            "size": {
+              "width": 900,
+              "height": 150
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "ribbonSweep",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “written”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Cards slide into envelopes and a seal stamps each one.",
+            "trigger": {
+              "word": "written"
+            }
+          },
+          {
+            "id": "rational-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “One”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Cards slide into envelopes and a seal stamps each one.",
+            "trigger": {
+              "word": "One"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "written"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Cards slide into envelopes and a seal stamps each one."
+          },
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "quarters"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -23,
+            "motionLink": "Cards slide into envelopes and a seal stamps each one."
+          }
+        ],
+        "motifs": {
+          "counterSlide": "Answers arrive from the right on counterSlide, the opposite side to the question, so the reply feels like a counter-move.",
+          "paperSlip": "New labels and definitions slide in sideways on paperSlip, like a slip of paper pushed across the desk.",
+          "ribbonSweep": "Connectors and links sweep across on ribbonSweep, tracing the relationship between two things.",
+          "tickShake": "A tick shake marks a small correction or a count."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Fractions content shrinks into the eighth chip; on the stage, titled Decimals, a large orange decimal point glows in the middle of the card and an odometer-"
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "dimHold"
+    },
+    {
+      "id": "B016",
+      "concept": "Understanding numbers",
+      "narration": "And irrational numbers cannot be written as a fraction of two integers.",
+      "emotion": "tense",
+      "energy": "high",
+      "signatureMoment": false,
+      "visuals": {
+        "description": "The Rational content shrinks into the tenth chip; on the stage, titled Irrational, the same envelope appears but a stream of digits tries to squeeze into the numerator and denominator slots and spills out of the sides, the slots flashing rose and the seal refusing to stamp.",
+        "drawOrder": [
+          "irrational-title",
+          "irrational-envelope"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “irrational”.",
+        "why": "The push stays tight on the envelope so the spill reads as a failure."
+      },
+      "motion": {
+        "techniques": [
+          "impactShake",
+          "squashStretch"
+        ],
+        "feel": "Digits jam against the slots and spill out, and the seal bounces back."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "The next beat continues on the same screen, so no transition fires."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "hit",
+            "word": "cannot",
+            "moment": "Digits jam against the slots and spill out, and the seal bounces back."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "irrational",
+          "rule": "noun",
+          "visual": "irrational-title"
+        },
+        {
+          "word": "written",
+          "rule": "noun",
+          "visual": "irrational-envelope"
+        }
+      ],
+      "wowFactor": "Digits jam against the envelope slots and spill out, and the seal refuses to stamp.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Decimals content shrinks into the ninth chip; on the stage, titled Rational, three number cards, one half, three quarters and negative five over two, slide into envelope slots that each hold a numerator over a denominator, and a blue seal reading fraction stamps every one.",
+        "compositionEnd": "The Rational content shrinks into the tenth chip; on the stage, titled Irrational, the same envelope appears but a stream of digits tries to squeeze into the numerator and denominator slots and spills out of the sides, the slots flashing rose and the seal refusing to stamp.",
+        "elements": [
+          {
+            "id": "irrational-title",
+            "type": "text",
+            "position": {
+              "x": 960,
+              "y": 300
+            },
+            "size": {
+              "width": 800,
+              "height": 70
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softFocus",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “irrational”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Digits jam against the slots and spill out, and the seal bounces back.",
+            "trigger": {
+              "word": "irrational"
+            }
+          },
+          {
+            "id": "irrational-envelope",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 600
+            },
+            "size": {
+              "width": 900,
+              "height": 200
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "springPin",
+            "exit": "carry",
+            "motion": "squashTap",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “written”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Digits jam against the slots and spill out, and the seal bounces back.",
+            "trigger": {
+              "word": "written"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "hit",
+            "trigger": {
+              "word": "cannot"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -24,
+            "motionLink": "Digits jam against the slots and spill out, and the seal bounces back."
+          }
+        ],
+        "motifs": {
+          "softFocus": "Quiet supporting captions fade up on softFocus so they never compete with the hero object.",
+          "springPin": "Pointers and markers pin into place on springPin, showing exactly which item the narration names.",
+          "squashTap": "A squash tap is a soft thump for something landing or being confirmed."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Decimals content shrinks into the ninth chip; on the stage, titled Rational, three number cards, one half, three quarters and negative five over two, slide "
+      },
+      "background": "reactiveGrid",
+      "focusMoment": "blurDesat"
+    },
+    {
+      "id": "B017",
+      "concept": "Understanding numbers",
+      "narration": "Pi and the square root of two are the famous examples.",
+      "emotion": "surprising",
+      "energy": "peak",
+      "signatureMoment": true,
+      "visuals": {
+        "description": "The room dims to dark; the stage becomes a luminous dark stage where pi glows white and the square root of two glows orange, their decimal digits streaming off to the right in an endless river that never repeats, while the other eleven chips glow softly along the top of the rail.",
+        "drawOrder": [
+          "pi-glow",
+          "root-two-glow",
+          "digit-river"
+        ],
+        "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
+        "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
+        "readabilityNote": "Working numbers stay still and high-contrast while they are being said."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On “Pi”.",
+        "why": "A slow push into the glowing pair makes the final image of the family land."
+      },
+      "motion": {
+        "techniques": [
+          "particleBurst",
+          "secondaryMotion",
+          "parallax"
+        ],
+        "feel": "The lights go down and two numbers glow while their digits flow off forever."
+      },
+      "threeD": null,
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "The same elements carry on, so no transition fires."
+        },
+        "out": {
+          "type": "marginSweep",
+          "motivation": "New concept: the number family wall clears and a fresh workbench with apple baskets slides in from the margin."
+        }
+      },
+      "sound": {
+        "sfx": [
+          {
+            "cue": "chime",
+            "word": "Pi",
+            "moment": "The lights go down and two numbers glow while their digits flow off forever."
+          }
+        ],
+        "music": "The single continuous bed stays about 24 dB under the voice and ducks 3 dB on every definition."
+      },
+      "sync": [
+        {
+          "word": "Pi",
+          "rule": "noun",
+          "visual": "pi-glow"
+        },
+        {
+          "word": "square",
+          "rule": "noun",
+          "visual": "root-two-glow"
+        },
+        {
+          "word": "famous",
+          "rule": "punch",
+          "visual": "digit-river"
+        }
+      ],
+      "wowFactor": "The lights dim and pi and root two glow while their digits stream away forever.",
+      "complexity": "high",
+      "status": "planned",
+      "plan": {
+        "compositionStart": "The Rational content shrinks into the tenth chip; on the stage, titled Irrational, the same envelope appears but a stream of digits tries to squeeze into the numerator and denominator slots and spills out of the sides, the slots flashing rose and the seal refusing to stamp.",
+        "compositionEnd": "The room dims to dark; the stage becomes a luminous dark stage where pi glows white and the square root of two glows orange, their decimal digits streaming off to the right in an endless river that never repeats, while the other eleven chips glow softly along the top of the rail.",
+        "elements": [
+          {
+            "id": "pi-glow",
+            "type": "equation",
+            "position": {
+              "x": 640,
+              "y": 470
+            },
+            "size": {
+              "width": 420,
+              "height": 140
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "inkLift",
+            "motion": "hold",
+            "exitTiming": "Clears with the scene change that follows this beat, after the narration finishes.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Pi”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "The lights go down and two numbers glow while their digits flow off forever.",
+            "trigger": {
+              "word": "Pi"
+            }
+          },
+          {
+            "id": "root-two-glow",
+            "type": "equation",
+            "position": {
+              "x": 1280,
+              "y": 470
+            },
+            "size": {
+              "width": 420,
+              "height": 140
+            },
+            "layer": 2,
+            "depth": 0,
+            "entrance": "railApproach",
+            "exit": "paperReturn",
+            "motion": "hold",
+            "exitTiming": "Clears with the scene change that follows this beat, after the narration finishes.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “square”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "The lights go down and two numbers glow while their digits flow off forever.",
+            "trigger": {
+              "word": "square"
+            }
+          },
+          {
+            "id": "digit-river",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 660
+            },
+            "size": {
+              "width": 1000,
+              "height": 150
+            },
+            "layer": 3,
+            "depth": 24,
+            "entrance": "softLanding",
+            "exit": "arcAway",
+            "motion": "arcEcho",
+            "exitTiming": "Clears with the scene change that follows this beat, after the narration finishes.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “famous”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "The lights go down and two numbers glow while their digits flow off forever.",
+            "trigger": {
+              "word": "famous"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "chime",
+            "trigger": {
+              "word": "Pi"
+            },
+            "layer": "close tactile foley",
+            "relativeDb": -22,
+            "motionLink": "The lights go down and two numbers glow while their digits flow off forever."
+          }
+        ],
+        "motifs": {
+          "arcAway": "Props leave on arcAway, tossed off the table in the reverse of arcingLift.",
+          "arcEcho": "An arc echo trails a moved object so the eye follows where it went.",
+          "baselineLock": "Numerals that sit on a shared baseline lock down with baselineLock so columns line up the way written arithmetic does.",
+          "inkLift": "Working lines leave on inkLift, the reverse of inkRise, so finished working lifts away cleanly.",
+          "paperReturn": "Labels return to the margin on paperReturn once they have been read.",
+          "railApproach": "Items belonging to a row or list glide along railApproach, reinforcing that they travel on one rail in order.",
+          "softLanding": "Gentle supporting props settle on softLanding, calm enough not to pull focus from the working."
+        }
+      },
+      "boundary": {
+        "type": "continuation",
+        "carries": "The Rational content shrinks into the tenth chip; on the stage, titled Irrational, the same envelope appears but a stream of digits tries to squeeze into the nu"
+      },
+      "background": "darkStage",
+      "focusMoment": "darkGlow",
+      "recipe": "luminousTag"
+    }
+  ],
+  "continuity": {
+    "visualLanguage": "Same pale workbench, white stage card and top rail of twelve chips; each type fills the stage then shrinks into its chip. The finale turns the stage into a luminous dark stage.",
+    "motifs": "Orange marks the thing being named, blue the finished chips, mint the ticks of confirmation; rose appears only where something fails to fit, which is the point of irrational numbers.",
+    "palette": "Pale #F4F5F7 until the last beat, then dark #111114 with white and orange glow, blue #427BFF chips.",
+    "onScreen": "A dark luminous stage with pi and the square root of two glowing, their digits streaming off to the right, and all eleven type chips glowing softly along the top rail beside the seven.",
+    "handoff": "The dark stage and rail clear on the marginSweep that opens basic arithmetic; the closing glow is the last image of the number family."
+  }
+}

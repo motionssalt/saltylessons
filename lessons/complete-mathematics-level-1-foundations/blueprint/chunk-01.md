@@ -22,7 +22,7 @@ Curiosity turns into a sense of order as the first six number types walk into th
 
 **End:** The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the top, and a large white stage card rises centre-screen under a warm orange spotlight, waiting for the first family member.
 
-**Choreography:** pull on *family*. A paper rail unrolls across the top while the stage card rises like a lit table. rail: stampSnap→carry, stage-card: foldedDrop→carry, seven-chip: orbitDock→carry.
+**Choreography:** pull on *meet*. A paper rail unrolls across the top while the stage card rises like a lit table. stage-card: stampSnap→carry, rail: foldedDrop→carry, seven-chip: orbitDock→carry.
 
 **Background / focus:** parallaxPlanes / spotlightCone.
 
@@ -50,7 +50,7 @@ Curiosity turns into a sense of order as the first six number types walk into th
 
 **End:** The Natural content shrinks into the first chip on the rail; on the stage, titled Whole, the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks in before the one, and a bracket labelled plus zero joins it to the row.
 
-**Choreography:** follow on *Whole*. A hollow ring rolls in like a coin and snaps in at the front of the row. whole-title: softFocus→carry, whole-numerals: baselineLock→carry, whole-zero-ring: buoyantLift→carry.
+**Choreography:** follow on *Whole*. A hollow ring rolls in like a coin and snaps in at the front of the row. whole-title: softFocus→carry, whole-zero-ring: buoyantLift→carry, whole-numerals: baselineLock→carry.
 
 **Background / focus:** reactiveGrid / dimHold.
 
@@ -78,7 +78,7 @@ Curiosity turns into a sense of order as the first six number types walk into th
 
 **End:** A thin waterline appears along the line; seven tokens sit along it from negative three to three, the negative ones blue tokens dipping below the waterline, zero an orange ring on the waterline, and the positive ones mint tokens above it, each labelled with its signed numeral.
 
-**Choreography:** static on *egative*. Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above. integers-waterline: springPin→carry, integers-numerals: inkRise→carry, integers-positives: softLanding→carry.
+**Choreography:** static on *egative*. Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above. integers-waterline: springPin→carry, integers-positives: softLanding→carry, integers-numerals: inkRise→carry.
 
 **Background / focus:** reactiveGrid / dimHold.
 
@@ -92,7 +92,7 @@ Curiosity turns into a sense of order as the first six number types walk into th
 
 **End:** The Integers content shrinks into the third chip; on the stage, titled Even, the tokens two, four, six and eight each sit in matching pairs of dots in two neat columns so no dot is left over, with a mint tick beside each pair.
 
-**Choreography:** follow on *Eve*. Dots pair up like dancers, no one left standing alone. even-title: paperSlip→carry, even-numerals: counterSlide→carry, even-pairs: arcingLift→carry.
+**Choreography:** follow on *Eve*. Dots pair up like dancers, no one left standing alone. even-title: paperSlip→carry, even-pairs: arcingLift→carry, even-numerals: counterSlide→carry.
 
 **Background / focus:** reactiveGrid / dimHold.
 
@@ -106,7 +106,7 @@ Curiosity turns into a sense of order as the first six number types walk into th
 
 **End:** The Even content shrinks into the fourth chip; on the stage, titled Odd, the tokens one, three, five and seven are each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.
 
-**Choreography:** rackFocus on *dd*. One stubborn orange dot bobs at the end of each token, refusing to pair up. odd-title: softFocus→carry, odd-numerals: baselineLock→carry, odd-leftover: hingeUnfold→carry.
+**Choreography:** rackFocus on *dd*. One stubborn orange dot bobs at the end of each token, refusing to pair up. odd-title: softFocus→carry, odd-leftover: hingeUnfold→carry, odd-numerals: baselineLock→carry.
 
 **Background / focus:** reactiveGrid / blurDesat.
 

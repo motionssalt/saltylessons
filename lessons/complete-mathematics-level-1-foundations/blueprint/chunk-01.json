@@ -248,8 +248,8 @@
       "visuals": {
         "description": "The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the top, and a large white stage card rises centre-screen under a warm orange spotlight, waiting for the first family member.",
         "drawOrder": [
-          "rail",
           "stage-card",
+          "rail",
           "seven-chip"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
@@ -260,7 +260,7 @@
         "moves": [
           "pull"
         ],
-        "when": "On “family”.",
+        "when": "On “meet”.",
         "why": "The camera eases back so the single numeral becomes one member of a whole family."
       },
       "motion": {
@@ -294,14 +294,14 @@
       },
       "sync": [
         {
-          "word": "family",
-          "rule": "noun",
-          "visual": "rail"
-        },
-        {
           "word": "meet",
           "rule": "noun",
           "visual": "stage-card"
+        },
+        {
+          "word": "family",
+          "rule": "noun",
+          "visual": "rail"
         },
         {
           "word": "type",
@@ -317,30 +317,6 @@
         "compositionEnd": "The three pills shrink into a caption strip along the top while the seven shrinks into the twelfth chip of a rail of twelve empty chips that unrolls across the top, and a large white stage card rises centre-screen under a warm orange spotlight, waiting for the first family member.",
         "elements": [
           {
-            "id": "rail",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 130
-            },
-            "size": {
-              "width": 1620,
-              "height": 110
-            },
-            "layer": 1,
-            "depth": 0,
-            "entrance": "stampSnap",
-            "exit": "carry",
-            "motion": "tickShake",
-            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
-            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
-            "timing": "Lands on “family”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "A paper rail unrolls across the top while the stage card rises like a lit table.",
-            "trigger": {
-              "word": "family"
-            }
-          },
-          {
             "id": "stage-card",
             "type": "shape",
             "position": {
@@ -351,6 +327,30 @@
               "width": 1120,
               "height": 640
             },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "carry",
+            "motion": "tickShake",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “meet”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A paper rail unrolls across the top while the stage card rises like a lit table.",
+            "trigger": {
+              "word": "meet"
+            }
+          },
+          {
+            "id": "rail",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 130
+            },
+            "size": {
+              "width": 1620,
+              "height": 110
+            },
             "layer": 2,
             "depth": 12,
             "entrance": "foldedDrop",
@@ -358,10 +358,10 @@
             "motion": "squashTap",
             "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
             "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
-            "timing": "Lands on “meet”; the beat holds still afterwards so the learner can read it.",
+            "timing": "Lands on “family”; the beat holds still afterwards so the learner can read it.",
             "secondary": "A paper rail unrolls across the top while the stage card rises like a lit table.",
             "trigger": {
-              "word": "meet"
+              "word": "family"
             }
           },
           {
@@ -616,8 +616,8 @@
         "description": "The Natural content shrinks into the first chip on the rail; on the stage, titled Whole, the same row of tokens appears but a hollow orange ring marked zero rolls in from the left and clicks in before the one, and a bracket labelled plus zero joins it to the row.",
         "drawOrder": [
           "whole-title",
-          "whole-numerals",
-          "whole-zero-ring"
+          "whole-zero-ring",
+          "whole-numerals"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
         "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
@@ -665,14 +665,14 @@
           "visual": "whole-title"
         },
         {
-          "word": "zero",
-          "rule": "count",
-          "visual": "whole-numerals"
-        },
-        {
           "word": "plus",
           "rule": "noun",
           "visual": "whole-zero-ring"
+        },
+        {
+          "word": "zero",
+          "rule": "count",
+          "visual": "whole-numerals"
         }
       ],
       "wowFactor": "A hollow zero ring rolls in from the left and snaps to the front of the row.",
@@ -707,30 +707,6 @@
             }
           },
           {
-            "id": "whole-numerals",
-            "type": "equation",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 1000,
-              "height": 120
-            },
-            "layer": 2,
-            "depth": 0,
-            "entrance": "baselineLock",
-            "exit": "carry",
-            "motion": "hold",
-            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
-            "easing": "Decelerate in, settle, hold while the narration names it.",
-            "timing": "Lands on “zero”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "A hollow ring rolls in like a coin and snaps in at the front of the row.",
-            "trigger": {
-              "word": "zero"
-            }
-          },
-          {
             "id": "whole-zero-ring",
             "type": "shape",
             "position": {
@@ -741,8 +717,8 @@
               "width": 900,
               "height": 90
             },
-            "layer": 3,
-            "depth": 24,
+            "layer": 2,
+            "depth": 12,
             "entrance": "buoyantLift",
             "exit": "carry",
             "motion": "lean",
@@ -752,6 +728,30 @@
             "secondary": "A hollow ring rolls in like a coin and snaps in at the front of the row.",
             "trigger": {
               "word": "plus"
+            }
+          },
+          {
+            "id": "whole-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “zero”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "A hollow ring rolls in like a coin and snaps in at the front of the row.",
+            "trigger": {
+              "word": "zero"
             }
           }
         ],
@@ -967,8 +967,8 @@
         "description": "A thin waterline appears along the line; seven tokens sit along it from negative three to three, the negative ones blue tokens dipping below the waterline, zero an orange ring on the waterline, and the positive ones mint tokens above it, each labelled with its signed numeral.",
         "drawOrder": [
           "integers-waterline",
-          "integers-numerals",
-          "integers-positives"
+          "integers-positives",
+          "integers-numerals"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
         "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
@@ -1021,14 +1021,14 @@
           "visual": "integers-waterline"
         },
         {
-          "word": "negative",
-          "rule": "count",
-          "visual": "integers-numerals"
-        },
-        {
           "word": "positive",
           "rule": "punch",
           "visual": "integers-positives"
+        },
+        {
+          "word": "negative",
+          "rule": "count",
+          "visual": "integers-numerals"
         }
       ],
       "wowFactor": "Negative numbers dip below a waterline while positive numbers float above it.",
@@ -1063,6 +1063,30 @@
             }
           },
           {
+            "id": "integers-positives",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 680
+            },
+            "size": {
+              "width": 1000,
+              "height": 60
+            },
+            "layer": 2,
+            "depth": 12,
+            "entrance": "softLanding",
+            "exit": "carry",
+            "motion": "arcEcho",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
+            "timing": "Lands on “positive”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
+            "trigger": {
+              "word": "positive"
+            }
+          },
+          {
             "id": "integers-numerals",
             "type": "equation",
             "position": {
@@ -1073,7 +1097,7 @@
               "width": 1000,
               "height": 120
             },
-            "layer": 2,
+            "layer": 3,
             "depth": 0,
             "entrance": "inkRise",
             "exit": "carry",
@@ -1085,30 +1109,6 @@
             "trigger": {
               "word": "negative",
               "nth": 2
-            }
-          },
-          {
-            "id": "integers-positives",
-            "type": "shape",
-            "position": {
-              "x": 960,
-              "y": 680
-            },
-            "size": {
-              "width": 1000,
-              "height": 60
-            },
-            "layer": 3,
-            "depth": 24,
-            "entrance": "softLanding",
-            "exit": "carry",
-            "motion": "arcEcho",
-            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
-            "easing": "Anticipate, travel on a short arc, settle with a small follow-through.",
-            "timing": "Lands on “positive”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "Tokens bob into place across a waterline, blue ones dipping below and mint ones floating above.",
-            "trigger": {
-              "word": "positive"
             }
           }
         ],
@@ -1158,8 +1158,8 @@
         "description": "The Integers content shrinks into the third chip; on the stage, titled Even, the tokens two, four, six and eight each sit in matching pairs of dots in two neat columns so no dot is left over, with a mint tick beside each pair.",
         "drawOrder": [
           "even-title",
-          "even-numerals",
-          "even-pairs"
+          "even-pairs",
+          "even-numerals"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
         "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
@@ -1217,14 +1217,14 @@
           "visual": "even-title"
         },
         {
-          "word": "Two",
-          "rule": "count",
-          "visual": "even-numerals"
-        },
-        {
           "word": "divisible",
           "rule": "noun",
           "visual": "even-pairs"
+        },
+        {
+          "word": "Two",
+          "rule": "count",
+          "visual": "even-numerals"
         }
       ],
       "wowFactor": "Every dot finds a partner, so nothing is left over.",
@@ -1259,30 +1259,6 @@
             }
           },
           {
-            "id": "even-numerals",
-            "type": "equation",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 1000,
-              "height": 120
-            },
-            "layer": 2,
-            "depth": 0,
-            "entrance": "counterSlide",
-            "exit": "carry",
-            "motion": "hold",
-            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
-            "easing": "Decelerate in, settle, hold while the narration names it.",
-            "timing": "Lands on “Two”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "Dots pair up like dancers, no one left standing alone.",
-            "trigger": {
-              "word": "Two"
-            }
-          },
-          {
             "id": "even-pairs",
             "type": "shape",
             "position": {
@@ -1293,8 +1269,8 @@
               "width": 900,
               "height": 150
             },
-            "layer": 3,
-            "depth": 24,
+            "layer": 2,
+            "depth": 12,
             "entrance": "arcingLift",
             "exit": "carry",
             "motion": "breath",
@@ -1304,6 +1280,30 @@
             "secondary": "Dots pair up like dancers, no one left standing alone.",
             "trigger": {
               "word": "divisible"
+            }
+          },
+          {
+            "id": "even-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "counterSlide",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “Two”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "Dots pair up like dancers, no one left standing alone.",
+            "trigger": {
+              "word": "Two"
             }
           }
         ],
@@ -1361,8 +1361,8 @@
         "description": "The Even content shrinks into the fourth chip; on the stage, titled Odd, the tokens one, three, five and seven are each made of matching pairs of dots plus a single orange dot that bobs left over at the end of every one.",
         "drawOrder": [
           "odd-title",
-          "odd-numerals",
-          "odd-leftover"
+          "odd-leftover",
+          "odd-numerals"
         ],
         "palette": "Pale #F4F5F7 workbench, ink #151517 numerals, white cards, orange #FF7038 for the item being named, blue #427BFF for confirmed answers, mint #65D79D for valid or complete.",
         "sizes": "Numerals and equations at least 72 px, labels at least 40 px, everything above the bottom 18% of the frame.",
@@ -1420,14 +1420,14 @@
           "visual": "odd-title"
         },
         {
-          "word": "One",
-          "rule": "count",
-          "visual": "odd-numerals"
-        },
-        {
           "word": "divisible",
           "rule": "noun",
           "visual": "odd-leftover"
+        },
+        {
+          "word": "One",
+          "rule": "count",
+          "visual": "odd-numerals"
         }
       ],
       "wowFactor": "A single orange dot is always left over, bobbing alone.",
@@ -1462,30 +1462,6 @@
             }
           },
           {
-            "id": "odd-numerals",
-            "type": "equation",
-            "position": {
-              "x": 960,
-              "y": 470
-            },
-            "size": {
-              "width": 1000,
-              "height": 120
-            },
-            "layer": 2,
-            "depth": 0,
-            "entrance": "baselineLock",
-            "exit": "carry",
-            "motion": "hold",
-            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
-            "easing": "Decelerate in, settle, hold while the narration names it.",
-            "timing": "Lands on “One”; the beat holds still afterwards so the learner can read it.",
-            "secondary": "One stubborn orange dot bobs at the end of each token, refusing to pair up.",
-            "trigger": {
-              "word": "One"
-            }
-          },
-          {
             "id": "odd-leftover",
             "type": "shape",
             "position": {
@@ -1496,8 +1472,8 @@
               "width": 900,
               "height": 150
             },
-            "layer": 3,
-            "depth": 24,
+            "layer": 2,
+            "depth": 12,
             "entrance": "hingeUnfold",
             "exit": "carry",
             "motion": "lean",
@@ -1507,6 +1483,30 @@
             "secondary": "One stubborn orange dot bobs at the end of each token, refusing to pair up.",
             "trigger": {
               "word": "divisible"
+            }
+          },
+          {
+            "id": "odd-numerals",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1000,
+              "height": 120
+            },
+            "layer": 3,
+            "depth": 0,
+            "entrance": "baselineLock",
+            "exit": "carry",
+            "motion": "hold",
+            "exitTiming": "Stay on screen through the next beat; it clears with the whole scene at the next scene change.",
+            "easing": "Decelerate in, settle, hold while the narration names it.",
+            "timing": "Lands on “One”; the beat holds still afterwards so the learner can read it.",
+            "secondary": "One stubborn orange dot bobs at the end of each token, refusing to pair up.",
+            "trigger": {
+              "word": "One"
             }
           }
         ],
