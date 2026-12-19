@@ -3,6 +3,21 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { firstDiff, parseScript, wordsOf } from './script-gate.mjs';
+
+export function validateChunkNarration(script, sections) {
+  const lines = script.split(/\r?\n/);
+  const covered = [];
+  for (const {id, scriptSpan: {start, end}, beats} of sections) {
+    if (end > lines.length) throw Error(`${id}: script span exceeds the final script`);
+    const expected = parseScript(lines.slice(start - 1, end).join('\n')).words;
+    const supplied = beats.flatMap(({narration}) => wordsOf(narration ?? ''));
+    const at = firstDiff(expected, supplied);
+    if (!expected.length || at >= 0) throw Error(`${id}: blueprint narration differs from its final script span${at >= 0 ? ` at word ${at + 1}` : ''}`);
+    covered.push(...expected);
+  }
+  if (firstDiff(parseScript(script).words, covered) >= 0) throw Error('Chunk spans omit spoken words from the final script');
+}
 
 const text = (x) => typeof x === 'string' && x.trim().length >= 8;
 const json = (path) => JSON.parse(readFileSync(path, 'utf8'));
@@ -18,7 +33,7 @@ export function assembleChunks(root, slug, format) {
   if (!Array.isArray(chunks) || !chunks.length || metadata?.version !== 2 || metadata.slug !== slug || metadata.format !== format) {
     throw Error('CHUNKS.json requires nonempty chunks and matching v2 metadata');
   }
-  const beats = [], sections = [], sources = [], ids = new Set();
+  const beats = [], sections = [], sources = [], scriptSections = [], ids = new Set();
   const expectedFiles = new Set();
   let scriptEnd = 0;
   const musicKeys = ["swells", "ducks", "drops", "keyChanges"];
@@ -47,11 +62,14 @@ export function assembleChunks(root, slug, format) {
       if (typeof beat?.id !== 'string' || ids.has(beat.id)) throw Error(`${id}: missing or duplicate beat ID`);
       ids.add(beat.id); beats.push(beat);
     }
+    scriptSections.push({id, scriptSpan: span, beats: item.beats});
     sections.push(md.trimEnd());
     sources.push({id, mdSha256: digest(md), jsonSha256: digest(raw)});
   }
   const extras = readdirSync(folder).filter((f) => /^chunk-.*\.(json|md)$/.test(f) && !expectedFiles.has(f));
   if (extras.length) throw Error(`untracked chunks: ${extras.join(', ')}`);
+  const scriptName = `SCRIPT${format === 'teaser' ? '.teaser' : ''}.md`;
+  validateChunkNarration(readFileSync(join(root, slug, scriptName), 'utf8'), scriptSections);
   const manifestSha256 = digest(readFileSync(join(folder, 'CHUNKS.json')));
   const md = `# ${metadata.title}\n\n## Imagination Rule\n\nPlan the best teaching sequence first, with no regard for difficulty.\n\n<!-- CHUNKS.json sha256: ${manifestSha256} -->\n\n${sections.join('\n\n---\n\n')}\n`;
   const bp = {...metadata, manifestSha256, sources, beats};

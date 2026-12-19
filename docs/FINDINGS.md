@@ -537,3 +537,7 @@ Moved the visor reveal ahead of the quoted sentence so the five lowercase tiles 
 ### 2026-12-19T01:32:30Z — Garden-path plan assembled
 
 Cold review kept OBJECT to the right of the stationary VERB and allowed a separate quiet read of all five fixed words. Checked the raised latch and relocated pin at the chunk break, then the peak-to-hold energy change after the role flip. The canonical assembly, per-chunk history and full plan gate passed (2 chunks, 16 beats).
+
+### 2026-12-19T01:33:17Z — Bind chunk plans to the final script
+
+Assembly previously checked ordered spans and source hashes without checking the actual narration. It now checks each chunk and full-script coverage. The stricter check exposed incorrect synthetic fixture spans, fixed by matching its two concept paragraphs. Both actual proof plans pass. No-media Actions now checks both plans.

@@ -2,7 +2,7 @@ name: Round 6 validation (no media)
 on:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'lessons/*.schema.json', 'site/**', '.github/workflows/round6-validation.yml']
+    paths: ['engine/**', 'scripts/**', 'tests/**', 'lessons/*.schema.json', 'site/**', '.github/workflows/round6-validation.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,4 +21,4 @@ jobs:
           cache: npm
       - run: npm ci
       - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - run: npm test && node scripts/validate.mjs && node scripts/blueprint-gate.mjs fold-test-symmetry long --stage=plan
+      - run: npm test && node scripts/validate.mjs && node scripts/blueprint-gate.mjs fold-test-symmetry long --stage=plan && node scripts/blueprint-gate.mjs the-garden-path-parser long --stage=plan
