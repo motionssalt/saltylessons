@@ -1,0 +1,51 @@
+name: Render Round 7 DNYX Showcase Reel
+on:
+  workflow_dispatch:
+concurrency:
+  group: round-7-showcase
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: node scripts/render-dnyx-showcase.mjs
+      - name: Verify showcase resolution and frame count
+        run: |
+          ffprobe -v error -of json -select_streams v:0 -show_entries stream=codec_name,width,height,nb_frames out/round7-dnyx-showcase.mp4 | jq -e '.streams[0] | .codec_name == "h264" and .width == 1920 and .height == 1080 and (.nb_frames|tonumber) == 1890'
+          test -s out/round7-dnyx-darkglow.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: round7-dnyx-showcase
+          path: out/round7-dnyx-*
+          if-no-files-found: error
+  release:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: round7-dnyx-showcase
+          path: out
+      - name: Publish showcase release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "round7-dnyx-showcase-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" out/round7-dnyx-* \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
+            --title "Round 7 DNYX Style Showcase (42 Recipes + Dynamic Backgrounds + Focus Moments)" \
+            --notes "Demonstrates all 42 DNYX-style recipes on lesson-like content, 13 dynamic backgrounds, focus moments (darkGlow, spotlightCone, pulseRing, lightSweep, vignetteClose), clean pale #F4F5F7 / dark #111114 palette, and continuous audio bed."

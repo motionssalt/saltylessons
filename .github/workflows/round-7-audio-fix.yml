@@ -1,0 +1,43 @@
+name: Round 7 Audio Regeneration & Mixer Tests
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q numpy scipy
+      - name: Regenerate 48kHz integer-bar seamless music beds
+        run: python3 scripts/audio-assets.py music
+      - name: Run Python mixer unit tests
+        run: python3 -m unittest tests/test_mixer.py -v
+      - name: Verify zero seam clicks on regenerated music beds
+        run: |
+          python3 - << 'PY'
+          import glob, json, subprocess, sys
+          bad = []
+          for p in sorted(glob.glob('public/music/*.mp3')):
+              r = subprocess.run(['python3', 'scripts/check-audio-continuity.py', '--music-stem', p, '--loop-period', '999'], capture_output=True, text=True)
+              if r.returncode != 0:
+                  bad.append((p, r.stdout, r.stderr))
+              else:
+                  d = json.loads(r.stdout)['music_stem']
+                  print(f"OK {p}: dur={d['duration']}s click={d['max_sample_jump_fs']} head={d['head_db']}dBFS")
+          if bad:
+              for p, o, e in bad:
+                  print(f"FAIL {p}: {o} {e}", file=sys.stderr)
+              sys.exit(1)
+          PY
+      - name: Commit regenerated music beds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/music/
+          git diff --cached --quiet || (git commit -m "D1: regenerate 48kHz integer-bar seamless music beds [skip ci]" && git push)
