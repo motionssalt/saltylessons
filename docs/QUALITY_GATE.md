@@ -99,6 +99,6 @@ Canonical assembly checks every chunk’s narration against its final script spa
 
 ### Round 7 Regression Guard (`scripts/round7-guard.mjs`)
 
-- Blocks any active/new lesson, `engine/`, `site/template.md`, or active core doc from referencing removed Round 7 components (`kind: "recipe"`, `dnyx-recipes`, `DynamicBackground`, `FocusMomentOverlay`, `backgrounds.jsx`, `focusMoment`, `round7-dnyx-showcase`) or rejected docs (`docs/LIMITS_AUDIT.md`, `docs/PALETTE.md`).
+- Blocks any active/new lesson, `engine/`, `site/template.md`, or active core doc from referencing the removed Round 7 recipe/background/focus-moment components, showcase reel, or rejected audit/palette docs (see `docs/ROUND7_REVERT.md` for the exact list).
 - Adds **no new limits on motion** beyond earlier rounds' rules.
 - Archived historical Round 7 slugs (`standing-wave-nodes`, `rule-of-thirds-tension`, and `math-course-level-1..6`) remain intact for history only and are exempt from the active guard.
