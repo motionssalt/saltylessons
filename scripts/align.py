@@ -124,7 +124,7 @@ def expand_asr(asr):
             out.extend(_split_timed(words, st, en))
             continue
         tok_exp = _ALG_TOKENS.get(raw.lower())
-        if tok_exp and (raw.isupper() or raw.lower() != "ac"):
+        if tok_exp and (raw.isupper() or raw.lower() in ("gcf", "xy", "ax", "bx")):  # lowercase "by", "ay", "ab", "ac" are ordinary words
             out.extend(_split_timed(tok_exp, st, en))
             continue
         m = _NUM.match(raw)

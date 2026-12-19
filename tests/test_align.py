@@ -72,3 +72,10 @@ class TestSplitDecimals(unittest.TestCase):
         asr = [(" like", 0, 1), (" 0", 1, 1.4), (".5,", 1.4, 1.8), (" 1", 1.8, 2.1), (".25,", 2.1, 2.6)]
         words = [w for w, _, _ in align.expand_asr(asr)]
         self.assertEqual(words, [" like", "zero", "point", "five", "one", "point", "two", "five"])
+
+
+class TestOrdinaryWordsNotSplit(unittest.TestCase):
+    def test_by_is_not_split_into_letters(self):
+        import align
+        words = [w for w, _, _ in align.expand_asr([(" 12", 0, .5), (" divided", .5, 1), (" by", 1, 1.2), (" 3.", 1.2, 1.6)])]
+        self.assertEqual(words, ["twelve", " divided", " by", "three"])
