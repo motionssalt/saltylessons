@@ -1,0 +1,60 @@
+{
+  "lesson": "the-garden-path-parser",
+  "format": "long",
+  "quality": "final",
+  "baseline_commit": "0f75c36",
+  "reverted_commit": "92d0033",
+  "original_release": {
+    "tag": "lesson-the-garden-path-parser-50472846389-1",
+    "url": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-the-garden-path-parser-50472846389-1",
+    "music_tracks": ["curious-1", "tense-1", "curious-1", "tense-1", "curious-1", "calm-1", "resolve-1", "calm-1"],
+    "music_gain_db_min": -40.0,
+    "music_gain_db_max": 2.8,
+    "final_lufs": -14.2,
+    "true_peak_dbfs": -2.99
+  },
+  "reverted_release": {
+    "tag": "lesson-the-garden-path-parser-50543937930-1",
+    "url": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-the-garden-path-parser-50543937930-1",
+    "render_minutes": 6.25,
+    "music_architecture": "continuous-single-bed",
+    "music_tracks": ["curious-1"],
+    "music_gain_db_min": -6.0,
+    "music_gain_db_max": 2.8,
+    "continuity_ok": true,
+    "music_stem_dropouts": 0,
+    "final_mix_dropouts": 0,
+    "max_sample_jump_fs": 0.0142,
+    "restart_check_max_xcorr": 0.314,
+    "restart_check_flagged": false,
+    "final_lufs": -14.22,
+    "true_peak_dbfs": -2.85,
+    "music_vs_voice_speech_db": -23.04,
+    "sfx_peak_dbfs": -20.5,
+    "sfx_sync_ok": true,
+    "sfx_sync_checks": 9
+  },
+  "frame_comparison": [
+    { "t_sec": 3, "ssim": 1.0, "psnr": "inf", "image": "compare_t3s.png" },
+    { "t_sec": 15, "ssim": 0.996635, "psnr": "49.43", "image": "compare_t15s.png" },
+    { "t_sec": 30, "ssim": 0.999994, "psnr": "78.77", "image": "compare_t30s.png" },
+    { "t_sec": 48, "ssim": 1.0, "psnr": "inf", "image": "compare_t48s.png" },
+    { "t_sec": 68, "ssim": 1.0, "psnr": "inf", "image": "compare_t68s.png" },
+    { "t_sec": 88, "ssim": 0.996645, "psnr": "48.18", "image": "compare_t88s.png" }
+  ],
+  "motion_comparison": {
+    "impactsKept": { "orig": 2, "new": 2 },
+    "impactsDropped": { "orig": 1, "new": 1 },
+    "pulses": { "orig": 5, "new": 5 },
+    "avgEnergyScore": { "orig": 66, "new": 66 },
+    "kineticWordsTotal": { "orig": 10, "new": 10 },
+    "longestStillnessSec": { "orig": 4.33, "new": 4.33 }
+  },
+  "blur_comparison": {
+    "checked_frames": { "orig": 24, "new": 24 },
+    "min_contrast": { "orig": 149.0, "new": 149.0 },
+    "failures": { "orig": 0, "new": 0 },
+    "bg_luma": { "orig": 243, "new": 243 }
+  },
+  "note": "Tiny 1-frame (0.03s) difference on word 'crew' (2.933 -> 2.967) and scene maxGapSec (2.87 -> 2.90) comes from Whisper alignment jitter; all visual, theme, and motion behavior matches Round 6 baseline."
+}

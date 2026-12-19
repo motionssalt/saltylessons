@@ -1,0 +1,24 @@
+{
+ "duration": 99.4,
+ "voice_lufs": -14.05,
+ "voice_peak_dbfs": -2.0,
+ "speech_fraction": 0.62,
+ "music_architecture": "continuous-single-bed",
+ "music_tracks": [
+  "curious-1"
+ ],
+ "music_crossfades": [],
+ "planned_silences": [],
+ "music_vs_voice_speech_db": -23.04,
+ "music_lufs": -35.34,
+ "sfx_peak_dbfs": -20.5,
+ "sfx_vs_voice_peak_db": -18.5,
+ "sfx_events": 17,
+ "final_lufs": -14.22,
+ "true_peak_dbfs": -2.85,
+ "music_gain_db": {
+  "min": -6.0,
+  "max": 2.8
+ },
+ "errors": []
+}

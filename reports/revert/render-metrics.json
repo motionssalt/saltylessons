@@ -1,0 +1,52 @@
+{
+  "slug": "the-garden-path-parser",
+  "formats": [
+    "long"
+  ],
+  "quality": "final",
+  "outputs": [
+    "the-garden-path-parser-long.mp4",
+    "the-garden-path-parser-long-music.wav",
+    "the-garden-path-parser-long-mix-report.json",
+    "the-garden-path-parser-long-continuity-report.json",
+    "the-garden-path-parser-long.srt",
+    "the-garden-path-parser-long.mp3"
+  ],
+  "providers": {
+    "long": [
+      "fish:s3-pro-free:adrian"
+    ]
+  },
+  "voiceStats": {
+    "long": {
+      "fish": {
+        "provider": "fish",
+        "cacheHits": 16,
+        "apiCalls": 0,
+        "retries": 0,
+        "chunks": 0,
+        "errors": []
+      },
+      "gemini": {
+        "provider": "gemini",
+        "cacheHits": 0,
+        "apiCalls": 0,
+        "keyRotations": 0,
+        "usedBackup": false,
+        "keysSucceeded": [],
+        "errors": []
+      }
+    }
+  },
+  "gateInfo": {
+    "long": {
+      "actual": 99.4,
+      "words": 161,
+      "speech": 67.8,
+      "wpm": 142.5,
+      "T_expected": 75.6,
+      "ratio": 1.32
+    }
+  },
+  "renderMinutes": 6.25
+}

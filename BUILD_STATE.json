@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T21:46:12.147Z",
+  "last_updated": "2026-12-19T21:58:57.219Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -791,7 +791,7 @@
   },
   "fix_round_8": {
     "started": "2026-12-19T21:41:09.008Z",
-    "status": "in_progress",
+    "status": "done",
     "baseline_commit": "0f75c36",
     "round7_end_commit": "b54f295",
     "notes": "Undo round 7 motion/style changes (D2-D7) while keeping the continuous music bed fix (D1), secret scan (D8), and inert research/dnyx/. Note: post-round-7 math_course commits (b54f295..HEAD) exist on main; their non-style improvements are being reviewed carefully.",
@@ -823,9 +823,15 @@
       {
         "id": "E4",
         "title": "Prove the revert",
-        "status": "in_progress",
-        "notes": "Site deployed automatically by deploy-site.yml (run 50543447157, HTTP 200 on saltylessons.pages.dev). Local prompt generator test PASSED. Dispatching render.yml for the-garden-path-parser (long, final) to compare frames vs original Release lesson-the-garden-path-parser-50472846389-1 and verify audio continuity."
+        "status": "done",
+        "notes": "Re-rendered the-garden-path-parser (1080p final, run 50543937930, 6.25 min, release lesson-the-garden-path-parser-50543937930-1). All unit tests (JS + Python), validate.mjs, validate_research.py, finalGate, verify-video.sh, verify-sfx-sync (9/9), and check-audio-continuity.py PASSED. Frame comparison vs original Round 6 release (50472846389): SSIM 1.000000 at 3/48/68s (PSNR inf), 0.999994 at 30s, 0.9966 at 15/88s (1-frame alignment jitter); motion report identical; blur min_contrast 149.0 identical. Audio: continuous-single-bed, 1 track (curious-1), gain min -6.0 dB / max +2.8 dB, 0 dropouts on stem and final MP4, restart_check.flagged=false (0.314), max_sample_jump_fs=0.0142, -14.22 LUFS. Saved reports/revert/. Site deployed live via run 50543447157 (HTTP 200 at https://saltylessons.pages.dev); prompt generator verified (Round 6 wording + continuous-music-bed line, 4 fields, localStorage token persistence & insertion)."
       }
-    ]
+    ],
+    "completed_at": "2026-12-19T21:58:57.219Z",
+    "render_minutes": 6.25,
+    "releases": {
+      "garden_path_revert_proof": "https://github.com/motionssalt/saltylessons/releases/tag/lesson-the-garden-path-parser-50543937930-1"
+    },
+    "live_site": "https://saltylessons.pages.dev"
   }
 }

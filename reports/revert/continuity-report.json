@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "errors": [],
+  "planned_silences": [],
+  "music_stem": {
+    "file": "out/the-garden-path-parser-long-music.wav",
+    "duration": 99.4,
+    "head_db": -39.4,
+    "median_active_db": -38.8,
+    "dropout_threshold_db": -52.0,
+    "dropouts": [],
+    "max_sample_jump_fs": 0.0142,
+    "restart_check": {
+      "max_xcorr": 0.314,
+      "at_sec": 90.0,
+      "flagged": false
+    },
+    "errors": []
+  },
+  "final_mix": {
+    "file": "out/the-garden-path-parser-long.mp4",
+    "duration": 99.4,
+    "dropouts": [],
+    "errors": []
+  }
+}
