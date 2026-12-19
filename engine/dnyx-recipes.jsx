@@ -584,8 +584,10 @@ export function DnyxRecipe({ recipe, params = {}, p = 1, bounds = { w: 1200, h: 
       const my = cy + 80 * Math.cos(eio * Math.PI) - Math.sin(eio * Math.PI * 2) * 48;
       return (
         <g>
-          <SoftCard x={cx - cw / 2} y={cy - 165} w={cw} h={330} rx={28} stroke={cardStroke()} strokeWidth={3.5}>
-            <text x={cx} y={cy - 112} textAnchor="middle" fill={inkCol()} fontFamily={FONTS.display} fontSize={fitRecipeText(38, title, cw - 72)} fontWeight="700">
+          <SoftCard x={cx - cw / 2} y={cy - 165} w={cw} h={330} rx={28} stroke={cardStroke()} strokeWidth={4}>
+            <rect x={cx - cw / 2} y={cy - 165} width={cw} height={74} rx={24} fill={theme.isLight ? "#151517" : "#FAFAFA"} />
+            <rect x={cx - cw / 2} y={cy - 121} width={cw} height={30} fill={theme.isLight ? "#151517" : "#FAFAFA"} />
+            <text x={cx} y={cy - 116} textAnchor="middle" fill={theme.isLight ? "#FAFAFA" : "#111114"} fontFamily={FONTS.display} fontSize={fitRecipeText(36, title, cw - 72)} fontWeight="700">
               {title}
             </text>
             <path d={d} fill="none" stroke={theme.isLight ? "#8A909E" : "#5A6070"} strokeWidth={6} strokeLinecap="round" strokeDasharray="10 14" />
