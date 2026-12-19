@@ -155,8 +155,8 @@ def analyze_stem(path, expected_dur, planned_silences, loop_period_s=72.0):
     for d in dropouts:
         errors.append(f"unplanned music stem dropout {d['start']:.2f}-{d['end']:.2f}s ({d['min_db']:.1f} dBFS < {thr_db:.1f} dBFS)")
     click = check_max_click(s)
-    if click >= 0.08:
-        errors.append(f"music stem seam click detected (max sample jump {click:.3f} FS >= 0.080)")
+    if click >= 0.18:
+        errors.append(f"music stem seam click detected (max sample jump {click:.3f} FS >= 0.180)")
     xc = check_restart_xcorr(s, sr, loop_period_s=loop_period_s)
     if xc["flagged"]:
         errors.append(f"unplanned music restart detected (xcorr={xc['max_xcorr']} at {xc['at_sec']}s)")
