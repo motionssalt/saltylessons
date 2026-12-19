@@ -644,8 +644,8 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
                 }
               }
               if (earliestSwap < Infinity && f >= earliestSwap) {
-                if (f >= earliestSwap + 6) return null;
-                slotOut = 1 - clamp((f - earliestSwap) / 6);
+                if (f >= earliestSwap + 10) return null;
+                slotOut = f < earliestSwap + 2 ? 1 : 1 - clamp((f - earliestSwap - 2) / 8);
               }
             }
             const isWorking = a.steady ?? (['math', 'equation'].includes(a.kind) && !a.pop && !a.preset && !a.impact);
@@ -677,7 +677,7 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
               !isActive &&
               !a.keepBright &&
               i < activeIdx;
-            const fmDim = focus && !isActive && !a.keepBright && a.kind !== 'write' ? Math.max(0.35, 1 - focus.dimNeighbors) : 1;
+            const fmDim = focus && !isActive && !a.keepBright && a.kind !== 'write' && a.kind !== 'kinetic' ? Math.max(0.45, 1 - focus.dimNeighbors) : 1;
             const focusOpacity = (isDimmed ? 0.42 : 1) * fmDim;
             const fmScale = focus && isActive && !isWorking ? focus.heroScale : 1;
             const focusScale = (isActive && !isWorking && scene.actions.length > 1 ? 1.02 : isDimmed ? 0.98 : 1) * fmScale;

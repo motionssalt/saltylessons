@@ -145,11 +145,11 @@ export function DynamicBackground({
           <stop offset="100%" stopColor={baseColor} stopOpacity="1" />
         </radialGradient>
         <radialGradient id={`${uid}-blob1`} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor={accent} stopOpacity={darkBase ? 0.24 : 0.12} />
+          <stop offset="0%" stopColor={accent} stopOpacity={darkBase ? 0.16 : 0.08} />
           <stop offset="100%" stopColor={accent} stopOpacity="0" />
         </radialGradient>
         <radialGradient id={`${uid}-blob2`} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor={accent2} stopOpacity={darkBase ? 0.22 : 0.11} />
+          <stop offset="0%" stopColor={accent2} stopOpacity={darkBase ? 0.14 : 0.07} />
           <stop offset="100%" stopColor={accent2} stopOpacity="0" />
         </radialGradient>
         <linearGradient id={`${uid}-flood`} x1="0%" y1="0%" x2="100%" y2="100%">
@@ -445,8 +445,8 @@ export function FocusMomentOverlay({ focus, width, height }) {
   const { type, k, progress, glowColor, target, id } = focus;
   const cx = target.x;
   const cy = target.y;
-  const rx = Math.max(120, target.w * 0.72);
-  const ry = Math.max(90, target.h * 0.78);
+  const rx = Math.max(120, target.w * 0.62);
+  const ry = Math.max(90, target.h * 0.68);
   const uid = `fm-${id}`;
 
   return (
@@ -458,8 +458,8 @@ export function FocusMomentOverlay({ focus, width, height }) {
           <stop offset="100%" stopColor="#000000" stopOpacity="1" />
         </radialGradient>
         <radialGradient id={`${uid}-glow`} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor={glowColor} stopOpacity={(0.52 * k).toFixed(3)} />
-          <stop offset="45%" stopColor={glowColor} stopOpacity={(0.20 * k).toFixed(3)} />
+          <stop offset="0%" stopColor={glowColor} stopOpacity={(0.32 * k).toFixed(3)} />
+          <stop offset="42%" stopColor={glowColor} stopOpacity={(0.10 * k).toFixed(3)} />
           <stop offset="100%" stopColor={glowColor} stopOpacity="0" />
         </radialGradient>
         <linearGradient id={`${uid}-cone`} x1="50%" y1="0%" x2="50%" y2="100%">

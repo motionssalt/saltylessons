@@ -15,3 +15,13 @@ test("dnyx-recipes.jsx auto-fits long recipe titles inside card bounds", () => {
   assert.match(src, /fitRecipeText\(74, title, w \* 0\.88\)/);
   assert.match(src, /fitRecipeText\(48, title, 580\)/);
 });
+
+test("dnyx-recipes.jsx keeps high-contrast plates and immediate node visibility at 400px", () => {
+  const src = readFileSync("engine/dnyx-recipes.jsx", "utf8");
+  assert.match(src, /stroke=\{color\} strokeWidth=\{5\}/);
+  assert.match(src, /Math\.max\(0\.92, eo\)/);
+  assert.match(src, /Math\.max\(0\.72, clamp/);
+  assert.match(src, /Math\.max\(0\.28, clamp/);
+  const bsrc = readFileSync("engine/board.jsx", "utf8");
+  assert.match(bsrc, /a\.kind !== 'write' && a\.kind !== 'kinetic'/);
+});
