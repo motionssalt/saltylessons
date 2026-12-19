@@ -401,7 +401,9 @@ function verticalHeightClamp(h) {
 }
 
 export function LessonBoard({ scene, prevScene = null, vertical, index, total, themeName = 'light', accentPreset = null, carryOutIds = new Set(), carryInIds = new Set(), continuesOut = false }) {
-  applyTheme(scene.theme ?? themeName, scene.accent ?? accentPreset);
+  const sceneBgType = typeof scene.background === 'string' ? scene.background : scene.background?.type;
+  const effectiveTheme = scene.theme ?? (sceneBgType === 'darkStage' ? 'dark' : themeName);
+  applyTheme(effectiveTheme, scene.accent ?? accentPreset);
   const f = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const heading = scene.heading;
@@ -632,7 +634,7 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
               !isActive &&
               !a.keepBright &&
               i < activeIdx;
-            const fmDim = focus && !isActive && !a.keepBright ? (1 - focus.dimNeighbors) : 1;
+            const fmDim = focus && !isActive && !a.keepBright && a.kind !== 'write' ? Math.max(0.35, 1 - focus.dimNeighbors) : 1;
             const focusOpacity = (isDimmed ? 0.42 : 1) * fmDim;
             const fmScale = focus && isActive && !isWorking ? focus.heroScale : 1;
             const focusScale = (isActive && !isWorking && scene.actions.length > 1 ? 1.02 : isDimmed ? 0.98 : 1) * fmScale;

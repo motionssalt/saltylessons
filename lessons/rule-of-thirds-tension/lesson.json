@@ -97,7 +97,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Minimal camera frame opens with a lighthouse dead center on a flat pale horizon.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -117,8 +118,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
-            "entrance": "inkRise",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -152,9 +154,11 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Mirror balance arrows appear equally left and right, locking attention motionless in the center.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 2",
@@ -238,7 +242,8 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Two crisp vertical and two horizontal viewfinder guides sketch live across the frame.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -259,7 +264,8 @@
             "sfx": "none",
             "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
             "entrance": "baselineLock",
-            "exit": "none"
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -293,9 +299,11 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Nine equal translucent cells gently pulse in order across the softly lit camera frame.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 3",
@@ -379,7 +387,8 @@
             "exit": "none",
             "sfx": "hit",
             "enacts": "Canvas dims to #111114 while four luminous violet-cyan corner brackets blaze at the intersections.",
-            "impact": "reveal"
+            "impact": "reveal",
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -395,12 +404,13 @@
               "w": 0.8,
               "h": 0.1
             },
-            "color": "teal",
+            "color": "ink",
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
-            "entrance": "rubberPull",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -434,7 +444,8 @@
             "exit": "none",
             "sfx": "hit",
             "enacts": "Lighthouse slides smoothly onto the left power point inside a crisp spotlight cone.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -456,7 +467,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "dark"
       },
       {
         "heading": "Scene 4",
@@ -541,7 +553,8 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Soft ocean fog opens generously across the right two thirds beside the anchored tower.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -561,8 +574,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
-            "entrance": "perspectiveRush",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -596,9 +610,11 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Clean comparison toggles subtly between dead-center stiffness and dynamic thirds flow.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 5",
@@ -669,7 +685,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Side-by-side frame slider glides the lighthouse one third right with a crisp snapping guide.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -689,10 +706,12 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
-            "entrance": "springPin",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 6",
@@ -776,7 +795,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Runner icon anchors the right third while a flowing sightline arrow glides effortlessly across open left space.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -796,8 +816,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
-            "entrance": "inkRise",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -831,7 +852,8 @@
             "exit": "none",
             "sfx": "wrong",
             "enacts": "Runner faces straight into the tight right margin while the background blurs and desaturates slightly.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -844,7 +866,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 7",
@@ -928,7 +951,8 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Minimal horizon bar glides vertically between lower and upper thirds guides over parallax bands.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -949,7 +973,8 @@
             "sfx": "none",
             "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
             "entrance": "baselineLock",
-            "exit": "none"
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -983,7 +1008,8 @@
             "exit": "none",
             "sfx": "hit",
             "enacts": "Water line drops cleanly to 33% height while expansive luminous sky clouds fill the top two thirds.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -996,7 +1022,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 8",
@@ -1081,7 +1108,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Skyline lifts smoothly to the upper line as shimmering reflection bars claim the lower two thirds.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -1101,8 +1129,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
-            "entrance": "rubberPull",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1136,7 +1165,8 @@
             "exit": "none",
             "sfx": "wrong",
             "enacts": "Split frame flashes equal 50/50 tension lines pushing upward and downward in stalemate.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -1149,7 +1179,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 9",
@@ -1246,7 +1277,8 @@
             "exit": "none",
             "sfx": "hit",
             "enacts": "Stage plunges to #111114 while one glowing hero card anchors the right third beside calm empty dark space.",
-            "impact": "reveal"
+            "impact": "reveal",
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -1262,12 +1294,13 @@
               "w": 0.8,
               "h": 0.1
             },
-            "color": "teal",
+            "color": "ink",
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
-            "entrance": "perspectiveRush",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1301,7 +1334,8 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Calm glowing horizontal sweep glides over empty space pointing effortlessly back to the focal dot.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1335,7 +1369,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Tiny poster thumbnails softly highlight their open breathing pockets on a glowing pale wall.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -1348,7 +1383,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "dark"
       },
       {
         "heading": "Scene 10",
@@ -1432,7 +1468,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Bold question shuffles onto the pale stage beside a pausing blinking viewfinder reticle.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -1452,8 +1489,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
-            "entrance": "inkRise",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1487,7 +1525,8 @@
             "exit": "none",
             "sfx": "hit",
             "enacts": "Symmetrical corridor arches converge dead center on a dark #111114 stage with crisp cyan glow.",
-            "impact": "reveal"
+            "impact": "reveal",
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -1500,7 +1539,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 11",
@@ -1584,7 +1624,8 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Dual cards flip cleanly side by side contrasting centered Monument against off-center Story.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -1605,7 +1646,8 @@
             "sfx": "none",
             "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
             "entrance": "baselineLock",
-            "exit": "none"
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1639,9 +1681,11 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Circular framing dial sweeps smoothly between Stillness and Momentum icons.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 12",
@@ -1725,7 +1769,8 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Crisp viewfinder cursor taps an intersection dot and gently clicks the composition into lock.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -1745,8 +1790,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
-            "entrance": "rubberPull",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1780,7 +1826,8 @@
             "exit": "none",
             "sfx": "stroke",
             "enacts": "Subtle dimHold quiets the periphery while two crisp choices glow cleanly side by side.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
         ],
         "focusMoments": [
@@ -1793,7 +1840,8 @@
             "intensity": 0.88,
             "glowColor": "#9B87FF"
           }
-        ]
+        ],
+        "theme": "light"
       },
       {
         "heading": "Scene 13",
@@ -1877,7 +1925,8 @@
             "exit": "none",
             "sfx": "hit",
             "enacts": "Bold kinetic pairing locks cleanly above a split centered/off-center emblem on bright color flood.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           },
           {
             "kind": "write",
@@ -1897,8 +1946,9 @@
             "allowOverlap": true,
             "sfx": "none",
             "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
-            "entrance": "perspectiveRush",
-            "exit": "none"
+            "entrance": "baselineLock",
+            "exit": "none",
+            "keepBright": true
           },
           {
             "kind": "recipe",
@@ -1932,9 +1982,11 @@
             "exit": "none",
             "sfx": "paper",
             "enacts": "Final frame lingers peacefully on a wide pale canvas balanced by one crisp off-center dot.",
-            "impact": false
+            "impact": false,
+            "keepBright": true
           }
-        ]
+        ],
+        "theme": "light"
       }
     ]
   }
