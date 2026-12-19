@@ -117,3 +117,5 @@ Core idea from `research/dnyx/DNYX_STYLE_REPORT.md`: **an interface that reacts 
 - Pair dense result walls (`gridExpansion`, `cardFan`, `notificationMosaic`, `scanBehindCopy`) with crisp plain hero beats and dark luminous focus moments (`darkGlow`, `luminousTag`).
 - Entrance/exit lists are a **palette, not a quota** (`docs/LIMITS_AUDIT.md`).
 - Showcase reel: `engine/round7-dnyx-showcase.jsx` (rendered via `.github/workflows/round-7-showcase.yml`).
+
+- **Round 7 DNYX Showcase Reel** (42 recipes + dynamic backgrounds + focus moments): https://github.com/motionssalt/saltylessons/releases/tag/round7-dnyx-showcase-50483892007-1

@@ -1274,60 +1274,28 @@
               "kind": {
                 "enum": [
                   "math",
-                  "equation",
-                  "recipe"
+                  "equation"
                 ]
-              },
-              "recipe": {
-                "type": "string"
-              },
-              "props": {
-                "type": "object"
-              },
-              "allowOverlap": {
-                "type": "boolean"
-              },
-              "keepBright": {
-                "type": "boolean"
-              },
-              "label": {
-                "type": "string"
-              },
-              "title": {
-                "type": "string"
-              },
-              "items": {
-                "type": "array"
-              },
-              "value": {
-                "type": "number"
-              },
-              "suffix": {
-                "type": "string"
-              },
-              "pct": {
-                "type": "number"
-              },
-              "glyph": {
-                "type": "string"
-              },
-              "icon": {
-                "type": "string"
-              },
-              "color2": {
-                "type": "string"
-              },
-              "glowColor": {
-                "type": "string"
-              },
-              "focusIndex": {
-                "type": "integer"
               }
             }
           },
           "then": {
             "required": [
               "tex"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "recipe"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "recipe"
             ]
           }
         },

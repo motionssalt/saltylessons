@@ -192,3 +192,10 @@ Shape: `{ type, start, inDur?, hold?, outDur?, glowColor?, intensity?, target?: 
 All 42 recipes from `research/dnyx/DNYX_STYLE_REPORT.md` implemented as pure-frame SVG components:
 `iconToPill`, `toolbarExtension`, `cursorConfirm`, `promptTyping`, `submitToLoader`, `cardFan`, `lateralCards`, `gridExpansion`, `spotlightPush`, `focusBrackets`, `contactMontage`, `darkBrightReset`, `splitLightDark`, `traySlide`, `textHighlight`, `contextMenuPop`, `typedMenuResult`, `taskHighlight`, `mapArrival`, `routeTrace`, `nodeWiring`, `metricCountUp`, `barReorientation`, `donutWipe`, `chatCascade`, `collabCursors`, `drawerSlide`, `apertureCallouts`, `notificationMosaic`, `hoverIsolate`, `reactionBurst`, `ringToIcon`, `radialConvergence`, `platePivot`, `perspectiveGag`, `cardFlip`, `typoShuffle`, `fragmentTitle`, `scanBehindCopy`, `bodyReplay`, `luminousTag`, `fringedHook`.
 Params: `{ recipe, title?, label?, items?, text?, color?, color2?, glowColor?, value?, suffix?, pct?, glyph?, icon?, focusIndex? }`.
+
+## Round 7 DNYX Showcase Reel
+
+All 42 `kind: "recipe"` components, dynamic backgrounds, focus moments (including `darkGlow`), and the pale `#F4F5F7` DNYX palette rendered together with continuous 48 kHz music (`check-audio-continuity.py`: `ok: true`, `0` dropouts):
+
+- Release: https://github.com/motionssalt/saltylessons/releases/tag/round7-dnyx-showcase-50483892007-1
+- Assets: `round7-dnyx-showcase.mp4`, `round7-dnyx-pale.png`, `round7-dnyx-darkglow.png`, `round7-dnyx-cardfan.png`, `round7-dnyx-luminoustag.png`, `round7-dnyx-continuity.json`

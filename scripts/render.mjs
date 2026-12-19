@@ -123,7 +123,7 @@ for(const format of requested.formats){
   const scenes=tracks[format];
   if(lesson.formats && !scenes)throw Error(`Missing ${format} script`);
   const ready=scenes?.map(scene=>({...scene,actions:scene.actions.map(a=>({...a,...(a.tex?{math:mathSvg(a.tex)}:{})}))}));
-  const inputProps={lesson:ready?{title:lesson.title,theme:lesson.theme??'light',scenes:ready}:lesson,format,durationInFrames:ready?.reduce((sum,s)=>sum+Math.round(s.seconds*30),0)};
+  const inputProps={lesson:ready?{title:lesson.title,theme:lesson.theme??'light',accent:lesson.accent??null,scenes:ready}:lesson,format,durationInFrames:ready?.reduce((sum,s)=>sum+Math.round(s.seconds*30),0)};
   const composition=await selectComposition({serveUrl,id:'Board',inputProps,...browser});
   const name=`${requested.slug}-${format}.mp4`;
   const silent=`out/silent-${name}`;
