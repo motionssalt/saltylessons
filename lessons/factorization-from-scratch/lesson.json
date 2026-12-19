@@ -4406,9 +4406,9 @@
             },
             "pos": {
               "x": 0.1,
-              "y": 0.1,
+              "y": 0.09,
               "w": 0.8,
-              "h": 0.33
+              "h": 0.29
             },
             "enacts": "Four curved arcs connect every term in (x + 2)(x + 3) and merge 3x and 2x into 5x.",
             "sfx": "none",
@@ -4468,10 +4468,10 @@
               "rule": "noun"
             },
             "pos": {
-              "x": 0.13,
-              "y": 0.445,
-              "w": 0.74,
-              "h": 0.25
+              "x": 0.11,
+              "y": 0.405,
+              "w": 0.78,
+              "h": 0.295
             },
             "enacts": "The product separates into four multiplication regions directly below the arcs.",
             "sfx": "none",
@@ -4613,9 +4613,9 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.705,
+              "y": 0.715,
               "w": 0.74,
-              "h": 0.1
+              "h": 0.095
             },
             "enacts": "Locks the expanded trinomial x² + 5x + 6 cleanly above the safe zone.",
             "sfx": "chime",
@@ -4672,9 +4672,9 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.18,
+              "y": 0.12,
               "w": 0.74,
-              "h": 0.43
+              "h": 0.42
             },
             "enacts": "The four area pieces arc from the heap into one rectangle; rulers expose the x plus two and x plus three sides.",
             "sfx": "none",
@@ -4817,11 +4817,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.59,
+              "y": 0.565,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.1
             },
-            "enacts": "Writes 2+3=5 in a fixed, readable row.",
+            "enacts": "Writes 2 + 3 = 5 with clean breathing room below the rectangle.",
             "sfx": "none",
             "tex": "2+3=5",
             "steady": true,
@@ -4836,11 +4836,11 @@
             },
             "pos": {
               "x": 0.13,
-              "y": 0.695,
+              "y": 0.685,
               "w": 0.74,
-              "h": 0.118
+              "h": 0.115
             },
-            "enacts": "Writes (x+2)(x+3) in a fixed, readable row.",
+            "enacts": "Locks (x + 2)(x + 3) in cobalt cleanly below 2 + 3 = 5.",
             "sfx": "correct",
             "tex": "(x+2)(x+3)",
             "steady": true,

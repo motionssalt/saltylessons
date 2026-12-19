@@ -1076,8 +1076,8 @@ function LayoutMorph({ s, a, w, h, t }) {
   const grow = (x, y) => { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); };
   for (const p of pieces) for (const L of [p.a, p.b]) if (L) { grow(L.x, L.y); grow(L.x + L.w, L.y + L.h); }
   if (!isFinite(x0)) { x0 = 0; y0 = 0; x1 = 1; y1 = 1; }
-  const topPad = caption ? 96 : 48;
-  const sidePad = 150, botPad = 120;
+  const topPad = caption ? 96 : 42;
+  const sidePad = w < 900 ? 110 : 150, botPad = h < 520 ? 78 : 120;
   const unit = Math.max(20, Math.min((w - sidePad * 2) / Math.max(0.1, x1 - x0), (h - topPad - botPad) / Math.max(0.1, y1 - y0)));
   const ox = (w - (x1 - x0) * unit) / 2 - x0 * unit;
   const oy = topPad + (h - topPad - botPad - (y1 - y0) * unit) / 2 - y0 * unit;
@@ -1417,19 +1417,7 @@ function GiftWrap({ s, a, w, h, t }) {
     const terms = Array.isArray(a.terms) ? a.terms : ['x²', '5x', '6'];
     return (
       <g>
-        {/* Inside terms peeking out when unwrapped */}
-        <g opacity={clamp((1 - we) * 1.5)}>
-          {terms.map((lbl, i) => {
-            const tx = cx + (i - (terms.length - 1) / 2) * (bw * 0.34);
-            const ty = by + 18 - termLift - (i === 1 ? 16 : 0);
-            return (
-              <g key={i} transform={`translate(${tx} ${ty})`}>
-                <rect x={-50} y={-36} width={100} height={72} rx={12} fill={i === 0 ? theme.goldFill : theme.tealFill} stroke={i === 0 ? theme.gold : theme.teal} strokeWidth={4} />
-                <T x={0} y={14} size={40} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
-              </g>
-            );
-          })}
-        </g>
+
         {/* Parcel body */}
         <rect x={bx + 8} y={by + 10} width={bw} height={bh} rx={18} fill={theme.shadowInk} opacity={0.3} />
         <rect x={bx} y={by} width={bw} height={bh} rx={18} fill={theme.tealFill} stroke={theme.teal} strokeWidth={5} />
@@ -1442,6 +1430,19 @@ function GiftWrap({ s, a, w, h, t }) {
           <rect x={bx - 16} y={by - 32} width={bw + 32} height={54} rx={12} fill={theme.goldFill} stroke={theme.ink} strokeWidth={5} />
           <rect x={cx - 20} y={by - 32} width={40} height={54} fill={theme.gold} stroke={theme.ink} strokeWidth={3} opacity={0.28 + 0.72 * ribOp} />
           {drawBow(cx, by - 36, 0.7 + 0.35 * we, 0.25 + 0.75 * ribOp)}
+        </g>
+        {/* Peeking terms rising boldly in front of the lifted lid */}
+        <g opacity={clamp((1 - we) * 1.55)}>
+          {terms.map((lbl, i) => {
+            const tx = cx + (i - (terms.length - 1) / 2) * (bw * 0.35);
+            const ty = by - 22 - (1 - we) * 112 - (i === 1 ? 18 : 0);
+            return (
+              <g key={i} transform={`translate(${tx} ${ty})`}>
+                <rect x={-52} y={-36} width={104} height={72} rx={12} fill={i === 0 ? theme.goldFill : theme.tealFill} stroke={i === 0 ? theme.gold : theme.teal} strokeWidth={4} />
+                <T x={0} y={14} size={40} weight={700} fill={theme.ink} font={FONTS.display}>{lbl}</T>
+              </g>
+            );
+          })}
         </g>
         <T x={cx} y={by + bh + 54} size={38} weight={700} fill={we > 0.5 ? theme.teal : theme.goldText}>
           {we > 0.5 ? 'Factorize = wrap it up' : 'Expand = unwrap the gift'}
@@ -1583,18 +1584,18 @@ function FoilArcs({ s, a, w, h, t }) {
   const merge = clamp(s.merge ?? 0, 0, 1);
   const me = EASE_EDITORIAL(merge);
   const cx = w / 2;
-  const topY = h * 0.40;
+  const topY = h * 0.39;
   const leftLabels = ['(x', '+ 2)'];
   const rightLabels = ['(x', '+ 3)'];
-  const span = Math.min(w * 0.21, 165);
-  const xs = [cx - span * 1.48, cx - span * 0.44, cx + span * 0.44, cx + span * 1.48];
+  const span = Math.min(w * 0.19, 145);
+  const xs = [cx - span * 1.42, cx - span * 0.48, cx + span * 0.48, cx + span * 1.42];
   const pairs = [
-    { from: 0, to: 2, yOff: -98, color: theme.gold, lbl: 'x²' },
-    { from: 0, to: 3, yOff: -144, color: theme.gold, lbl: '3x' },
-    { from: 1, to: 2, yOff: 92, color: theme.teal, lbl: '2x' },
-    { from: 1, to: 3, yOff: 138, color: theme.teal, lbl: '6' },
+    { from: 0, to: 2, yOff: -86, color: theme.gold, lbl: 'x²' },
+    { from: 0, to: 3, yOff: -128, color: theme.gold, lbl: '3x' },
+    { from: 1, to: 2, yOff: 78, color: theme.teal, lbl: '2x' },
+    { from: 1, to: 3, yOff: 118, color: theme.teal, lbl: '6' },
   ];
-  const botY = h * 0.80;
+  const botY = h * 0.81;
   const outXs = [cx - span * 1.45, cx - span * 0.48, cx + span * 0.48, cx + span * 1.45];
   return (
     <g>

@@ -119,9 +119,13 @@ def choreograph(s):
         h('multiply','Multiply to get c',y=.47,sfx='hit',style='slam'); h('add','Add to get b',y=.62,style='reveal'); m('swap','cross','Rose cross rejects swapping the two tests.',(.76,.45,.08,.24),sfx='wrong',color='rose')
     elif b in ('B015','T003'):
         first=s.words[0]
-        l(first,area(2),[k('six',{'hl':3},sfx='tick'),k('three',{'m':1,'dims':1,'hl':-1},nth=2 if b=='B015' else s.words.count('three'),dur=1.1,sfx='chime')],'The four area pieces arc from the heap into one rectangle; rulers expose the x plus two and x plus three sides.',pos=(.13,.18,.74,.43),carryId='quadratic-area-'+b[0])
-        e('five',r'2+3=5' if b=='T003' else r'2\cdot 3=6\quad 2+3=5',4)
-        e('expand' if b=='B015' else 'three',r'(x+2)(x+3)' if b=='T003' else r'(x+2)(x+3)=x^2+5x+6',5,nth=s.words.count('three') if b=='T003' else 1,sfx='correct',color='teal')
+        l(first,area(2),[k('six',{'hl':3},sfx='tick'),k('three',{'m':1,'dims':1,'hl':-1},nth=2 if b=='B015' else s.words.count('three'),dur=1.1,sfx='chime')],'The four area pieces arc from the heap into one rectangle; rulers expose the x plus two and x plus three sides.',pos=(.13,.12,.74,.42) if b=='T003' else (.13,.18,.74,.43),carryId='quadratic-area-'+b[0])
+        if b=='T003':
+            s.add('equation','five',(.13,.565,.74,.10),'Writes 2 + 3 = 5 with clean breathing room below the rectangle.','none',tex=r'2+3=5',steady=True,color='ink')
+            s.add('equation','three',(.13,.685,.74,.115),'Locks (x + 2)(x + 3) in cobalt cleanly below 2 + 3 = 5.','correct',nth=s.words.count('three'),tex=r'(x+2)(x+3)',steady=True,color='teal')
+        else:
+            e('five',r'2\cdot 3=6\quad 2+3=5',4)
+            e('expand',r'(x+2)(x+3)=x^2+5x+6',5,sfx='correct',color='teal')
     elif b=='B016':
         e(None,r'x^2-5x+6',0,sfx='wrong'); e('multiply',r'(-2)(-3)=6',2,sfx='tick'); e('add',r'(-2)+(-3)=-5',3); e('giving',r'(x-2)(x-3)',5,sfx='correct',color='teal')
     elif b=='B017':
@@ -176,9 +180,9 @@ def choreograph(s):
         v('algebra','giftwrap',dict(variant='box',terms=['x²','5x','6']),dict(wrap=.15),[k('wrapping',{'wrap':1},dur=.85,sfx='paper'),k('expanding',{'wrap':0},dur=.9,sfx='pop')],'A vertical gift box wraps itself tightly in a terracotta silk ribbon and bow, then pops its lid to spill out x², 5x, and 6.',pos=(.10,.205,.80,.41))
         h('backwards','Multiplication backwards',y=.64,sfx='hit',style='slam',impact='reveal')
     elif b=='T002':
-        v('multiply','foilarcs',{},dict(arcs=0,terms=0,merge=0),[k('multiply',{'arcs':2,'terms':2},dur=.85,sfx='pop'),k('every',{'arcs':4,'terms':4},dur=.85,sfx='tick'),k('five',{'merge':1},dur=.75,sfx='chime')],'Four curved arcs connect every term in (x + 2)(x + 3) and merge 3x and 2x into 5x.',pos=(.10,.10,.80,.33))
-        l('out',area(2),[k('squared',{'m':1,'dims':1}),k('meets',{'m':0,'dims':0},sfx='tick')],'The product separates into four multiplication regions directly below the arcs.',pos=(.13,.445,.74,.25),carryId='quadratic-area-T')
-        s.add('equation','six',(.13,.705,.74,.10),'Locks the expanded trinomial x² + 5x + 6 cleanly above the safe zone.','chime',tex=r'x^2+5x+6',steady=True,color='teal')
+        v('multiply','foilarcs',{},dict(arcs=0,terms=0,merge=0),[k('multiply',{'arcs':2,'terms':2},dur=.85,sfx='pop'),k('every',{'arcs':4,'terms':4},dur=.85,sfx='tick'),k('five',{'merge':1},dur=.75,sfx='chime')],'Four curved arcs connect every term in (x + 2)(x + 3) and merge 3x and 2x into 5x.',pos=(.10,.09,.80,.29))
+        l('out',area(2),[k('squared',{'m':1,'dims':1}),k('meets',{'m':0,'dims':0},sfx='tick')],'The product separates into four multiplication regions directly below the arcs.',pos=(.11,.405,.78,.295),carryId='quadratic-area-T')
+        s.add('equation','six',(.13,.715,.74,.095),'Locks the expanded trinomial x² + 5x + 6 cleanly above the safe zone.','chime',tex=r'x^2+5x+6',steady=True,color='teal')
     elif b=='T004':
         l(None,area(2),[k('times',{'m':1,'dims':1}),k('again',{'m':0,'dims':0},sfx='correct')],'The fitted rectangle reopens to show the four expanded terms.',pos=(.13,.25,.74,.35),carryId='quadratic-area-T')
         e('times',r'(x+2)(x+3)',0); e('started',r'x^2+5x+6',5,sfx='chime',color='teal')
