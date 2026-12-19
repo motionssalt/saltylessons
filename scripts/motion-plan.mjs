@@ -132,7 +132,7 @@ export function planMotion(scenes) {
     const eventsPer10s = Number(((events.length / clampedEnd) * 10).toFixed(2));
 
     const camMode = typeof s.camera === 'object' ? s.camera?.mode ?? 'followActive' : s.camera ?? 'followActive';
-    const transition = s.transition ?? 'slideLeft';
+    const transition = s.transitionIn ?? s.transition ?? 'slideLeft';
 
     // Motion energy score (0-100): event density, tight stillness, kinetic words, momentum carry, active camera
     const densityScore = Math.min(35, eventsPer10s * 6.5);
