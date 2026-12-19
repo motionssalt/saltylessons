@@ -1,8 +1,8 @@
 {
-  "draftRun": "50457315671",
-  "sceneSha256": "d9bbe1f8d0a9fe3565c950f5b950716477fecabb2ab11ca25ccce30a923851cb",
+  "draftRun": "50463104524",
+  "sceneSha256": "623143cbafd6e39ea8297da6c921b34bada5641c7de665f71a52faa0d242d9c0",
   "blueprintSha256": "ad8fdc6aba25d2c10006a8a6f420334d67fec392bcc3f4d2e958562bc6f44b46",
-  "previewSha256": "4269c47f072e22b5066e2d548d095d8faf8c3a9d0c20b103bebe13c6e266fed8",
+  "previewSha256": "e0b87311224da00db24e071d469824c2eb628af46b69ea5b1fbeb49ab99e87cd",
   "beats": {
     "B009": {
       "result": "matched",
@@ -22,11 +22,11 @@
     },
     "B013": {
       "result": "matched",
-      "notes": "Number tags 1 to 5 appear under the tiles while the roles stay. Weaker than written: start and end frames are nearly identical, so the beat has little visible motion."
+      "notes": "Number tags 1 to 5 now settle over 0.9 s under the tiles while the roles stay, with a pull-back camera. Still a quiet beat by design (the narration says nothing changed), but the settle is visible."
     },
     "B014": {
-      "result": "matched",
-      "notes": "Ownership highlight is not visible in the start, mid or end stills; the frame equals B013's end. Weaker than written; logged as an open weak beat for a future motion pass."
+      "result": "fixed",
+      "notes": "Previously invisible. Now every tile takes its owner's colour (cobalt subject, terracotta verb, green object) and a dotted guide travels from each number to its bracket, word by word over 1.5 s; colours persist into B015 and B016 as a callback."
     },
     "B015": {
       "result": "matched",
@@ -34,7 +34,7 @@
     },
     "B016": {
       "result": "matched",
-      "notes": "Scene change: kinetic EARLIER slams in above the tiles and the object gloss stays. Weak: the number tags touch the bracket lines at the end frame and the pin ring slightly overlaps the 'man' tile."
+      "notes": "Scene change: kinetic EARLIER slams in above the tiles; owner colours still carried. Weak: number dots now touch the bracket lines at the end frame and the pin ring slightly overlaps the 'man' tile."
     }
   }
 }

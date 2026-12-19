@@ -627,3 +627,6 @@ Root cause: my new `enacts` text for scene 13 was 213 characters; schema limit i
 
 ### 2026-12-19 (resume agent, pass 2) — chunk-01 re-reviewed; chunk-02 preview blocked by design
 Chunk-02 preview run 50462437866 stopped at chunk-review.mjs: "chunk-01: review must identify the Actions run and current scene/plan hashes" because scene 0's camera changed. This is the gate working (earlier chunks must be re-reviewed after edits). Chunk-01 re-rendered in run 50462436673, stills read cold, REVIEW.json rewritten. Re-dispatching chunk-02. Tip: the real error of a failed Actions job is readable from the check-run annotations endpoint (api.github.com/repos/.../check-runs/<job id>/annotations) when raw logs redirect to an unreachable host.
+
+### 2026-12-19 (resume agent, pass 2) — B014 fixed and verified in stills
+Chunk-02 preview run 50463104524: B014 now shows owner-coloured tiles plus travelling dotted guides; B013 settles visibly. Both chunk reviews verify locally. Earlier chunk-02 failure 50462939894 was a race: the dispatch resolved `main` to the previous commit because it fired 3 s after the push. Rule: wait ~30 s after a push before dispatching, or pass the commit's ref. Next: full draft, approval with new lesson SHA, final render.
