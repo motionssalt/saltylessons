@@ -82,3 +82,11 @@ node scripts/docs-gate.mjs --hashes
 ### Round 6 chunk preflight
 
 Canonical assembly checks every chunk’s narration against its final script span, and rejects spans that omit any spoken words. Each selected preview verifies blueprint-before-source commit order and scene, camera, 3D and explicit Foley coverage before any TTS call. Other chunks need reviewed plans, not completed scene source. Passing source preflight does not replace the audio/video evidence required by the final gate.
+
+### Round 6 closeout additions
+
+- **Modern camera-mode match (`scripts/blueprint-gate.mjs`):** When a non-substituted beat plans `whipPan`, `dollyZoom`, `rackFocus`, `handheld`, or `punchIn`, at least one mapped scene in `lesson.json` must use that exact `camera.mode`.
+- **Measured SFX-to-motion sync & mix verification (`scripts/verify-sfx-sync.mjs`):** Validates a rendered release's `mix-plan.json`, `mix-report.json`, `sync-report.json`, and `motion-report.json` against loudness (`-15.5..-12.5 LUFS`), true peak (`<= -1.0 dBTP`), music-under-speech (`-27..-20 dB`), SFX peak (`<= -20.0 dBFS`), SFX-vs-voice (`<= -15 dB`), rendered event count, and per-cue word sync windows. Usage:
+  ```bash
+  node scripts/verify-sfx-sync.mjs --dir <dir> --slug <slug> --format long --release <tag> --out-json reports/<slug>/SFX_SYNC_REPORT.json --out-md reports/<slug>/SFX_SYNC_REPORT.md
+  ```
