@@ -28,15 +28,15 @@
 
 ### B003 · The tip lands exactly on the other tip.
 
-**Before:** The tips touch and lock; two registration rings coincide and become one.
+**Before:** The two tips occupy different screen positions but approach one marked landing point.
 
-**After:** Hold the landing long enough for a young viewer to see the two rings become one.
+**After:** The tips touch and lock; two registration rings coincide and become one.
 
-**Motion:** undefined 
+**Motion:** Hold the landing long enough for a young viewer to see the two rings become one. 
 
 **In / out:** lensStretch → focusPin.
 
-**Sound:** The two tips occupy different screen positions but approach one marked landing point. at “lands,” 20 dB under voice.
+**Sound:** hit at “lands,” 20 dB under voice.
 
 ### B004 · Now check the upper edge, not just the tip.
 

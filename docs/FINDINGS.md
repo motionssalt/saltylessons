@@ -497,3 +497,7 @@ Run 50422558574 failed at G4 with `spawnSync ffmpeg ENOENT`; the no-render workf
 ### 2026-12-19T01:09:32Z — Round 6 integration checkpoint
 
 The v2 detail gate and chunk evidence path are committed. Local unit tests: 107 passing, plus `node scripts/validate.mjs` across 22 existing lesson directories. GitHub verification passed at 4b5751a (run 50423007311). Cloudflare preview deployment succeeded and returned HTTP 200 for `/`; `/api/session`, `/api/template`, and `/api/login` returned 503 because preview lacks `SITE_PASSCODE` and `SESSION_SECRET`. Production remains unchanged; scoped preview CI will bind those names and test authenticated generation. No lesson renders or proof releases are claimed.
+
+### 2026-12-19T01:10:51Z — Cold resume on the symmetry proof
+
+A fresh `git clone --single-branch --branch round-6` landed at `2faf1c3`. The repository-only next command recovered `chunk-01` as written with script lines 3–11 and intact visual continuity. Cold review caught B003 shifting a cue into the description, restored a short `hit` and the reading hold, and validated the eight beats before marking the chunk reviewed. The resume command now selects chunk-02.

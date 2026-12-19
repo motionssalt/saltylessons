@@ -270,7 +270,7 @@
       "energy": "peak",
       "signatureMoment": true,
       "visuals": {
-        "description": "Hold the landing long enough for a young viewer to see the two rings become one.",
+        "description": "The tips touch and lock; two registration rings coincide and become one.",
         "drawOrder": [
           "paper plane",
           "blue kite silhouette",
@@ -284,12 +284,14 @@
         "moves": [
           "zoom"
         ],
-        "when": "Lead gently into lands, then hold after the gesture."
+        "when": "Lead gently into lands, then hold after the gesture.",
+        "why": "Hold the landing long enough for a young viewer to see the two rings become one."
       },
       "motion": {
         "techniques": [
           "impactShake"
-        ]
+        ],
+        "feel": "Hold the landing long enough for a young viewer to see the two rings become one."
       },
       "threeD": null,
       "transitions": {
@@ -298,13 +300,14 @@
           "motivation": "Start the outer tip composition from the anchor of the preceding image."
         },
         "out": {
-          "type": "focusPin"
+          "type": "focusPin",
+          "motivation": "Hold the landing long enough for a young viewer to see the two rings become one."
         }
       },
       "sound": {
         "sfx": [
           {
-            "cue": "The two tips occupy different screen positions but approach one marked landing point.",
+            "cue": "hit",
             "word": "lands",
             "moment": "Underline the change at lands, staying under the voice."
           }
@@ -318,11 +321,12 @@
           "visual": "Bring in the tip registration rings by the cue."
         }
       ],
+      "wowFactor": "Hold the landing long enough for a young viewer to see the two rings become one.",
       "complexity": "medium",
       "status": "planned",
       "plan": {
-        "compositionStart": "The tips touch and lock; two registration rings coincide and become one.",
-        "compositionEnd": "Hold the landing long enough for a young viewer to see the two rings become one.",
+        "compositionStart": "The two tips occupy different screen positions but approach one marked landing point.",
+        "compositionEnd": "The tips touch and lock; two registration rings coincide and become one.",
         "elements": [
           {
             "id": "kite-stage",
@@ -375,7 +379,7 @@
         ],
         "sfx": [
           {
-            "type": "The two tips occupy different screen positions but approach one marked landing point.",
+            "type": "hit",
             "trigger": {
               "word": "lands"
             },
