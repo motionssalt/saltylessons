@@ -382,7 +382,7 @@
       "round3_completed_render_workflow_runs": 52
     }
   },
-  "last_updated": "2026-12-19T11:50:45Z",
+  "last_updated": "2026-12-19T11:53:04Z",
   "differentiation_lesson": {
     "status": "complete",
     "slug": "differentiation",
@@ -725,8 +725,8 @@
       {
         "id": "D8",
         "title": "Public repo hygiene (secret scan report)",
-        "status": "pending",
-        "notes": ""
+        "status": "done",
+        "notes": "Scanned all 648 tracked files and full git history (git log --all -p). Zero live secrets, tokens, keys, passcodes, or personal emails found in repo or history. Wrote reports/SECRET_SCAN.md with placeholders only."
       }
     ]
   }

@@ -706,3 +706,8 @@ Verification: `npm test` `127/127` pass, `validate.mjs` all pass, `validate_rese
 - `engine/backgrounds.jsx`: 13 dynamic animated background types (`paleDrift`, `reactiveDots`, `reactiveGrid`, `parallaxPlanes`, `lightLeaks`, `grainField`, `geometricField`, `depthFog`, `colorFlood`, `scanStrip`, `darkStage`, `splitContrast`, `env3d`) and 9 focus moment variants (`darkGlow` signature dim-to-dark + luminous glow, `spotlightCone`, `vignetteClose`, `blurDesat`, `colorWash`, `lightSweep`, `pulseRing`, `depthPush`, `dimHold`).
 - `docs/PALETTE.md` + `engine/theme.mjs`: clean pale `#F4F5F7` base (replacing warm cream `#FAF7F2`), dark `#111114`, ink `#151517` (`16.72:1`), orange `#FF7038`, blue `#427BFF` (`3.49:1` UI/large), mint `#65D79D`, `goldText #B83E12` (`5.15:1`), `green #167449` (`5.31:1`), and 6 optional `ACCENT_PRESETS`.
 - `engine/dnyx-recipes.jsx`: all 42 DNYX recipes translated into reusable pure-frame lesson components (`kind: "recipe"`). Verified with `tests/round7-dnyx.test.mjs` and `tests/theme.test.mjs` (9/9 pass) + `validate.mjs` (0 warnings).
+
+### 2026-12-19T11:53:04Z — D8 Public Repo Secret Scan Complete
+- Scanned all 648 tracked files + full git history (`git log --all -p`) for PATs, Cloudflare tokens/account IDs, Gemini/Fish/Freesound/OpenAI keys, private keys, passcodes, and personal emails.
+- Result: **0 live secrets** in current files or git history. Verified `docs/FIX_ROUND_7_PROMPT.md` has all credentials stripped.
+- Report saved to `reports/SECRET_SCAN.md`.
