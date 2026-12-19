@@ -349,7 +349,7 @@ def mix(plan, want_stems=False):
         sfx = limit(sfx, -20.5)
     # ---- sum, final limiter
     stereo = np.stack([voice, voice]) + music + np.stack([sfx, sfx])
-    stereo = limit(stereo, -2.0)
+    stereo = limit(stereo, -3.2)  # headroom for AAC 192k inter-sample true-peak overshoot (<= -1.0 dBTP)
     # ---- measurements
     hop = int(SR / CTRL)
     nfr = min(len(speech), N // hop)
