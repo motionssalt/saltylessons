@@ -21,7 +21,7 @@
 - **3D:** none — flat paper, tile and bracket geometry reads clearest on a phone.
 - **Transitions:** In: `fadePaper` (Fresh vertical sheet.). Out: `matchCut` (Brackets pick up from the ribbon.).
 - **Sound:** `pop` on "secret" (box drop); `hit` on "backwards" (banner). Music: Curious bed.
-- **Sync:** `secret` (`noun`) -> box drops; `Wrapping` (`count`) -> ribbon wraps; `factorization` (`punch`) -> ribbon unwraps
+- **Sync:** `secret` (`noun`) -> box drops; `Wrapping` (`count`) -> ribbon wraps; `Expanding` (`punch`) -> ribbon unwraps
 - **Wow factor:** A gift box that wraps and unwraps itself in sync with the voice.
 
 ### T002 · Expanding — "Multiply x plus two by x plus three, and out comes x squared plus five x plus six. Every t..."

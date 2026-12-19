@@ -549,7 +549,7 @@
    "sceneHeading": "A Number Multiplies Everything Inside",
    "sceneIndex": 6,
    "concept": "bracket_rule",
-   "narration": "Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times x plus three expands to two x plus six. A negative outside flips every sign inside.",
+   "narration": "Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times the quantity x plus three expands to two x plus six. A negative outside flips every sign inside.",
    "emotion": "building",
    "energy": "high",
    "signatureMoment": false,
@@ -639,12 +639,12 @@
    "sceneHeading": "Wrapping and Unwrapping",
    "sceneIndex": 7,
    "concept": "bracket_rule",
-   "narration": "Now read that backwards. Two x plus six comes back to two times x plus three, and that is factorizing. Expansion wraps the bracket on. Factorization unwraps it.",
+   "narration": "Now read that backwards. Two x plus six comes back to two times the quantity x plus three, and that is factorizing. Expansion unwraps the bracket. Factorization wraps the terms back together.",
    "emotion": "triumphant",
    "energy": "peak",
    "signatureMoment": true,
    "visuals": {
-    "description": "The two parts of the rectangle slide back together and the bracket wraps around them like ribbon, then the film runs in reverse: the ribbon unties, the parts separate, and the equation 2x + 6 = 2(x + 3) morphs with a spring between its two forms while a kinetic banner stamps EXPANSION WRAPS, FACTORIZATION UNWRAPS.",
+    "description": "The two parts of the rectangle slide back together and the bracket wraps around them like ribbon, then the ribbon unties on expansion and re-wraps on factorization, and the equation 2x + 6 = 2(x + 3) morphs with a spring between its two forms while a kinetic banner stamps EXPANSION UNWRAPS, FACTORIZATION WRAPS.",
     "drawOrder": [
      "parts slide together",
      "bracket ribbon wraps around",
@@ -688,12 +688,12 @@
     "sfx": [
      {
       "cue": "paper",
-      "word": "wraps",
+      "word": "unwraps",
       "moment": "ribbon slide"
      },
      {
       "cue": "hit",
-      "word": "unwraps",
+      "word": "wraps",
       "moment": "stamp"
      },
      {
@@ -907,7 +907,7 @@
    "sceneHeading": "Step: 12x squared + 8x",
    "sceneIndex": 10,
    "concept": "gcf",
-   "narration": "Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times three x plus two.",
+   "narration": "Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times the quantity three x plus two.",
    "emotion": "triumphant",
    "energy": "high",
    "signatureMoment": true,
@@ -1532,7 +1532,7 @@
    "sceneHeading": "Step: 2x squared + 7x + 3",
    "sceneIndex": 17,
    "concept": "ac_method",
-   "narration": "Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times x plus three, plus one times x plus three. The answer is two x plus one times x plus three.",
+   "narration": "Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times the quantity x plus three, plus one times that same quantity. The answer is two x plus one times x plus three.",
    "emotion": "triumphant",
    "energy": "peak",
    "signatureMoment": true,
@@ -2071,7 +2071,7 @@
    "sceneHeading": "Classic Traps",
    "sceneIndex": 23,
    "concept": "check_exam",
-   "narration": "Watch for the classic traps. Two x plus six is two times x plus three, not x plus six, because two times six is twelve. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.",
+   "narration": "Watch for the classic traps. The first trap is putting six inside the bracket: two times the quantity x plus six gives two x plus twelve. Divide every term, so the six becomes three. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.",
    "emotion": "tense",
    "energy": "high",
    "signatureMoment": false,
@@ -2246,7 +2246,7 @@
    "sceneHeading": "Working Backwards",
    "sceneIndex": 25,
    "concept": "check_exam",
-   "narration": "The course ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.",
+   "narration": "The companion workbook ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.",
    "emotion": "reflective",
    "energy": "low",
    "signatureMoment": true,

@@ -18,9 +18,9 @@ In three x plus five, the three is the coefficient, x is the variable, and five 
 
 ## Concept: The bracket rule
 
-Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times x plus three expands to two x plus six. A negative outside flips every sign inside.
+Here is the most important rule in this whole course. A number outside a bracket multiplies everything inside it. So two times the quantity x plus three expands to two x plus six. A negative outside flips every sign inside.
 
-Now read that backwards. Two x plus six comes back to two times x plus three, and that is factorizing. Expansion wraps the bracket on. Factorization unwraps it.
+Now read that backwards. Two x plus six comes back to two times the quantity x plus three, and that is factorizing. Expansion unwraps the bracket. Factorization wraps the terms back together.
 
 ## Concept: Taking out the greatest common factor
 
@@ -30,7 +30,7 @@ To factorize, find that shared piece, take it outside a bracket, and divide ever
 
 ### Step: Take out the common factor from twelve x squared plus eight x
 
-Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times three x plus two.
+Try twelve x squared plus eight x. The numbers twelve and eight share a four, and both terms contain an x, so the full common factor is four x. Divide each term by four x. Twelve x squared over four x is three x. Eight x over four x is two. The answer is four x times the quantity three x plus two.
 
 ## Concept: Grouping four terms
 
@@ -56,7 +56,7 @@ What about two x squared plus seven x plus three? The shortcut fails, so we use 
 
 ### Step: Factorize two x squared plus seven x plus three
 
-Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times x plus three, plus one times x plus three. The answer is two x plus one times x plus three.
+Two times three is six. The numbers that multiply to six and add to seven are six and one. So split seven x into six x plus x. Group them: two x squared plus six x, and x plus three. That gives two x times the quantity x plus three, plus one times that same quantity. The answer is two x plus one times x plus three.
 
 ## Concept: Two special patterns
 
@@ -76,8 +76,8 @@ Three goes out first, leaving three times x squared plus five x plus six. Inside
 
 Never trust an answer you have not checked. Expand your brackets, and if you get the original expression back, you are right.
 
-Watch for the classic traps. Two x plus six is two times x plus three, not x plus six, because two times six is twelve. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.
+Watch for the classic traps. The first trap is putting six inside the bracket: two times the quantity x plus six gives two x plus twelve. Divide every term, so the six becomes three. Remember to divide every term. Do not swap multiplying and adding. And never lose a negative sign.
 
 In an exam, ask yourself in order. Is there a common factor? Are there four terms to group? Is it x squared plus b x plus c? Does the x squared have a number in front? Is it a difference of squares or a perfect square? Then check by expanding.
 
-The course ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.
+The companion workbook ends with thirty practice questions. Do not rush them, and return to the worked examples whenever you feel stuck. Factorization is not magic. It is simply working backwards from multiplication.

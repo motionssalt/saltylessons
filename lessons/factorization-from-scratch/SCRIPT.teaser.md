@@ -2,7 +2,7 @@
 
 ## Concept: The backwards trick
 
-Here is a secret about algebra. Factorizing is just multiplication played backwards. Wrapping a gift is multiplication, and unwrapping it is factorization.
+Here is a secret about algebra. Factorizing is just multiplication played backwards. Wrapping the terms into brackets is factorization. Expanding unwraps the gift so you can see the terms again.
 
 Multiply x plus two by x plus three, and out comes x squared plus five x plus six. Every term appears because every piece meets every other piece.
 

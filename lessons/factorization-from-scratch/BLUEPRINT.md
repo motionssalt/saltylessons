@@ -102,16 +102,16 @@
 - **Sync:** `bracket` (`noun`) -> width label arcs; `expands` (`punch`) -> rectangle splits and equation writes; `negative` (`noun`) -> rose arrow
 - **Wow factor:** A rectangle is sliced so the area picture proves the bracket rule.
 
-### B008 · Wrapping and Unwrapping — "Now read that backwards. Two x plus six comes back to two times x plus three, and that is ..."
+### B008 · Wrapping and Unwrapping — "Now read that backwards. Two x plus six comes back to two times the quantity x plus three,..."
 - **Concept:** `bracket_rule` · **Signature moment:** **yes** · **Complexity:** `extreme` · **Emotion:** `triumphant` (`peak`)
-- **Visuals:** The two parts of the rectangle slide back together and the bracket wraps around them like ribbon, then the film runs in reverse: the ribbon unties, the parts separate, and the equation 2x + 6 = 2(x + 3) morphs with a spring between its two forms while a kinetic banner stamps EXPANSION WRAPS, FACTORIZATION UNWRAPS.
+- **Visuals:** The two parts of the rectangle slide back together and the bracket wraps around them like ribbon, then the ribbon unties on expansion and re-wraps on factorization, and the equation 2x + 6 = 2(x + 3) morphs with a spring between its two forms while a kinetic banner stamps EXPANSION UNWRAPS, FACTORIZATION WRAPS.
   - Draw order: (1) parts slide together; (2) bracket ribbon wraps around; (3) ribbon unties in reverse; (4) equation morphs between forms; (5) kinetic banner stamps in
   - Palette: cream #FAF7F2 paper, charcoal #1A1A1A ink, terracotta #E75E2E focus, cobalt #2E50E9 answers, rose #C62845 mistakes. Sizes: equations >= 68px, kinetic >= 46px, labels >= 40px, strokes >= 4px, 8% side margins, bottom 18% clear.
 - **Camera:** `pull, tilt` — pull back on the unwrap, slight tilt on the banner. Pulling back reveals the full before and after, the tilt adds a stamped-on feel.
 - **Motion:** `morph, arcCarry, impactShake, kineticType, overshoot`. Feel: A silk ribbon being tied and untied around a gift.
 - **3D:** none — flat paper, tile and bracket geometry reads clearest on a phone.
 - **Transitions:** In: `matchCut` (Rectangle parts are the continuing objects.). Out: `slideLeft` (Leads into the greatest common factor.).
-- **Sound:** `paper` on "wraps" (ribbon slide); `hit` on "unwraps" (stamp); `chime` on "factorization" (resolve chime). Music: Music resolves with a harmonic lift.
+- **Sound:** `paper` on "unwraps" (ribbon slide); `hit` on "wraps" (stamp); `chime` on "factorization" (resolve chime). Music: Music resolves with a harmonic lift.
 - **Sync:** `backwards` (`noun`) -> film reverses; `factorizing` (`punch`) -> banner stamps; `Factorization` (`noun`) -> equation morph begins
 - **Wow factor:** The bracket is a ribbon that ties and then untied itself on screen.
 
@@ -310,7 +310,7 @@
 - **Sync:** `Expand` (`noun`) -> beam tips; `original` (`count`) -> beam settles; `right` (`punch`) -> tick
 - **Wow factor:** A balance scale proves the answer by settling perfectly level.
 
-### B024 · Classic Traps — "Watch for the classic traps. Two x plus six is two times x plus three, not x plus six, bec..."
+### B024 · Classic Traps — "Watch for the classic traps. The first trap is putting six inside the bracket: two times t..."
 - **Concept:** `check_exam` · **Signature moment:** no · **Complexity:** `medium` · **Emotion:** `tense` (`high`)
 - **Visuals:** Four rose trap tiles pop in turn: 2x + 6 = 2(x + 6) is crossed out; "divide every term" arrows; a rose swap of multiply and add; a lost minus sign tile. Each is crossed out then corrected in cobalt.
   - Draw order: (1) trap tile one with cross; (2) correction writes; (3) three more trap tiles with crosses and fixes
@@ -336,7 +336,7 @@
 - **Sync:** `common` (`noun`) -> stone 1; `group` (`count`) -> stone 2; `expanding` (`punch`) -> flag
 - **Wow factor:** A hopping marker walks the whole decision path stone by stone.
 
-### B026 · Working Backwards — "The course ends with thirty practice questions. Do not rush them, and return to the worked..."
+### B026 · Working Backwards — "The companion workbook ends with thirty practice questions. Do not rush them, and return t..."
 - **Concept:** `check_exam` · **Signature moment:** **yes** · **Complexity:** `high` · **Emotion:** `reflective` (`low`)
 - **Visuals:** Slowly the whole course replays in reverse across the paper: the 3 x 4 = 12 tiles, the 2x + 6 ribbon and the finished rectangle glide back while a kinetic banner FACTORIZATION IS NOT MAGIC settles gently over paper.
   - Draw order: (1) thirty practice questions chip appears; (2) replay glides in reverse; (3) banner settles
