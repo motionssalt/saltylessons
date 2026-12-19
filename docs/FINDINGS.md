@@ -501,3 +501,7 @@ The v2 detail gate and chunk evidence path are committed. Local unit tests: 107 
 ### 2026-12-19T01:10:51Z — Cold resume on the symmetry proof
 
 A fresh `git clone --single-branch --branch round-6` landed at `2faf1c3`. The repository-only next command recovered `chunk-01` as written with script lines 3–11 and intact visual continuity. Cold review caught B003 shifting a cue into the description, restored a short `hit` and the reading hold, and validated the eight beats before marking the chunk reviewed. The resume command now selects chunk-02.
+
+### 2026-12-19T01:11:51Z — Symmetry blueprint and showcase verified
+
+Reviewed the second chunk against the first: the tip marks repeat without promising a match, an intentional silence frames the pre-contact hold, and the ending leaves enough time to trace each outline. `node scripts/chunk-blueprint.mjs fold-test-symmetry long assemble` and `node scripts/blueprint-gate.mjs fold-test-symmetry long --stage=plan` passed with 2 reviewed chunks and 16 beats. No scene code or rendered proof is claimed. Showcase Actions run 50423007256 verified and published a 1920×1080 H.264 fixture, 1092 frames at 30 fps, with a two-minute render step. Preview Actions run 50423278222 passed authentication and generated-prompt assertions after binding preview authentication; the production deploy was not changed.
