@@ -47,11 +47,11 @@ export function PaperFold({a={},s={},w,h}) {
       {line(mid,ptL,fx,'left-distance')}{line(mid,ptR,fx,'right-distance')}
       {ring(ptL,9,'left-pair',{fill:theme.bg})}{ring(ptR,9,'right-pair',{fill:theme.bg})}
       {[-.44,.44].map((x,i)=>line([x,pointY-.075,0],[x,pointY+.075,0],fx,`tick-${i}`))}
-      <text x={cx} y={cy+57} textAnchor="middle" fill={theme.ink} fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>equal distance</text>
+      <text x={cx} y={cy+66} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>equal distance</text>
     </g>}
     {a.mark==='outline'&&fx>0&&<g opacity={fx}>
       <polygon points={xy([top,tip,bottom,leftTop])} fill="none" stroke={theme.gold} strokeWidth={7} strokeLinejoin="round"/>
-      <text x={w/2} y={h-5} textAnchor="middle" fill={theme.ink} fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>line of symmetry</text>
+      <text x={w/2} y={h-5} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>line of symmetry</text>
     </g>}
   </g>;
 }
