@@ -1,0 +1,1582 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.",
+    "motifs": "the number-street houses and the glowing rail stay in place while new doors light up",
+    "palette": "Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.",
+    "onScreen": "One house in each odd number is left standing alone with a lonely extra dot on its roof.",
+    "handoff": "Hands off to: One, three, five, seven fan out with their lonely dots glowing violet."
+  },
+  "beats": [
+    {
+      "concept": "Understanding numbers",
+      "narration": "Numbers are symbols we use for counting, measuring and calculating.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "luminousTag",
+      "visuals": {
+        "description": "A sunlit street of tiny houses wakes up; glowing number symbols drift out of the chimneys and settle onto doorplates.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On symbols.",
+        "why": "Ease toward the main object as the sentence lands."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "symbols",
+            "moment": "Soft foley touch as symbols arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "symbols",
+          "rule": "noun",
+          "visual": "The main visual change lands on symbols."
+        }
+      ],
+      "wowFactor": "The visual shows symbols acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B001",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Opening: the whole course begins on a fresh street of number houses."
+      },
+      "transitions": {
+        "in": {
+          "type": "marginSweep",
+          "motivation": "Opening: the whole course begins on a fresh street of number houses."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Empty pale stage with a faint dotted street line waiting for the first doorplates.",
+        "compositionEnd": "A sunlit street of tiny houses wakes up; glowing number symbols drift out of the chimneys and settle onto doorplates.",
+        "elements": [
+          {
+            "id": "stage-b001",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrives on the word symbols.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "symbols"
+            }
+          },
+          {
+            "id": "label-b001",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on symbols and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "symbols"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "symbols"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of symbols."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcAway": "arcAway is a recurring signature move that gives the whole level a shared rhythm.",
+          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Start with the ones you already know.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "cardFan",
+      "visuals": {
+        "description": "A hand of number cards fans out in front of the street, each card a number you already know.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On already.",
+        "why": "Glide sideways to follow the new item entering."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "already",
+            "moment": "Soft foley touch as already arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "already",
+          "rule": "noun",
+          "visual": "The main visual change lands on already."
+        }
+      ],
+      "wowFactor": "The visual shows already acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B002",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "A hand of number cards fans out in front of the street, each card a number you already know.",
+        "elements": [
+          {
+            "id": "stage-b002",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrives on the word already.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "already"
+            }
+          },
+          {
+            "id": "label-b002",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on already and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "already"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "already"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of already."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold is a recurring signature move that gives the whole level a shared rhythm.",
+          "hingeShut": "hingeShut is a recurring signature move that gives the whole level a shared rhythm.",
+          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
+          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "One, two, three, four, five, and onwards forever.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "routeTrace",
+      "visuals": {
+        "description": "A bright rail runs off the right edge as one, two, three, four, five hop onto it and the camera pans after them.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On onwards.",
+        "why": "Shift focus onto the highlighted element."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "onwards",
+            "moment": "Soft foley touch as onwards arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "onwards",
+          "rule": "noun",
+          "visual": "The main visual change lands on onwards."
+        }
+      ],
+      "wowFactor": "The visual shows onwards acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B003",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "A bright rail runs off the right edge as one, two, three, four, five hop onto it and the camera pans after them.",
+        "elements": [
+          {
+            "id": "stage-b003",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrives on the word onwards.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "onwards"
+            }
+          },
+          {
+            "id": "eq-b003",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on onwards and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "onwards"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "onwards"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of onwards."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull is a recurring signature move that gives the whole level a shared rhythm.",
+          "rubberRelease": "rubberRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
+          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
+          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "These are the natural numbers, the counting numbers.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "luminousTag",
+      "visuals": {
+        "description": "The first row of houses lights up and a tag reads Natural numbers on a sun-yellow sign.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "On natural.",
+        "why": "Quick push when the key word is spoken."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "natural",
+            "moment": "Soft foley touch as natural arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "natural",
+          "rule": "noun",
+          "visual": "The main visual change lands on natural."
+        }
+      ],
+      "wowFactor": "The visual shows natural acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B004",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "reverseSweep",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "The first row of houses lights up and a tag reads Natural numbers on a sun-yellow sign.",
+        "elements": [
+          {
+            "id": "stage-b004",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrives on the word natural.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "natural"
+            }
+          },
+          {
+            "id": "label-b004",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on natural and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "natural"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "natural"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of natural."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap is a recurring signature move that gives the whole level a shared rhythm.",
+          "stampRecoil": "stampRecoil is a recurring signature move that gives the whole level a shared rhythm.",
+          "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
+          "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Add a zero at the front and you get the whole numbers: zero, one, two, three, four.",
+      "emotion": "surprising",
+      "energy": "high",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "focusMoment": "darkGlow",
+      "recipe": "focusBrackets",
+      "visuals": {
+        "description": "Dark stage: a single round zero house pops in at the left end of the street and glows orange as a new whole-number row lights.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On zero.",
+        "why": "Back away to show the full arrangement."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "arcCarry"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "zero",
+            "moment": "Soft foley touch as zero arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "zero",
+          "rule": "punch",
+          "visual": "The main visual change lands on zero."
+        }
+      ],
+      "wowFactor": "Zero pops into the street as a glowing round house and the whole row relights as Whole numbers.",
+      "complexity": "high",
+      "status": "planned",
+      "id": "B005",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "A new door opens at the start of the street: zero joins the family."
+      },
+      "transitions": {
+        "in": {
+          "type": "reverseSweep",
+          "motivation": "A new door opens at the start of the street: zero joins the family."
+        },
+        "out": {
+          "type": "skylight",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Dark stage: a single round zero house pops in at the left end of the street and glows orange as a new whole-number row lights.",
+        "elements": [
+          {
+            "id": "stage-b005",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrives on the word zero.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "zero"
+            }
+          },
+          {
+            "id": "eq-b005",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on zero and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "zero"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "zero"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of zero."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop is a recurring signature move that gives the whole level a shared rhythm.",
+          "foldedFall": "foldedFall is a recurring signature move that gives the whole level a shared rhythm.",
+          "squashTap": "squashTap is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLock": "baselineLock is a recurring signature move that gives the whole level a shared rhythm.",
+          "railDepart": "railDepart is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      }
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Now walk backwards past zero.",
+      "emotion": "tense",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "depthFog",
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "Fog rolls in as the camera turns around and the street continues backwards to the left of zero.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "On backwards.",
+        "why": "Tilt gently to follow the rising shape."
+      },
+      "motion": {
+        "techniques": [
+          "parallax",
+          "morph"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "backwards",
+            "moment": "Soft foley touch as backwards arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "backwards",
+          "rule": "noun",
+          "visual": "The main visual change lands on backwards."
+        }
+      ],
+      "wowFactor": "The visual shows backwards acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B006",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Direction flips: the street now runs the other way past zero."
+      },
+      "transitions": {
+        "in": {
+          "type": "skylight",
+          "motivation": "Direction flips: the street now runs the other way past zero."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Fog rolls in as the camera turns around and the street continues backwards to the left of zero.",
+        "elements": [
+          {
+            "id": "stage-b006",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Arrives on the word backwards.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "backwards"
+            }
+          },
+          {
+            "id": "label-b006",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on backwards and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "backwards"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "backwards"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of backwards."
+          }
+        ],
+        "motifs": {
+          "orbitDock": "orbitDock is a recurring signature move that gives the whole level a shared rhythm.",
+          "orbitRelease": "orbitRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcEcho": "arcEcho is a recurring signature move that gives the whole level a shared rhythm.",
+          "railApproach": "railApproach is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkLift": "inkLift is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Minus one, minus two, minus three.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "nodeWiring",
+      "visuals": {
+        "description": "Blue minus houses appear one by one on the left, mirroring the orange ones on the right.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On Minus.",
+        "why": "Follow the moving object across the frame."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "squashStretch"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "Minus",
+            "moment": "Soft foley touch as Minus arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "Minus",
+          "rule": "noun",
+          "visual": "The main visual change lands on Minus."
+        }
+      ],
+      "wowFactor": "The visual shows Minus acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B007",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "Blue minus houses appear one by one on the left, mirroring the orange ones on the right.",
+        "elements": [
+          {
+            "id": "stage-b007",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "perspectiveRush",
+            "exit": "perspectiveRetreat",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrives on the word Minus.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "Minus"
+            }
+          },
+          {
+            "id": "eq-b007",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on Minus and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "Minus"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "Minus"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of Minus."
+          }
+        ],
+        "motifs": {
+          "perspectiveRush": "perspectiveRush is a recurring signature move that gives the whole level a shared rhythm.",
+          "perspectiveRetreat": "perspectiveRetreat is a recurring signature move that gives the whole level a shared rhythm.",
+          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Put the negatives, zero and the positives together and you have the integers.",
+      "emotion": "triumphant",
+      "energy": "peak",
+      "signatureMoment": true,
+      "background": "colorFlood",
+      "focusMoment": "lightSweep",
+      "recipe": "splitLightDark",
+      "visuals": {
+        "description": "A blue and orange flood meets at zero and a wide arch labelled Integers spans the whole street.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "On integers.",
+        "why": "Slow zoom into the detail being named."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "parallax"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "integers",
+            "moment": "Soft foley touch as integers arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "integers",
+          "rule": "punch",
+          "visual": "The main visual change lands on integers."
+        }
+      ],
+      "wowFactor": "The negative and positive halves of the street snap together under one big Integers arch.",
+      "complexity": "high",
+      "status": "planned",
+      "id": "B008",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "floorRise",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "A blue and orange flood meets at zero and a wide arch labelled Integers spans the whole street.",
+        "elements": [
+          {
+            "id": "stage-b008",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "buoyantLift",
+            "exit": "buoyantDrift",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrives on the word integers.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "integers"
+            }
+          },
+          {
+            "id": "eq-b008",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on integers and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "integers"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "integers"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of integers."
+          }
+        ],
+        "motifs": {
+          "buoyantLift": "buoyantLift is a recurring signature move that gives the whole level a shared rhythm.",
+          "buoyantDrift": "buoyantDrift is a recurring signature move that gives the whole level a shared rhythm.",
+          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
+          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      }
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Some numbers are even, which means they divide exactly by two.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "iconToPill",
+      "visuals": {
+        "description": "Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On even.",
+        "why": "Ease toward the main object as the sentence lands."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "even",
+            "moment": "Soft foley touch as even arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "even",
+          "rule": "noun",
+          "visual": "The main visual change lands on even."
+        }
+      ],
+      "wowFactor": "The visual shows even acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B009",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New district: numbers sort themselves by whether they pair up."
+      },
+      "transitions": {
+        "in": {
+          "type": "floorRise",
+          "motivation": "New district: numbers sort themselves by whether they pair up."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Houses regroup into pairs as even numbers snap into side-by-side couples and tint teal.",
+        "elements": [
+          {
+            "id": "stage-b009",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrives on the word even.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "even"
+            }
+          },
+          {
+            "id": "label-b009",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on even and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "even"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "even"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of even."
+          }
+        ],
+        "motifs": {
+          "letterpress": "letterpress is a recurring signature move that gives the whole level a shared rhythm.",
+          "pressAway": "pressAway is a recurring signature move that gives the whole level a shared rhythm.",
+          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
+          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
+          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Two, four, six, eight.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "focusBrackets",
+      "visuals": {
+        "description": "Two, four, six, eight light up in teal pairs with little pair-bracket handles.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On eight.",
+        "why": "Glide sideways to follow the new item entering."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "eight",
+            "moment": "Soft foley touch as eight arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "eight",
+          "rule": "noun",
+          "visual": "The main visual change lands on eight."
+        }
+      ],
+      "wowFactor": "The visual shows eight acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B010",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "Two, four, six, eight light up in teal pairs with little pair-bracket handles.",
+        "elements": [
+          {
+            "id": "stage-b010",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrives on the word eight.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "eight"
+            }
+          },
+          {
+            "id": "eq-b010",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on eight and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "eight"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "eight"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of eight."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep is a recurring signature move that gives the whole level a shared rhythm.",
+          "ribbonPeel": "ribbonPeel is a recurring signature move that gives the whole level a shared rhythm.",
+          "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
+          "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Understanding numbers",
+      "narration": "Odd numbers do not divide exactly by two.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveDots",
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "One house in each odd number is left standing alone with a lonely extra dot on its roof.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On Odd.",
+        "why": "Shift focus onto the highlighted element."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "Odd",
+            "moment": "Soft foley touch as Odd arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "Odd",
+          "rule": "noun",
+          "visual": "The main visual change lands on Odd."
+        }
+      ],
+      "wowFactor": "The visual shows Odd acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B011",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the number-street houses and the glowing rail stay in place while new doors light up"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the number-street houses and the glowing rail stay in place while new doors light up.",
+        "compositionEnd": "One house in each odd number is left standing alone with a lonely extra dot on its roof.",
+        "elements": [
+          {
+            "id": "stage-b011",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrives on the word Odd.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "Odd"
+            }
+          },
+          {
+            "id": "label-b011",
+            "type": "label",
+            "position": {
+              "x": 960,
+              "y": 170
+            },
+            "size": {
+              "width": 700,
+              "height": 90
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on Odd and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "Odd"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "Odd"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of Odd."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin is a recurring signature move that gives the whole level a shared rhythm.",
+          "pinRelease": "pinRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "squashTap": "squashTap is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLock": "baselineLock is a recurring signature move that gives the whole level a shared rhythm.",
+          "railDepart": "railDepart is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    }
+  ]
+}
