@@ -49,9 +49,29 @@ export function PaperFold({a={},s={},w,h}) {
       {[-.44,.44].map((x,i)=>line([x,pointY-.075,0],[x,pointY+.075,0],fx,`tick-${i}`))}
       <text x={cx} y={cy+66} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>equal distance</text>
     </g>}
+    {a.mark==='notch'&&fx>0&&<g>
+      {line(notch[0],notch[1],clamp(fx*2),'notch-a')}{line(notch[1],notch[2],clamp(fx*2-1),'notch-b')}
+      {ring(notch[1],14*fx+6,'notch-ring',{opacity:fx})}
+    </g>}
+    {a.mark==='guides'&&fx>0&&<g>
+      {line([0,.10,0],[-1.22,.10,0],fx,'guide-left')}{line([0,.10,0],[1.22,.10,0],fx,'guide-right')}
+      {line([1.22,.10,0],[1.452,.10,0],clamp(fx*2-1),'guide-edge',{strokeDasharray:'6 9',opacity:.7})}
+      {ring([-1.22,.10,0],12,'guide-ring-left',{opacity:fx})}{ring([1.22,.10,0],12,'guide-ring-right',{opacity:fx})}
+      <text x={w/2} y={h-5} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42} opacity={fx}>{a.label??'same distance, different edge'}</text>
+    </g>}
+    {a.mark==='patch'&&fx>0&&isClosed&&<g opacity={fx}>
+      <polygon points={xy(gap)} fill={theme.gold} stroke={theme.gold} strokeWidth={8} strokeLinejoin="round"/>
+      {ring([-gap[1][0]*-1,gap[1][1],0],34+10*(1-fx),'patch-ring',{opacity:.9})}
+      <text x={w/2} y={h-5} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>{a.label??'paper with no partner'}</text>
+    </g>}
+    {a.mark==='verdict'&&fx>0&&isClosed&&<g opacity={fx}>
+      <polygon points={xy(gap)} fill={theme.gold} stroke={theme.gold} strokeWidth={6} strokeLinejoin="round"/>
+      <text x={w*.25} y={h*.42} textAnchor="middle" fill={theme.goldText} fontFamily={FONTS.sans} fontWeight="700" fontSize={52}>not a line</text>
+      <text x={w*.25} y={h*.42+62} textAnchor="middle" fill={theme.goldText} fontFamily={FONTS.sans} fontWeight="700" fontSize={52}>of symmetry</text>
+    </g>}
     {a.mark==='outline'&&fx>0&&<g opacity={fx}>
       <polygon points={xy([top,tip,bottom,leftTop])} fill="none" stroke={theme.gold} strokeWidth={7} strokeLinejoin="round"/>
-      <text x={w/2} y={h-5} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>line of symmetry</text>
+      <text x={w/2} y={h-5} textAnchor="middle" fill={theme.ink} stroke={theme.bg} strokeWidth={12} strokeLinejoin="round" paintOrder="stroke" fontFamily={FONTS.sans} fontWeight="700" fontSize={42}>{a.label??'line of symmetry'}</text>
     </g>}
   </g>;
 }
