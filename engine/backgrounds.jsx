@@ -468,8 +468,8 @@ export function FocusMomentOverlay({ focus, width, height }) {
           <stop offset="100%" stopColor={glowColor} stopOpacity="0" />
         </linearGradient>
         <mask id={`${uid}-mask`}>
-          <rect x={0} y={0} width={width} height={height} fill="#FFFFFF" />
-          <ellipse cx={cx} cy={cy} rx={rx * 1.15} ry={ry * 1.15} fill="#000000" />
+          <rect data-role="accent" x={0} y={0} width={width} height={height} fill="#FFFFFF" />
+          <ellipse data-role="accent" cx={cx} cy={cy} rx={rx * 1.15} ry={ry * 1.15} fill="#000000" />
         </mask>
         <linearGradient id={`${uid}-sweep`} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0" />
@@ -480,7 +480,7 @@ export function FocusMomentOverlay({ focus, width, height }) {
 
       {/* Background dim / dark-glow blackout around the highlighted hero */}
       {(type === 'darkGlow' || type === 'dimHold' || type === 'spotlightCone' || type === 'vignetteClose') && (
-        <rect
+        <rect data-role="accent"
           x={0}
           y={0}
           width={width}
@@ -492,7 +492,7 @@ export function FocusMomentOverlay({ focus, width, height }) {
       )}
 
       {type === 'vignetteClose' && (
-        <rect
+        <rect data-role="accent"
           x={0}
           y={0}
           width={width}
@@ -511,7 +511,7 @@ export function FocusMomentOverlay({ focus, width, height }) {
 
       {/* Luminous glow halo (signature darkGlow + colorWash) */}
       {(type === 'darkGlow' || type === 'colorWash' || type === 'spotlightCone') && (
-        <ellipse
+        <ellipse data-role="accent"
           cx={cx}
           cy={cy}
           rx={rx * (type === 'colorWash' ? 1.55 : 1.28)}
@@ -526,7 +526,7 @@ export function FocusMomentOverlay({ focus, width, height }) {
           {[0, 0.35].map((phase, idx) => {
             const p = (progress + phase) % 1;
             return (
-              <ellipse
+              <ellipse data-role="accent"
                 key={idx}
                 cx={cx}
                 cy={cy}
@@ -545,7 +545,7 @@ export function FocusMomentOverlay({ focus, width, height }) {
       {/* Diagonal light sweep across target bounds */}
       {type === 'lightSweep' && (
         <g transform={`translate(${cx - rx + progress * rx * 2.2 - 80} ${cy - ry}) rotate(18)`}>
-          <rect x={0} y={0} width={110} height={ry * 2.2} fill={`url(#${uid}-sweep)`} />
+          <rect data-role="accent" x={0} y={0} width={110} height={ry * 2.2} fill={`url(#${uid}-sweep)`} />
         </g>
       )}
     </g>

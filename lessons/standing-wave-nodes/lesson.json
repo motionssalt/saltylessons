@@ -1,0 +1,1988 @@
+{
+  "title": "Where the string never moves",
+  "theme": "light",
+  "accent": "electricMint",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "adrian",
+  "voice_choice_reason": "Adrian's clear lower register and calm editorial pacing fit senior secondary wave physics and give breathing room at the silent-node reveal.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "curious",
+    "variant": 0
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Scene 1",
+        "concept": "Two waves meet on a fixed string",
+        "beatIds": [
+          "B001",
+          "B002"
+        ],
+        "seconds": 14.19,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "marginSweep",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Pluck a guitar string in the center and the whole span blurs into a smooth glowing arch.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          },
+          {
+            "text": "Look closer at the two brass frets holding the ends completely still.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B001",
+            "cue": {
+              "word": "guitar",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Pluck Guitar String",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 25,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "inkRise",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Glowing arched string spans between two clean brass fret posts over a drifting pale canvas.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Two waves meet on a fixed string",
+            "beatId": "B001",
+            "cue": {
+              "word": "guitar",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Two waves meet on a fixed string' cleanly inside the upper safe margin.",
+            "entrance": "inkRise",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B002",
+            "cue": {
+              "word": "frets",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Look Closer Brass",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 25,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Corner focus brackets lock cleanly around both stationary brass end frets while the grid breathes.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "spotlightCone",
+            "start": 8.71,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 2",
+        "concept": "Two waves meet on a fixed string",
+        "beatIds": [
+          "B003",
+          "B004"
+        ],
+        "seconds": 13.74,
+        "focusMode": "all",
+        "background": "parallaxPlanes",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "skylight",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Those locked ends act like mirrors, bouncing every traveling wave straight back.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          },
+          {
+            "text": "A wave moving right and its reflected twin moving left now occupy the very same string.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B003",
+            "cue": {
+              "word": "mirrors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 2",
+              "title": "Those Locked Ends",
+              "value": 2,
+              "suffix": "\u00d7",
+              "pct": 31,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "baselineLock",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Route trace pulse shoots to the right brass fret and reflects symmetrically back leftward.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Two waves meet on a fixed string",
+            "beatId": "B003",
+            "cue": {
+              "word": "mirrors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Two waves meet on a fixed string' cleanly inside the upper safe margin.",
+            "entrance": "baselineLock",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B004",
+            "cue": {
+              "word": "reflected",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 2",
+              "title": "Wave Moving Right",
+              "value": 2,
+              "suffix": "\u00d7",
+              "pct": 31,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Two opposing wave tracks converge from left and right over soft layered depth fog.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 3",
+        "concept": "Two waves meet on a fixed string",
+        "beatIds": [
+          "B005",
+          "B006"
+        ],
+        "seconds": 13.74,
+        "focusMode": "all",
+        "background": "lightLeaks",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.03,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "When two crests arrive at the middle together, they stack to twice the original height.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B005"
+            ]
+          },
+          {
+            "text": "When a crest meets an equal trough, they cancel cleanly into flat rest.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B005",
+            "cue": {
+              "word": "crests",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 3",
+              "title": "When Crests Arrive",
+              "value": 3,
+              "suffix": "\u00d7",
+              "pct": 37,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Constructive crests merge into a tall 2x glowing arch punctuated by an expanding pulse ring.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Two waves meet on a fixed string",
+            "beatId": "B005",
+            "cue": {
+              "word": "crests",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Two waves meet on a fixed string' cleanly inside the upper safe margin.",
+            "entrance": "rubberPull",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B006",
+            "cue": {
+              "word": "cancel",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 3",
+              "title": "When Crest Meets",
+              "value": 3,
+              "suffix": "\u00d7",
+              "pct": 37,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Opposing peak and valley flatten cleanly into a crisp horizontal line under subtle vignette.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "pulseRing",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          },
+          {
+            "type": "vignetteClose",
+            "start": 7.82,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 4",
+        "concept": "Two waves meet on a fixed string",
+        "beatIds": [
+          "B007",
+          "B008"
+        ],
+        "seconds": 11.97,
+        "focusMode": "all",
+        "background": "darkStage",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.04,
+          "focusX": 0.5,
+          "dir": "left"
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Wait a second: some points cancel on every single beat of the cycle.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B007"
+            ]
+          },
+          {
+            "text": "While their neighbors swing wildly, those exact spots refuse to budge.",
+            "actions": [
+              2,
+              3
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B007",
+            "cue": {
+              "word": "every",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 4",
+              "title": "Wait Second Some",
+              "value": 4,
+              "suffix": "\u00d7",
+              "pct": 43,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Canvas plunges into #111114 dark stage while glowing mint node dots blaze along the flat string.",
+            "impact": "reveal"
+          },
+          {
+            "kind": "write",
+            "text": "Two waves meet on a fixed string",
+            "beatId": "B007",
+            "cue": {
+              "word": "every",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "teal",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Two waves meet on a fixed string' cleanly inside the upper safe margin.",
+            "entrance": "perspectiveRush",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "hoverIsolate",
+            "beatId": "B008",
+            "cue": {
+              "word": "budge",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 4",
+              "title": "While Their Neighbors",
+              "value": 4,
+              "suffix": "\u00d7",
+              "pct": 43,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "letterpress",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Isolated stationary beads hover motionless while soft geometric neighbors swing vigorously around them.",
+            "impact": false
+          },
+          {
+            "kind": "visual",
+            "gen": "turn",
+            "beatId": "B008",
+            "cue": {
+              "word": "neighbors",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.72,
+              "y": 0.22,
+              "w": 0.2,
+              "h": 0.28
+            },
+            "props": {
+              "label": "phase"
+            },
+            "allowOverlap": true,
+            "entrance": "softLanding",
+            "exit": "none",
+            "sfx": "none",
+            "enacts": "Phase vector spins cleanly around a locked nodal point while neighbors swing."
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "darkGlow",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 5",
+        "concept": "Two waves meet on a fixed string",
+        "beatIds": [
+          "B009"
+        ],
+        "seconds": 6.87,
+        "focusMode": "all",
+        "background": "scanStrip",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "cornerIris",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Instead of chasing left or right, the energy now seems pinned neatly in place.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "textHighlight",
+            "beatId": "B009",
+            "cue": {
+              "word": "energy",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Instead Chasing Left",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 49,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Energy arrow fades while stationary standing-wave envelope glows sharply across the center.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Two waves meet on a fixed string",
+            "beatId": "B009",
+            "cue": {
+              "word": "energy",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Two waves meet on a fixed string' cleanly inside the upper safe margin.",
+            "entrance": "springPin",
+            "exit": "none"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 6",
+        "concept": "Nodes lock at exact fractions",
+        "beatIds": [
+          "B010",
+          "B011"
+        ],
+        "seconds": 12.41,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "camera": {
+          "mode": "whipPan",
+          "zoom": 1.06,
+          "focusX": 0.45,
+          "dir": "left"
+        },
+        "transitionIn": "cornerIris",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Touch the string lightly halfway between the frets and pluck one side again.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          },
+          {
+            "text": "The center goes dead quiet while both halves leap in opposite directions.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B011"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B010",
+            "cue": {
+              "word": "halfway",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 2",
+              "title": "Touch String Lightly",
+              "value": 2,
+              "suffix": "\u00d7",
+              "pct": 55,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "inkRise",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "A crisp pointer touches the exact midpoint of the string as reactive dots ripple away from the finger.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Nodes lock at exact fractions",
+            "beatId": "B010",
+            "cue": {
+              "word": "halfway",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Nodes lock at exact fractions' cleanly inside the upper safe margin.",
+            "entrance": "inkRise",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "B011",
+            "cue": {
+              "word": "quiet",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 2",
+              "title": "Center Goes Dead",
+              "value": 2,
+              "suffix": "\u00d7",
+              "pct": 55,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Split contrast stage sweeps light across left and right lobes pumping cleanly in opposite phase.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "lightSweep",
+            "start": 6.93,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 7",
+        "concept": "Nodes lock at exact fractions",
+        "beatIds": [
+          "B012",
+          "B013"
+        ],
+        "seconds": 12.86,
+        "focusMode": "all",
+        "background": "darkStage",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "floorRise",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "That frozen crossing point is a node, and its twin peaks are antinodes.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B012"
+            ]
+          },
+          {
+            "text": "Because each end is fixed, the full string length must fit whole half-waves.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B012",
+            "cue": {
+              "word": "node",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 3",
+              "title": "That Frozen Crossing",
+              "value": 3,
+              "suffix": "\u00d7",
+              "pct": 61,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "baselineLock",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Background dims to #111114 while luminous aperture callouts name the silent Node and soaring Antinodes.",
+            "impact": "reveal"
+          },
+          {
+            "kind": "write",
+            "text": "Nodes lock at exact fractions",
+            "beatId": "B012",
+            "cue": {
+              "word": "node",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "teal",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Nodes lock at exact fractions' cleanly inside the upper safe margin.",
+            "entrance": "baselineLock",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "taskHighlight",
+            "beatId": "B013",
+            "cue": {
+              "word": "length",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 3",
+              "title": "Because Each Fixed",
+              "value": 3,
+              "suffix": "\u00d7",
+              "pct": 61,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Checklist highlight locks whole half-wave brackets cleanly between the two fixed brass frets.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "darkGlow",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 8",
+        "concept": "Nodes lock at exact fractions",
+        "beatIds": [
+          "B014",
+          "B015"
+        ],
+        "seconds": 12.86,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.04,
+          "focusX": 0.5,
+          "dir": "right"
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "focusPin",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "One half-wave leaves zero interior nodes and rings out as the fundamental tone.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B014"
+            ]
+          },
+          {
+            "text": "Two half-waves place one node right at the midpoint and double the frequency.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B015"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "donutWipe",
+            "beatId": "B014",
+            "cue": {
+              "word": "fundamental",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 4",
+              "title": "Half Wave Leaves",
+              "value": 4,
+              "suffix": "\u00d7",
+              "pct": 67,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Single clean arch spans end to end beside a minimalist harmonic ratio dial reading 1x.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Nodes lock at exact fractions",
+            "beatId": "B014",
+            "cue": {
+              "word": "fundamental",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Nodes lock at exact fractions' cleanly inside the upper safe margin.",
+            "entrance": "rubberPull",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "metricCountUp",
+            "beatId": "B015",
+            "cue": {
+              "word": "double",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 4",
+              "title": "Half Waves Place",
+              "value": 4,
+              "suffix": "\u00d7",
+              "pct": 67,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Warm electric color flood washes the stage as frequency climbs from 1x to 2x with a midpoint ring.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "pulseRing",
+            "start": 6.93,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 9",
+        "concept": "Nodes lock at exact fractions",
+        "beatIds": [
+          "B016",
+          "B017",
+          "B018"
+        ],
+        "seconds": 19.28,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "camera": {
+          "mode": "pullBack",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "slashForward",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Three half-waves split the span into thirds with two motionless glass beads.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B016"
+            ]
+          },
+          {
+            "text": "Every higher harmonic simply adds one more silent anchor along the line.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B017"
+            ]
+          },
+          {
+            "text": "Each jump to the next harmonic raises the musical pitch by one crisp clean step.",
+            "actions": [
+              3
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B018"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B016",
+            "cue": {
+              "word": "thirds",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Three Half Waves",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 73,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Three clean fanned harmonic cards reveal the 1/3 and 2/3 silent glass beads locked along the span.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Nodes lock at exact fractions",
+            "beatId": "B016",
+            "cue": {
+              "word": "thirds",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Nodes lock at exact fractions' cleanly inside the upper safe margin.",
+            "entrance": "perspectiveRush",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B017",
+            "cue": {
+              "word": "anchor",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Every Higher Harmonic",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 73,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "letterpress",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Harmonic bars reorient into an ascending staircase as each step adds one glowing node bead.",
+            "impact": false
+          },
+          {
+            "kind": "recipe",
+            "recipe": "ringToIcon",
+            "beatId": "B018",
+            "cue": {
+              "word": "pitch",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Each Jump Next",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 73,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Ascending pitch rings stack smoothly from 1f to 2f to 3f beside the fixed guitar frets.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 10",
+        "concept": "Geometry selects which rhythms survive",
+        "beatIds": [
+          "B019",
+          "B020"
+        ],
+        "seconds": 11.97,
+        "focusMode": "all",
+        "background": "grainField",
+        "camera": {
+          "mode": "handheld",
+          "zoom": 1.05,
+          "focusX": 0.52
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "gutterOpen",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Any ripple that misses a whole half-wave collides with its own echo and dies out.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B019"
+            ]
+          },
+          {
+            "text": "Only matching wavelengths survive, reinforcing themselves cycle after cycle.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B020"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "scanBehindCopy",
+            "beatId": "B019",
+            "cue": {
+              "word": "misses",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 2",
+              "title": "Ripple That Misses",
+              "value": 2,
+              "suffix": "\u00d7",
+              "pct": 79,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "inkRise",
+            "exit": "none",
+            "sfx": "wrong",
+            "enacts": "Off-ratio wave visibly misses the right fret, tangles with its echo, and fades flat.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Geometry selects which rhythms survive",
+            "beatId": "B019",
+            "cue": {
+              "word": "misses",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Geometry selects which rhythms survive' cleanly inside the upper safe margin.",
+            "entrance": "inkRise",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "B020",
+            "cue": {
+              "word": "matching",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 2",
+              "title": "Only Matching Wavelengths",
+              "value": 2,
+              "suffix": "\u00d7",
+              "pct": 79,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Radial arcs converge cleanly onto locked resonant lobes glowing sharply inside the spotlight cone.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "spotlightCone",
+            "start": 7.82,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 11",
+        "concept": "Geometry selects which rhythms survive",
+        "beatIds": [
+          "B021",
+          "B022"
+        ],
+        "seconds": 14.19,
+        "focusMode": "all",
+        "background": "depthFog",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "gutterOpen",
+        "transitionOut": "lensStretch",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "The pattern never travels down the wire; it breathes straight up and down in place.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B021"
+            ]
+          },
+          {
+            "text": "That is why a plucked string plays a clean note instead of random static.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B022"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "bodyReplay",
+            "beatId": "B021",
+            "cue": {
+              "word": "breathes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 3",
+              "title": "Pattern Never Travels",
+              "value": 3,
+              "suffix": "\u00d7",
+              "pct": 85,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "baselineLock",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Side-by-side ghost trails prove the crests only rise and drop vertically between frozen anchors.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Geometry selects which rhythms survive",
+            "beatId": "B021",
+            "cue": {
+              "word": "breathes",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Geometry selects which rhythms survive' cleanly inside the upper safe margin.",
+            "entrance": "baselineLock",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B022",
+            "cue": {
+              "word": "clean",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 3",
+              "title": "That Plucked String",
+              "value": 3,
+              "suffix": "\u00d7",
+              "pct": 85,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Luminous pitch badge blooms directly above a crisp glowing harmonic wave pattern.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 12",
+        "concept": "Geometry selects which rhythms survive",
+        "beatIds": [
+          "B023",
+          "B024"
+        ],
+        "seconds": 13.3,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.03,
+          "focusX": 0.5
+        },
+        "transitionIn": "lensStretch",
+        "transitionOut": "chevronCarry",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Change the tension or shorten the span, and the allowed nodes snap to new spacing.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B023"
+            ]
+          },
+          {
+            "text": "Flutes, drumheads, and even laser cavities obey that exact same boundary rule.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "reveal",
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "lateralCards",
+            "beatId": "B023",
+            "cue": {
+              "word": "tension",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 4",
+              "title": "Change Tension Shorten",
+              "value": 4,
+              "suffix": "\u00d7",
+              "pct": 91,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Lateral sliding cards contrast loose long span against tight short span with snapping nodes.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Geometry selects which rhythms survive",
+            "beatId": "B023",
+            "cue": {
+              "word": "tension",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Geometry selects which rhythms survive' cleanly inside the upper safe margin.",
+            "entrance": "rubberPull",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B024",
+            "cue": {
+              "word": "laser",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 4",
+              "title": "Flutes Drumheads Even",
+              "value": 4,
+              "suffix": "\u00d7",
+              "pct": 91,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Dark #111114 stage expands three glowing tiles showing a flute pipe, drumhead, and laser mirror cavity.",
+            "impact": "reveal"
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "darkGlow",
+            "start": 7.82,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 13",
+        "concept": "Geometry selects which rhythms survive",
+        "beatIds": [
+          "B025",
+          "B026"
+        ],
+        "seconds": 13.74,
+        "focusMode": "all",
+        "background": "colorFlood",
+        "camera": {
+          "mode": "pullBack",
+          "zoom": 1.03,
+          "focusX": 0.5
+        },
+        "transitionIn": "chevronCarry",
+        "transitionOut": "none",
+        "mood": "curious",
+        "metaphor": {
+          "id": "guitar-string-brass-frets-glass-nodes",
+          "why_this_visual": "A stretched guitar string anchored between two brass frets makes boundary reflection and motionless glass nodal beads immediately physical."
+        },
+        "beats": [
+          {
+            "text": "Where boundaries lock motion, geometry picks the music that gets to stay.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B025"
+            ]
+          },
+          {
+            "text": "Next time you hear a pure harmonic, picture the silent knots holding the whole wave still.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B026"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "fragmentTitle",
+            "beatId": "B025",
+            "cue": {
+              "word": "geometry",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Where Boundaries Lock",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 95,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Bold kinetic typography locks above a crisp luminous harmonic arch in an open color flood.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Geometry selects which rhythms survive",
+            "beatId": "B025",
+            "cue": {
+              "word": "geometry",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Geometry selects which rhythms survive' cleanly inside the upper safe margin.",
+            "entrance": "perspectiveRush",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "ringToIcon",
+            "beatId": "B026",
+            "cue": {
+              "word": "silent",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "HARMONIC 1",
+              "title": "Next Time Hear",
+              "value": 1,
+              "suffix": "\u00d7",
+              "pct": 95,
+              "items": [
+                "Node 0",
+                "Half-wave",
+                "Antinode",
+                "Lock"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "letterpress",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Closing pale canvas settles softly onto the glowing glass node rings hovering along the calm string.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "vignetteClose",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#65D79D"
+          }
+        ]
+      }
+    ]
+  }
+}

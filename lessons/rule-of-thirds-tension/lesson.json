@@ -1,0 +1,1941 @@
+{
+  "title": "Why dead center feels stuck",
+  "theme": "light",
+  "accent": "violetCyan",
+  "blueprintVersion": 2,
+  "syncVersion": 3,
+  "voice": "sarah",
+  "voice_choice_reason": "Sarah's warm, bright delivery brings playful creative craft energy to junior secondary visual composition and framing.",
+  "ttsModel": "s3-pro-free",
+  "sfx": "foley",
+  "music": {
+    "enabled": true,
+    "mood": "calm",
+    "variant": 1
+  },
+  "formats": {
+    "long": [
+      {
+        "heading": "Scene 1",
+        "concept": "Centering flattens visual energy",
+        "beatIds": [
+          "B001",
+          "B002"
+        ],
+        "seconds": 16.41,
+        "focusMode": "all",
+        "background": "grainField",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "originIris",
+        "transitionOut": "marginSweep",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Snap a lighthouse right in the middle of a photo and the whole frame feels strangely sleepy.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "hook",
+            "beatIds": [
+              "B001"
+            ]
+          },
+          {
+            "text": "Everything on the left matches everything on the right, so your eye has nowhere left to travel.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B002"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "B001",
+            "cue": {
+              "word": "lighthouse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Snap Lighthouse Right",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "inkRise",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Minimal camera frame opens with a lighthouse dead center on a flat pale horizon.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Centering flattens visual energy",
+            "beatId": "B001",
+            "cue": {
+              "word": "lighthouse",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
+            "entrance": "inkRise",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B002",
+            "cue": {
+              "word": "matches",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Everything Left Matches",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Mirror balance arrows appear equally left and right, locking attention motionless in the center.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 2",
+        "concept": "Centering flattens visual energy",
+        "beatIds": [
+          "B003",
+          "B004"
+        ],
+        "seconds": 14.63,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "skylight",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Now draw two evenly spaced vertical lines and two horizontal lines across the viewfinder.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B003"
+            ]
+          },
+          {
+            "text": "Those four thin guides divide the canvas into nine equal boxes, like a tiny window grid.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B004"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "nodeWiring",
+            "beatId": "B003",
+            "cue": {
+              "word": "viewfinder",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Draw Evenly Spaced",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "baselineLock",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Two crisp vertical and two horizontal viewfinder guides sketch live across the frame.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Centering flattens visual energy",
+            "beatId": "B003",
+            "cue": {
+              "word": "viewfinder",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
+            "entrance": "baselineLock",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "gridExpansion",
+            "beatId": "B004",
+            "cue": {
+              "word": "nine",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Those Four Thin",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Nine equal translucent cells gently pulse in order across the softly lit camera frame.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 3",
+        "concept": "Centering flattens visual energy",
+        "beatIds": [
+          "B005",
+          "B006"
+        ],
+        "seconds": 14.63,
+        "focusMode": "all",
+        "background": "darkStage",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.03,
+          "focusX": 0.5
+        },
+        "transitionIn": "skylight",
+        "transitionOut": "shutterSplit",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "The four spots where those lines cross are the power points of the frame.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B005"
+            ]
+          },
+          {
+            "text": "Slide the lighthouse one third over from the edge and watch the air suddenly wake up.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B006"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "focusBrackets",
+            "beatId": "B005",
+            "cue": {
+              "word": "power",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Four Spots Where",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Canvas dims to #111114 while four luminous violet-cyan corner brackets blaze at the intersections.",
+            "impact": "reveal"
+          },
+          {
+            "kind": "write",
+            "text": "Centering flattens visual energy",
+            "beatId": "B005",
+            "cue": {
+              "word": "power",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "teal",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
+            "entrance": "rubberPull",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "platePivot",
+            "beatId": "B006",
+            "cue": {
+              "word": "Slide",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Slide Lighthouse Third",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Lighthouse slides smoothly onto the left power point inside a crisp spotlight cone.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "darkGlow",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          },
+          {
+            "type": "spotlightCone",
+            "start": 7.37,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 4",
+        "concept": "Centering flattens visual energy",
+        "beatIds": [
+          "B007",
+          "B008"
+        ],
+        "seconds": 11.97,
+        "focusMode": "all",
+        "background": "depthFog",
+        "camera": {
+          "mode": "whipPan",
+          "zoom": 1.04,
+          "focusX": 0.5,
+          "dir": "left"
+        },
+        "transitionIn": "shutterSplit",
+        "transitionOut": "diamondBloom",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Now the bright tower leans against a wide pocket of calm ocean space.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B007"
+            ]
+          },
+          {
+            "text": "Same camera, same tower, same sky\u2014yet the whole story starts moving.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B008"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "apertureCallouts",
+            "beatId": "B007",
+            "cue": {
+              "word": "pocket",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Bright Tower Leans",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Soft ocean fog opens generously across the right two thirds beside the anchored tower.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Centering flattens visual energy",
+            "beatId": "B007",
+            "cue": {
+              "word": "pocket",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
+            "entrance": "perspectiveRush",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "hoverIsolate",
+            "beatId": "B008",
+            "cue": {
+              "word": "moving",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Same Camera Same",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "letterpress",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Clean comparison toggles subtly between dead-center stiffness and dynamic thirds flow.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 5",
+        "concept": "Centering flattens visual energy",
+        "beatIds": [
+          "B009"
+        ],
+        "seconds": 6.43,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "diamondBloom",
+        "transitionOut": "cornerIris",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Notice how little you had to shift\u2014one third unlocks flow without losing clarity.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B009"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "traySlide",
+            "beatId": "B009",
+            "cue": {
+              "word": "shift",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Notice Little Shift",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Side-by-side frame slider glides the lighthouse one third right with a crisp snapping guide.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Centering flattens visual energy",
+            "beatId": "B009",
+            "cue": {
+              "word": "shift",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Centering flattens visual energy' cleanly inside the upper safe margin.",
+            "entrance": "springPin",
+            "exit": "none"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 6",
+        "concept": "Space directs the viewer's gaze",
+        "beatIds": [
+          "B010",
+          "B011"
+        ],
+        "seconds": 15.52,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "camera": {
+          "mode": "handheld",
+          "zoom": 1.06,
+          "focusX": 0.45
+        },
+        "transitionIn": "cornerIris",
+        "transitionOut": "ledgerSplit",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Place a runner on the right line facing left, and the open grid pulls your gaze ahead.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B010"
+            ]
+          },
+          {
+            "text": "Reverse that frame so they face the near wall, and the whole shot feels cramped.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B011"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "routeTrace",
+            "beatId": "B010",
+            "cue": {
+              "word": "runner",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Place Runner Right",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "inkRise",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Runner icon anchors the right third while a flowing sightline arrow glides effortlessly across open left space.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Space directs the viewer's gaze",
+            "beatId": "B010",
+            "cue": {
+              "word": "runner",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
+            "entrance": "inkRise",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "perspectiveGag",
+            "beatId": "B011",
+            "cue": {
+              "word": "cramped",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Reverse That Frame",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "wrong",
+            "enacts": "Runner faces straight into the tight right margin while the background blurs and desaturates slightly.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "blurDesat",
+            "start": 8.71,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 7",
+        "concept": "Space directs the viewer's gaze",
+        "beatIds": [
+          "B012",
+          "B013"
+        ],
+        "seconds": 15.52,
+        "focusMode": "all",
+        "background": "parallaxPlanes",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "ledgerSplit",
+        "transitionOut": "floorRise",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Horizons work the very same way when you drop the sky to the top or bottom third.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B012"
+            ]
+          },
+          {
+            "text": "Want dramatic clouds to lead the mood? Set the water low on the bottom line.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B013"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "barReorientation",
+            "beatId": "B012",
+            "cue": {
+              "word": "Horizons",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Horizons Work Very",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "baselineLock",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Minimal horizon bar glides vertically between lower and upper thirds guides over parallax bands.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Space directs the viewer's gaze",
+            "beatId": "B012",
+            "cue": {
+              "word": "Horizons",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
+            "entrance": "baselineLock",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "cardFan",
+            "beatId": "B013",
+            "cue": {
+              "word": "clouds",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Want Dramatic Clouds",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Water line drops cleanly to 33% height while expansive luminous sky clouds fill the top two thirds.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "colorWash",
+            "start": 8.71,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 8",
+        "concept": "Space directs the viewer's gaze",
+        "beatIds": [
+          "B014",
+          "B015"
+        ],
+        "seconds": 13.74,
+        "focusMode": "all",
+        "background": "lightLeaks",
+        "camera": {
+          "mode": "whipPan",
+          "zoom": 1.04,
+          "focusX": 0.5,
+          "dir": "right"
+        },
+        "transitionIn": "floorRise",
+        "transitionOut": "focusPin",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Want rippled reflections to steal the show? Push the skyline up to the top third.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B014"
+            ]
+          },
+          {
+            "text": "Dead halfway splits the image into two competing halves that fight for control.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B015"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "lateralCards",
+            "beatId": "B014",
+            "cue": {
+              "word": "reflections",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Want Rippled Reflections",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Skyline lifts smoothly to the upper line as shimmering reflection bars claim the lower two thirds.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Space directs the viewer's gaze",
+            "beatId": "B014",
+            "cue": {
+              "word": "reflections",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
+            "entrance": "rubberPull",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "splitLightDark",
+            "beatId": "B015",
+            "cue": {
+              "word": "competing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Dead Halfway Splits",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "wrong",
+            "enacts": "Split frame flashes equal 50/50 tension lines pushing upward and downward in stalemate.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "pulseRing",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 9",
+        "concept": "Space directs the viewer's gaze",
+        "beatIds": [
+          "B016",
+          "B017",
+          "B018"
+        ],
+        "seconds": 20.62,
+        "focusMode": "all",
+        "background": "darkStage",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "focusPin",
+        "transitionOut": "slashForward",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "One third hands the stage clearly to your subject while breathing room backs it up.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "reveal",
+            "beatIds": [
+              "B016"
+            ]
+          },
+          {
+            "text": "Your eye loves a quiet landing pad right beside a bold focal anchor.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B017"
+            ]
+          },
+          {
+            "text": "Once you start spotting empty pockets, every street sign and poster reveals its balance.",
+            "actions": [
+              3
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B018"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "luminousTag",
+            "beatId": "B016",
+            "cue": {
+              "word": "stage",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Third Hands Stage",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Stage plunges to #111114 while one glowing hero card anchors the right third beside calm empty dark space.",
+            "impact": "reveal"
+          },
+          {
+            "kind": "write",
+            "text": "Space directs the viewer's gaze",
+            "beatId": "B016",
+            "cue": {
+              "word": "stage",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "teal",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Space directs the viewer's gaze' cleanly inside the upper safe margin.",
+            "entrance": "perspectiveRush",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "scanBehindCopy",
+            "beatId": "B017",
+            "cue": {
+              "word": "landing",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Your Loves Quiet",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "letterpress",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Calm glowing horizontal sweep glides over empty space pointing effortlessly back to the focal dot.",
+            "impact": false
+          },
+          {
+            "kind": "recipe",
+            "recipe": "notificationMosaic",
+            "beatId": "B018",
+            "cue": {
+              "word": "pockets",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Once Start Spotting",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "springPin",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Tiny poster thumbnails softly highlight their open breathing pockets on a glowing pale wall.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "darkGlow",
+            "start": 0.5,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 10",
+        "concept": "Rules serve feeling, never cages",
+        "beatIds": [
+          "B019",
+          "B020"
+        ],
+        "seconds": 11.52,
+        "focusMode": "all",
+        "background": "paleDrift",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.52
+        },
+        "transitionIn": "slashForward",
+        "transitionOut": "gutterOpen",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Wait: does that mean dead center is always wrong in every picture?",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B019"
+            ]
+          },
+          {
+            "text": "Not at all\u2014a bridge corridor or mirror reflection wants deliberate symmetry.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "reveal",
+            "beatIds": [
+              "B020"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "typoShuffle",
+            "beatId": "B019",
+            "cue": {
+              "word": "wrong",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Wait Does That",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "inkRise",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Bold question shuffles onto the pale stage beside a pausing blinking viewfinder reticle.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Rules serve feeling, never cages",
+            "beatId": "B019",
+            "cue": {
+              "word": "wrong",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
+            "entrance": "inkRise",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "radialConvergence",
+            "beatId": "B020",
+            "cue": {
+              "word": "symmetry",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Bridge Corridor Mirror",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "counterSlide",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Symmetrical corridor arches converge dead center on a dark #111114 stage with crisp cyan glow.",
+            "impact": "reveal"
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "darkGlow",
+            "start": 6.48,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 11",
+        "concept": "Rules serve feeling, never cages",
+        "beatIds": [
+          "B021",
+          "B022"
+        ],
+        "seconds": 13.3,
+        "focusMode": "all",
+        "background": "splitContrast",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.04,
+          "focusX": 0.5
+        },
+        "transitionIn": "gutterOpen",
+        "transitionOut": "lensStretch",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Centering says calm, authority, and stillness; off-center says momentum and curiosity.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B021"
+            ]
+          },
+          {
+            "text": "Think of the grid as a tuning dial between tension and peace, not a strict wall.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B022"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cardFlip",
+            "beatId": "B021",
+            "cue": {
+              "word": "stillness",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Centering Says Calm",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "baselineLock",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Dual cards flip cleanly side by side contrasting centered Monument against off-center Story.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Rules serve feeling, never cages",
+            "beatId": "B021",
+            "cue": {
+              "word": "stillness",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
+            "entrance": "baselineLock",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "ringToIcon",
+            "beatId": "B022",
+            "cue": {
+              "word": "dial",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Think Grid Tuning",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "arcingLift",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Circular framing dial sweeps smoothly between Stillness and Momentum icons.",
+            "impact": false
+          }
+        ]
+      },
+      {
+        "heading": "Scene 12",
+        "concept": "Rules serve feeling, never cages",
+        "beatIds": [
+          "B023",
+          "B024"
+        ],
+        "seconds": 13.74,
+        "focusMode": "all",
+        "background": "reactiveDots",
+        "camera": {
+          "mode": "pan",
+          "zoom": 1.03,
+          "focusX": 0.5
+        },
+        "transitionIn": "lensStretch",
+        "transitionOut": "chevronCarry",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Before you tap the shutter, test where the subject lands against the four intersections.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B023"
+            ]
+          },
+          {
+            "text": "Ask one fast question: should this moment feel locked still, or ready to move?",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B024"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "cursorConfirm",
+            "beatId": "B023",
+            "cue": {
+              "word": "shutter",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Before Shutter Test",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "rubberPull",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Crisp viewfinder cursor taps an intersection dot and gently clicks the composition into lock.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Rules serve feeling, never cages",
+            "beatId": "B023",
+            "cue": {
+              "word": "shutter",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
+            "entrance": "rubberPull",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "taskHighlight",
+            "beatId": "B024",
+            "cue": {
+              "word": "question",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Fast Question Should",
+              "value": 66,
+              "suffix": "%",
+              "pct": 66,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "foldedDrop",
+            "exit": "none",
+            "sfx": "stroke",
+            "enacts": "Subtle dimHold quiets the periphery while two crisp choices glow cleanly side by side.",
+            "impact": false
+          }
+        ],
+        "focusMoments": [
+          {
+            "type": "dimHold",
+            "start": 7.37,
+            "inDur": 0.35,
+            "hold": 1.8,
+            "outDur": 0.4,
+            "intensity": 0.88,
+            "glowColor": "#9B87FF"
+          }
+        ]
+      },
+      {
+        "heading": "Scene 13",
+        "concept": "Rules serve feeling, never cages",
+        "beatIds": [
+          "B025",
+          "B026"
+        ],
+        "seconds": 14.63,
+        "focusMode": "all",
+        "background": "colorFlood",
+        "camera": {
+          "mode": "punchIn",
+          "zoom": 1.03,
+          "focusX": 0.5
+        },
+        "transitionIn": "chevronCarry",
+        "transitionOut": "none",
+        "mood": "calm",
+        "metaphor": {
+          "id": "lighthouse-brass-viewfinder-thirds-grid",
+          "why_this_visual": "A movable brass camera viewfinder grid sliding over a quiet lighthouse horizon makes visual tension versus stillness instantly tangible."
+        },
+        "beats": [
+          {
+            "text": "Shift one third when you want a story; center up when you want a monument.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.45,
+            "prePause": 0.08,
+            "delivery": "explain",
+            "beatIds": [
+              "B025"
+            ]
+          },
+          {
+            "text": "That quiet pocket of empty space is doing half the talking in every great frame.",
+            "actions": [
+              2
+            ],
+            "pause": 0.45,
+            "prePause": 0.04,
+            "delivery": "explain",
+            "beatIds": [
+              "B026"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "kind": "recipe",
+            "recipe": "fragmentTitle",
+            "beatId": "B025",
+            "cue": {
+              "word": "monument",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "Shift Third When",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "perspectiveRush",
+            "exit": "none",
+            "sfx": "hit",
+            "enacts": "Bold kinetic pairing locks cleanly above a split centered/off-center emblem on bright color flood.",
+            "impact": false
+          },
+          {
+            "kind": "write",
+            "text": "Rules serve feeling, never cages",
+            "beatId": "B025",
+            "cue": {
+              "word": "monument",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.08,
+              "w": 0.8,
+              "h": 0.1
+            },
+            "color": "ink",
+            "allowOverlap": true,
+            "sfx": "none",
+            "enacts": "Displays crisp heading 'Rules serve feeling, never cages' cleanly inside the upper safe margin.",
+            "entrance": "perspectiveRush",
+            "exit": "none"
+          },
+          {
+            "kind": "recipe",
+            "recipe": "hoverIsolate",
+            "beatId": "B026",
+            "cue": {
+              "word": "empty",
+              "rule": "noun"
+            },
+            "pos": {
+              "x": 0.1,
+              "y": 0.18,
+              "w": 0.8,
+              "h": 0.52
+            },
+            "props": {
+              "label": "THIRDS GRID",
+              "title": "That Quiet Pocket",
+              "value": 33,
+              "suffix": "%",
+              "pct": 33,
+              "items": [
+                "Frame",
+                "Third",
+                "Space",
+                "Flow"
+              ]
+            },
+            "allowOverlap": true,
+            "entrance": "letterpress",
+            "exit": "none",
+            "sfx": "paper",
+            "enacts": "Final frame lingers peacefully on a wide pale canvas balanced by one crisp off-center dot.",
+            "impact": false
+          }
+        ]
+      }
+    ]
+  }
+}

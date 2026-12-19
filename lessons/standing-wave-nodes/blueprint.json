@@ -15,17 +15,17 @@
     {
       "id": "chunk-01",
       "mdSha256": "bd6f41e52acd2a763141cc813e06242ba3db3b386010e7187885e43136e3b54e",
-      "jsonSha256": "6a919624b9c731b12509e14c55bf7b7f9ea09edd60250a7cf9fa4341ba47fd46"
+      "jsonSha256": "c04d9dacd0a1ebff022d7db35ddbff0de4e35c0d757d6c31830a3755b86c3495"
     },
     {
       "id": "chunk-02",
       "mdSha256": "7a9b0d248f219b36279131dfa5c171f70ec7412b5f12ed39cf5843f2c1a4dab2",
-      "jsonSha256": "90eca9856aea93c6301e2c92516b9f2a7311dcf4fe9985f68415ddbbc7d16e67"
+      "jsonSha256": "7588f0eb1c1b273dccdf623c435ad0e151da5fff6051cb48e1032509169ae009"
     },
     {
       "id": "chunk-03",
       "mdSha256": "25785e2f3ad9cd251d28630138ada1943e960971ea00ce8f4356b92fdb04f4fb",
-      "jsonSha256": "aa34e455e5c626a154081a6595ec47387b0c958f2630b46b58aae6734fd4201a"
+      "jsonSha256": "7e1596339c5b11d893dff2c41204795d4bfc78bc1fadd26a496e57d6271db9b4"
     }
   ],
   "beats": [
@@ -93,7 +93,7 @@
       ],
       "wowFactor": "The opening pluck blooms immediately across the stretched string with crisp mint harmonic glow.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic paleDrift stage frames the anchor entering beat B001.",
         "compositionEnd": "Glowing arched string spans between two clean brass fret posts over a drifting pale canvas.",
@@ -235,7 +235,7 @@
       ],
       "wowFactor": "Tight spotlight brackets contrast the dead-still endpoints against the vibrating span.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic reactiveGrid stage frames the anchor entering beat B002.",
         "compositionEnd": "Corner focus brackets lock cleanly around both stationary brass end frets while the grid breathes.",
@@ -377,7 +377,7 @@
       ],
       "wowFactor": "The reflection reads instantaneously like a ball rebounding cleanly off an immovable mirror.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic parallaxPlanes stage frames the anchor entering beat B003.",
         "compositionEnd": "Route trace pulse shoots to the right brass fret and reflects symmetrically back leftward.",
@@ -519,7 +519,7 @@
       ],
       "wowFactor": "Dual-track symmetry visually sets up the collision between forward and reflected waves.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic depthFog stage frames the anchor entering beat B004.",
         "compositionEnd": "Two opposing wave tracks converge from left and right over soft layered depth fog.",
@@ -661,7 +661,7 @@
       ],
       "wowFactor": "Instant 2x metric pop makes superposition physically tangible at a glance.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic lightLeaks stage frames the anchor entering beat B005.",
         "compositionEnd": "Constructive crests merge into a tall 2x glowing arch punctuated by an expanding pulse ring.",
@@ -803,7 +803,7 @@
       ],
       "wowFactor": "Watching two huge waves erase each other to dead zero delivers a quiet aha beat.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic grainField stage frames the anchor entering beat B006.",
         "compositionEnd": "Opposing peak and valley flatten cleanly into a crisp horizontal line under subtle vignette.",
@@ -945,7 +945,7 @@
       ],
       "wowFactor": "Signature darkGlow focus reveal freezes the exact spots that never move during the entire cycle.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic darkStage stage frames the anchor entering beat B007.",
         "compositionEnd": "Canvas plunges into #111114 dark stage while glowing mint node dots blaze along the flat string.",
@@ -1087,7 +1087,7 @@
       ],
       "wowFactor": "Calm lingering hold lets the paradox of motionless knots inside a live wave sink in.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic geometricField stage frames the anchor entering beat B008.",
         "compositionEnd": "Isolated stationary beads hover motionless while soft geometric neighbors swing vigorously around them.",
@@ -1229,7 +1229,7 @@
       ],
       "wowFactor": "Clean highlight crystallizes why standing waves appear frozen in space.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic scanStrip stage frames the anchor entering beat B009.",
         "compositionEnd": "Energy arrow fades while stationary standing-wave envelope glows sharply across the center.",
@@ -1371,7 +1371,7 @@
       ],
       "wowFactor": "Physical touch cue immediately turns theory into an experiment any student can try on a guitar.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic reactiveDots stage frames the anchor entering beat B010.",
         "compositionEnd": "A crisp pointer touches the exact midpoint of the string as reactive dots ripple away from the finger.",
@@ -1513,7 +1513,7 @@
       ],
       "wowFactor": "Opposite-phase motion reads effortlessly around the completely pinned midpoint.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic splitContrast stage frames the anchor entering beat B011.",
         "compositionEnd": "Split contrast stage sweeps light across left and right lobes pumping cleanly in opposite phase.",
@@ -1655,7 +1655,7 @@
       ],
       "wowFactor": "Second darkGlow focus moment stamps the core vocabulary straight onto the glowing physics geometry.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic darkStage stage frames the anchor entering beat B012.",
         "compositionEnd": "Background dims to #111114 while luminous aperture callouts name the silent Node and soaring Antinodes.",
@@ -1797,7 +1797,7 @@
       ],
       "wowFactor": "Whole-number fit visually explains why the universe rejects clumsy half-leftovers.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic scanStrip stage frames the anchor entering beat B013.",
         "compositionEnd": "Checklist highlight locks whole half-wave brackets cleanly between the two fixed brass frets.",
@@ -1939,7 +1939,7 @@
       ],
       "wowFactor": "Clean breathing layout keeps the simplest harmonic unmistakably memorable.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic paleDrift stage frames the anchor entering beat B014.",
         "compositionEnd": "Single clean arch spans end to end beside a minimalist harmonic ratio dial reading 1x.",
@@ -2081,7 +2081,7 @@
       ],
       "wowFactor": "Frequency count-up links geometry straight to pitch doubling in one clean beat.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic colorFlood stage frames the anchor entering beat B015.",
         "compositionEnd": "Warm electric color flood washes the stage as frequency climbs from 1x to 2x with a midpoint ring.",
@@ -2223,7 +2223,7 @@
       ],
       "wowFactor": "Side-by-side fanning lets learners instantly compare 1, 2, and 3 half-wave divisions.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic reactiveGrid stage frames the anchor entering beat B016.",
         "compositionEnd": "Three clean fanned harmonic cards reveal the 1/3 and 2/3 silent glass beads locked along the span.",
@@ -2365,7 +2365,7 @@
       ],
       "wowFactor": "Visual ladder turns an entire harmonic series into a single intuitive rule.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic parallaxPlanes stage frames the anchor entering beat B017.",
         "compositionEnd": "Harmonic bars reorient into an ascending staircase as each step adds one glowing node bead.",
@@ -2507,7 +2507,7 @@
       ],
       "wowFactor": "Visual harmonic ladder links fractions straight to heard musical intervals.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic geometricField stage frames the anchor entering beat B018.",
         "compositionEnd": "Ascending pitch rings stack smoothly from 1f to 2f to 3f beside the fixed guitar frets.",
@@ -2649,7 +2649,7 @@
       ],
       "wowFactor": "Seeing a wrong wavelength self-destruct explains why random vibration never rings clear.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic grainField stage frames the anchor entering beat B019.",
         "compositionEnd": "Off-ratio wave visibly misses the right fret, tangles with its echo, and fades flat.",
@@ -2791,7 +2791,7 @@
       ],
       "wowFactor": "Clean contrast immediately rewards the right geometry with glowing stability.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic lightLeaks stage frames the anchor entering beat B020.",
         "compositionEnd": "Radial arcs converge cleanly onto locked resonant lobes glowing sharply inside the spotlight cone.",
@@ -2933,7 +2933,7 @@
       ],
       "wowFactor": "Breathing vertical rhythm makes the name standing wave unmistakably literal.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic depthFog stage frames the anchor entering beat B021.",
         "compositionEnd": "Side-by-side ghost trails prove the crests only rise and drop vertically between frozen anchors.",
@@ -3075,7 +3075,7 @@
       ],
       "wowFactor": "Clear cause-and-effect bridge from abstract interference to everyday music.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic reactiveDots stage frames the anchor entering beat B022.",
         "compositionEnd": "Luminous pitch badge blooms directly above a crisp glowing harmonic wave pattern.",
@@ -3217,7 +3217,7 @@
       ],
       "wowFactor": "Dynamic rescaling visually reveals how guitarists tune and fret new notes instantly.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic reactiveGrid stage frames the anchor entering beat B023.",
         "compositionEnd": "Lateral sliding cards contrast loose long span against tight short span with snapping nodes.",
@@ -3359,7 +3359,7 @@
       ],
       "wowFactor": "Surprise leap from guitar string to lasers shows the true reach of standing-wave physics.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic darkStage stage frames the anchor entering beat B024.",
         "compositionEnd": "Dark #111114 stage expands three glowing tiles showing a flute pipe, drumhead, and laser mirror cavity.",
@@ -3501,7 +3501,7 @@
       ],
       "wowFactor": "Memorable single-sentence payoff ties boundary geometry cleanly to surviving resonance.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic colorFlood stage frames the anchor entering beat B025.",
         "compositionEnd": "Bold kinetic typography locks above a crisp luminous harmonic arch in an open color flood.",
@@ -3643,7 +3643,7 @@
       ],
       "wowFactor": "Gentle quiet image lingers without a summary wall, inviting the viewer to hear music differently.",
       "complexity": "medium",
-      "status": "planned",
+      "status": "built",
       "plan": {
         "compositionStart": "Dynamic paleDrift stage frames the anchor entering beat B026.",
         "compositionEnd": "Closing pale canvas settles softly onto the glowing glass node rings hovering along the calm string.",
