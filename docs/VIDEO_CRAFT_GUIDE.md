@@ -137,3 +137,7 @@ Use `kind: "kinetic"` for **key terms, hooks, definitions, and punchlines** (not
 - **Master loudness:**
   - Voice stem: `-14 ± 1 LUFS` mono, high-passed at `80 Hz`.
   - Final muxed programme: **`-15.5` to `-12.5 LUFS`**, true peak **`<= -1.0 dBTP`**.
+
+## Transitions mark real scene changes only (round 6)
+
+A viewer reads a transition as "we are somewhere new now". When the same diagram stays on screen and the narration simply moves to the next sentence, the next beat continues with no transition: the camera drifts or eases on, an element animates, or a new element is added. Reserve named transitions for genuine scene changes (new topic, new canvas, different setting) and choose each for the idea it carries (see `docs/TRANSITIONS.md`). A lesson full of transitions is a wrongly marked blueprint, not a richer one.

@@ -47,7 +47,8 @@ Every sentence or teaching idea is one beat with **all** of these fields:
 | `camera` | `moves` (`push`, `pull`, `pan`, `tilt`, `orbit`, `rackFocus`, `zoom`, `follow`, `whipPan`, `static`), `when`, and `why`. If narration says "zoom in", the camera **really zooms in**. |
 | `motion` | `techniques` (`editorial`, `bounce`, `overshoot`, `snap`, `stagger`, `kineticType`, `parallax`, `secondaryMotion`, `squashStretch`, `impactShake`, `arcCarry`, `morph`, `drawLive`, `particleBurst`) and `feel`. |
 | `threeD` | `null` OR `{ object, material, action, angle, why3dBeats2d }`. Required whenever 3D spatial geometry helps intuition. |
-| `transitions` | `in` and `out`, each with `type` and `motivation` (why the cut moves that way). |
+| `boundary` | **Required.** `type`: `continuation` (same elements stay on screen; `carries` names them; no transition) or `scene_change` (screen content genuinely changes; `reason` says what idea the transition carries). Describes the boundary this beat enters. |
+| `transitions` | `in` and `out`, each with `type` and `motivation`. On a `continuation` both sides are `none`; only a `scene_change` gets a named transition. Transitions mark real scene changes only. |
 | `sound` | `sfx` list (`cue`, `word`, `moment`) and `music` dynamic (swell, duck, drop, mute). |
 | `sync` | Exact word-trigger list: `{ word, rule: "noun" | "count" | "punch", visual }`. |
 | `wowFactor` | Single most striking visual idea of the beat. |

@@ -10,6 +10,8 @@ The automated render gate (`scripts/docs-gate.mjs`) **blocks final renders** unl
 
 For new v2 lessons, also read and hash **`docs/ROUND_6_CHUNKS.md`**, **`docs/MOTION_LANGUAGE.md`**, and **`docs/TRANSITIONS.md`** before planning.
 
+**Lesson procedure:** read docs, plan chunks, write the blueprint chunk by chunk (each reviewed and pushed), assemble, build chunk by chunk, gate, render. **Transitions mark real scene changes only:** classify every boundary as `continuation` (same elements stay, no transition at all) or `scene_change` (named transition with a written reason); see `docs/TRANSITIONS.md`.
+
 Read these in order before planning your lesson:
 
 1. **`docs/START_HERE.md`** *(this file)* — non-negotiable rules and workflow order.

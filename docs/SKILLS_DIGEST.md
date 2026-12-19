@@ -52,3 +52,7 @@ Full review of both reference motion collections vendored under `reference/`:
 | Background theme | Light cream paper `#FAF7F2`, charcoal ink `#1A1A1A` | Often dark/subject-agnostic | Light theme default | **Appendix A wins.** |
 | Parallax depth | Mostly locked camera | Up to `0.5× / 0.2× / 0.1×` parallax (mobile warning `> 2` layers) | Parallax & depth | **Round 4 wins** with subtle low-amplitude 3-layer parallax (`0.14×`, `0.38×`, `1.0×`) keeping working equations locked/readable. |
 | Captions & chrome | Bottom clear; top-left chapter tag | Baked-in subtitles recommended in `explainer-video`; no chrome in `javascript-animation` | Phone-readable | **Appendix A wins** (`bottom 18%` clear, SRT exported separately, minimal top-left chapter tag). |
+
+## Round 6 addendum: boundaries
+
+Motion-skill references describe transitions as scene-to-scene devices. We adopt that only for real scene changes. Where the reference packs suggest a transition between every shot, the rule here wins: a boundary where the on-screen elements stay the same is a `continuation` and takes no transition at all (`docs/TRANSITIONS.md`).

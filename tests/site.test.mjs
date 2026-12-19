@@ -54,6 +54,8 @@ test('private template and prompt require valid signed session and same origin',
   assert.ok(template.includes('STEP 0: CREDENTIALS'));
   assert.ok(template.includes('GITHUB_OWNER = motionssalt'));
   assert.ok(template.includes('<PASTE_GITHUB_PAT>'));
+  assert.ok(template.includes('transitions mark real scene changes only'));
+  assert.ok(template.includes('`continuation` = the same elements stay on screen'));
   assert.ok(template.includes('Read `docs/START_HERE.md` and everything it lists before doing anything else.'));
 
   const response = await post('prompt', input, cookie);

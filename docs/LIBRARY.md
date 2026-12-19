@@ -45,6 +45,7 @@ Start with **`docs/START_HERE.md`** before creating any lesson. Make **one big v
   - `step` (`true` for worked steps, min 10 s)
   - `seconds` (extended automatically to fit measured Fish Audio + last keyframe)
   - `beats`, `actions`
+  - `transitionIn` / `transitionOut`: any name in `docs/TRANSITIONS.md`, or **`none`** on a continuation boundary (the scene keeps its carried elements on screen, `carryId` marks them, no transition effect, camera eases from the previous scene). Transitions mark real scene changes only.
   - `transition`: `slideLeft` | `wipe` | `zoomThrough` | `carry` | **`matchCut`** (momentum-matched zoom/carry handoff)
   - `camera`: `static` | `followActive` | `pushIn` | `pan` | `pullBack` | `zoomFocus`, or `{ mode, zoom?, fromZoom?, toZoom?, fromX?, toX?, focusX?, focusY?, fromSec?, toSec? }`
   - `focusMode` (`active` | `all`), `layout` (`stack` | `split`)
