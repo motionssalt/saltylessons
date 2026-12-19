@@ -44,14 +44,14 @@
   },
   "approvals": {
     "long": {
-      "lessonSha256": "f76e59a842ef212e3dfe38500ee64e90f1374a58fc31778974e72f413a5e952d",
-      "draftRun": "50458199159",
+      "lessonSha256": "6b45e6b48e9e8594ac006e12145dc55c82d0ab85f968210b79211ad59083f9b4",
+      "draftRun": "50463674707",
       "math": true,
       "facts": true,
       "visual": true,
       "audio": true,
       "sync": true,
-      "notes": "Full draft 50458199159 after boundary re-plan (10 continuations, 5 scene changes): 99.4 s, 161 words, mix -14.2 LUFS, TP -2.99 dBFS, music -24.6 dB under speech, sfx 17 events at -18.5 dB vs voice peak, voice from cache. Cold-read chunk stills (runs 50457315671 and 50456538916): legible, kinetic terms clear of tiles. Weak: B013/B014 near-identical frames, stillness up to 4.33 s in scenes 0,1,4,5,7 (target 3.5), lower third empty."
+      "notes": "Full draft 50463674707 after B014/B013 fix and camera moves on scenes 0 and 13: 99.4 s, mix -14.2 LUFS, TP -2.99 dBFS, music -24.6 dB under speech, sfx -18.5 dB vs voice peak, 10 kinetic words, 2 impacts. Chunk stills (runs 50462436673, 50463104524) read cold: B014 owner colours and guides now visible. Weak: stillness still up to 4.33 s in scenes 0,1,4,5,7 (events per scene, not fixed), lower third of the canvas empty, B016 dots touch bracket lines."
     }
   },
   "round6": {
