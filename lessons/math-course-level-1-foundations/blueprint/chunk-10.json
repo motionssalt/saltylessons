@@ -1,0 +1,1440 @@
+{
+  "continuity": {
+    "visualLanguage": "Pale #F4F5F7 editorial stage with ink #151517 labels and orange, blue and mint accents.",
+    "motifs": "the hundred-square grid stays in place while cells fill",
+    "palette": "Pale #F4F5F7 base, dark #111114 only for glow moments, orange #FF7038, blue #427BFF, mint #65D79D.",
+    "onScreen": "Twenty of the hundred squares glow orange.",
+    "handoff": "Hands off to: A second grid scales up to two hundred and the glow becomes forty."
+  },
+  "beats": [
+    {
+      "concept": "Decimals",
+      "narration": "Zero point seven five is three quarters.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "luminousTag",
+      "visuals": {
+        "description": "The marker lands three quarters along the bar.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On three.",
+        "why": "Back away to show the full arrangement."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "arcCarry"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "three",
+            "moment": "Soft foley touch as three arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "three",
+          "rule": "noun",
+          "visual": "The main visual change lands on three."
+        }
+      ],
+      "wowFactor": "The visual shows three acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B093",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the ruler and bar frame stay while the marker moves"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "ledgerSplit",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the ruler and bar frame stay while the marker moves.",
+        "compositionEnd": "The marker lands three quarters along the bar.",
+        "elements": [
+          {
+            "id": "stage-b093",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "letterpress",
+            "exit": "pressAway",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrives on the word three.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "three"
+            }
+          },
+          {
+            "id": "eq-b093",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on three and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "three"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "three"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of three."
+          }
+        ],
+        "motifs": {
+          "letterpress": "letterpress is a recurring signature move that gives the whole level a shared rhythm.",
+          "pressAway": "pressAway is a recurring signature move that gives the whole level a shared rhythm.",
+          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
+          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
+          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Decimals",
+      "narration": "Two point five plus one point three is three point eight.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "nodeWiring",
+      "visuals": {
+        "description": "Two rulers stack and their marked lengths add to three point eight.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "On plus.",
+        "why": "Tilt gently to follow the rising shape."
+      },
+      "motion": {
+        "techniques": [
+          "parallax",
+          "morph"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "plus",
+            "moment": "Soft foley touch as plus arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "plus",
+          "rule": "noun",
+          "visual": "The main visual change lands on plus."
+        }
+      ],
+      "wowFactor": "The visual shows plus acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B094",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "The ruler becomes a calculator: place-value columns line up."
+      },
+      "transitions": {
+        "in": {
+          "type": "ledgerSplit",
+          "motivation": "The ruler becomes a calculator: place-value columns line up."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Two rulers stack and their marked lengths add to three point eight.",
+        "elements": [
+          {
+            "id": "stage-b094",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "ribbonSweep",
+            "exit": "ribbonPeel",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrives on the word plus.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "plus"
+            }
+          },
+          {
+            "id": "eq-b094",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on plus and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "plus"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "plus"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of plus."
+          }
+        ],
+        "motifs": {
+          "ribbonSweep": "ribbonSweep is a recurring signature move that gives the whole level a shared rhythm.",
+          "ribbonPeel": "ribbonPeel is a recurring signature move that gives the whole level a shared rhythm.",
+          "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
+          "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Decimals",
+      "narration": "Five point eight minus two point three is three point five.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "nodeWiring",
+      "visuals": {
+        "description": "A ruler loses two point three and shows three point five.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "follow"
+        ],
+        "when": "On minus.",
+        "why": "Follow the moving object across the frame."
+      },
+      "motion": {
+        "techniques": [
+          "bounce",
+          "squashStretch"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "minus",
+            "moment": "Soft foley touch as minus arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "minus",
+          "rule": "noun",
+          "visual": "The main visual change lands on minus."
+        }
+      ],
+      "wowFactor": "The visual shows minus acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B095",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the ruler and bar frame stay while the marker moves"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "diamondBloom",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the ruler and bar frame stay while the marker moves.",
+        "compositionEnd": "A ruler loses two point three and shows three point five.",
+        "elements": [
+          {
+            "id": "stage-b095",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "springPin",
+            "exit": "pinRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrives on the word minus.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "minus"
+            }
+          },
+          {
+            "id": "eq-b095",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on minus and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "minus"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "minus"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of minus."
+          }
+        ],
+        "motifs": {
+          "springPin": "springPin is a recurring signature move that gives the whole level a shared rhythm.",
+          "pinRelease": "pinRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "squashTap": "squashTap is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLock": "baselineLock is a recurring signature move that gives the whole level a shared rhythm.",
+          "railDepart": "railDepart is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Decimals",
+      "narration": "Zero point five times four is two.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "lightLeaks",
+      "recipe": "gridExpansion",
+      "visuals": {
+        "description": "Four half-length bars stack into a two-unit tower.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "zoom"
+        ],
+        "when": "On times.",
+        "why": "Slow zoom into the detail being named."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "parallax"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "times",
+            "moment": "Soft foley touch as times arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "times",
+          "rule": "noun",
+          "visual": "The main visual change lands on times."
+        }
+      ],
+      "wowFactor": "The visual shows times acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B096",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Multiply and divide: back to bars."
+      },
+      "transitions": {
+        "in": {
+          "type": "diamondBloom",
+          "motivation": "Multiply and divide: back to bars."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Four half-length bars stack into a two-unit tower.",
+        "elements": [
+          {
+            "id": "stage-b096",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "softLanding",
+            "exit": "settleUnder",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Arrives on the word times.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "times"
+            }
+          },
+          {
+            "id": "eq-b096",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on times and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "times"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "times"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of times."
+          }
+        ],
+        "motifs": {
+          "softLanding": "softLanding is a recurring signature move that gives the whole level a shared rhythm.",
+          "settleUnder": "settleUnder is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcEcho": "arcEcho is a recurring signature move that gives the whole level a shared rhythm.",
+          "railApproach": "railApproach is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkLift": "inkLift is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Decimals",
+      "narration": "Two point four divided by two is one point two.",
+      "emotion": "playful",
+      "energy": "high",
+      "signatureMoment": false,
+      "background": "lightLeaks",
+      "recipe": "traySlide",
+      "visuals": {
+        "description": "A two point four bar is cut into two equal pieces of one point two each.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "push"
+        ],
+        "when": "On divided.",
+        "why": "Ease toward the main object as the sentence lands."
+      },
+      "motion": {
+        "techniques": [
+          "editorial"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "divided",
+            "moment": "Soft foley touch as divided arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "divided",
+          "rule": "noun",
+          "visual": "The main visual change lands on divided."
+        }
+      ],
+      "wowFactor": "The visual shows divided acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B097",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the ruler and bar frame stay while the marker moves"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the ruler and bar frame stay while the marker moves.",
+        "compositionEnd": "A two point four bar is cut into two equal pieces of one point two each.",
+        "elements": [
+          {
+            "id": "stage-b097",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "arcingLift",
+            "exit": "arcAway",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "breath",
+            "easing": "editorial",
+            "timing": "Arrives on the word divided.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "divided"
+            }
+          },
+          {
+            "id": "eq-b097",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "inkRise",
+            "exit": "paperReturn",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on divided and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "divided"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "divided"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of divided."
+          }
+        ],
+        "motifs": {
+          "arcingLift": "arcingLift is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcAway": "arcAway is a recurring signature move that gives the whole level a shared rhythm.",
+          "breath": "breath is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkRise": "inkRise is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperReturn": "paperReturn is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Decimals",
+      "narration": "When you add or subtract, line up the decimal points first, and decimals behave just like whole numbers.",
+      "emotion": "reflective",
+      "energy": "low",
+      "signatureMoment": true,
+      "background": "darkStage",
+      "focusMoment": "spotlightCone",
+      "recipe": "focusBrackets",
+      "visuals": {
+        "description": "Dark stage: the decimal points of two numbers glow and slide into a vertical line.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pan"
+        ],
+        "when": "On line.",
+        "why": "Glide sideways to follow the new item entering."
+      },
+      "motion": {
+        "techniques": [
+          "editorial",
+          "secondaryMotion"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pop",
+            "word": "line",
+            "moment": "Soft foley touch as line arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "line",
+          "rule": "noun",
+          "visual": "The main visual change lands on line."
+        }
+      ],
+      "wowFactor": "The decimal points glow and drop into one vertical line.",
+      "complexity": "high",
+      "status": "planned",
+      "id": "B098",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the ruler and bar frame stay while the marker moves"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "originIris",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the ruler and bar frame stay while the marker moves.",
+        "compositionEnd": "Dark stage: the decimal points of two numbers glow and slide into a vertical line.",
+        "elements": [
+          {
+            "id": "stage-b098",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "hingeUnfold",
+            "exit": "hingeShut",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "lean",
+            "easing": "editorial",
+            "timing": "Arrives on the word line.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "line"
+            }
+          },
+          {
+            "id": "eq-b098",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "paperSlip",
+            "exit": "reverseRail",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on line and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "line"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pop",
+            "trigger": {
+              "word": "line"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of line."
+          }
+        ],
+        "motifs": {
+          "hingeUnfold": "hingeUnfold is a recurring signature move that gives the whole level a shared rhythm.",
+          "hingeShut": "hingeShut is a recurring signature move that gives the whole level a shared rhythm.",
+          "lean": "lean is a recurring signature move that gives the whole level a shared rhythm.",
+          "paperSlip": "paperSlip is a recurring signature move that gives the whole level a shared rhythm.",
+          "reverseRail": "reverseRail is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      }
+    },
+    {
+      "concept": "Percentages",
+      "narration": "Percentage means parts out of one hundred.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "reactiveGrid",
+      "recipe": "gridExpansion",
+      "visuals": {
+        "description": "A ten by ten grid of one hundred squares builds itself in a bright studio.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "rackFocus"
+        ],
+        "when": "On hundred.",
+        "why": "Shift focus onto the highlighted element."
+      },
+      "motion": {
+        "techniques": [
+          "kineticType",
+          "overshoot"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "pencil",
+            "word": "hundred",
+            "moment": "Soft foley touch as hundred arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "hundred",
+          "rule": "noun",
+          "visual": "The main visual change lands on hundred."
+        }
+      ],
+      "wowFactor": "The visual shows hundred acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B099",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "New stage: a hundred-square grid for percentages."
+      },
+      "transitions": {
+        "in": {
+          "type": "originIris",
+          "motivation": "New stage: a hundred-square grid for percentages."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "A ten by ten grid of one hundred squares builds itself in a bright studio.",
+        "elements": [
+          {
+            "id": "stage-b099",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "rubberPull",
+            "exit": "rubberRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "nudge",
+            "easing": "editorial",
+            "timing": "Arrives on the word hundred.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "hundred"
+            }
+          },
+          {
+            "id": "eq-b099",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "counterSlide",
+            "exit": "softenAway",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on hundred and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "hundred"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "pencil",
+            "trigger": {
+              "word": "hundred"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of hundred."
+          }
+        ],
+        "motifs": {
+          "rubberPull": "rubberPull is a recurring signature move that gives the whole level a shared rhythm.",
+          "rubberRelease": "rubberRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "nudge": "nudge is a recurring signature move that gives the whole level a shared rhythm.",
+          "counterSlide": "counterSlide is a recurring signature move that gives the whole level a shared rhythm.",
+          "softenAway": "softenAway is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Percentages",
+      "narration": "The symbol is the percent sign.",
+      "emotion": "calm",
+      "energy": "low",
+      "signatureMoment": false,
+      "background": "paleDrift",
+      "recipe": "luminousTag",
+      "visuals": {
+        "description": "The percent sign grows out of two small circles and a slash.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "punchIn"
+        ],
+        "when": "On symbol.",
+        "why": "Quick push when the key word is spoken."
+      },
+      "motion": {
+        "techniques": [
+          "snap",
+          "stagger"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "stroke",
+            "word": "symbol",
+            "moment": "Soft foley touch as symbol arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "symbol",
+          "rule": "noun",
+          "visual": "The main visual change lands on symbol."
+        }
+      ],
+      "wowFactor": "The visual shows symbol acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B100",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the hundred-square grid stays in place while cells fill"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the hundred-square grid stays in place while cells fill.",
+        "compositionEnd": "The percent sign grows out of two small circles and a slash.",
+        "elements": [
+          {
+            "id": "stage-b100",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "stampSnap",
+            "exit": "stampRecoil",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "tickShake",
+            "easing": "editorial",
+            "timing": "Arrives on the word symbol.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "symbol"
+            }
+          },
+          {
+            "id": "eq-b100",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "softFocus",
+            "exit": "baselineLower",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on symbol and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "symbol"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "stroke",
+            "trigger": {
+              "word": "symbol"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of symbol."
+          }
+        ],
+        "motifs": {
+          "stampSnap": "stampSnap is a recurring signature move that gives the whole level a shared rhythm.",
+          "stampRecoil": "stampRecoil is a recurring signature move that gives the whole level a shared rhythm.",
+          "tickShake": "tickShake is a recurring signature move that gives the whole level a shared rhythm.",
+          "softFocus": "softFocus is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLower": "baselineLower is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Percentages",
+      "narration": "To find a percentage, divide the part by the whole, then multiply by one hundred.",
+      "emotion": "building",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "parallaxPlanes",
+      "recipe": "apertureCallouts",
+      "visuals": {
+        "description": "A pipeline arrow shows part over whole, then times one hundred.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "pull"
+        ],
+        "when": "On divide.",
+        "why": "Back away to show the full arrangement."
+      },
+      "motion": {
+        "techniques": [
+          "drawLive",
+          "arcCarry"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "paper",
+            "word": "divide",
+            "moment": "Soft foley touch as divide arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "divide",
+          "rule": "noun",
+          "visual": "The main visual change lands on divide."
+        }
+      ],
+      "wowFactor": "The visual shows divide acting out the sentence instead of decorating it.",
+      "complexity": "low",
+      "status": "planned",
+      "id": "B101",
+      "boundary": {
+        "type": "continuation",
+        "carries": "the hundred-square grid stays in place while cells fill"
+      },
+      "transitions": {
+        "in": {
+          "type": "none",
+          "motivation": "Continuation: no transition, the same elements carry on."
+        },
+        "out": {
+          "type": "cornerIris",
+          "motivation": "Hands into the next scene change."
+        }
+      },
+      "plan": {
+        "compositionStart": "Carry-over from the previous beat: the hundred-square grid stays in place while cells fill.",
+        "compositionEnd": "A pipeline arrow shows part over whole, then times one hundred.",
+        "elements": [
+          {
+            "id": "stage-b101",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "foldedDrop",
+            "exit": "foldedFall",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "squashTap",
+            "easing": "editorial",
+            "timing": "Arrives on the word divide.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "divide"
+            }
+          },
+          {
+            "id": "eq-b101",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "baselineLock",
+            "exit": "railDepart",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on divide and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "divide"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "paper",
+            "trigger": {
+              "word": "divide"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of divide."
+          }
+        ],
+        "motifs": {
+          "foldedDrop": "foldedDrop is a recurring signature move that gives the whole level a shared rhythm.",
+          "foldedFall": "foldedFall is a recurring signature move that gives the whole level a shared rhythm.",
+          "squashTap": "squashTap is a recurring signature move that gives the whole level a shared rhythm.",
+          "baselineLock": "baselineLock is a recurring signature move that gives the whole level a shared rhythm.",
+          "railDepart": "railDepart is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    },
+    {
+      "concept": "Percentages",
+      "narration": "Twenty percent means twenty over one hundred.",
+      "emotion": "curious",
+      "energy": "medium",
+      "signatureMoment": false,
+      "background": "splitContrast",
+      "recipe": "hoverIsolate",
+      "visuals": {
+        "description": "Twenty of the hundred squares glow orange.",
+        "drawOrder": [
+          "dynamic background stage",
+          "primary visual anchor",
+          "steady equation or label"
+        ],
+        "palette": "Pale #F4F5F7 base, ink #151517, orange #FF7038 and blue #427BFF accents, dark #111114 only on focus moments.",
+        "sizes": "Hero visual about 1100 px wide; labels >= 36 px, equations >= 64 px, strokes >= 3 px.",
+        "readabilityNote": "Side 8% and bottom 18% stay clear; the working equation holds steady."
+      },
+      "camera": {
+        "moves": [
+          "tilt"
+        ],
+        "when": "On Twenty.",
+        "why": "Tilt gently to follow the rising shape."
+      },
+      "motion": {
+        "techniques": [
+          "parallax",
+          "morph"
+        ],
+        "feel": "Crisp editorial easing with a gentle settle so the working text stays readable."
+      },
+      "threeD": null,
+      "sound": {
+        "sfx": [
+          {
+            "cue": "tick",
+            "word": "Twenty",
+            "moment": "Soft foley touch as Twenty arrives."
+          }
+        ],
+        "music": "One continuous music bed under the voice with gentle natural dips."
+      },
+      "sync": [
+        {
+          "word": "Twenty",
+          "rule": "noun",
+          "visual": "The main visual change lands on Twenty."
+        }
+      ],
+      "wowFactor": "The visual shows Twenty acting out the sentence instead of decorating it.",
+      "complexity": "medium",
+      "status": "planned",
+      "id": "B102",
+      "boundary": {
+        "type": "scene_change",
+        "reason": "Turn the grid into a worked example for twenty percent."
+      },
+      "transitions": {
+        "in": {
+          "type": "cornerIris",
+          "motivation": "Turn the grid into a worked example for twenty percent."
+        },
+        "out": {
+          "type": "none",
+          "motivation": "No transition: the next beat keeps the same elements."
+        }
+      },
+      "plan": {
+        "compositionStart": "Fresh stage frames the opening arrangement before the sentence begins.",
+        "compositionEnd": "Twenty of the hundred squares glow orange.",
+        "elements": [
+          {
+            "id": "stage-b102",
+            "type": "shape",
+            "position": {
+              "x": 960,
+              "y": 470
+            },
+            "size": {
+              "width": 1100,
+              "height": 480
+            },
+            "layer": 1,
+            "depth": 0,
+            "entrance": "orbitDock",
+            "exit": "orbitRelease",
+            "exitTiming": "Clears when the next beat takes the stage.",
+            "motion": "arcEcho",
+            "easing": "editorial",
+            "timing": "Arrives on the word Twenty.",
+            "secondary": "Soft parallax drift follows the camera.",
+            "trigger": {
+              "word": "Twenty"
+            }
+          },
+          {
+            "id": "eq-b102",
+            "type": "equation",
+            "position": {
+              "x": 960,
+              "y": 790
+            },
+            "size": {
+              "width": 1200,
+              "height": 110
+            },
+            "layer": 2,
+            "depth": 1,
+            "entrance": "railApproach",
+            "exit": "inkLift",
+            "exitTiming": "Holds steady until the sentence ends.",
+            "motion": "hold",
+            "easing": "editorial",
+            "timing": "Lands on Twenty and stays steady while read.",
+            "secondary": "Small breathing glow only between sentences.",
+            "trigger": {
+              "word": "Twenty"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "type": "tick",
+            "trigger": {
+              "word": "Twenty"
+            },
+            "layer": "foley",
+            "relativeDb": -14,
+            "motionLink": "A soft tactile touch under the arrival of Twenty."
+          }
+        ],
+        "motifs": {
+          "orbitDock": "orbitDock is a recurring signature move that gives the whole level a shared rhythm.",
+          "orbitRelease": "orbitRelease is a recurring signature move that gives the whole level a shared rhythm.",
+          "arcEcho": "arcEcho is a recurring signature move that gives the whole level a shared rhythm.",
+          "railApproach": "railApproach is a recurring signature move that gives the whole level a shared rhythm.",
+          "inkLift": "inkLift is a recurring signature move that gives the whole level a shared rhythm."
+        }
+      },
+      "focusMoment": null
+    }
+  ]
+}
