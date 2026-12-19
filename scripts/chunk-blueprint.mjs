@@ -21,6 +21,7 @@ export function assembleChunks(root, slug, format) {
   const beats = [], sections = [], sources = [], ids = new Set();
   const expectedFiles = new Set();
   let scriptEnd = 0;
+  const musicKeys = ["swells", "ducks", "drops", "keyChanges"];
   for (const [i, chunk] of chunks.entries()) {
     const id = `chunk-${String(i + 1).padStart(2, '0')}`;
     const span = chunk.scriptSpan;
@@ -30,6 +31,7 @@ export function assembleChunks(root, slug, format) {
       throw Error(`${id}: needs reviewed status, review finding, emotional arc, 20–60 seconds and ordered non-overlapping 1-based script spans`);
     }
     scriptEnd = span.end;
+    if (musicKeys.some((key) => !text(chunk.musicPlan?.[key]))) throw Error(`${id}: incomplete chunk music plan`);
     const mdName = `${id}.md`, jsonName = `${id}.json`;
     expectedFiles.add(mdName); expectedFiles.add(jsonName);
     const md = readFileSync(join(folder, mdName), 'utf8');

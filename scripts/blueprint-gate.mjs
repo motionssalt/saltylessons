@@ -1,6 +1,7 @@
 // Fix Round 5 (B1-B3): Expressive Blueprint validation, no-excuses substitution budget,
 // git commit-order enforcement, blueprint-vs-lesson coverage checks, and BLUEPRINT_REPORT.md verification.
 import Ajv from 'ajv';
+import { validateBeatPlan } from './beat-plan.mjs';
 import { assembleChunks, verifyChunkHistory } from './chunk-blueprint.mjs';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
@@ -95,6 +96,8 @@ export function validateBlueprint(bp, mdText, { format = 'long' } = {}) {
     }
     return { errors, warnings };
   }
+
+  if (bp.version === 2) errors.push(...validateBeatPlan(bp));
 
   if (bp.format !== format) {
     errors.push(`blueprint format mismatch: expected "${format}", got "${bp.format}"`);

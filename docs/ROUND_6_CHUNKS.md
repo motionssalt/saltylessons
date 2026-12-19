@@ -14,3 +14,9 @@ node scripts/blueprint-gate.mjs <slug> long --stage=plan
 Do not edit assembled outputs. They are byte-checked against canonical assembly and source hashes. Git history confirms separate chunk commits; push each separately as Git alone cannot prove separate pushes.
 
 Build and review chunks in that order. Store stills, the chunk MP4 and a beat-by-beat preview review under `reports/<slug>/chunks/`, with separate teaser paths. Compare each preview against its blueprint, note and fix drift, and push each approval and preview checkpoint before starting the next chunk. Review the complete contact sheet and rhythm before final. Record build-status changes in chunk JSON, then reassemble. Retain the Round 5 approval and substitution rules.
+
+## V2 beat checklist
+
+Retain the legacy beat fields; add `plan.compositionStart` and `plan.compositionEnd` and `plan.elements`. Per element provide `id`, `type`, `position:{x,y}`, `size:{width,height}` in pixels, `layer`, `depth`, named `entrance`, `exit` and `motion`, `exitTiming`, `easing`, `timing`, `secondary`, and `trigger:{word,nth?}`. Use `carry` for persisted entry/exit and `hold` for a deliberately steady element. Every overlapping repeat beyond two uses needs a concrete `plan.motifs` explanation. Consecutive beats may not share an entrance. Use matched transition names across every boundary and give a concrete editorial reason even when a cut or fade is warranted.
+
+Fill `plan.sfx` with `{type,trigger:{word,nth?}|{frame},layer,relativeDb,motionLink}` per cue; otherwise use an empty array and a concrete `plan.silenceReason`. Keep prior mix ceilings. At chunk level add `musicPlan:{swells,ducks,drops,keyChanges}` to `CHUNKS.json`; explain intentional omissions instead of leaving blanks. See `docs/MOTION_LANGUAGE.md` and `docs/TRANSITIONS.md` for the new names and intent.

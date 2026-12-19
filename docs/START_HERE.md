@@ -8,7 +8,7 @@ The automated render gate (`scripts/docs-gate.mjs`) **blocks final renders** unl
 
 ## Ordered Reading List
 
-For new v2 lessons, also read and hash **`docs/ROUND_6_CHUNKS.md`** before planning.
+For new v2 lessons, also read and hash **`docs/ROUND_6_CHUNKS.md`**, **`docs/MOTION_LANGUAGE.md`**, and **`docs/TRANSITIONS.md`** before planning.
 
 Read these in order before planning your lesson:
 

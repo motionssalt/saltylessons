@@ -17,7 +17,7 @@ function fixture(t) {
   const git = (...args) => execFileSync('git',['-C',repo,...args], {stdio:['ignore','pipe','pipe']});
   git('init','-q'); git('config','user.name','Fixture'); git('config','user.email','fixture@example.invalid');
   const commit = (m) => {git('add','.');git('commit','-qm',m);};
-  const chunks = [1,2].map((i) => ({id:`chunk-0${i}`,status:'pending',scriptSpan:{start:i*5-4,end:i*5},durationSeconds:30,emotionalArc:'Curiosity into clarity',reviewFinding:'Strengthened the semantic handoff.'}));
+  const chunks = [1,2].map((i) => ({id:`chunk-0${i}`,status:'pending',scriptSpan:{start:i*5-4,end:i*5},durationSeconds:30,musicPlan:{swells:'After the opening line',ducks:'On every narrated phrase',drops:'On the worked answer',keyChanges:'Stay in the same key'},emotionalArc:'Curiosity into clarity',reviewFinding:'Strengthened the semantic handoff.'}));
   const metadata = {version:2, slug, format:'long', title:'Cold resume fixture'};
   const manifest = () => write('CHUNKS.json',{metadata,chunks});
   const add = (index) => {

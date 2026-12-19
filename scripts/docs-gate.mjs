@@ -16,7 +16,7 @@ export const REQUIRED_DOCS = [
   'docs/QUALITY_GATE.md',
 ];
 
-export const ROUND_6_DOCS = [...REQUIRED_DOCS, 'docs/ROUND_6_CHUNKS.md'];
+export const ROUND_6_DOCS = [...REQUIRED_DOCS, 'docs/ROUND_6_CHUNKS.md', 'docs/MOTION_LANGUAGE.md', 'docs/TRANSITIONS.md'];
 
 export function computeDocHashes(rootDir = '.', required = REQUIRED_DOCS) {
   const out = {};
