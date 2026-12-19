@@ -5789,10 +5789,9 @@
         "heading": "Matrices",
         "concept": "Unlock advanced mathematics",
         "beatIds": [
-          "T008",
-          "T009"
+          "T008"
         ],
-        "seconds": 10.86,
+        "seconds": 5.4,
         "focusMode": "all",
         "background": "reactiveGrid",
         "theme": "light",
@@ -5803,7 +5802,7 @@
           "focusX": 0.5
         },
         "transitionIn": "floorRise",
-        "transitionOut": "shutterSplit",
+        "transitionOut": "reverseSweep",
         "mood": "curious",
         "metaphor": {
           "id": "math-course-level-6-advanced-teaser-s8",
@@ -5815,23 +5814,11 @@
             "actions": [
               0
             ],
-            "pause": 0.3,
+            "pause": 0.85,
             "prePause": 0.08,
             "delivery": "explain",
             "beatIds": [
               "T008"
-            ]
-          },
-          {
-            "text": "Transpose diagonally, multiply rows by columns, and invert when possible.",
-            "actions": [
-              1
-            ],
-            "pause": 0.85,
-            "prePause": 0.05,
-            "delivery": "explain",
-            "beatIds": [
-              "T009"
             ]
           }
         ],
@@ -5865,7 +5852,47 @@
             "enacts": "Two-by-two bracket matrix transforms cleanly.",
             "keepBright": true,
             "seconds": 0.65
-          },
+          }
+        ]
+      },
+      {
+        "heading": "Matrices II",
+        "concept": "Unlock advanced mathematics",
+        "beatIds": [
+          "T009"
+        ],
+        "seconds": 5.4,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "orangeBlue",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "reverseSweep",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-6-advanced-teaser-s8",
+          "why_this_visual": "Two-by-two bracket matrix transforms cleanly."
+        },
+        "beats": [
+          {
+            "text": "Transpose diagonally, multiply rows by columns, and invert when possible.",
+            "actions": [
+              0
+            ],
+            "pause": 0.85,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
+          }
+        ],
+        "actions": [
           {
             "kind": "recipe",
             "recipe": "cardFlip",

@@ -16,12 +16,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "d816172632f5734dabdc5f98342dae2579418e0aa8375c0a7eb2fcc9f951d133",
-      "jsonSha256": "310261750c92d2ecc3e04d7a757b608acd6e6cbfd329ed9fbee5d2d9e501bac0"
+      "jsonSha256": "7368fb3dac9092465c7ec146d92e829eb74752bcd6717b1527c33492d43c170b"
     },
     {
       "id": "chunk-02",
       "mdSha256": "69b97614145b7e1ef37d64e7b75239f765a28d4d2299acaaad5105691042163b",
-      "jsonSha256": "1801cfe1f76667389d31e4fc90b06b1686df58c970b55c0bf1117be9656deee1"
+      "jsonSha256": "c60d7665d5573863d7fc881e2485bcf870586cd0b643ba8c5a111e43ea5e239b"
     }
   ],
   "beats": [
@@ -1100,8 +1100,9 @@
           "motivation": "Teaser visual shift for MATRICES."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "reverseSweep",
+          "durationSec": 0.35,
+          "why": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {
@@ -1233,13 +1234,14 @@
       "complexity": "medium",
       "status": "planned",
       "boundary": {
-        "type": "continuation",
-        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+        "type": "scene_change",
+        "reason": "Fresh scene opens chunk-02 cleanly at T009 for standalone chunk review."
       },
       "transitions": {
         "in": {
-          "type": "none",
-          "motivation": "No transition: keeps active elements on screen."
+          "type": "reverseSweep",
+          "durationSec": 0.35,
+          "why": "Fresh scene entry matches chunk-01 exit transition."
         },
         "out": {
           "type": "shutterSplit",

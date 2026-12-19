@@ -1088,8 +1088,9 @@
           "motivation": "Teaser visual shift for SPECIAL ANGLES."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "offsetWindow",
+          "durationSec": 0.35,
+          "why": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {

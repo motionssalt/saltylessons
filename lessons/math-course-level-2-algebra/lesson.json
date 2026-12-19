@@ -6399,10 +6399,9 @@
         "heading": "Expansion",
         "concept": "Letters unlock arithmetic",
         "beatIds": [
-          "T008",
-          "T009"
+          "T008"
         ],
-        "seconds": 13.62,
+        "seconds": 6.8,
         "focusMode": "all",
         "background": "lightLeaks",
         "theme": "light",
@@ -6413,7 +6412,7 @@
           "focusX": 0.5
         },
         "transitionIn": "shutterSplit",
-        "transitionOut": "ledgerSplit",
+        "transitionOut": "marginSweep",
         "mood": "curious",
         "metaphor": {
           "id": "math-course-level-2-algebra-teaser-s8",
@@ -6426,24 +6425,11 @@
               0,
               1
             ],
-            "pause": 0.3,
+            "pause": 0.85,
             "prePause": 0.08,
             "delivery": "explain",
             "beatIds": [
               "T008"
-            ]
-          },
-          {
-            "text": "Run that move backwards to factorize x squared plus five x plus six into clean brackets.",
-            "actions": [
-              2,
-              3
-            ],
-            "pause": 0.85,
-            "prePause": 0.05,
-            "delivery": "explain",
-            "beatIds": [
-              "T009"
             ]
           }
         ],
@@ -6500,7 +6486,48 @@
             "enacts": "The steady equation holds cleanly on screen as brackets is spoken.",
             "keepBright": true,
             "seconds": 0.55
-          },
+          }
+        ]
+      },
+      {
+        "heading": "Expansion II",
+        "concept": "Letters unlock arithmetic",
+        "beatIds": [
+          "T009"
+        ],
+        "seconds": 6.8,
+        "focusMode": "all",
+        "background": "lightLeaks",
+        "theme": "light",
+        "accent": "electricMint",
+        "camera": {
+          "mode": "pushIn",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "marginSweep",
+        "transitionOut": "ledgerSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-2-algebra-teaser-s8",
+          "why_this_visual": "Distribution arcs unfold 3(x + 2) into 3x + 6."
+        },
+        "beats": [
+          {
+            "text": "Run that move backwards to factorize x squared plus five x plus six into clean brackets.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.85,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
+          }
+        ],
+        "actions": [
           {
             "kind": "recipe",
             "recipe": "gridExpansion",

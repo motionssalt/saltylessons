@@ -16,12 +16,12 @@
     {
       "id": "chunk-01",
       "mdSha256": "46770208e0212dcbf0988a11d8fe85a1534fc9236cb41f49b776245d8d644943",
-      "jsonSha256": "5e55d5fc106d0fce4eef98df479c2066dceea3576ce2360a75035e480e28c035"
+      "jsonSha256": "985d232bf970d0f35dc4350a82923818726addb9a15613daf5752e47b990df5b"
     },
     {
       "id": "chunk-02",
       "mdSha256": "54a39f2de993f486fd0f96456966f96e9e4602c0c6129184b029c8f7eeeb723a",
-      "jsonSha256": "4b73b183e48ca815134f5a348bedc39435885293d1dc1fd990ac65fd6f548d7d"
+      "jsonSha256": "0182b23f108946a576e34f1ff437404c73b1ec6979a3782f20221a58cb7a99db"
     }
   ],
   "beats": [
@@ -1106,8 +1106,9 @@
           "motivation": "Teaser visual shift for SPECIAL ANGLES."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "offsetWindow",
+          "durationSec": 0.35,
+          "why": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {
@@ -1239,13 +1240,14 @@
       "complexity": "medium",
       "status": "planned",
       "boundary": {
-        "type": "continuation",
-        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+        "type": "scene_change",
+        "reason": "Fresh scene opens chunk-02 cleanly at T009 for standalone chunk review."
       },
       "transitions": {
         "in": {
-          "type": "none",
-          "motivation": "No transition: keeps active elements on screen."
+          "type": "offsetWindow",
+          "durationSec": 0.35,
+          "why": "Fresh scene entry matches chunk-01 exit transition."
         },
         "out": {
           "type": "none",

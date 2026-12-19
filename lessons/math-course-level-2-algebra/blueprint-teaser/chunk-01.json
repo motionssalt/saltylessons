@@ -1082,8 +1082,9 @@
           "motivation": "Teaser visual shift for EXPANSION."
         },
         "out": {
-          "type": "none",
-          "motivation": "No transition: next beat carries the same elements forward."
+          "type": "marginSweep",
+          "durationSec": 0.35,
+          "why": "Clean chunk boundary exit leading into T009."
         }
       },
       "plan": {

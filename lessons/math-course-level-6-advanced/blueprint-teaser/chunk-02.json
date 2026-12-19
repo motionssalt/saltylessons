@@ -63,13 +63,14 @@
       "complexity": "medium",
       "status": "planned",
       "boundary": {
-        "type": "continuation",
-        "carries": "The active visual stage stays anchored and updates smoothly for the next sentence."
+        "type": "scene_change",
+        "reason": "Fresh scene opens chunk-02 cleanly at T009 for standalone chunk review."
       },
       "transitions": {
         "in": {
-          "type": "none",
-          "motivation": "No transition: keeps active elements on screen."
+          "type": "reverseSweep",
+          "durationSec": 0.35,
+          "why": "Fresh scene entry matches chunk-01 exit transition."
         },
         "out": {
           "type": "shutterSplit",

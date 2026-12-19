@@ -2366,12 +2366,9 @@
         "heading": "Special Angles",
         "concept": "Connect angles to waves",
         "beatIds": [
-          "T008",
-          "T009",
-          "T010",
-          "T011"
+          "T008"
         ],
-        "seconds": 23.1,
+        "seconds": 5.8,
         "focusMode": "all",
         "background": "reactiveGrid",
         "theme": "light",
@@ -2382,7 +2379,7 @@
           "focusX": 0.5
         },
         "transitionIn": "floorRise",
-        "transitionOut": "shutterSplit",
+        "transitionOut": "offsetWindow",
         "mood": "curious",
         "metaphor": {
           "id": "math-course-level-4-trigonometry-teaser-s8",
@@ -2394,48 +2391,11 @@
             "actions": [
               0
             ],
-            "pause": 0.3,
+            "pause": 0.85,
             "prePause": 0.08,
             "delivery": "explain",
             "beatIds": [
               "T008"
-            ]
-          },
-          {
-            "text": "At forty five degrees, opposite matches adjacent so tangent equals exactly one.",
-            "actions": [
-              1,
-              2
-            ],
-            "pause": 0.3,
-            "prePause": 0.05,
-            "delivery": "explain",
-            "beatIds": [
-              "T009"
-            ]
-          },
-          {
-            "text": "Notice thirty and sixty simply trade sine and cosine back and forth.",
-            "actions": [
-              3
-            ],
-            "pause": 0.3,
-            "prePause": 0.05,
-            "delivery": "explain",
-            "beatIds": [
-              "T010"
-            ]
-          },
-          {
-            "text": "At ninety degrees cosine drops to zero, turning tangent undefined.",
-            "actions": [
-              4
-            ],
-            "pause": 0.85,
-            "prePause": 0.05,
-            "delivery": "explain",
-            "beatIds": [
-              "T011"
             ]
           }
         ],
@@ -2469,7 +2429,74 @@
             "enacts": "Five fanned angle cards lock exact radical values.",
             "keepBright": true,
             "seconds": 0.65
+          }
+        ]
+      },
+      {
+        "heading": "Special Angles II",
+        "concept": "Connect angles to waves",
+        "beatIds": [
+          "T009",
+          "T010",
+          "T011"
+        ],
+        "seconds": 17.3,
+        "focusMode": "all",
+        "background": "reactiveGrid",
+        "theme": "light",
+        "accent": "violetCyan",
+        "camera": {
+          "mode": "rackFocus",
+          "zoom": 1.05,
+          "focusX": 0.5
+        },
+        "transitionIn": "offsetWindow",
+        "transitionOut": "shutterSplit",
+        "mood": "curious",
+        "metaphor": {
+          "id": "math-course-level-4-trigonometry-teaser-s8",
+          "why_this_visual": "Five fanned angle cards lock exact radical values."
+        },
+        "beats": [
+          {
+            "text": "At forty five degrees, opposite matches adjacent so tangent equals exactly one.",
+            "actions": [
+              0,
+              1
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T009"
+            ]
           },
+          {
+            "text": "Notice thirty and sixty simply trade sine and cosine back and forth.",
+            "actions": [
+              2
+            ],
+            "pause": 0.3,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T010"
+            ]
+          },
+          {
+            "text": "At ninety degrees cosine drops to zero, turning tangent undefined.",
+            "actions": [
+              3
+            ],
+            "pause": 0.85,
+            "prePause": 0.05,
+            "delivery": "explain",
+            "beatIds": [
+              "T011"
+            ]
+          }
+        ],
+        "actions": [
           {
             "kind": "recipe",
             "recipe": "splitLightDark",
