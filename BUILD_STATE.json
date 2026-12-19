@@ -630,8 +630,8 @@
       {
         "id": "C3-T",
         "title": "Boundary types: continuation vs scene_change (transition rule)",
-        "status": "not_started",
-        "notes": "Required by the round-6 prompt (C3) and missed so far. Victor saw a transition fire between beats where nothing on screen changed. TO DO: (1) Add a required per-boundary field boundaryType = continuation | scene_change to docs/BLUEPRINT_GUIDE.md, lessons/blueprint.schema.json, chunk JSON and lesson.json. (2) continuation = same elements stay and the lesson carries on (same diagram, next equation line, added label): NO transition at all, carry on through camera drift, an element animating or a new element being added; never wipe, fade, flip or cut. scene_change = content genuinely changes: needs a named transition with a written reason (what idea it carries); 'cut' or 'fade' need an explicit written reason. (3) Engine: scenes marked continuation must render with no transitionIn/Out and keep the same element set. (4) Gate: fail a beat missing boundaryType; fail a scene_change whose transition is cut/fade without a reason; fail any transition on a continuation boundary; check the BUILT timeline that the on-screen element set is unchanged across every continuation boundary, and that any boundary where most elements are replaced is marked scene_change; fail if transition variety or move variety rule is broken among scene changes (consecutive scene changes may not share a transition). (5) Catalogue: docs/TRANSITIONS.md and the library must hold at least 25 documented, distinct transitions (27 named exist; confirm each is documented with its reason-to-use and preview). (6) Update docs START_HERE, BLUEPRINT_GUIDE, QUALITY_GATE, LIBRARY and the site-generated prompt text to say 'transitions mark real scene changes only'. (7) Re-plan both proof lessons: today every scene boundary has a transitionIn (fold-test-symmetry 16/16, 14 distinct; the-garden-path-parser 16/16) although most boundaries are continuations (the same kite or the same word tiles stay on screen). Convert those to continuation, keep real scene_change transitions only (for example chunk boundaries or topic shifts), then redo chunk reviews and finals."
+        "status": "done",
+        "notes": "Implemented in 4ad2fa2/5d737f8/64f200d: beat.boundary {type: continuation|scene_change, carries?, reason?} in schema, plan validator, engine (continuation keeps carried elements, no transition, camera eases from previous final) and scripts/blueprint-gate.mjs checkBoundaries (built-timeline element-set check, cut/fade need written reason, no transition on continuation, no consecutive repeated scene-change transition). Both proofs re-planned: 10 continuations and 5 scene changes after the opener each (was 16/16 transitions). 118 unit tests pass. Docs, site template and docs_read hashes updated. Chunk-01 and chunk-02 previews re-rendered and cold-reviewed on the new plan; finals pending re-approval because lesson.json hash changed."
       }
     ],
     "decisions": [
@@ -640,11 +640,12 @@
       "Preserve the existing deployed site and showcase; continue proof authoring from the latest main branch and distinguish source validation from render approval.",
       "Preserve the chunk-by-chunk build-and-review order: write the first source chunk for each proof and run source-only Actions, but do not create the second source chunks or claim rendered fidelity before the first preview is reviewed.",
       "Earlier Fish Audio blocker cleared by the task brief; finals rendered with cached voice (16 cache hits, 0 API calls).",
-      "Reported round 6 as partial rather than done: C2/C3/C4 acceptance criteria are not fully met and are recorded as open instead of being marked verified."
+      "Reported round 6 as partial rather than done: C2/C3/C4 acceptance criteria are not fully met and are recorded as open instead of being marked verified.",
+      "Resume agent: chunk-02 REVIEW.json files were stale after the boundary re-plan (bound to older draft runs). Rewrote them from fresh stills (runs 50457313508, 50457315671) and recorded weak beats honestly rather than substituting, because fixes need engine motion work already queued under C2."
     ],
     "render_minutes_so_far": 25.68,
-    "last_updated": "2026-12-19T06:43:39Z",
-    "next_step": "FIRST do C3-T (boundary types and transition rule), then finish the chunk-review loop from FINDINGS (re-review 4 chunk previews, rewrite REVIEW.json, re-dispatch finals), then remaining C2 gaps.",
+    "last_updated": "2026-12-19T07:09:53Z",
+    "next_step": "Full drafts dispatched after chunk reviews; record approvals with new lesson SHA, dispatch finals, release, then update C2/C4 notes.",
     "blockers": [],
     "source_validation": {
       "action_run": 50426367288,
