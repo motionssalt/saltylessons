@@ -396,6 +396,29 @@ export function RenderActionContent({ a, p: p0, bounds, index, i, fps, frame, sc
   );
 }
 
+
+function slotGroupFor(kind) {
+  if (["recipe", "visual", "scene3d", "graph", "plot", "diagram", "card", "table", "bars"].includes(kind)) return "stage";
+  if (["math", "equation"].includes(kind)) return "eq";
+  if (kind === "kinetic") return "headline";
+  return null;
+}
+
+function boundsOverlapRatio(a, b) {
+  const ix = Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x));
+  const iy = Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
+  const inter = ix * iy;
+  const minArea = Math.min(a.w * a.h, b.w * b.h);
+  return minArea > 0 ? inter / minArea : 0;
+}
+
+export function shouldSwapSlot(prevKind, nextKind, prevBounds, nextBounds) {
+  const g1 = slotGroupFor(prevKind);
+  const g2 = slotGroupFor(nextKind);
+  if (!g1 || g1 !== g2) return false;
+  return boundsOverlapRatio(prevBounds, nextBounds) >= 0.4;
+}
+
 function verticalHeightClamp(h) {
   return Math.min(h, 170);
 }
@@ -605,6 +628,26 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
             if (isCarryInHidden || isCarryOutHidden) return null;
 
             const bounds = computeActionBounds(scene, a, i, width, height, vertical);
+            // Cross-fade out when a later peer action replaces this exact visual slot so cards/equations never stack illegibly.
+            let slotOut = 1;
+            const myGroup = slotGroupFor(a.kind);
+            if (myGroup) {
+              let earliestSwap = Infinity;
+              for (let j = i + 1; j < scene.actions.length; j++) {
+                const nextA = scene.actions[j];
+                if (slotGroupFor(nextA.kind) !== myGroup) continue;
+                const nextStart = Math.max(0, Math.round((nextA.start ?? 0) * fps));
+                if (nextStart <= start) continue;
+                const nextBounds = computeActionBounds(scene, nextA, j, width, height, vertical);
+                if (shouldSwapSlot(a.kind, nextA.kind, bounds, nextBounds) && nextStart < earliestSwap) {
+                  earliestSwap = nextStart;
+                }
+              }
+              if (earliestSwap < Infinity && f >= earliestSwap) {
+                if (f >= earliestSwap + 6) return null;
+                slotOut = 1 - clamp((f - earliestSwap) / 6);
+              }
+            }
             const isWorking = a.steady ?? (['math', 'equation'].includes(a.kind) && !a.pop && !a.preset && !a.impact);
             const preset = a.preset ?? (a.pop ? 'pop' : isWorking || entranceKindFor(a) === 'editorial' ? 'settle' : 'pop');
 
@@ -655,7 +698,7 @@ export function LessonBoard({ scene, prevScene = null, vertical, index, total, t
             const parkU = pk ? (1 - pk.scale) / 0.72 : 0;
             const parkDx = pk ? (pad + 40 - bounds.x - cx) * parkU : 0;
             const parkDy = pk ? ((vertical ? 280 : 216) - bounds.y - cy) * parkU : 0;
-            const totalOpacity = ent.opacity * ext.opacity * focusOpacity * (pk ? pk.opacity : 1);
+            const totalOpacity = ent.opacity * ext.opacity * focusOpacity * slotOut * (pk ? pk.opacity : 1);
             const accent = !isWorking && a.accent ? moveTransform(a.accent, f-start, fps, 'accent') : null;
             const sx = (accent?.scaleX ?? 1) * ent.scaleX * ext.scaleX * focusScale * (pk ? pk.scale : 1);
             const sy = (accent?.scaleY ?? 1) * ent.scaleY * ext.scaleY * focusScale * (pk ? pk.scale : 1);
